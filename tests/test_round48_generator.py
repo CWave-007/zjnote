@@ -174,11 +174,11 @@ def test_python_requires_matches_main_pyproject():
 def test_homepage_no_org_placeholder():
     manifest = _manifest()
     meta = manifest["meta"]
-    assert meta["homepage"] == "https://github.com/zjnote/zjnote"
+    assert meta["homepage"] == "https://github.com/CWave-007/zjnote"
     assert "<" not in meta["homepage"] and ">" not in meta["homepage"]
     for repo in manifest["repos"]:
         url = GEN.homepage_for(repo, meta)
-        assert url == f"https://github.com/zjnote/zjnote-labs-{repo['name']}", url
+        assert url == f"https://github.com/CWave-007/zjnote-labs-{repo['name']}", url
         assert not GEN._is_placeholder(url)
 
 
@@ -193,7 +193,7 @@ def test_manifest_problems_detects_drift():
 
 
 def test_homepage_for_respects_repo_override():
-    meta = {"homepage": "https://github.com/zjnote/zjnote"}
+    meta = {"homepage": "https://github.com/CWave-007/zjnote"}
     assert GEN.homepage_for({"name": "core", "pkg": "labs_core",
                              "homepage": "https://example.org/x/"}, meta) == "https://example.org/x"
     tpl_meta = dict(meta, subrepo_homepage="https://example.org/{name}")
@@ -254,5 +254,5 @@ def test_generated_pyprojects_aligned_with_main():
     for repo, _meta in _generated_metas():
         text = (ROOT / "opensource" / "repos" / repo / "pyproject.toml").read_text(encoding="utf-8")
         assert f'requires-python = "{main_req}"' in text, f"{repo} 的 requires-python 未对齐"
-        assert "Homepage = \"https://github.com/zjnote/zjnote" in text, f"{repo} 的 Homepage 未指向 zjnote"
+        assert "Homepage = \"https://github.com/CWave-007/zjnote" in text, f"{repo} 的 Homepage 未指向 zjnote"
         assert "<org>" not in text and "<" not in text.split("Homepage =", 1)[1].split("\n", 1)[0]

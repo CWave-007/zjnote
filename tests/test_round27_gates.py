@@ -9,6 +9,8 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / ".pylibs"))
@@ -27,6 +29,7 @@ def test_w70_duplicate_precheck() -> None:
     assert row["file"] is True and row["unknown"] is True
 
 
+@pytest.mark.real_library
 def test_w71_classics_mechanism_offline() -> None:
     """经典检索机制：入库/推过/无关/低引用都要被剔除；联网失败必须降级为空。"""
     row, fails = T.w71_check()

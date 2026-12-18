@@ -37,7 +37,7 @@ __pycache__/
 venv/
 node_modules/
 .pylibs/
-web/vendor/
+.pylibs
 *.egg-info/
 
 # --- S 层：个人知识正文（domains/registry.md 是契约，单独放行）----------------

@@ -26,6 +26,10 @@ import _guard  # noqa: E402
 
 
 def main() -> int:
+    if "--help" in sys.argv or "-h" in sys.argv:
+        print((__doc__ or "").strip())
+        print("\n用法: python3 scripts/cleanup_after_rehome.py [--apply] [--allow-real]   （默认 dry-run；--allow-real 才允许写真实库）")
+        return 0
     # P1-9b：默认 dry-run（只打印影响面）；--apply 才落盘，写真实库还要 --allow-real
     apply_ = "--apply" in sys.argv
     allow_real = "--allow-real" in sys.argv

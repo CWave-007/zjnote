@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><title>pdfjs-selftest:start</title>
+<body><pre id="o">running…</pre>
+<script type="module">
+const o = document.getElementById("o");
+const log = (s) => { o.textContent += "\n" + s; document.title = "pdfjs-selftest:" + s.slice(0, 80); };
+try {
+  log("importing module");
+  const mod = await import("/vendor/pdfjs/pdf.min.mjs");
+  log("module ok, keys=" + Object.keys(mod).join(",").slice(0, 120));
+  mod.GlobalWorkerOptions.workerSrc = "/vendor/pdfjs/pdf.worker.min.mjs";
+  log("workerSrc set");
+  const task = mod.getDocument({ url: "/api/v1/pdf?doc_id=dc-network/2401.02669" });
+  log("getDocument called");
+  const doc = await task.promise;
+  log("doc ok pages=" + doc.numPages);
+  const p = await doc.getPage(2);
+  log("page ok viewport=" + JSON.stringify(p.getViewport({scale:1}).width));
+  const tc = await p.getTextContent();
+  log("textContent items=" + (tc.items || []).length);
+  const c = document.createElement("canvas");
+  c.width = 400; c.height = 500;
+  await p.render({ canvasContext: c.getContext("2d"), viewport: p.getViewport({ scale: 0.5 }) }).promise;
+  log("render ok");
+  document.title = "pdfjs-selftest:PASS";
+} catch (e) { log("FAIL " + (e && e.name) + ": " + (e && e.message)); document.title = "pdfjs-selftest:FAIL"; }
+</script>

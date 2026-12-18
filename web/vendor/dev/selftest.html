@@ -1,0 +1,45 @@
+<!doctype html><meta charset="utf-8"><title>zjnote-selftest</title>
+<style>body{font:12px monospace;padding:10px}iframe{width:1500px;height:1000px;border:0}</style>
+<pre id="out">running…</pre>
+<iframe id="fr"></iframe>
+<script>
+const out = document.getElementById("out"), fr = document.getElementById("fr");
+const target = new URLSearchParams(location.search).get("u") || "/#survey?probe=1";
+const wait = Number(new URLSearchParams(location.search).get("ms") || 2600);
+fr.src = target;
+function box(d, sel) {
+  const el = d.querySelector(sel);
+  if (!el) return null;
+  const r = el.getBoundingClientRect();
+  return { w: Math.round(r.width), h: Math.round(r.height), n: el.children.length,
+           sh: el.scrollHeight, ch: el.clientHeight };
+}
+function snap() {
+  try {
+    const d = fr.contentDocument, w = fr.contentWindow;
+    return {
+      url: target,
+      win: { w: w.innerWidth, h: w.innerHeight },
+      errlog: (d.getElementById("__errlog") || {}).textContent || "",
+      bootbar: (d.getElementById("bootbar") || {}).textContent || "",
+      mode: (d.getElementById("view-reader") || {}).dataset?.mode || "",
+      slices: d.querySelectorAll("#s-slices .slice").length,
+      rail: box(d, "#r-rail"), railRows: d.querySelectorAll("#r-rail .par, #r-rail .row").length,
+      textlayer: d.querySelectorAll("#r-textlayer span").length,
+      cover: d.querySelectorAll(".cover-box").length,
+      flow: box(d, "#r-flow"), flowP: d.querySelectorAll("#r-flow p").length,
+      pagebox: box(d, "#r-pagebox"), clip: box(d, "#r-clip"),
+      article: box(d, "#s-body"), side: box(d, "#view-survey .side.wide"),
+      cards: d.querySelectorAll("#p-list .card").length,
+      overflowX: d.documentElement.scrollWidth > w.innerWidth + 2,
+      probe: (d.getElementById("__probe") || {}).textContent || "",
+    };
+  } catch (e) { return { error: String(e) }; }
+}
+fr.onload = () => setTimeout(() => {
+  const data = snap();
+  out.textContent = JSON.stringify(data);
+  fetch("/api/v1/debug/diag", { method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ doc: "__matrix", via: "iframe", ...data }) }).catch(() => {});
+}, wait);
+</script>

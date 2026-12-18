@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>w:start</title><pre id="o">running</pre>
+<script>
+const o=document.getElementById("o");
+const log=(s)=>{o.textContent+="\n"+s;document.title="w:"+s.slice(0,60);};
+try{
+  const src="self.onmessage=(e)=>{self.postMessage('pong:'+e.data)}";
+  const w=new Worker(URL.createObjectURL(new Blob([src],{type:"text/javascript"})));
+  w.onmessage=(e)=>log("worker reply "+e.data);
+  w.onerror=(e)=>log("worker error "+(e.message||""));
+  w.postMessage("hi"); log("posted");
+}catch(e){log("ctor fail "+e.name+": "+e.message);}
+try{
+  const m=new Worker("/vendor/pdfjs/pdf.worker.min.mjs",{type:"module"});
+  m.onerror=(e)=>log("module worker error "+(e.message||""));
+  log("module worker ctor ok");
+}catch(e){log("module worker ctor fail "+e.name+": "+e.message);}
+</script>

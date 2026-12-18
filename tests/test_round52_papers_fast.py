@@ -10,6 +10,8 @@ from pathlib import Path
 
 import pytest
 
+pytestmark = pytest.mark.real_library
+
 
 @pytest.fixture(scope="module")
 def client():

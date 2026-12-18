@@ -30,6 +30,10 @@ OLD = ("dc-network", "model-perf", "optical-interconnect")
 
 
 def main() -> int:
+    if "--help" in sys.argv or "-h" in sys.argv:
+        print((__doc__ or "").strip())
+        print("\n用法: python3 scripts/rehome_finish.py [--apply] [--allow-real]   （默认 dry-run；--allow-real 才允许写真实库）")
+        return 0
     # P1-9b：默认 dry-run（只打印计划）；--apply 才落盘，写真实库还要 --allow-real
     apply_ = "--apply" in sys.argv
     allow_real = "--allow-real" in sys.argv

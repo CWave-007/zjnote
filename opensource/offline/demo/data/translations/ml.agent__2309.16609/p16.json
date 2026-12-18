@@ -1,0 +1,1055 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 16,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.154,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.154,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 356,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.1061,
+    "x1": 0.8235,
+    "y1": 0.1602
+   },
+   "size": 10.0,
+   "source": "worth investigating whether QWEN can harness the full potential of this interpreter to enhance its performance in diverse domains, such as mathematical reasoning and data analysis. To facilitate this exploration, we have developed and made publicly available a benchmark that is specifically tailored for this purpose (see Qwen Team, Alibaba Group, 2023a).",
+   "target": "值得研究 QWEN 能否充分发挥该解释器的全部潜力，以提升其在数学推理和数据分析等多样领域中的表现。\n为便于这一探索，我们开发并公开发布了一个专门为此定制的基准（见 Qwen Team, Alibaba Group, 2023a）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "worth investigating whether QWEN can harness the full potential of this interpreter to enhance its performance in diverse domains, such as mathematical reasoning and data analysis.",
+     "target": "值得研究 QWEN 能否充分发挥该解释器的全部潜力，以提升其在数学推理和数据分析等多样领域中的表现。",
+     "from": 0,
+     "to": 180,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1759,
+       "y0": 0.1061,
+       "x1": 0.8235,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1199,
+       "x1": 0.7006,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To facilitate this exploration, we have developed and made publicly available a benchmark that is specifically tailored for this purpose (see Qwen Team, Alibaba Group, 2023a).",
+     "target": "为便于这一探索，我们开发并公开发布了一个专门为此定制的基准（见 Qwen Team, Alibaba Group, 2023a）。",
+     "from": 181,
+     "to": 356,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.707,
+       "y0": 0.1199,
+       "x1": 0.8235,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1338,
+       "x1": 0.8235,
+       "y1": 0.1463
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1476,
+       "x1": 0.5546,
+       "y1": 0.1602
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 11,
+   "char_start": 357,
+   "char_end": 1137,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.169,
+    "x1": 0.8264,
+    "y1": 0.2784
+   },
+   "size": 10.0,
+   "source": "The benchmark encompasses three primary categories of tasks: math problem-solving, data visualization, and other general-purpose tasks like file post-processing and web crawling. Within the visualization tasks, we differentiate between two levels of difficulty. The easier level can be achieved by simply writing and executing a single code snippet without the need for advanced planning skills. However, the more challenging level requires strategic planning and executing multiple code snippets in a sequential manner. This is because the subsequent code must be written based on the output of the previous code. For example, an agent may need to examine the structure of a CSV file using one code snippet before proceeding to write and execute additional code to create a plot.",
+   "target": "该基准涵盖三大类任务：数学问题求解、数据可视化，以及文件后处理、网页抓取等其他通用任务。\n在可视化任务中，我们区分了两个难度级别。\n较易级别只需编写并执行单个代码片段即可完成，无需高级规划技能。\n然而，更具挑战性的级别需要战略规划并按顺序执行多个代码片段。\n这是因为后续代码必须基于前一段代码的输出编写。\n例如，智能体可能需要先用一个代码片段检查 CSV 文件的结构，然后再编写并执行额外代码来生成图表。",
+   "sentences": [
+    {
+     "i": 2,
+     "source": "The benchmark encompasses three primary categories of tasks: math problem-solving, data visualization, and other general-purpose tasks like file post-processing and web crawling.",
+     "target": "该基准涵盖三大类任务：数学问题求解、数据可视化，以及文件后处理、网页抓取等其他通用任务。",
+     "from": 357,
+     "to": 535,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.169,
+       "x1": 0.8262,
+       "y1": 0.1816
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1828,
+       "x1": 0.7501,
+       "y1": 0.1954
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Within the visualization tasks, we differentiate between two levels of difficulty.",
+     "target": "在可视化任务中，我们区分了两个难度级别。",
+     "from": 536,
+     "to": 618,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.7568,
+       "y0": 0.1828,
+       "x1": 0.8235,
+       "y1": 0.1954
+      },
+      {
+       "x0": 0.1761,
+       "y0": 0.1966,
+       "x1": 0.6181,
+       "y1": 0.2092
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "The easier level can be achieved by simply writing and executing a single code snippet without the need for advanced planning skills.",
+     "target": "较易级别只需编写并执行单个代码片段即可完成，无需高级规划技能。",
+     "from": 619,
+     "to": 752,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.6243,
+       "y0": 0.1966,
+       "x1": 0.8235,
+       "y1": 0.2092
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2105,
+       "x1": 0.8264,
+       "y1": 0.2231
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "However, the more challenging level requires strategic planning and executing multiple code snippets in a sequential manner.",
+     "target": "然而，更具挑战性的级别需要战略规划并按顺序执行多个代码片段。",
+     "from": 753,
+     "to": 877,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2243,
+       "x1": 0.8235,
+       "y1": 0.2369
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2382,
+       "x1": 0.3283,
+       "y1": 0.2507
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "This is because the subsequent code must be written based on the output of the previous code.",
+     "target": "这是因为后续代码必须基于前一段代码的输出编写。",
+     "from": 878,
+     "to": 971,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.3349,
+       "y0": 0.2382,
+       "x1": 0.8235,
+       "y1": 0.2507
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.252,
+       "x1": 0.2953,
+       "y1": 0.2646
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "For example, an agent may need to examine the structure of a CSV file using one code snippet before proceeding to write and execute additional code to create a plot.",
+     "target": "例如，智能体可能需要先用一个代码片段检查 CSV 文件的结构，然后再编写并执行额外代码来生成图表。",
+     "from": 972,
+     "to": 1137,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.3019,
+       "y0": 0.252,
+       "x1": 0.8235,
+       "y1": 0.2646
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2658,
+       "x1": 0.7239,
+       "y1": 0.2784
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 12,
+   "line_to": 18,
+   "char_start": 1138,
+   "char_end": 1742,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.2872,
+    "x1": 0.8264,
+    "y1": 0.3828
+   },
+   "size": 10.0,
+   "source": "Regarding evaluation metrics, we consider both the executability and correctness of the generated code. To elaborate on the correctness metrics, for math problems, we measure accuracy by verifying if the ground truth numerical answer is present in both the code execution result and the final response. When it comes to data visualization, we assess accuracy by utilizing QWEN -VL (Bai et al., 2023), a powerful multimodal language model. QWEN -VL is capable of answering text questions paired with images, and we rely on it to confirm whether the image generated by the code fulfills the user’s request.",
+   "target": "在评估指标方面，我们同时考虑生成代码的可执行性和正确性。\n具体到正确性指标，对于数学问题，我们通过验证代码执行结果和最终回答中是否都包含标准答案数值来衡量准确率。\n在数据可视化方面，我们利用 QWEN -VL（Bai et al., 2023）这一强大的多模态语言模型来评估准确率。\nQWEN -VL 能够回答与图像配对的文本问题，我们依靠它来确认代码生成的图像是否满足用户请求。",
+   "sentences": [
+    {
+     "i": 8,
+     "source": "Regarding evaluation metrics, we consider both the executability and correctness of the generated code.",
+     "target": "在评估指标方面，我们同时考虑生成代码的可执行性和正确性。",
+     "from": 1138,
+     "to": 1241,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2872,
+       "x1": 0.8235,
+       "y1": 0.2998
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3011,
+       "x1": 0.2095,
+       "y1": 0.3136
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "To elaborate on the correctness metrics, for math problems, we measure accuracy by verifying if the ground truth numerical answer is present in both the code execution result and the final response.",
+     "target": "具体到正确性指标，对于数学问题，我们通过验证代码执行结果和最终回答中是否都包含标准答案数值来衡量准确率。",
+     "from": 1242,
+     "to": 1440,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.2161,
+       "y0": 0.3011,
+       "x1": 0.8235,
+       "y1": 0.3136
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3149,
+       "x1": 0.8264,
+       "y1": 0.3275
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "When it comes to data visualization, we assess accuracy by utilizing QWEN -VL (Bai et al., 2023), a powerful multimodal language model.",
+     "target": "在数据可视化方面，我们利用 QWEN -VL（Bai et al., 2023）这一强大的多模态语言模型来评估准确率。",
+     "from": 1441,
+     "to": 1576,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.3287,
+       "x1": 0.8256,
+       "y1": 0.3413
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3426,
+       "x1": 0.4367,
+       "y1": 0.3551
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "QWEN -VL is capable of answering text questions paired with images, and we rely on it to confirm whether the image generated by the code fulfills the user’s request.",
+     "target": "QWEN -VL 能够回答与图像配对的文本问题，我们依靠它来确认代码生成的图像是否满足用户请求。",
+     "from": 1577,
+     "to": 1742,
+     "line_from": 16,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.4437,
+       "y0": 0.3426,
+       "x1": 0.8235,
+       "y1": 0.3551
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.3564,
+       "x1": 0.8235,
+       "y1": 0.369
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3702,
+       "x1": 0.2276,
+       "y1": 0.3828
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 19,
+   "line_to": 19,
+   "char_start": 1743,
+   "char_end": 1846,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.3916,
+    "x1": 0.8264,
+    "y1": 0.4042
+   },
+   "size": 10.0,
+   "source": "The results regarding executability and correctness are presented in Table 7 and Table 8, respectively.",
+   "target": "关于可执行性和正确性的结果分别见表 7 和表 8。",
+   "sentences": [
+    {
+     "i": 12,
+     "source": "The results regarding executability and correctness are presented in Table 7 and Table 8, respectively.",
+     "target": "关于可执行性和正确性的结果分别见表 7 和表 8。",
+     "from": 1743,
+     "to": 1846,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.3916,
+       "x1": 0.8264,
+       "y1": 0.4042
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 20,
+   "line_to": 27,
+   "char_start": 1849,
+   "char_end": 2544,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4055,
+    "x1": 0.8256,
+    "y1": 0.5149
+   },
+   "size": 10.0,
+   "source": "It is evident that CODE LLA MA generally outperforms LLAMA 2, its generalist counterpart, which is not surprising since this benchmark specifically requires coding skills. However, it is worth noting that specialist models that are optimized for code synthesis do not necessarily outperform generalist models. This is due to the fact that this benchmark encompasses various skills beyond coding, such as abstracting math problems into equations, understanding language-specified constraints, and responding in the specified format such as ReAct. Notably, QWEN -7B-CHAT and QWEN -14B-CHAT surpass all other open-source alternatives of similar scale significantly, despite being generalist models.",
+   "target": "显而易见，CODE LLA MA 通常优于其通用版本 LLAMA 2，这并不令人意外，因为该基准特别要求编码技能。\n然而，值得注意的是，针对代码合成优化的专家模型未必优于通用模型。\n这是因为该基准涵盖编码之外的多种技能，例如将数学问题抽象为方程、理解语言指定的约束，以及按指定格式（如 ReAct）作答。\n值得注意的是，尽管QWEN-7B-CHAT和QWEN-14B-CHAT是通用模型，它们仍显著超越了所有其他同等规模的开源替代方案。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "It is evident that CODE LLA MA generally outperforms LLAMA 2, its generalist counterpart, which is not surprising since this benchmark specifically requires coding skills.",
+     "target": "显而易见，CODE LLA MA 通常优于其通用版本 LLAMA 2，这并不令人意外，因为该基准特别要求编码技能。",
+     "from": 0,
+     "to": 171,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4055,
+       "x1": 0.8235,
+       "y1": 0.418
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4193,
+       "x1": 0.6476,
+       "y1": 0.4319
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "However, it is worth noting that specialist models that are optimized for code synthesis do not necessarily outperform generalist models.",
+     "target": "然而，值得注意的是，针对代码合成优化的专家模型未必优于通用模型。",
+     "from": 172,
+     "to": 309,
+     "line_from": 21,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.6539,
+       "y0": 0.4193,
+       "x1": 0.8235,
+       "y1": 0.4319
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4331,
+       "x1": 0.8235,
+       "y1": 0.4457
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.447,
+       "x1": 0.2254,
+       "y1": 0.4596
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This is due to the fact that this benchmark encompasses various skills beyond coding, such as abstracting math problems into equations, understanding language-specified constraints, and responding in the specified format such as ReAct.",
+     "target": "这是因为该基准涵盖编码之外的多种技能，例如将数学问题抽象为方程、理解语言指定的约束，以及按指定格式（如 ReAct）作答。",
+     "from": 310,
+     "to": 545,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.2323,
+       "y0": 0.447,
+       "x1": 0.8256,
+       "y1": 0.4596
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4608,
+       "x1": 0.8235,
+       "y1": 0.4734
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4746,
+       "x1": 0.5249,
+       "y1": 0.4872
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Notably, QWEN -7B-CHAT and QWEN -14B-CHAT surpass all other open-source alternatives of similar scale significantly, despite being generalist models.",
+     "target": "值得注意的是，尽管QWEN-7B-CHAT和QWEN-14B-CHAT是通用模型，它们仍显著超越了所有其他同等规模的开源替代方案。",
+     "from": 546,
+     "to": 695,
+     "line_from": 25,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.532,
+       "y0": 0.4746,
+       "x1": 0.8236,
+       "y1": 0.4872
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4885,
+       "x1": 0.8235,
+       "y1": 0.5011
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5023,
+       "x1": 0.2276,
+       "y1": 0.5149
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 28,
+   "line_to": 32,
+   "char_start": 2545,
+   "char_end": 2938,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.5319,
+    "x1": 0.8235,
+    "y1": 0.5999
+   },
+   "size": 10.0,
+   "source": "Serving as a Hugging Face Agent Hugging Face provides a framework called the Hugging Face Agent or Transformers Agent (Hugging Face, 2023), which empowers LLM agents with a curated set of multimodal tools, including speech recognition and image synthesis. This framework allows an LLM agent to interact with humans, interpret natural language commands, and employ the provided tools as needed.",
+   "target": "作为Hugging Face智能体，Hugging Face提供了一个名为Hugging Face Agent或Transformers Agent的框架（Hugging Face, 2023），该框架为大语言模型智能体配备了一套精选的多模态工具，包括语音识别和图像合成。\n该框架允许大语言模型智能体与人类交互、解释自然语言指令，并按需使用所提供的工具。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Serving as a Hugging Face Agent Hugging Face provides a framework called the Hugging Face Agent or Transformers Agent (Hugging Face, 2023), which empowers LLM agents with a curated set of multimodal tools, including speech recognition and image synthesis.",
+     "target": "作为Hugging Face智能体，Hugging Face提供了一个名为Hugging Face Agent或Transformers Agent的框架（Hugging Face, 2023），该框架为大语言模型智能体配备了一套精选的多模态工具，包括语音识别和图像合成。",
+     "from": 0,
+     "to": 255,
+     "line_from": 28,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5319,
+       "x1": 0.8235,
+       "y1": 0.5445
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.5458,
+       "x1": 0.8235,
+       "y1": 0.5584
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5596,
+       "x1": 0.6532,
+       "y1": 0.5722
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This framework allows an LLM agent to interact with humans, interpret natural language commands, and employ the provided tools as needed.",
+     "target": "该框架允许大语言模型智能体与人类交互、解释自然语言指令，并按需使用所提供的工具。",
+     "from": 256,
+     "to": 393,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.66,
+       "y0": 0.5596,
+       "x1": 0.8235,
+       "y1": 0.5722
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5735,
+       "x1": 0.8235,
+       "y1": 0.586
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5873,
+       "x1": 0.28,
+       "y1": 0.5999
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 33,
+   "line_to": 36,
+   "char_start": 2939,
+   "char_end": 3299,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.6087,
+    "x1": 0.8235,
+    "y1": 0.6628
+   },
+   "size": 10.0,
+   "source": "To evaluate QWEN ’s effectiveness as a Hugging Face agent, we utilized the evaluation benchmarks offered by Hugging Face. The results are presented in Table 9. The evaluation results reveal that QWEN performs quite well in comparison to other open-source alternatives, only slightly behind the proprietary GPT-4, demonstrating QWEN ’s competitive capabilities.",
+   "target": "为评估QWEN作为Hugging Face智能体的有效性，我们使用了Hugging Face提供的评估基准。\n结果见表9。\n评估结果表明，与其他开源替代方案相比，QWEN表现相当出色，仅略微落后于专有的GPT-4，展现了QWEN的竞争能力。",
+   "sentences": [
+    {
+     "i": 2,
+     "source": "To evaluate QWEN ’s effectiveness as a Hugging Face agent, we utilized the evaluation benchmarks offered by Hugging Face.",
+     "target": "为评估QWEN作为Hugging Face智能体的有效性，我们使用了Hugging Face提供的评估基准。",
+     "from": 394,
+     "to": 515,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.6087,
+       "x1": 0.8235,
+       "y1": 0.6213
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6225,
+       "x1": 0.3366,
+       "y1": 0.6351
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The results are presented in Table 9.",
+     "target": "结果见表9。",
+     "from": 516,
+     "to": 553,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.3433,
+       "y0": 0.6225,
+       "x1": 0.59,
+       "y1": 0.6351
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "The evaluation results reveal that QWEN performs quite well in comparison to other open-source alternatives, only slightly behind the proprietary GPT-4, demonstrating QWEN ’s competitive capabilities.",
+     "target": "评估结果表明，与其他开源替代方案相比，QWEN表现相当出色，仅略微落后于专有的GPT-4，展现了QWEN的竞争能力。",
+     "from": 554,
+     "to": 754,
+     "line_from": 34,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.5967,
+       "y0": 0.6225,
+       "x1": 0.8235,
+       "y1": 0.6351
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.6364,
+       "x1": 0.8235,
+       "y1": 0.6489
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6502,
+       "x1": 0.6191,
+       "y1": 0.6628
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "heading",
+   "col": -1,
+   "order": 7,
+   "line_from": 37,
+   "line_to": 37,
+   "char_start": 3300,
+   "char_end": 3342,
+   "rect": {
+    "x0": 0.177,
+    "y0": 0.6845,
+    "x1": 0.6215,
+    "y1": 0.6996
+   },
+   "size": 12.0,
+   "source": "4 CODE -QWEN: SPECIALIZED MODEL FOR CODING",
+   "target": "4 CODE-QWEN：面向编码的专用模型",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4 CODE -QWEN: SPECIALIZED MODEL FOR CODING",
+     "target": "4 CODE-QWEN：面向编码的专用模型",
+     "from": 0,
+     "to": 42,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.177,
+       "y0": 0.6845,
+       "x1": 0.6215,
+       "y1": 0.6996
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 38,
+   "line_to": 45,
+   "char_start": 3343,
+   "char_end": 4030,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.7161,
+    "x1": 0.8264,
+    "y1": 0.8255
+   },
+   "size": 10.0,
+   "source": "Training on domain-specific data has been shown to be highly effective, particularly in the case of code pretraining and finetuning. A language model that has been reinforced with training on code data can serve as a valuable tool for coding, debugging, and interpretation, among other tasks. In this work, we have developed a series of generalist models using pretraining and alignment techniques. Building on this foundation, we have created domain-specific models for coding by leveraging the base language models of QWEN, including continued pretrained model, CODE -QWEN and supervised finetuned model, CODE -QWEN -CHAT. Both models have 14 billion and 7 billion parameters versions.",
+   "target": "在领域特定数据上训练已被证明非常有效，尤其是在代码预训练和微调的情况下。\n经过代码数据训练强化的语言模型可作为编码、调试和解释等任务的宝贵工具。\n在本工作中，我们利用预训练和对齐技术开发了一系列通用模型。\n在此基础上，我们利用QWEN的基座语言模型创建了面向编码的领域特定模型，包括继续预训练模型CODE-QWEN和有监督微调模型CODE-QWEN-CHAT。\n两个模型均有140亿和70亿参数版本。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Training on domain-specific data has been shown to be highly effective, particularly in the case of code pretraining and finetuning.",
+     "target": "在领域特定数据上训练已被证明非常有效，尤其是在代码预训练和微调的情况下。",
+     "from": 0,
+     "to": 132,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.7161,
+       "x1": 0.8235,
+       "y1": 0.7286
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7299,
+       "x1": 0.4174,
+       "y1": 0.7425
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "A language model that has been reinforced with training on code data can serve as a valuable tool for coding, debugging, and interpretation, among other tasks.",
+     "target": "经过代码数据训练强化的语言模型可作为编码、调试和解释等任务的宝贵工具。",
+     "from": 133,
+     "to": 292,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.4243,
+       "y0": 0.7299,
+       "x1": 0.8235,
+       "y1": 0.7425
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7437,
+       "x1": 0.8264,
+       "y1": 0.7563
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In this work, we have developed a series of generalist models using pretraining and alignment techniques.",
+     "target": "在本工作中，我们利用预训练和对齐技术开发了一系列通用模型。",
+     "from": 293,
+     "to": 398,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7576,
+       "x1": 0.8235,
+       "y1": 0.7702
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7714,
+       "x1": 0.2531,
+       "y1": 0.784
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Building on this foundation, we have created domain-specific models for coding by leveraging the base language models of QWEN, including continued pretrained model, CODE -QWEN and supervised finetuned model, CODE -QWEN -CHAT.",
+     "target": "在此基础上，我们利用QWEN的基座语言模型创建了面向编码的领域特定模型，包括继续预训练模型CODE-QWEN和有监督微调模型CODE-QWEN-CHAT。",
+     "from": 399,
+     "to": 624,
+     "line_from": 42,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.2601,
+       "y0": 0.7714,
+       "x1": 0.8241,
+       "y1": 0.784
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7853,
+       "x1": 0.8231,
+       "y1": 0.7978
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7988,
+       "x1": 0.5249,
+       "y1": 0.8117
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Both models have 14 billion and 7 billion parameters versions.",
+     "target": "两个模型均有140亿和70亿参数版本。",
+     "from": 625,
+     "to": 687,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.532,
+       "y0": 0.7988,
+       "x1": 0.8235,
+       "y1": 0.8117
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8129,
+       "x1": 0.31,
+       "y1": 0.8255
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "heading",
+   "col": -1,
+   "order": 9,
+   "line_from": 46,
+   "line_to": 46,
+   "char_start": 4031,
+   "char_end": 4051,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.8443,
+    "x1": 0.3575,
+    "y1": 0.8568
+   },
+   "size": 10.0,
+   "source": "4.1 CODE PRETRAINING",
+   "target": "4.1 代码预训练",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.1 CODE PRETRAINING",
+     "target": "4.1 代码预训练",
+     "from": 0,
+     "to": 20,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.8443,
+       "x1": 0.3575,
+       "y1": 0.8568
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 47,
+   "line_to": 50,
+   "char_start": 4052,
+   "char_end": 4460,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.8702,
+    "x1": 0.8241,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "We believe that relying solely on code data for pretraining can result in a significant loss of the ability to function as a versatile assistant. Unlike previous approaches that focused solely on pretraining on code data (Li et al., 2022; 2023d), we take a different approach (Rozie`re et al., 2023) by starting with our base models QWEN trained on a combination of text and code data, and then continuing to",
+   "target": "我们认为，仅依赖代码数据进行预训练会导致作为通用助手的能力显著丧失。\n与以往仅专注于在代码数据上进行预训练的方法（Li et al., 2022; 2023d）不同，我们采取了不同的方法（Rozie`re et al., 2023），即从在文本和代码数据组合上训练的基座模型QWEN出发，然后继续",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We believe that relying solely on code data for pretraining can result in a significant loss of the ability to function as a versatile assistant.",
+     "target": "我们认为，仅依赖代码数据进行预训练会导致作为通用助手的能力显著丧失。",
+     "from": 0,
+     "to": 145,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.8702,
+       "x1": 0.8241,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.4183,
+       "y1": 0.8966
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Unlike previous approaches that focused solely on pretraining on code data (Li et al., 2022; 2023d), we take a different approach (Rozie`re et al., 2023) by starting with our base models QWEN trained on a combination of text and code data, and then continuing to",
+     "target": "与以往仅专注于在代码数据上进行预训练的方法（Li et al., 2022; 2023d）不同，我们采取了不同的方法（Rozie`re et al., 2023），即从在文本和代码数据组合上训练的基座模型QWEN出发，然后继续",
+     "from": 146,
+     "to": 408,
+     "line_from": 48,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.4248,
+       "y0": 0.884,
+       "x1": 0.8235,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.9117,
+       "x1": 0.8235,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 11,
+  "translated": 11,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 31,
+  "sentences_translated": 31,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

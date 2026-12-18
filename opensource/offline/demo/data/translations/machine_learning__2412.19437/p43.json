@@ -1,0 +1,1453 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 43,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.841,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.841,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 2,
+   "char_start": 0,
+   "char_end": 283,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.1047,
+    "x1": 0.8842,
+    "y1": 0.1499
+   },
+   "size": 10.9,
+   "source": "R. Hou, H. Inan, M. Kardas, V. Kerkez, M. Khabsa, I. Kloumann, A. Korenev, P. S. Koura, M. Lachaux, T. Lavril, J. Lee, D. Liskovich, Y. Lu, Y. Mao, X. Martinet, T. Mihaylov, P. Mishra, I. Molybog, Y. Nie, A. Poulton, J. Reizenstein, R. Rungta, K. Saladi, A. Schelten, R. Silva, E. M.",
+   "target": "R. Hou, H. Inan, M. Kardas, V. Kerkez, M. Khabsa, I. Kloumann, A. Korenev, P. S. Koura, M. Lachaux, T. Lavril, J. Lee, D. Liskovich, Y. Lu, Y. Mao, X. Martinet, T. Mihaylov, P. Mishra, I. Molybog, Y. Nie, A. Poulton, J. Reizenstein, R. Rungta, K. Saladi, A. Schelten, R. Silva, E. M.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "R. Hou, H. Inan, M. Kardas, V. Kerkez, M. Khabsa, I. Kloumann, A. Korenev, P. S. Koura, M. Lachaux, T. Lavril, J. Lee, D. Liskovich, Y. Lu, Y. Mao, X. Martinet, T. Mihaylov, P. Mishra, I. Molybog, Y. Nie, A. Poulton, J. Reizenstein, R. Rungta, K. Saladi, A. Schelten, R. Silva, E. M.",
+     "target": "R. Hou, H. Inan, M. Kardas, V. Kerkez, M. Khabsa, I. Kloumann, A. Korenev, P. S. Koura, M. Lachaux, T. Lavril, J. Lee, D. Liskovich, Y. Lu, Y. Mao, X. Martinet, T. Mihaylov, P. Mishra, I. Molybog, Y. Nie, A. Poulton, J. Reizenstein, R. Rungta, K. Saladi, A. Schelten, R. Silva, E. M.",
+     "from": 0,
+     "to": 283,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.1047,
+       "x1": 0.8832,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1208,
+       "x1": 0.8832,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1369,
+       "x1": 0.8842,
+       "y1": 0.1499
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 3,
+   "line_to": 6,
+   "char_start": 284,
+   "char_end": 637,
+   "rect": {
+    "x0": 0.1367,
+    "y0": 0.153,
+    "x1": 0.8884,
+    "y1": 0.2142
+   },
+   "size": 10.9,
+   "source": "Smith, R. Subramanian, X. E. Tan, B. Tang, R. Taylor, A. Williams, J. X. Kuan, P. Xu, Z. Yan, I. Zarov, Y. Zhang, A. Fan, M. Kambadur, S. Narang, A. Rodriguez, R. Stojnic, S. Edunov, and T. Scialom. Llama 2: Open foundation and fine-tuned chat models. CoRR, abs/2307.09288, 2023b. doi: 10.48550/arXiv.2307.09288. URL https://doi.org/10.48550/arXiv.2307.",
+   "target": "Smith, R. Subramanian, X. E. Tan, B. Tang, R. Taylor, A. Williams, J. X. Kuan, P. Xu, Z. Yan, I. Zarov, Y. Zhang, A. Fan, M. Kambadur, S. Narang, A. Rodriguez, R. Stojnic, S. Edunov, and T. Scialom.\nLlama 2：开放基础模型与微调对话模型。\nCoRR, abs/2307.09288, 2023b.\ndoi: 10.48550/arXiv.\n2307.09288.\nURL https://doi.org/10.48550/arXiv.\n2307.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Smith, R. Subramanian, X. E. Tan, B. Tang, R. Taylor, A. Williams, J. X. Kuan, P. Xu, Z. Yan, I. Zarov, Y. Zhang, A. Fan, M. Kambadur, S. Narang, A. Rodriguez, R. Stojnic, S. Edunov, and T. Scialom.",
+     "target": "Smith, R. Subramanian, X. E. Tan, B. Tang, R. Taylor, A. Williams, J. X. Kuan, P. Xu, Z. Yan, I. Zarov, Y. Zhang, A. Fan, M. Kambadur, S. Narang, A. Rodriguez, R. Stojnic, S. Edunov, and T. Scialom.",
+     "from": 0,
+     "to": 198,
+     "line_from": 3,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.153,
+       "x1": 0.8832,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1691,
+       "x1": 0.8809,
+       "y1": 0.1821
+      },
+      {
+       "x0": 0.1367,
+       "y0": 0.1852,
+       "x1": 0.2322,
+       "y1": 0.1981
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Llama 2: Open foundation and fine-tuned chat models.",
+     "target": "Llama 2：开放基础模型与微调对话模型。",
+     "from": 199,
+     "to": 251,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.2409,
+       "y0": 0.1852,
+       "x1": 0.6923,
+       "y1": 0.1981
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2307.09288, 2023b.",
+     "target": "CoRR, abs/2307.09288, 2023b.",
+     "from": 252,
+     "to": 280,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.701,
+       "y0": 0.1852,
+       "x1": 0.8833,
+       "y1": 0.1981
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1995,
+       "x1": 0.1943,
+       "y1": 0.2142
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "doi: 10.48550/arXiv.",
+     "target": "doi: 10.48550/arXiv.",
+     "from": 281,
+     "to": 301,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.2039,
+       "y0": 0.1995,
+       "x1": 0.394,
+       "y1": 0.2142
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "2307.09288.",
+     "target": "2307.09288.",
+     "from": 301,
+     "to": 312,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.394,
+       "y0": 0.1995,
+       "x1": 0.4986,
+       "y1": 0.2142
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv.",
+     "from": 313,
+     "to": 348,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.5081,
+       "y0": 0.1995,
+       "x1": 0.8409,
+       "y1": 0.2142
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "2307.",
+     "target": "2307.",
+     "from": 348,
+     "to": 353,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.8409,
+       "y0": 0.1995,
+       "x1": 0.8884,
+       "y1": 0.2142
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "line_from": 7,
+   "line_to": 7,
+   "char_start": 638,
+   "char_end": 645,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.2156,
+    "x1": 0.1948,
+    "y1": 0.2303
+   },
+   "role": "junk",
+   "source": "09288 .",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 8,
+   "line_to": 10,
+   "char_start": 646,
+   "char_end": 837,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2441,
+    "x1": 0.884,
+    "y1": 0.2893
+   },
+   "size": 10.9,
+   "source": "A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, Ł. Kaiser, and I. Polosukhin. Attention is all you need. Advances in neural information processing systems, 30, 2017.",
+   "target": "A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, Ł. Kaiser, and I. Polosukhin.\nAttention is all you need。\nAdvances in neural information processing systems, 30, 2017.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, Ł. Kaiser, and I. Polosukhin.",
+     "target": "A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, Ł. Kaiser, and I. Polosukhin.",
+     "from": 0,
+     "to": 101,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2441,
+       "x1": 0.884,
+       "y1": 0.2571
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2602,
+       "x1": 0.196,
+       "y1": 0.2732
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Attention is all you need.",
+     "target": "Attention is all you need。",
+     "from": 102,
+     "to": 128,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.2043,
+       "y0": 0.2602,
+       "x1": 0.4223,
+       "y1": 0.2732
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Advances in neural information processing systems, 30, 2017.",
+     "target": "Advances in neural information processing systems, 30, 2017.",
+     "from": 129,
+     "to": 189,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.4306,
+       "y0": 0.2602,
+       "x1": 0.8832,
+       "y1": 0.2732
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2763,
+       "x1": 0.1785,
+       "y1": 0.2893
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 11,
+   "line_to": 13,
+   "char_start": 838,
+   "char_end": 1029,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3031,
+    "x1": 0.8815,
+    "y1": 0.3482
+   },
+   "size": 10.9,
+   "source": "L. Wang, H. Gao, C. Zhao, X. Sun, and D. Dai. Auxiliary-loss-free load balancing strategy for mixture-of-experts. CoRR, abs/2408.15664, 2024a. URL https://doi.org/10.48550/arX iv.2408.15664 .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "L. Wang, H. Gao, C. Zhao, X. Sun, and D. Dai.",
+     "target": "L. Wang, H. Gao, C. Zhao, X. Sun, and D. Dai.",
+     "from": 0,
+     "to": 45,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3031,
+       "x1": 0.4879,
+       "y1": 0.316
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Auxiliary-loss-free load balancing strategy for mixture-of-experts.",
+     "target": "Auxiliary-loss-free load balancing strategy for mixture-of-experts.",
+     "from": 46,
+     "to": 113,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.4961,
+       "y0": 0.3031,
+       "x1": 0.8813,
+       "y1": 0.316
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3174,
+       "x1": 0.3119,
+       "y1": 0.3321
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2408.15664, 2024a.",
+     "target": "CoRR, abs/2408.15664, 2024a.",
+     "from": 114,
+     "to": 142,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.3211,
+       "y0": 0.3174,
+       "x1": 0.5783,
+       "y1": 0.3321
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "URL https://doi.org/10.48550/arX iv.",
+     "target": "URL https://doi.org/10.48550/arX iv.",
+     "from": 143,
+     "to": 179,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.5875,
+       "y0": 0.3174,
+       "x1": 0.8815,
+       "y1": 0.3321
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3335,
+       "x1": 0.1657,
+       "y1": 0.3482
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "2408.15664 .",
+     "target": "2408.15664 .",
+     "from": 179,
+     "to": 191,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1657,
+       "y0": 0.3335,
+       "x1": 0.2794,
+       "y1": 0.3482
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 14,
+   "line_to": 16,
+   "char_start": 1030,
+   "char_end": 1296,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.362,
+    "x1": 0.8842,
+    "y1": 0.4071
+   },
+   "size": 10.9,
+   "source": "Y. Wang, X. Ma, G. Zhang, Y. Ni, A. Chandra, S. Guo, W. Ren, A. Arulraj, X. He, Z. Jiang, T. Li, M. Ku, K. Wang, A. Zhuang, R. Fan, X. Yue, and W. Chen. Mmlu-pro: A more robust and challenging multi-task language understanding benchmark. CoRR, abs/2406.01574, 2024b.",
+   "target": "Y. Wang, X. Ma, G. Zhang, Y. Ni, A. Chandra, S. Guo, W. Ren, A. Arulraj, X. He, Z. Jiang, T. Li, M. Ku, K. Wang, A. Zhuang, R. Fan, X. Yue, and W. Chen.\nMmlu-pro：一个更稳健、更具挑战性的多任务语言理解基准测试。\nCoRR, abs/2406.01574, 2024b.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y. Wang, X. Ma, G. Zhang, Y. Ni, A. Chandra, S. Guo, W. Ren, A. Arulraj, X. He, Z. Jiang, T. Li, M. Ku, K. Wang, A. Zhuang, R. Fan, X. Yue, and W. Chen.",
+     "target": "Y. Wang, X. Ma, G. Zhang, Y. Ni, A. Chandra, S. Guo, W. Ren, A. Arulraj, X. He, Z. Jiang, T. Li, M. Ku, K. Wang, A. Zhuang, R. Fan, X. Yue, and W. Chen.",
+     "from": 0,
+     "to": 152,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.362,
+       "x1": 0.8832,
+       "y1": 0.3749
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3781,
+       "x1": 0.6301,
+       "y1": 0.391
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Mmlu-pro: A more robust and challenging multi-task language understanding benchmark.",
+     "target": "Mmlu-pro：一个更稳健、更具挑战性的多任务语言理解基准测试。",
+     "from": 153,
+     "to": 237,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.6391,
+       "y0": 0.3781,
+       "x1": 0.881,
+       "y1": 0.391
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3942,
+       "x1": 0.6294,
+       "y1": 0.4071
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2406.01574, 2024b.",
+     "target": "CoRR, abs/2406.01574, 2024b.",
+     "from": 238,
+     "to": 266,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.6382,
+       "y0": 0.3942,
+       "x1": 0.8842,
+       "y1": 0.4071
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "contact",
+   "col": -1,
+   "order": 6,
+   "line_from": 17,
+   "line_to": 17,
+   "char_start": 1297,
+   "char_end": 1344,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.4085,
+    "x1": 0.618,
+    "y1": 0.4232
+   },
+   "size": 10.9,
+   "source": "URL https://doi.org/10.48550/arXiv.2406.01574 .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv.",
+     "from": 0,
+     "to": 35,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.4085,
+       "x1": 0.4953,
+       "y1": 0.4232
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "2406.01574 .",
+     "target": "2406.01574 .",
+     "from": 35,
+     "to": 47,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.4953,
+       "y0": 0.4085,
+       "x1": 0.618,
+       "y1": 0.4232
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b7",
+   "role": "affiliation",
+   "col": -1,
+   "order": 7,
+   "line_from": 18,
+   "line_to": 19,
+   "char_start": 1345,
+   "char_end": 1471,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.437,
+    "x1": 0.881,
+    "y1": 0.4661
+   },
+   "size": 10.9,
+   "source": "T. Wei, J. Luan, W. Liu, S. Dong, and B. Wang. Cmath: Can your language model pass chinese elementary school math test?, 2023.",
+   "target": "T. Wei, J. Luan, W. Liu, S. Dong, and B. Wang.\nCmath：你的语言模型能通过中国小学数学考试吗？\n，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "T. Wei, J. Luan, W. Liu, S. Dong, and B. Wang.",
+     "target": "T. Wei, J. Luan, W. Liu, S. Dong, and B. Wang.",
+     "from": 0,
+     "to": 46,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.437,
+       "x1": 0.5085,
+       "y1": 0.45
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Cmath: Can your language model pass chinese elementary school math test?",
+     "target": "Cmath：你的语言模型能通过中国小学数学考试吗？",
+     "from": 47,
+     "to": 119,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.5169,
+       "y0": 0.437,
+       "x1": 0.881,
+       "y1": 0.45
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.4531,
+       "x1": 0.3659,
+       "y1": 0.4661
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": ", 2023.",
+     "target": "，2023。",
+     "from": 119,
+     "to": 126,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.3659,
+       "y0": 0.4531,
+       "x1": 0.423,
+       "y1": 0.4661
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 20,
+   "line_to": 22,
+   "char_start": 1472,
+   "char_end": 1699,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4799,
+    "x1": 0.881,
+    "y1": 0.525
+   },
+   "size": 10.9,
+   "source": "M. Wortsman, T. Dettmers, L. Zettlemoyer, A. Morcos, A. Farhadi, and L. Schmidt. Stable and low-precision training for large-scale vision-language models. Advances in Neural Information Processing Systems, 36:10271–10298, 2023.",
+   "target": "M. Wortsman、T. Dettmers、L. Zettlemoyer、A. Morcos、A. Farhadi 和 L. Schmidt。\n面向大规模视觉-语言模型的稳定低精度训练。\n《神经信息处理系统进展》，36:10271–10298，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "M. Wortsman, T. Dettmers, L. Zettlemoyer, A. Morcos, A. Farhadi, and L. Schmidt.",
+     "target": "M. Wortsman、T. Dettmers、L. Zettlemoyer、A. Morcos、A. Farhadi 和 L. Schmidt。",
+     "from": 0,
+     "to": 80,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4799,
+       "x1": 0.8197,
+       "y1": 0.4928
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Stable and low-precision training for large-scale vision-language models.",
+     "target": "面向大规模视觉-语言模型的稳定低精度训练。",
+     "from": 81,
+     "to": 154,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.8284,
+       "y0": 0.4799,
+       "x1": 0.881,
+       "y1": 0.4928
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.4959,
+       "x1": 0.7148,
+       "y1": 0.5089
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Advances in Neural Information Processing Systems, 36:10271–10298, 2023.",
+     "target": "《神经信息处理系统进展》，36:10271–10298，2023。",
+     "from": 155,
+     "to": 227,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.7235,
+       "y0": 0.4959,
+       "x1": 0.881,
+       "y1": 0.5089
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.512,
+       "x1": 0.5801,
+       "y1": 0.525
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 23,
+   "line_to": 24,
+   "char_start": 1700,
+   "char_end": 1850,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5388,
+    "x1": 0.881,
+    "y1": 0.5678
+   },
+   "size": 10.9,
+   "source": "H. Xi, C. Li, J. Chen, and J. Zhu. Training transformers with 4-bit integers. Advances in Neural Information Processing Systems, 36:49146–49168, 2023.",
+   "target": "H. Xi、C. Li、J. Chen 和 J. Zhu。\n用 4 位整数训练 Transformer。\n《神经信息处理系统进展》，36:49146–49168，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "H. Xi, C. Li, J. Chen, and J. Zhu.",
+     "target": "H. Xi、C. Li、J. Chen 和 J. Zhu。",
+     "from": 0,
+     "to": 34,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5388,
+       "x1": 0.3889,
+       "y1": 0.5517
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Training transformers with 4-bit integers.",
+     "target": "用 4 位整数训练 Transformer。",
+     "from": 35,
+     "to": 77,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.3968,
+       "y0": 0.5388,
+       "x1": 0.7302,
+       "y1": 0.5517
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Advances in Neural Information Processing Systems, 36:49146–49168, 2023.",
+     "target": "《神经信息处理系统进展》，36:49146–49168，2023。",
+     "from": 78,
+     "to": 150,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.7381,
+       "y0": 0.5388,
+       "x1": 0.881,
+       "y1": 0.5517
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5549,
+       "x1": 0.5801,
+       "y1": 0.5678
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 25,
+   "line_to": 26,
+   "char_start": 1851,
+   "char_end": 1978,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5816,
+    "x1": 0.881,
+    "y1": 0.6107
+   },
+   "size": 10.9,
+   "source": "C. S. Xia, Y. Deng, S. Dunn, and L. Zhang. Agentless: Demystifying llm-based software engineering agents. arXiv preprint, 2024.",
+   "target": "C. S. Xia、Y. Deng、S. Dunn 和 L. Zhang。\nAgentless：揭开基于大语言模型（LLM）的软件工程智能体的面纱。\narXiv 预印本，2024。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "C. S. Xia, Y. Deng, S. Dunn, and L. Zhang.",
+     "target": "C. S. Xia、Y. Deng、S. Dunn 和 L. Zhang。",
+     "from": 0,
+     "to": 42,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5816,
+       "x1": 0.4955,
+       "y1": 0.5946
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Agentless: Demystifying llm-based software engineering agents.",
+     "target": "Agentless：揭开基于大语言模型（LLM）的软件工程智能体的面纱。",
+     "from": 43,
+     "to": 105,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.5045,
+       "y0": 0.5816,
+       "x1": 0.881,
+       "y1": 0.5946
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5977,
+       "x1": 0.2907,
+       "y1": 0.6107
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint, 2024.",
+     "target": "arXiv 预印本，2024。",
+     "from": 106,
+     "to": 127,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2988,
+       "y0": 0.5977,
+       "x1": 0.4684,
+       "y1": 0.6107
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 27,
+   "line_to": 29,
+   "char_start": 1979,
+   "char_end": 2248,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6245,
+    "x1": 0.8842,
+    "y1": 0.6696
+   },
+   "size": 10.9,
+   "source": "H. Xia, T. Ge, P. Wang, S. Chen, F. Wei, and Z. Sui. Speculative decoding: Exploiting speculative execution for accelerating seq2seq generation. In Findings of the Association for Computational Linguistics: EMNLP 2023, Singapore, December 6-10, 2023, pages 3909–3925.",
+   "target": "H. Xia、T. Ge、P. Wang、S. Chen、F. Wei 和 Z. Sui。\n推测解码（利用推测执行加速序列到序列生成）。\n载于《计算语言学协会发现：EMNLP 2023》，新加坡，2023 年 12 月 6-10 日，第 3909–3925 页。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "H. Xia, T. Ge, P. Wang, S. Chen, F. Wei, and Z. Sui.",
+     "target": "H. Xia、T. Ge、P. Wang、S. Chen、F. Wei 和 Z. Sui。",
+     "from": 0,
+     "to": 52,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6245,
+       "x1": 0.5561,
+       "y1": 0.6374
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Speculative decoding: Exploiting speculative execution for accelerating seq2seq generation.",
+     "target": "推测解码（利用推测执行加速序列到序列生成）。",
+     "from": 53,
+     "to": 144,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.5645,
+       "y0": 0.6245,
+       "x1": 0.884,
+       "y1": 0.6374
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6406,
+       "x1": 0.5887,
+       "y1": 0.6535
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Findings of the Association for Computational Linguistics: EMNLP 2023, Singapore, December 6-10, 2023, pages 3909–3925.",
+     "target": "载于《计算语言学协会发现：EMNLP 2023》，新加坡，2023 年 12 月 6-10 日，第 3909–3925 页。",
+     "from": 145,
+     "to": 267,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.5971,
+       "y0": 0.6406,
+       "x1": 0.8813,
+       "y1": 0.6535
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6566,
+       "x1": 0.8842,
+       "y1": 0.6696
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "contact",
+   "col": -1,
+   "order": 12,
+   "line_from": 30,
+   "line_to": 31,
+   "char_start": 2249,
+   "char_end": 2355,
+   "rect": {
+    "x0": 0.1366,
+    "y0": 0.671,
+    "x1": 0.8831,
+    "y1": 0.7018
+   },
+   "size": 10.9,
+   "source": "Association for Computational Linguistics, 2023. URL https://doi.org/10.18653/v1/ 2023.findings-emnlp.257.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Association for Computational Linguistics, 2023.",
+     "target": "Association for Computational Linguistics, 2023.",
+     "from": 0,
+     "to": 48,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.1366,
+       "y0": 0.671,
+       "x1": 0.579,
+       "y1": 0.6857
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "URL https://doi.org/10.18653/v1/ 2023.findings-emnlp.",
+     "target": "URL https://doi.org/10.18653/v1/ 2023.findings-emnlp.",
+     "from": 49,
+     "to": 102,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.5882,
+       "y0": 0.671,
+       "x1": 0.8831,
+       "y1": 0.6857
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.687,
+       "x1": 0.3446,
+       "y1": 0.7018
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "257.",
+     "target": "257.",
+     "from": 102,
+     "to": 106,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.3446,
+       "y0": 0.687,
+       "x1": 0.3861,
+       "y1": 0.7018
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 32,
+   "line_to": 34,
+   "char_start": 2356,
+   "char_end": 2584,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7156,
+    "x1": 0.881,
+    "y1": 0.7607
+   },
+   "size": 10.9,
+   "source": "G. Xiao, J. Lin, M. Seznec, H. Wu, J. Demouth, and S. Han. Smoothquant: Accurate and efficient post-training quantization for large language models. In International Conference on Machine Learning, pages 38087–38099. PMLR, 2023.",
+   "target": "G. Xiao、J. Lin、M. Seznec、H. Wu、J. Demouth 和 S. Han。\nSmoothquant：面向大语言模型的高精度高效训练后量化。\n载于《国际机器学习会议》，第 38087–38099 页。\nPMLR，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "G. Xiao, J. Lin, M. Seznec, H. Wu, J. Demouth, and S. Han.",
+     "target": "G. Xiao、J. Lin、M. Seznec、H. Wu、J. Demouth 和 S. Han。",
+     "from": 0,
+     "to": 58,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7156,
+       "x1": 0.5892,
+       "y1": 0.7285
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Smoothquant: Accurate and efficient post-training quantization for large language models.",
+     "target": "Smoothquant：面向大语言模型的高精度高效训练后量化。",
+     "from": 59,
+     "to": 148,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.5973,
+       "y0": 0.7156,
+       "x1": 0.881,
+       "y1": 0.7285
+      },
+      {
+       "x0": 0.1367,
+       "y0": 0.7317,
+       "x1": 0.5655,
+       "y1": 0.7446
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In International Conference on Machine Learning, pages 38087–38099.",
+     "target": "载于《国际机器学习会议》，第 38087–38099 页。",
+     "from": 149,
+     "to": 216,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.5736,
+       "y0": 0.7317,
+       "x1": 0.881,
+       "y1": 0.7446
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7478,
+       "x1": 0.3796,
+       "y1": 0.7607
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "PMLR, 2023.",
+     "target": "PMLR，2023。",
+     "from": 217,
+     "to": 228,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.3882,
+       "y0": 0.7478,
+       "x1": 0.4834,
+       "y1": 0.7607
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "reference",
+   "col": -1,
+   "order": 14,
+   "line_from": 35,
+   "line_to": 42,
+   "char_start": 2585,
+   "char_end": 3281,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7745,
+    "x1": 0.884,
+    "y1": 0.9001
+   },
+   "size": 10.9,
+   "source": "L. Xu, H. Hu, X. Zhang, L. Li, C. Cao, Y. Li, Y. Xu, K. Sun, D. Yu, C. Yu, Y. Tian, Q. Dong, W. Liu, B. Shi, Y. Cui, J. Li, J. Zeng, R. Wang, W. Xie, Y. Li, Y. Patterson, Z. Tian, Y. Zhang, H. Zhou, S. Liu, Z. Zhao, Q. Zhao, C. Yue, X. Zhang, Z. Yang, K. Richardson, and Z. Lan. CLUE: A chinese language understanding evaluation benchmark. In D. Scott, N. Bel, and C. Zong, editors, Proceedings of the 28th International Conference on Computational Linguistics, COLING 2020, Barcelona, Spain (Online), December 8-13, 2020, pages 4762–4772. International Committee on Computational Linguistics, 2020. doi: 10.18653/V1/2020.COLING-MAIN.419. URL https://doi.org/10.18653/v1/2020.coling-main.419.",
+   "target": "L. Xu, H. Hu, X. Zhang, L. Li, C. Cao, Y. Li, Y. Xu, K. Sun, D. Yu, C. Yu, Y. Tian, Q. Dong, W. Liu, B. Shi, Y. Cui, J. Li, J. Zeng, R. Wang, W. Xie, Y. Li, Y. Patterson, Z. Tian, Y. Zhang, H. Zhou, S. Liu, Z. Zhao, Q. Zhao, C. Yue, X. Zhang, Z. Yang, K. Richardson, and Z. Lan.\nCLUE：中文语言理解评测基准测试。\n载于 D. Scott、N. Bel 和 C. Zong 编，《第28届国际计算语言学会议论文集》，COLING 2020，西班牙巴塞罗那（线上），2020年12月8-13日，第4762–4772页。\n国际计算语言学委员会，2020。\ndoi: 10.18653/V1/2020。\nCOLING-MAIN。\n419。\nURL https://doi.org/10.18653/v1/2020.coling-main。\n419。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "L. Xu, H. Hu, X. Zhang, L. Li, C. Cao, Y. Li, Y. Xu, K. Sun, D. Yu, C. Yu, Y. Tian, Q. Dong, W. Liu, B. Shi, Y. Cui, J. Li, J. Zeng, R. Wang, W. Xie, Y. Li, Y. Patterson, Z. Tian, Y. Zhang, H. Zhou, S. Liu, Z. Zhao, Q. Zhao, C. Yue, X. Zhang, Z. Yang, K. Richardson, and Z. Lan.",
+     "target": "L. Xu, H. Hu, X. Zhang, L. Li, C. Cao, Y. Li, Y. Xu, K. Sun, D. Yu, C. Yu, Y. Tian, Q. Dong, W. Liu, B. Shi, Y. Cui, J. Li, J. Zeng, R. Wang, W. Xie, Y. Li, Y. Patterson, Z. Tian, Y. Zhang, H. Zhou, S. Liu, Z. Zhao, Q. Zhao, C. Yue, X. Zhang, Z. Yang, K. Richardson, and Z. Lan.",
+     "from": 0,
+     "to": 278,
+     "line_from": 35,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7745,
+       "x1": 0.8832,
+       "y1": 0.7875
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7906,
+       "x1": 0.8832,
+       "y1": 0.8036
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8067,
+       "x1": 0.7785,
+       "y1": 0.8197
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "CLUE: A chinese language understanding evaluation benchmark.",
+     "target": "CLUE：中文语言理解评测基准测试。",
+     "from": 279,
+     "to": 339,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.7866,
+       "y0": 0.8067,
+       "x1": 0.884,
+       "y1": 0.8197
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8228,
+       "x1": 0.5346,
+       "y1": 0.8357
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In D. Scott, N. Bel, and C. Zong, editors, Proceedings of the 28th International Conference on Computational Linguistics, COLING 2020, Barcelona, Spain (Online), December 8-13, 2020, pages 4762–4772.",
+     "target": "载于 D. Scott、N. Bel 和 C. Zong 编，《第28届国际计算语言学会议论文集》，COLING 2020，西班牙巴塞罗那（线上），2020年12月8-13日，第4762–4772页。",
+     "from": 340,
+     "to": 539,
+     "line_from": 38,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.5427,
+       "y0": 0.8228,
+       "x1": 0.8832,
+       "y1": 0.8357
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8389,
+       "x1": 0.881,
+       "y1": 0.8518
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.855,
+       "x1": 0.7246,
+       "y1": 0.8679
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "International Committee on Computational Linguistics, 2020.",
+     "target": "国际计算语言学委员会，2020。",
+     "from": 540,
+     "to": 599,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.733,
+       "y0": 0.855,
+       "x1": 0.884,
+       "y1": 0.8679
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8711,
+       "x1": 0.505,
+       "y1": 0.884
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "doi: 10.18653/V1/2020.",
+     "target": "doi: 10.18653/V1/2020。",
+     "from": 600,
+     "to": 622,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.5138,
+       "y0": 0.8711,
+       "x1": 0.7064,
+       "y1": 0.884
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "COLING-MAIN.",
+     "target": "COLING-MAIN。",
+     "from": 622,
+     "to": 634,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.7064,
+       "y0": 0.8711,
+       "x1": 0.8115,
+       "y1": 0.884
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "419.",
+     "target": "419。",
+     "from": 634,
+     "to": 638,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.8115,
+       "y0": 0.8711,
+       "x1": 0.8465,
+       "y1": 0.884
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "URL https://doi.org/10.18653/v1/2020.coling-main.",
+     "target": "URL https://doi.org/10.18653/v1/2020.coling-main。",
+     "from": 639,
+     "to": 688,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.8552,
+       "y0": 0.8711,
+       "x1": 0.8815,
+       "y1": 0.884
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8854,
+       "x1": 0.6088,
+       "y1": 0.9001
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "419.",
+     "target": "419。",
+     "from": 688,
+     "to": 692,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.6088,
+       "y0": 0.8854,
+       "x1": 0.6507,
+       "y1": 0.9001
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 15,
+  "translated": 11,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 4,
+  "skipped_zh": 0,
+  "sentences": 52,
+  "sentences_translated": 52,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,633 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 13,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.368,
+  "gutter_score": 1.688,
+  "signals": {
+   "seg_ratio": 0.368,
+   "scan": 1.688,
+   "gutter_word": 0.682,
+   "gutter_body": null,
+   "gutter_scan": 0.47,
+   "source": "page"
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "figure_text",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 18,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.0847,
+    "x1": 0.4093,
+    "y1": 0.1053
+   },
+   "size": 16.3,
+   "source": "Input-Input Layer5",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Input-Input Layer5",
+     "target": "",
+     "from": 0,
+     "to": 18,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.0847,
+       "x1": 0.4093,
+       "y1": 0.1053
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1",
+   "role": "figure_text",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 37,
+   "char_start": 19,
+   "char_end": 43,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.0915,
+    "x1": 0.6318,
+    "y1": 0.2026
+   },
+   "size": 12.0,
+   "source": "Attention Visualizations\ngn e\ni i t",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Attention Visualizations\ngn e\ni i t",
+     "target": "",
+     "from": 0,
+     "to": 35,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.0915,
+       "x1": 0.3771,
+       "y1": 0.1066
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "role": "figure_text",
+   "col": -1,
+   "order": 2,
+   "line_from": 3,
+   "line_to": 14,
+   "char_start": 46,
+   "char_end": 95,
+   "rect": {
+    "x0": 0.3713,
+    "y0": 0.1508,
+    "x1": 0.6318,
+    "y1": 0.1824
+   },
+   "size": 4.3,
+   "source": "t ne no na m i de gn ss i r r",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "t ne no na m i de gn ss i r r",
+     "target": "",
+     "from": 0,
+     "to": 29,
+     "line_from": 3,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.3903,
+       "y0": 0.1508,
+       "x1": 0.5746,
+       "y1": 0.165
+      },
+      {
+       "x0": 0.3713,
+       "y0": 0.1612,
+       "x1": 0.5746,
+       "y1": 0.1726
+      },
+      {
+       "x0": 0.4285,
+       "y0": 0.171,
+       "x1": 0.4412,
+       "y1": 0.1819
+      },
+      {
+       "x0": 0.5238,
+       "y0": 0.171,
+       "x1": 0.5365,
+       "y1": 0.1819
+      },
+      {
+       "x0": 0.6191,
+       "y0": 0.1682,
+       "x1": 0.6318,
+       "y1": 0.1781
+      },
+      {
+       "x0": 0.3713,
+       "y0": 0.177,
+       "x1": 0.403,
+       "y1": 0.1824
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b3",
+   "role": "figure_text",
+   "col": -1,
+   "order": 3,
+   "line_from": 18,
+   "line_to": 23,
+   "char_start": 109,
+   "char_end": 160,
+   "rect": {
+    "x0": 0.3713,
+    "y0": 0.1748,
+    "x1": 0.8225,
+    "y1": 0.2026
+   },
+   "size": 4.5,
+   "source": "S > > > > > > e e e ss w s e 9002 i k c e c",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "S > > > > > > e e e ss w s e 9002 i k c e c",
+     "target": "",
+     "from": 0,
+     "to": 43,
+     "line_from": 18,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.6954,
+       "y0": 0.1748,
+       "x1": 0.8225,
+       "y1": 0.1827
+      },
+      {
+       "x0": 0.3713,
+       "y0": 0.1797,
+       "x1": 0.5365,
+       "y1": 0.2026
+      },
+      {
+       "x0": 0.6191,
+       "y0": 0.1803,
+       "x1": 0.67,
+       "y1": 0.1884
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b4",
+   "role": "figure_text",
+   "col": -1,
+   "order": 4,
+   "line_from": 24,
+   "line_to": 24,
+   "char_start": 161,
+   "char_end": 186,
+   "rect": {
+    "x0": 0.6954,
+    "y0": 0.1805,
+    "x1": 0.8225,
+    "y1": 0.1969
+   },
+   "size": 4.3,
+   "source": "O dap dap dap dap dap dap",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "O dap dap dap dap dap dap",
+     "target": "",
+     "from": 0,
+     "to": 25,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.6954,
+       "y0": 0.1805,
+       "x1": 0.8225,
+       "y1": 0.1969
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b5",
+   "line_from": 25,
+   "line_to": 35,
+   "char_start": 187,
+   "char_end": 303,
+   "rect": {
+    "x0": 0.1997,
+    "y0": 0.1852,
+    "x1": 0.67,
+    "y1": 0.2026
+   },
+   "role": "junk",
+   "source": "s r i t ah m v v w c n a eh i ge i t o r o i ff tI s n i h p s a m f o A og ah ap en a i s r o o v r p m i d",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b6",
+   "role": "figure_text",
+   "col": -1,
+   "order": 6,
+   "line_from": 36,
+   "line_to": 36,
+   "char_start": 304,
+   "char_end": 317,
+   "rect": {
+    "x0": 0.6954,
+    "y0": 0.1969,
+    "x1": 0.8225,
+    "y1": 0.2026
+   },
+   "size": 4.5,
+   "source": "< < < < < < <",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "< < < < < < <",
+     "target": "",
+     "from": 0,
+     "to": 13,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.6954,
+       "y0": 0.1969,
+       "x1": 0.8225,
+       "y1": 0.2026
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b7",
+   "role": "formula",
+   "col": -1,
+   "order": 7,
+   "line_from": 42,
+   "line_to": 68,
+   "char_start": 334,
+   "char_end": 567,
+   "rect": {
+    "x0": 0.1997,
+    "y0": 0.3048,
+    "x1": 0.8225,
+    "y1": 0.3365
+   },
+   "size": 4.3,
+   "source": "tI s n s t i t ah a y f o na s e de w s e 9002 gn eh no r o gn ss e t l . > > > > > > > i i i h r i t ne v en w c r o u S dap dap dap dap dap dap t p t ah ss i k t i t i t e m c i r m l i s o c o i ff ap",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "formula",
+   "skipped": true
+  },
+  {
+   "block_id": "b8",
+   "role": "figure_text",
+   "col": -1,
+   "order": 8,
+   "line_from": 73,
+   "line_to": 73,
+   "char_start": 580,
+   "char_end": 591,
+   "rect": {
+    "x0": 0.7144,
+    "y0": 0.3269,
+    "x1": 0.8225,
+    "y1": 0.3326
+   },
+   "size": 4.5,
+   "source": "< < < < < <",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "< < < < < <",
+     "target": "",
+     "from": 0,
+     "to": 11,
+     "line_from": 73,
+     "line_to": 73,
+     "rects": [
+      {
+       "x0": 0.7144,
+       "y0": 0.3269,
+       "x1": 0.8225,
+       "y1": 0.3326
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b9",
+   "role": "figure_text",
+   "col": -1,
+   "order": 9,
+   "line_from": 79,
+   "line_to": 81,
+   "char_start": 606,
+   "char_end": 623,
+   "rect": {
+    "x0": 0.3713,
+    "y0": 0.337,
+    "x1": 0.5746,
+    "y1": 0.3616
+   },
+   "size": 4.3,
+   "source": "A r e i ge og r",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "A r e i ge og r",
+     "target": "",
+     "from": 0,
+     "to": 15,
+     "line_from": 79,
+     "line_to": 81,
+     "rects": [
+      {
+       "x0": 0.3713,
+       "y0": 0.337,
+       "x1": 0.5746,
+       "y1": 0.3501
+      },
+      {
+       "x0": 0.3903,
+       "y0": 0.3501,
+       "x1": 0.5746,
+       "y1": 0.3616
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b10",
+   "role": "caption",
+   "col": -1,
+   "order": 10,
+   "line_from": 82,
+   "line_to": 85,
+   "char_start": 624,
+   "char_end": 1001,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3941,
+    "x1": 0.8238,
+    "y1": 0.448
+   },
+   "size": 10.0,
+   "source": "Figure 3: An example of the attention mechanism following long-distance dependencies in the encoder self-attention in layer 5 of 6. Many of the attention heads attend to a distant dependency of the verb ‘making’, completing the phrase ‘making...more difficult’. Attentions here shown only for the word ‘making’. Different colors represent different heads. Best viewed in color.",
+   "target": "图3：编码器自注意力中注意力机制遵循长距离依赖关系的一个示例，位于6层中的第5层。\n许多注意力头关注动词“making”的一个远距离依赖，补全短语“making.\n.more difficult”。\n此处仅展示单词“making”的注意力。\n不同颜色代表不同的注意力头。\n建议以彩色查看。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 3: An example of the attention mechanism following long-distance dependencies in the encoder self-attention in layer 5 of 6.",
+     "target": "图3：编码器自注意力中注意力机制遵循长距离依赖关系的一个示例，位于6层中的第5层。",
+     "from": 0,
+     "to": 131,
+     "line_from": 82,
+     "line_to": 83,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3941,
+       "x1": 0.8235,
+       "y1": 0.4067
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4079,
+       "x1": 0.4263,
+       "y1": 0.4205
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Many of the attention heads attend to a distant dependency of the verb ‘making’, completing the phrase ‘making.",
+     "target": "许多注意力头关注动词“making”的一个远距离依赖，补全短语“making.",
+     "from": 132,
+     "to": 243,
+     "line_from": 83,
+     "line_to": 84,
+     "rects": [
+      {
+       "x0": 0.4327,
+       "y0": 0.4079,
+       "x1": 0.8235,
+       "y1": 0.4205
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4217,
+       "x1": 0.5001,
+       "y1": 0.4342
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": ".more difficult’.",
+     "target": ".more difficult”。",
+     "from": 244,
+     "to": 261,
+     "line_from": 84,
+     "line_to": 84,
+     "rects": [
+      {
+       "x0": 0.5068,
+       "y0": 0.4217,
+       "x1": 0.619,
+       "y1": 0.4342
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Attentions here shown only for the word ‘making’.",
+     "target": "此处仅展示单词“making”的注意力。",
+     "from": 262,
+     "to": 311,
+     "line_from": 84,
+     "line_to": 85,
+     "rects": [
+      {
+       "x0": 0.6256,
+       "y0": 0.4217,
+       "x1": 0.8238,
+       "y1": 0.4342
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4354,
+       "x1": 0.293,
+       "y1": 0.448
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Different colors represent different heads.",
+     "target": "不同颜色代表不同的注意力头。",
+     "from": 312,
+     "to": 355,
+     "line_from": 85,
+     "line_to": 85,
+     "rects": [
+      {
+       "x0": 0.2995,
+       "y0": 0.4354,
+       "x1": 0.578,
+       "y1": 0.448
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Best viewed in color.",
+     "target": "建议以彩色查看。",
+     "from": 356,
+     "to": 377,
+     "line_from": 85,
+     "line_to": 85,
+     "rects": [
+      {
+       "x0": 0.5844,
+       "y0": 0.4354,
+       "x1": 0.7204,
+       "y1": 0.448
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 11,
+  "translated": 1,
+  "cached": 10,
+  "failed": 0,
+  "override": 0,
+  "skipped": 10,
+  "skipped_zh": 0,
+  "sentences": 14,
+  "sentences_translated": 6,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

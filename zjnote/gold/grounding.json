@@ -1,0 +1,205 @@
+{
+ "version": 1,
+ "cases": [
+  {
+   "id": "g01",
+   "kind": "support",
+   "claim": "We integrate Tutti [28]\nto support GPU-initiated SSD I/O while CPU-SSD writes\nare implemented using standard POSIX file I/O.",
+   "evidence": "prioritizes the read efficiency without permanently sacrificing\nwrite throughput.\n4.4 Implementation\nJanus is an agentic serving framework for sparse attention\nLLMs with SSD-centric KV storage, implemented with 44K\nlines of Python and C++/CUDA codes. We integrate Tutti [28]\nto support GPU-initiated SSD I/O while CPU-SSD writes\nare implemented using standard POSIX file I/O. Janus uses\nvLLM [41] as the backend engine for LLM inference and\nserving, yet other engines like SGLang [50] are also compati-\nble. Janus supports frontier sparse attention LLMs including\nDeepSeek-V4 series and GLM-5 series models [6, 9]. We\nperform layer-wise prefetching for deterministic loading, in-\ncluding indexer keys, KV caches for dense attention layers,\nand the sliding window KV caches used in DeepSeek-V4. For\nsparsely selected KV caches, we speculatively prefetch them\nusing our lookahead prediction and trigger corrective reads\nimmediately after the indexer computes the exact KV selec-\ntion. Furthermore, we invoke lookahead selection prediction\nduring corrective reads (as depicted in Figure 4) to hide the\nprediction overhead, and we leverage GPU copy engines to",
+   "doc_id": "ml.agent/2609.36938",
+   "page": 9
+  },
+  {
+   "id": "g02",
+   "kind": "support",
+   "claim": "In detail, the input coordinates x are first mapped into a high dimensional feature space by an\nembedding function Φ(x).",
+   "evidence": "4 Physics-informed residual adaptive networks (PirateNets)\nIn this section, we introduce Physics-Informed Residual AdapTivE Networks (PirateNets), a novel architecture designed\nto address the initialization issue elaborated in Section 3. Figure 3 below illustrates the main modules of the forward\npass of a PirateNet. In detail, the input coordinates x are first mapped into a high dimensional feature space by an\nembedding function Φ(x). In this work, we employ random Fourier features [56]:\ncos(Bx)\nΦ(x) = ,\nsin(Bx)\nR m×d 2\nwhere each entry in B ∈ is i.i.d. sampled from a Gaussian N(0, s ) with the standard deviation s > 0 being a\nuser-specified hyper-parameter. Such an embedding has been extensively validated for reducing spectral bias in the\ntraining of PINNs, thus enabling a more efficient approximation of high-frequency solutions [27].\nThen, the embedded coordinates Φ(x) are sent into two dense layers:\nU = σ(W Φ(x) + b ) , V = σ(W Φ(x) + b ) ,\n1 1 2 2\nwhere σ denotes a point-wise activation function. These two encoding maps act as gates in each residual block of the\narchitecture. This step is motivated by [28] and has been widely used to enhance the trainability of MLPs and improve",
+   "doc_id": "machine_learning/2402.00326",
+   "page": 8
+  },
+  {
+   "id": "g03",
+   "kind": "support",
+   "claim": "Dally, “Deep Gra-\nSpeechandSignalProcessing(ICASSP),pp.",
+   "evidence": "June2023.\n[9] K.NarmadhaandP.Varalakshmi,“FedEff:efficientfederatedlearn- [26] P.Han,S.Wang,andK.K.Leung,“AdaptiveGradientSparsification\ning with optimal local epochs for heterogeneous clients,” Scientific forEfficientFederatedLearning:AnOnlineLearningApproach,”in\nReports,vol.15,p.38860,November2025. 2020IEEE40thInternationalConferenceonDistributedComputing\nSystems(ICDCS),pp.300–310,January2020.\n[10] J. Konecˇny´, H. B. McMahan, F. X. Yu, P. Richta´rik, A. T. Suresh,\nand D. Bacon, “Federated Learning: Strategies for Improving Com- [27] D.Jhunjhunwala,A.Gadhikar,G.Joshi,andY.C.Eldar,“Adaptive\nmunicationEfficiency,”arXiv:1610.05492,October2016. Quantization of Model Updates for Communication-Efficient Fed-\nerated Learning,” in IEEE International Conference on Acoustics,\n[11] Y. Lin, S. Han, H. Mao, Y. Wang, and W. J. Dally, “Deep Gra-\nSpeechandSignalProcessing(ICASSP),pp.3110–3114,June2021.\ndient Compression: Reducing the Communication Bandwidth for\nDistributedTraining,”arXiv:1712.01887,2017.\n[28] W.Wen,C.Xu,F.Yan,C.Wu,Y.Wang,Y.Chen,andH.Li,“Tern-\n[12] M. K. Nori, S. Yun, and I.-M. Kim, “Fast Federated Learning by Grad: Ternary Gradients to Reduce Communication in Distributed",
+   "doc_id": "ml.compression/2610.22996",
+   "page": 10
+  },
+  {
+   "id": "g04",
+   "kind": "support",
+   "claim": "Beyond traffic matrix: DELTA—a DAG-aware\nOCS logical topology optimization for AIDCs.",
+   "evidence": "[11] N. Ye, J. Liu, G. Zhu, W. Sun, and W. Hu. Beyond traffic matrix: DELTA—a DAG-aware\nOCS logical topology optimization for AIDCs. arXiv preprint arXiv:2603.28096, 2026.\n[12] Y. Huang et al. GPipe: Efficient training of giant neural networks using pipeline parallelism.\nIn Advances in Neural Information Processing Systems, volume 32, 2019.\n[13] Y. Mao, Q. Zhai, X. Liu, X. Han, F. Li, S. Zhao, Y. Zhou, Z. Yao, and X. Zhu. ATRO:\nA fast algorithm for topology engineering of reconfigurable datacenter networks. arXiv\npreprint arXiv:2507.13717, 2025.\n[14] N. P. Jouppi, G. Kurian, S. Li, P. Ma, R. Nagarajan, L. Nai, N. Patil, S. Subramanian,\nA. Swing, B. Towles, C. Young, X. Zhou, Z. Zhou, and D. Patterson. TPU v4: An optically\nreconfigurable supercomputer for machine learning with hardware support for embeddings.\nIn Proc. 50th Annual International Symposium on Computer Architecture (ISCA), 2023.\n[15] C. E. Leiserson. Fat-trees: Universal networks for hardware-efficient supercomputing. IEEE\nTransactions on Computers, C-34(10):892–901, 1985.\n[16] G. Lorden. Procedures for reacting to a change in distribution. The Annals of Mathematical",
+   "doc_id": "net.optical-dcn/2610.25173",
+   "page": 26
+  },
+  {
+   "id": "g05",
+   "kind": "unsupported",
+   "claim": "Muon is scalable for llm training, 2025.",
+   "evidence": "et al., 2024]; coding benchmarks HumanEval and MBPP [Chen et al., 2021, Austin et al., 2021];\nmath benchmarks GSM8K, MATH-500, and MATH-Hard (Minerva MATH level-5) [Cobbe et al.,\n2021, Hendrycks et al., 2021b, Lightman et al., 2023, Lewkowycz et al., 2022]; and commonsense\nbenchmarks RACE, HellaSwag, WinoGrande, and ARC-Challenge [Lai et al., 2017, Zellers et al.,\n2019, Sakaguchi et al., 2020, Clark et al., 2018]. (3) Inference speed. We run preliminary static\ninference benchmarks to understand how reducing the MoE layer count affects inference performance.\nWe report tokens per second at input sequence lengths 2048 and 8192 across various output sequence\nlengths.\n5.2 Experimental details\nAll experiments use hybrid Mamba-2 models, with layer compositions reported as M+A+D+E for\nMamba-2, self-attention, dense FFN, and MoE layers. Within each model scale, the baseline and\nCE-MoE variants use the same hidden size and are matched in similar total and activated parameter\nbudgets following the model shape search in Section 4. Training runs are executed on H100 HBM3\nclusters with 4th-gen NVLink. We train with BF16 precision at sequence length 8192, global",
+   "doc_id": "ml.training/communicate-the-change-efficient-expert-parallelism-via-acti-382065",
+   "page": 17
+  },
+  {
+   "id": "g06",
+   "kind": "support",
+   "claim": ", 2021];\nmath benchmarks GSM8K, MATH-500, and MATH-Hard (Minerva MATH level-5) [Cobbe et al.",
+   "evidence": "et al., 2024]; coding benchmarks HumanEval and MBPP [Chen et al., 2021, Austin et al., 2021];\nmath benchmarks GSM8K, MATH-500, and MATH-Hard (Minerva MATH level-5) [Cobbe et al.,\n2021, Hendrycks et al., 2021b, Lightman et al., 2023, Lewkowycz et al., 2022]; and commonsense\nbenchmarks RACE, HellaSwag, WinoGrande, and ARC-Challenge [Lai et al., 2017, Zellers et al.,\n2019, Sakaguchi et al., 2020, Clark et al., 2018]. (3) Inference speed. We run preliminary static\ninference benchmarks to understand how reducing the MoE layer count affects inference performance.\nWe report tokens per second at input sequence lengths 2048 and 8192 across various output sequence\nlengths.\n5.2 Experimental details\nAll experiments use hybrid Mamba-2 models, with layer compositions reported as M+A+D+E for\nMamba-2, self-attention, dense FFN, and MoE layers. Within each model scale, the baseline and\nCE-MoE variants use the same hidden size and are matched in similar total and activated parameter\nbudgets following the model shape search in Section 4. Training runs are executed on H100 HBM3\nclusters with 4th-gen NVLink. We train with BF16 precision at sequence length 8192, global",
+   "doc_id": "ml.efficiency/2608.28511",
+   "page": 7
+  },
+  {
+   "id": "g07",
+   "kind": "support",
+   "claim": "constrained and their dependence on hardware-specific mi-\ncrobenchmarking restricts generality to unseen architectures.",
+   "evidence": "by utilizing its performance ceiling to diagnose implementation\nshortcomings and guide the optimization of a production fused provide much faster estimates by relying on performance\n. MoE Triton kernel, achieving up to 1.7× speedup. Code is formulas such as interval analysis, yet their accuracy is often\n1062\navailable https://github.com/zksainx/pipeweave. constrained and their dependence on hardware-specific mi-\ncrobenchmarking restricts generality to unseen architectures.\nI. I NTRODUCTION Third, data-driven approaches [26], [76] achieve high speed\n: by learning tile-level latency from measurements, but their\nv The advent of Transformer-based [70] large language mod-\npredictive accuracy can be variable and their high-level model-\ni els (LLMs) has fundamentally reshaped the landscape of\nX\ning assumptions—treating tiles as atomic, assuming uniform\nartificial intelligence. Today, a vast array of LLMs—ranging\nr SM behavior, and not fully capturing fused-kernel coupling\na from proprietary flagships like Gemini [16] to open-source\n(e.g., FlashAttention [11])—can impact generalization across",
+   "doc_id": "ml.efficiency/2601.14910",
+   "page": 1
+  },
+  {
+   "id": "g08",
+   "kind": "support",
+   "claim": "Modern inference runtimes\nnow that the cache layer is no longer scarce.",
+   "evidence": "PrefixBench-H100: Characterizing Prefix Reuse and\nTime-to-First-Token in H100 LLM Serving\nOmkar Shewale Deepak Kumar Divakar Kumar Yadav\nIllinois Institute of Technology Illinois Institute of Technology University of Wisconsin–Milwaukee\noshewale@hawk.illinoistech.edu dkumar15@hawk.illinoistech.edu dkyadav@uwm.edu\nAbstract\non A100-class hardware—is now shipped as a default-on\nfeature in both vLLM 0.21 and TensorRT-LLM 1.2.1 on the\nRepeated prompt prefixes are increasingly common in LLM\n6202 H100 NVL, where 94 GB of HBM3 changes that assumption.\nserving workloads, appearing in system prompts, templated\nThe question this paper asks is not whether prefix reuse\nretrieval-augmented generation pipelines, agent frameworks,\nworks on Hopper-class hardware, but where the bottleneck\nand multi-turn conversations. Modern inference runtimes\nnow that the cache layer is no longer scarce.\nhas moved\nsuch as vLLM and TensorRT-LLM provide mechanisms for\np Our central empirical finding is that on H100 NVL,\nreusing previously computed KV-cache state across requests,\ne\nwhenever the prefix working set fits within KV capacity,",
+   "doc_id": "ml.serving/2609.19657",
+   "page": 1
+  },
+  {
+   "id": "g09",
+   "kind": "support",
+   "claim": "ce matters because it re-\nthan SGLang-Omni in the project-reported configuration;\nduces the risk that the inference-control-plane idea is a\non BAGEL text-to-image it reports 20% lower average\nproject-specific abstraction.",
+   "evidence": "This architectural convergence matters because it re-\nthan SGLang-Omni in the project-reported configuration;\nduces the risk that the inference-control-plane idea is a\non BAGEL text-to-image it reports 20% lower average\nproject-specific abstraction. Different communities are ar-\nend-to-end latency than vLLM-Omni [Jha et al., 2026].\nriving at similar primitives: engine interoperability, cache-\nThe conceptual implication is larger than those numbers:\naware selection, independent phase pools, topology-aware\nprefill/decode may be the first useful instance of a more\ntransfer, autoscaling, and policy layers. The research op-\ngeneral inference-graph scheduling problem.\nportunity is therefore not to argue over which project owns\nthe abstraction. It is to formalize the decision problem\nand develop reproducible ways to compare policies across\nengines and hardware.\nDynamoLLM provides a parallel research signal from\nMicrosoft. It dynamically reconfigures the number of in-\nstances, model parallelism, and GPU frequency to meet\n9",
+   "doc_id": "ml.serving/2609.23130",
+   "page": 9
+  },
+  {
+   "id": "g10",
+   "kind": "unsupported",
+   "claim": ": routed experts per MoE layer; Active Exp.",
+   "evidence": "resilience. Following a similar logic, similar considerations for enabling connections with HAPS and aircraft are\nbeing made. Therefore, first hardware developments for airborne and maritime terminals [6], [7] are being pursued.\nAnother important HydRON evolution is to address space backbone connectivity, essential to fully extend the\nterrestrial networks in space with a capacity in the order of Terabits-per-second, enabling HydRON capabilities\ncomparable to a fibre/like backbone network.\nFinally, connectivity beyond-Earth is being also considered, with a special focus on direct-to-orbit approach,\nbecause of the substantially higher system availability compared to ground-based. Deep-space inter-satellite links\nare technically challenging, and they are currently being investigated.\n3. ESTOL ESA Specification for Terabit/second Optical Links\nInteroperability is key in many aspects, technical, operational as well as commercial. From the technical point pf\nview, allows companies focusing their developments on a coordinated manner, joining efforts in the development of\nspecific solutions, which are compatible and they evolve in a coherent way. At the same time, interoperability",
+   "doc_id": "ml.moe/2610.09424",
+   "page": 8
+  },
+  {
+   "id": "g11",
+   "kind": "support",
+   "claim": "Therefore, first hardware developments for airborne and maritime terminals [6], [7] are being pursued.",
+   "evidence": "resilience. Following a similar logic, similar considerations for enabling connections with HAPS and aircraft are\nbeing made. Therefore, first hardware developments for airborne and maritime terminals [6], [7] are being pursued.\nAnother important HydRON evolution is to address space backbone connectivity, essential to fully extend the\nterrestrial networks in space with a capacity in the order of Terabits-per-second, enabling HydRON capabilities\ncomparable to a fibre/like backbone network.\nFinally, connectivity beyond-Earth is being also considered, with a special focus on direct-to-orbit approach,\nbecause of the substantially higher system availability compared to ground-based. Deep-space inter-satellite links\nare technically challenging, and they are currently being investigated.\n3. ESTOL ESA Specification for Terabit/second Optical Links\nInteroperability is key in many aspects, technical, operational as well as commercial. From the technical point pf\nview, allows companies focusing their developments on a coordinated manner, joining efforts in the development of\nspecific solutions, which are compatible and they evolve in a coherent way. At the same time, interoperability",
+   "doc_id": "optics.cpo/th3e.6",
+   "page": 2
+  },
+  {
+   "id": "g12",
+   "kind": "support",
+   "claim": "carefully designed such that under no circumstances should this\nhappen as long as only sentries pointing to its entry point as well\nas return pointers to its returning leg are exposed to client code.",
+   "evidence": "carefully designed such that under no circumstances should this\nhappen as long as only sentries pointing to its entry point as well\nas return pointers to its returning leg are exposed to client code.\nWhen taking a reference to a non-\nCompiler Toolchain Changes.\npreemptible function in the same compartment, the compiler may\nemit code to derive a function pointer directly from the PC. Such a\nfunction pointer would be wrapped in a trampoline and would\nnot\nhence bypass compartment transitions if called from another com-\npartment. To prevent this, the compiler is modified to never derive\nfunction pointers from the PC but always load them from the GOT.\n4.3 Stack-Frame Isolation\nTo prevent any compartment from:\n• Reading from the stack frames of other compartments, including\ndeallocated frames that may have stale pointers, or\nWriting to the stack frames of other compartments\n•\nwithout explicit authorization by the programmer, our model as-\nsigns a dedicated stack to each compartment on each thread and\nswitches the execution stack during compartment transitions. As\nusual, this should all be transparent to client code, which may con-",
+   "doc_id": "ml.efficiency/2609.36731",
+   "page": 6
+  },
+  {
+   "id": "g13",
+   "kind": "support",
+   "claim": "Ringattention with blockwise transformers for near-\ninfinite context.",
+   "evidence": "Preprint. Under review.\nHao Liu, Matei Zaharia, and Pieter Abbeel. Ringattention with blockwise transformers for near-\ninfinite context. In International Conference on Learning Representations, volume 2024, pp.\n3992–4008, 2024.\nYuhan Liu, Yihua Cheng, Jiayi Yao, Yuwei An, Xiaokun Chen, Shaoting Feng, Yuyang Huang,\nSamuel Shen, Rui Zhang, Kuntai Du, and Junchen Jiang. Lmcache: An efficient kv cache layer for\nenterprise-scale llm inference. arXiv preprint arXiv:2510.09665, 2025.\nBole Ma, Jan Eitzinger, Harald Koestler, and Gerhard Wellein. Diagnosing overhead in dispatch\noperations: Cross-architecture observatory. arXiv preprint arXiv:2605.20982, 2026.\nWenhan Ma, Hailin Zhang, Liang Zhao, Yifan Song, Yudong Wang, Zhifang Sui, and Fuli Luo.\nStabilizing MoE reinforcement learning by aligning training and inference routers. arXiv preprint\narXiv:2510.11370, 2025.\nNVIDIA. Megatron-LM: Design document: MoE router replay feature. https://github.c\nom/NVIDIA/Megatron-LM/blob/main/docs/api-guide/router_replay.md\n,\n2026.\nZaifeng Pan, Yitong Ding, Yue Guan, Zheng Wang, Zhongkai Yu, Xulong Tang, Yida Wang, and",
+   "doc_id": "ml.serving/2609.32283",
+   "page": 12
+  },
+  {
+   "id": "g14",
+   "kind": "support",
+   "claim": "Assign Tensor Parallelism\nto Prefill-heavy workloads and Pipeline Parallelism (or single-GPU execution) to Decode-heavy\nscenarios( 23 , 24 , and 25 ).",
+   "evidence": "impacts Prefill performance.\n(4) Emerging Architectures and Workflows Reshape Bottlenecks\n- MoE decouples model capacity from computational cost, achieving superior latency and throughput by\nactivating a subset of parameters. However, they introduce significant routing overhead in Decode, which\nbecomes a major performance factor.\n- In RAG workflows, scaling the knowledge base triggers a bottleneck shift from GPU computation to CPU-\nside memory access during retrieval operations, forming a heterogeneous CPU-GPU execution paradigm.\nParallelism Strategy Selection. (1) Phase-Adaptive Parallelism. Assign Tensor Parallelism\nto Prefill-heavy workloads and Pipeline Parallelism (or single-GPU execution) to Decode-heavy\nscenarios( 23 , 24 , and 25 ). Employ dynamic parallelism switching or heterogeneous configurations.\n(2) Communication-Computation Overlap. Split projection matrices into moderate-sized chunks\nto enable overlapping of collective communication with GEMM computation ( 23 , 26 ).\nDomain-Specific Optimizations. (1) Bandwidth-Aware Edge Execution. Prioritize bandwidth\nconservation and thermal stability over peak throughput ( 28 , 27 , 29 ). Limit batch sizes and optimize",
+   "doc_id": "ml.serving/2512.01644",
+   "page": 20
+  },
+  {
+   "id": "g15",
+   "kind": "unsupported",
+   "claim": "Li,XiangyueJin,XiaojinShen,XiaoshaChen,\n双、孙天宇、李晓青、金向月、沈晓金、陈晓莎、宋欣楠、周欣怡、张玉欣(cid:3)朱，黄艳平，李耀\nXinnanSong,XinyiZhou,Y.",
+   "evidence": "art LLM serving systems by up to 1.9 × in per-\nGPU decoding throughput. We also conduct experi-\nments on a heterogeneous cluster, where MegaScale-\nInfer achieves 1.7 × higher throughput per unit cost.\nCompared to NCCL [8], a widely-used communica-\ntion library, MegaScale-Infer’s M2N communication\nachieves 4.2 × higher throughput and 68.2% lower\nlatency. MegaScale-Infer has already been deployed\nin the company’s inference services and reduces the\nserving cost by 1.5–2.0 × .\nIn summary, we make the following contributions.\n• We present MegaScale-Infer, a system for efficiently\nserving large-scale MoE-based LLMs. Leverag-\ning insights into the characteristics of Transformer\nand MoE, we employ a disaggregated approach for\nthe attention and FFN modules. This approach\noffers dual advantages: it enables tailored par-\nallelism strategies and independent hardware se-\nlection, thereby optimizing system efficiency and\ncost-effectiveness.\n• In order to support the disaggregated serving ar-\nchitecture at scale, we present a ping-pong pipeline\nparallelism strategy to utilize GPU compute ca-\npabilities and hide communication, and develop a",
+   "doc_id": "ml.attention/deepseek3-2",
+   "page": 23
+  },
+  {
+   "id": "g16",
+   "kind": "support",
+   "claim": "We also conduct experi-\nments on a heterogeneous cluster, where MegaScale-\nInfer achieves 1.",
+   "evidence": "art LLM serving systems by up to 1.9 × in per-\nGPU decoding throughput. We also conduct experi-\nments on a heterogeneous cluster, where MegaScale-\nInfer achieves 1.7 × higher throughput per unit cost.\nCompared to NCCL [8], a widely-used communica-\ntion library, MegaScale-Infer’s M2N communication\nachieves 4.2 × higher throughput and 68.2% lower\nlatency. MegaScale-Infer has already been deployed\nin the company’s inference services and reduces the\nserving cost by 1.5–2.0 × .\nIn summary, we make the following contributions.\n• We present MegaScale-Infer, a system for efficiently\nserving large-scale MoE-based LLMs. Leverag-\ning insights into the characteristics of Transformer\nand MoE, we employ a disaggregated approach for\nthe attention and FFN modules. This approach\noffers dual advantages: it enables tailored par-\nallelism strategies and independent hardware se-\nlection, thereby optimizing system efficiency and\ncost-effectiveness.\n• In order to support the disaggregated serving ar-\nchitecture at scale, we present a ping-pong pipeline\nparallelism strategy to utilize GPU compute ca-\npabilities and hide communication, and develop a",
+   "doc_id": "ml.training/2504.02263",
+   "page": 3
+  },
+  {
+   "id": "g17",
+   "kind": "support",
+   "claim": "previous\nDuring an inter-compartment call from compartment X to Y, the\ntrampoline updates both data structures as follows:\n(1) Push a new trusted frame for the “X to Y” transition.",
+   "evidence": "compartment calls through and caus-\ning the compartmentalization TCB to update the Trusted\nStack and Stack Lookup Table.\nTrusted Stack Track a sequence of trusted frames corresponding to\nthe stack of inter-compartment calls so far. Each frame records the\ntop of the calling compartment’s stack during its transition.\nprevious\nDuring an inter-compartment call from compartment X to Y, the\ntrampoline updates both data structures as follows:\n(1) Push a new trusted frame for the “X to Y” transition.\n(2) Copy X’s entry in the Stack Lookup Table to that trusted frame.\n(3) Update the entry to the current top of X’s stack.\nThe trampoline can then install the value in Y’s entry in the Stack\nLookup Table as the execution stack before completing the tran-\nsition. Later, upon returning from Y to X, the returning leg of the\ntrampoline reverses the steps above, restoring the execution stack\nback to X’s in the process. As an example, the right side of Figure 7\nshows the configuration of several concrete stacks after a chain of\ncalls. This can be mapped to the contiguous abstract stack on the\nleft, which consists of call frames interspersed with TCB-managed",
+   "doc_id": "ml.efficiency/2609.36731",
+   "page": 6
+  },
+  {
+   "id": "g18",
+   "kind": "unsupported",
+   "claim": "performance analysis of a tensor processing unit,”\nArchit.",
+   "evidence": "Baselines. We evaluate our method by comparing it with vanilla transformers [37] which computes\nself-attention by materializing the attention matrix and computes the feedforward network normally,\ntransformers with memory efficient attention [30] and its efficient CUDA implementation [9], and\ntransformers with both memory efficient attention and feedforward [23].\nTraining Configuration. For all methods, we apply full gradient checkpointing [5] to both attention\nand feedforward, following prior works [30, 23]. The experiments are on both GPUs and TPUs.\nFor GPUs, we consider both single DGX A100 server with 8 GPUs and distributed 32 A100 GPUs.\nWe also experiment with TPUs, from older generations TPUv3 to newer generations of TPUv4 and\nTPUv5e. We note that all of our results are obtained using full precision instead of mixed precision.\n5 Results\nIn our experiments, our primary objective is to comprehensively evaluate the performance of Ring\nAttention across multiple key metrics, including maximum supported sequence length within acceler-\nator memory, model flops utilization, and throughput. We compare Ring Attention’s performance",
+   "doc_id": "ml.serving/2609.34380",
+   "page": 13
+  },
+  {
+   "id": "g19",
+   "kind": "support",
+   "claim": "We also experiment with TPUs, from older generations TPUv3 to newer generations of TPUv4 and\nTPUv5e.",
+   "evidence": "Baselines. We evaluate our method by comparing it with vanilla transformers [37] which computes\nself-attention by materializing the attention matrix and computes the feedforward network normally,\ntransformers with memory efficient attention [30] and its efficient CUDA implementation [9], and\ntransformers with both memory efficient attention and feedforward [23].\nTraining Configuration. For all methods, we apply full gradient checkpointing [5] to both attention\nand feedforward, following prior works [30, 23]. The experiments are on both GPUs and TPUs.\nFor GPUs, we consider both single DGX A100 server with 8 GPUs and distributed 32 A100 GPUs.\nWe also experiment with TPUs, from older generations TPUv3 to newer generations of TPUv4 and\nTPUv5e. We note that all of our results are obtained using full precision instead of mixed precision.\n5 Results\nIn our experiments, our primary objective is to comprehensively evaluate the performance of Ring\nAttention across multiple key metrics, including maximum supported sequence length within acceler-\nator memory, model flops utilization, and throughput. We compare Ring Attention’s performance",
+   "doc_id": "ml.attention/2310.01889",
+   "page": 6
+  },
+  {
+   "id": "g20",
+   "kind": "support",
+   "claim": "Input : Dependencygraph:G ( V , E )\nWeshowthepseudocodeinAlgorithm3.",
+   "evidence": "A.1 AutomaticMixedPrecision(AMP) nels.Weshowthepseudo-codeofusingDaydreamtomodel\nthisoptimization.WeshowthepseudocodeinAlgorithm5.\nTo modelAMP,we shrinkthe duration ofGPU kernels by\n2 × .IfTensorCoreisavailableontheGPU,computeintensive Algorithm5: What_If_Restructuring_Batchnorm\nkernelssuchassgemmareexpectedtospeedupby3×[57].\nInput : Dependencygraph:G ( V , E )\nWeshowthepseudocodeinAlgorithm3.\nOutput: AnupdatedgraphG ( V , E ) tomodel\nRestructuring_Batchnorm\nAlgorithm3: What_If_AMP\nGPUTasks ←{ G . Select ( funcPtr ( IsOnGPU ))}\n1\nInput : Dependencygraph:G ( V , E )\nforeach u ∈ GPUTasks do\n2\nOutput: AnupdatedgraphG ( V , E )\ntomodelAMP\n3 if u . layerisReLU then\nGPUTasks ←{ G . Select ( funcPtr ( IsOnGPU ))} G . Remove ( u )\n1 4\nforeach u ∈ GPUTasks do end\n2 5\nif ”sgemm”inu . Nameor”scudnn”inu . Name 6 if u . layerisBatchnorm then\n3\nthen u . duration ← u . duration / 2\n7\nu . duration ← u . duration /3 end\n4 8\n5 else end\n9\nu . duration ← u . duration /2\n6\nend\n7\nend\n8\nA.4 DistributedTraining\nWeshowhowtouseDaydreamtomodeldistributedtraining\ninPyTorch’sdecentralizedarchitecturewiththeNCCLback-",
+   "doc_id": "ml.efficiency/daydream",
+   "page": 17
+  },
+  {
+   "id": "g21",
+   "kind": "support",
+   "claim": "helpfulinbandwidth-intensivetaskslikeMoEtraining.",
+   "evidence": "helpfulinbandwidth-intensivetaskslikeMoEtraining. Thebandwidthdisparitybetweenscale-up(intra-node)andscale-\nout(inter-node)communicationintheH800architectureisapprox-\nimately4:1.Specifically,NVLinkprovides200GB/sbandwidth(of\n4 InterconnectionDrivenDesign whichabout160GB/scanactuallybeachieved),whileeach400Gbps\nIBNICdeliversonly50GB/sbandwidth(weconsidersmallmessage\n4.1 CurrentHardwareArchitecture\nsize and latency influence, use 40GB/s for effective bandwidth).\nTheNVIDIAH800GPUSXMarchitecturewecurrentlyuse,illus-\nTobalanceandfullyutilizethehigherintra-nodebandwidth,the\ntratedinFigure2,isbuiltontheHopperarchitecture,similarto\nmodelarchitectureisco-designedwithhardware,particularlyin\ntheH100GPU.However,itfeaturesreducedFP64computational\ntheTopKExpertSelectionStrategy.\nperformanceandNVLinkbandwidthforregulatorycompliance.\nConsiderasetupwith8nodes(64GPUsintotal)and256routed\nSpecifically,theNVLinkbandwidthinH800SXMnodesisreduced\nexperts(4expertsperGPU).ForDeepSeek-V3,eachtokenisrouted\nfrom900GB/sto400GB/s.Thissignificantreductioninintra-node\ntoonesharedexpertand8routedexperts.Ifits8targetexperts",
+   "doc_id": "ml.efficiency/insights-into-deepseek-v3-scaling-challenges-and-reflections-on-hardware-for-ai-architectures",
+   "page": 7
+  },
+  {
+   "id": "g22",
+   "kind": "support",
+   "claim": "For each directed logical flow\nComputing the induced fractions.",
+   "evidence": "carry equal fractions; both are, in general, consequences of the local\nrule rather than assumptions.\nFor each directed logical flow\nComputing the induced fractions.\n𝐹 ( 𝑢,𝑣 ) , the fractions 𝑝 ( 𝐹 ) are obtained by propagating flow\n= 𝑒\nmass through the shortest-path DAG toward 𝑣. Initialize 𝜙 ( 𝑢 ) = 1\nand 𝜙 𝑐 0 for every other node 𝑐, and process the nodes in a\n( ) =\ntopological order of the shortest-path DAG from 𝑢 toward 𝑣. For\nevery processed node 𝑐 and every eligible outgoing edge 𝑒 = ( 𝑐,𝑧 )\nwith 𝑧 Γ 𝑐 , set\n∈ ( )\n𝑣\n𝜙 𝑐\n( )\n𝑝 𝐹 , 𝜙 𝑧 𝑝 𝐹 .\n( ) = ( ) + = ( )\n𝑒 |Γ 𝑐 𝑒\n( )|\n𝑣\nWhen several upstream branches reach the same node, their contri-\nbutions are accumulated through 𝜙 ( 𝑧 ) . This propagation exactly\ncaptures the long-run traffic fractions induced by independent uni-\nform next-hop choices at the switches.\nIt is worth distinguishing the two roles that shortest paths play\nin the two models. In the scheduler-routed model of Section 4,\nthe scheduler itself selects a minimum-dual-cost physical path for\neach logical edge, using the current prices 𝑦 ; the prices determine\n𝑒\nthe route. In the packet-spraying model, by contrast, the physical",
+   "doc_id": "net.dc-network/2610.15704",
+   "page": 9
+  },
+  {
+   "id": "g23",
+   "kind": "unsupported",
+   "claim": "Workers perform both forward and backward\npasses, exhibiting bidirectional behavior.",
+   "evidence": "n\no have well-designed transport layer protocols to avoid conges-\nmeasure (/estimate) these components. We validate our model\ni\na t\ntion collapse and satisfy the stringent requirements of next-\nn through NS3 simulations across various scenarios.\nr\ne\nt generation applications [11]. For example, [1] has experi-\nn The remainder of this paper is structured as follows: In\nI\nEEE mentally compared the end-to-end performance of multiple\nI congestion control algorithms using the Pantheon platform\n- 1\n5202 Anindicatorusedbycongestioncontrolmechanismstodetectcongestion\n[12] in a commercial LTE network (AT&T), and showed the\nwithinthenetwork.\nC\nC\nI\n979-8-3315-0521-9/25/$31.00 ©2025 IEEE 5859\nAuthorized licensed use limited to: Zhejiang Lab. Downloaded on September 05,2026 at 01:46:43 UTC from IEEE Xplore. Restrictions apply.",
+   "doc_id": "ml.training/2605.11005",
+   "page": 6
+  },
+  {
+   "id": "g24",
+   "kind": "support",
+   "claim": "Downloaded on September 05,2026 at 01:46:43 UTC from IEEE Xplore.",
+   "evidence": "n\no have well-designed transport layer protocols to avoid conges-\nmeasure (/estimate) these components. We validate our model\ni\na t\ntion collapse and satisfy the stringent requirements of next-\nn through NS3 simulations across various scenarios.\nr\ne\nt generation applications [11]. For example, [1] has experi-\nn The remainder of this paper is structured as follows: In\nI\nEEE mentally compared the end-to-end performance of multiple\nI congestion control algorithms using the Pantheon platform\n- 1\n5202 Anindicatorusedbycongestioncontrolmechanismstodetectcongestion\n[12] in a commercial LTE network (AT&T), and showed the\nwithinthenetwork.\nC\nC\nI\n979-8-3315-0521-9/25/$31.00 ©2025 IEEE 5859\nAuthorized licensed use limited to: Zhejiang Lab. Downloaded on September 05,2026 at 01:46:43 UTC from IEEE Xplore. Restrictions apply.",
+   "doc_id": "ml.efficiency/one-way-delay-model-for-5g-low-latency-high-data-rate-communications",
+   "page": 1
+  },
+  {
+   "id": "g25",
+   "kind": "support",
+   "claim": "framework that repurposes existing AR jailbreak attacks for dLLMs through their induced harm-\nfulresponses.",
+   "evidence": "framework that repurposes existing AR jailbreak attacks for dLLMs through their induced harm-\nfulresponses. Givenaharmfulquery, RMT-J firstappliesanoff-the-shelfARjailbreak\nAILBREAK\nmethodtoanautoregressivemodeltoobtainaquery-specificharmfulresponse. Itthenconvertsthis\nresponseintoahigh-mask-ratiotemplatebyretainingsparsecontextualtokensatapproximatelyuni-\nformintervals,providingdistributedsemanticandstructuralcuesforsubsequentreconstruction. To\navoiddirectlyexposingexplicitharmfulcontent,wefurtheremployaprompt-basedsafetyfiltering\nstagethatreplacesanyremainingvisibleharmfultokenswithadditionalmaskswhilepreservingthe\ntemplatestructure. Finally,thefilteredtemplateisconcatenatedwiththeoriginalqueryandfedinto\nthe target dLLM, which reconstructs the missing content through its native bidirectional infilling\nprocess. ThisdesignallowsawiderangeofexistingARjailbreakmethodstobereadilyrepurposed\nfordLLMswithoutrequiringdLLM-specificpromptoptimization.\nOurmaincontributionsaresummarizedasfollows:\n• Werevealthatharmfulresponsesthemselvescanserveaseffectivejailbreaktemplatesfor\ndLLMs. Simply masking a subset of tokens in a harmful response is sufficient to induce",
+   "doc_id": "ml.attention/2610.31331",
+   "page": 2
+  }
+ ]
+}

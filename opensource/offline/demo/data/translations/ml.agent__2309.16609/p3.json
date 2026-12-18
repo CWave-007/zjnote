@@ -1,0 +1,977 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 3,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.926,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.926,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "heading",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 14,
+   "rect": {
+    "x0": 0.177,
+    "y0": 0.1041,
+    "x1": 0.3366,
+    "y1": 0.1192
+   },
+   "size": 12.0,
+   "source": "1 INTRODUCTION",
+   "target": "1 引言",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "1 INTRODUCTION",
+     "target": "1 引言",
+     "from": 0,
+     "to": 14,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.177,
+       "y0": 0.1041,
+       "x1": 0.3366,
+       "y1": 0.1192
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 11,
+   "char_start": 15,
+   "char_end": 1085,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.1429,
+    "x1": 0.8235,
+    "y1": 0.2939
+   },
+   "size": 10.0,
+   "source": "Large language models (LLMs) (Radford et al., 2018; Devlin et al., 2018; Raffel et al., 2020; Brown et al., 2020; OpenAI, 2023; Chowdhery et al., 2022; Anil et al., 2023; Thoppilan et al., 2022; Touvron et al., 2023a;b) have revolutionized the field of artificial intelligence (AI) by providing a powerful foundation for complex reasoning and problem-solving tasks. These models have the ability to compress vast knowledge into neural networks, making them incredibly versatile agents. With a chat interface, LLMs can perform tasks that were previously thought to be the exclusive domain of humans, especially those involving creativity and expertise (OpenAI, 2022; Ouyang et al., 2022; Anil et al., 2023; Google, 2023; Anthropic, 2023a;b). They can engage in natural language conversations with humans, answering questions, providing information, and even generating creative content such as stories, poems, and music. This has led to the development of a wide range of applications, from chatbots and virtual assistants to language translation and summarization tools.",
+   "target": "大语言模型（LLM）（Radford et al., 2018; Devlin et al., 2018; Raffel et al., 2020; Brown et al., 2020; OpenAI, 2023; Chowdhery et al., 2022; Anil et al., 2023; Thoppilan et al., 2022; Touvron et al., 2023a;b）为复杂推理和问题求解任务提供了强大的基础，从而彻底改变了人工智能（AI）领域。\n这些模型能够将海量知识压缩进神经网络，使其成为极具通用性的智能体。\n借助聊天界面，大语言模型可以执行此前被认为专属于人类的任务，尤其是那些涉及创造力和专业知识的任务（OpenAI, 2022; Ouyang et al., 2022; Anil et al., 2023; Google, 2023; Anthropic, 2023a;b）。\n它们能与人类进行自然语言对话，回答问题、提供信息，甚至生成故事、诗歌和音乐等创意内容。\n这促成了从聊天机器人和虚拟助手到语言翻译与摘要工具等广泛应用的开发。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Large language models (LLMs) (Radford et al., 2018; Devlin et al., 2018; Raffel et al., 2020; Brown et al., 2020; OpenAI, 2023; Chowdhery et al., 2022; Anil et al., 2023; Thoppilan et al., 2022; Touvron et al., 2023a;b) have revolutionized the field of artificial intelligence (AI) by providing a powerful foundation for complex reasoning and problem-solving tasks.",
+     "target": "大语言模型（LLM）（Radford et al., 2018; Devlin et al., 2018; Raffel et al., 2020; Brown et al., 2020; OpenAI, 2023; Chowdhery et al., 2022; Anil et al., 2023; Thoppilan et al., 2022; Touvron et al., 2023a;b）为复杂推理和问题求解任务提供了强大的基础，从而彻底改变了人工智能（AI）领域。",
+     "from": 0,
+     "to": 365,
+     "line_from": 1,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1429,
+       "x1": 0.8235,
+       "y1": 0.1555
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1568,
+       "x1": 0.8235,
+       "y1": 0.1693
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1706,
+       "x1": 0.8235,
+       "y1": 0.1832
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1844,
+       "x1": 0.5914,
+       "y1": 0.197
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "These models have the ability to compress vast knowledge into neural networks, making them incredibly versatile agents.",
+     "target": "这些模型能够将海量知识压缩进神经网络，使其成为极具通用性的智能体。",
+     "from": 366,
+     "to": 485,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.5985,
+       "y0": 0.1844,
+       "x1": 0.8235,
+       "y1": 0.197
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1983,
+       "x1": 0.7748,
+       "y1": 0.2109
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "With a chat interface, LLMs can perform tasks that were previously thought to be the exclusive domain of humans, especially those involving creativity and expertise (OpenAI, 2022; Ouyang et al., 2022; Anil et al., 2023; Google, 2023; Anthropic, 2023a;b).",
+     "target": "借助聊天界面，大语言模型可以执行此前被认为专属于人类的任务，尤其是那些涉及创造力和专业知识的任务（OpenAI, 2022; Ouyang et al., 2022; Anil et al., 2023; Google, 2023; Anthropic, 2023a;b）。",
+     "from": 486,
+     "to": 740,
+     "line_from": 5,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.7818,
+       "y0": 0.1983,
+       "x1": 0.8235,
+       "y1": 0.2109
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2121,
+       "x1": 0.8235,
+       "y1": 0.2247
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.226,
+       "x1": 0.8235,
+       "y1": 0.2385
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2398,
+       "x1": 0.4934,
+       "y1": 0.2524
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "They can engage in natural language conversations with humans, answering questions, providing information, and even generating creative content such as stories, poems, and music.",
+     "target": "它们能与人类进行自然语言对话，回答问题、提供信息，甚至生成故事、诗歌和音乐等创意内容。",
+     "from": 741,
+     "to": 919,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.5,
+       "y0": 0.2398,
+       "x1": 0.8235,
+       "y1": 0.2524
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.2536,
+       "x1": 0.8235,
+       "y1": 0.2662
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2675,
+       "x1": 0.366,
+       "y1": 0.28
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "This has led to the development of a wide range of applications, from chatbots and virtual assistants to language translation and summarization tools.",
+     "target": "这促成了从聊天机器人和虚拟助手到语言翻译与摘要工具等广泛应用的开发。",
+     "from": 920,
+     "to": 1070,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.3726,
+       "y0": 0.2675,
+       "x1": 0.8235,
+       "y1": 0.28
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2813,
+       "x1": 0.691,
+       "y1": 0.2939
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 12,
+   "line_to": 17,
+   "char_start": 1086,
+   "char_end": 1683,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3027,
+    "x1": 0.8264,
+    "y1": 0.3844
+   },
+   "size": 10.0,
+   "source": "LLMs are not just limited to language tasks. They can also function as a generalist agent (Reed et al., 2022; Bai et al., 2022a; Wang et al., 2023a; AutoGPT, 2023; Hong et al., 2023), collaborating with external systems, tools, and models to achieve the objectives set by humans. For example, LLMs can understand multimodal instructions (OpenAI, 2023; Bai et al., 2023; Liu et al., 2023a; Ye et al., 2023; Dai et al., 2023; Peng et al., 2023b), execute code (Chen et al., 2021; Zheng et al., 2023; Li et al., 2023d), use tools (Schick et al., 2023; LangChain, Inc., 2023; AutoGPT, 2023), and more.",
+   "target": "大语言模型并不局限于语言任务。\n它们还可以作为通用智能体（Reed et al., 2022; Bai et al., 2022a; Wang et al., 2023a; AutoGPT, 2023; Hong et al., 2023），与外部系统、工具和模型协作，以实现人类设定的目标。\n例如，大语言模型可以理解多模态指令（OpenAI, 2023; Bai et al., 2023; Liu et al., 2023a; Ye et al., 2023; Dai et al., 2023; Peng et al., 2023b）、执行代码（Chen et al., 2021; Zheng et al., 2023; Li et al., 2023d）、使用工具（Schick et al., 2023; LangChain, Inc., 2023; AutoGPT, 2023）等。",
+   "sentences": [
+    {
+     "i": 5,
+     "source": "LLMs are not just limited to language tasks.",
+     "target": "大语言模型并不局限于语言任务。",
+     "from": 1071,
+     "to": 1115,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3027,
+       "x1": 0.4538,
+       "y1": 0.3153
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "They can also function as a generalist agent (Reed et al., 2022; Bai et al., 2022a; Wang et al., 2023a; AutoGPT, 2023; Hong et al., 2023), collaborating with external systems, tools, and models to achieve the objectives set by humans.",
+     "target": "它们还可以作为通用智能体（Reed et al., 2022; Bai et al., 2022a; Wang et al., 2023a; AutoGPT, 2023; Hong et al., 2023），与外部系统、工具和模型协作，以实现人类设定的目标。",
+     "from": 1116,
+     "to": 1350,
+     "line_from": 12,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.4601,
+       "y0": 0.3027,
+       "x1": 0.8256,
+       "y1": 0.3153
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3165,
+       "x1": 0.8235,
+       "y1": 0.3291
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3304,
+       "x1": 0.6996,
+       "y1": 0.3429
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "For example, LLMs can understand multimodal instructions (OpenAI, 2023; Bai et al., 2023; Liu et al., 2023a; Ye et al., 2023; Dai et al., 2023; Peng et al., 2023b), execute code (Chen et al., 2021; Zheng et al., 2023; Li et al., 2023d), use tools (Schick et al., 2023; LangChain, Inc., 2023; AutoGPT, 2023), and more.",
+     "target": "例如，大语言模型可以理解多模态指令（OpenAI, 2023; Bai et al., 2023; Liu et al., 2023a; Ye et al., 2023; Dai et al., 2023; Peng et al., 2023b）、执行代码（Chen et al., 2021; Zheng et al., 2023; Li et al., 2023d）、使用工具（Schick et al., 2023; LangChain, Inc., 2023; AutoGPT, 2023）等。",
+     "from": 1351,
+     "to": 1668,
+     "line_from": 14,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.7065,
+       "y0": 0.3304,
+       "x1": 0.8235,
+       "y1": 0.3429
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3442,
+       "x1": 0.8256,
+       "y1": 0.3568
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.358,
+       "x1": 0.8235,
+       "y1": 0.3706
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3719,
+       "x1": 0.8264,
+       "y1": 0.3844
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 18,
+   "line_to": 22,
+   "char_start": 1684,
+   "char_end": 2151,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.3857,
+    "x1": 0.8235,
+    "y1": 0.4536
+   },
+   "size": 10.0,
+   "source": "This opens up a whole new world of possibilities for AI applications, from autonomous vehicles and robotics to healthcare and finance. As these models continue to evolve and improve, we can expect to see even more innovative and exciting applications in the years to come. Whether it’s helping us solve complex problems, creating new forms of entertainment, or transforming the way we live and work, LLMs are poised to play a central role in shaping the future of AI.",
+   "target": "这为AI应用开辟了一个充满可能性的全新世界，从自动驾驶汽车和机器人到医疗健康和金融。\n随着这些模型不断演进和改进，我们可以预期在未来几年看到更多创新且令人兴奋的应用。\n无论是帮助我们解决复杂问题、创造新的娱乐形式，还是改变我们的生活和工作方式，大语言模型都将在塑造AI的未来中发挥核心作用。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "This opens up a whole new world of possibilities for AI applications, from autonomous vehicles and robotics to healthcare and finance.",
+     "target": "这为AI应用开辟了一个充满可能性的全新世界，从自动驾驶汽车和机器人到医疗健康和金融。",
+     "from": 0,
+     "to": 134,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.3857,
+       "x1": 0.8235,
+       "y1": 0.3983
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3995,
+       "x1": 0.41,
+       "y1": 0.4121
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "As these models continue to evolve and improve, we can expect to see even more innovative and exciting applications in the years to come.",
+     "target": "随着这些模型不断演进和改进，我们可以预期在未来几年看到更多创新且令人兴奋的应用。",
+     "from": 135,
+     "to": 272,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.4166,
+       "y0": 0.3995,
+       "x1": 0.8235,
+       "y1": 0.4121
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4134,
+       "x1": 0.6667,
+       "y1": 0.426
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Whether it’s helping us solve complex problems, creating new forms of entertainment, or transforming the way we live and work, LLMs are poised to play a central role in shaping the future of AI.",
+     "target": "无论是帮助我们解决复杂问题、创造新的娱乐形式，还是改变我们的生活和工作方式，大语言模型都将在塑造AI的未来中发挥核心作用。",
+     "from": 273,
+     "to": 467,
+     "line_from": 20,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.6732,
+       "y0": 0.4134,
+       "x1": 0.8235,
+       "y1": 0.426
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4272,
+       "x1": 0.8235,
+       "y1": 0.4398
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.4411,
+       "x1": 0.6477,
+       "y1": 0.4536
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "line_from": 23,
+   "line_to": 28,
+   "char_start": 2152,
+   "char_end": 2214,
+   "rect": {
+    "x0": 0.2446,
+    "x1": 0.779,
+    "y0": 0.4896,
+    "y1": 0.6275
+   },
+   "role": "figure",
+   "source": "Qwen-PMP Qwen-RM Pretrain Qwen Qwen-Chat Qwen-Chat-RLHF Models",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b5",
+   "line_from": 29,
+   "line_to": 30,
+   "char_start": 2215,
+   "char_end": 2224,
+   "rect": {
+    "x0": 0.7506,
+    "y0": 0.5471,
+    "x1": 0.779,
+    "y1": 0.5621
+   },
+   "role": "figure",
+   "source": "RM Models",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b6",
+   "role": "figure_text",
+   "col": -1,
+   "order": 6,
+   "line_from": 31,
+   "line_to": 31,
+   "char_start": 2225,
+   "char_end": 2249,
+   "rect": {
+    "x0": 0.4091,
+    "y0": 0.5682,
+    "x1": 0.6396,
+    "y1": 0.5772
+   },
+   "size": 7.1,
+   "source": "Code-Qwen Code-Qwen-Chat",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Code-Qwen Code-Qwen-Chat",
+     "target": "",
+     "from": 0,
+     "to": 24,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.4091,
+       "y0": 0.5682,
+       "x1": 0.6396,
+       "y1": 0.5772
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b7",
+   "role": "figure_text",
+   "col": -1,
+   "order": 7,
+   "line_from": 32,
+   "line_to": 35,
+   "char_start": 2250,
+   "char_end": 2287,
+   "rect": {
+    "x0": 0.4067,
+    "y0": 0.5802,
+    "x1": 0.779,
+    "y1": 0.6275
+   },
+   "size": 5.1,
+   "source": "SFT Models Math-Qwen-Chat RLHF Models",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "SFT Models Math-Qwen-Chat RLHF Models",
+     "target": "",
+     "from": 0,
+     "to": 37,
+     "line_from": 32,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.7584,
+       "y0": 0.5802,
+       "x1": 0.7712,
+       "y1": 0.5866
+      },
+      {
+       "x0": 0.7506,
+       "y0": 0.5887,
+       "x1": 0.779,
+       "y1": 0.5952
+      },
+      {
+       "x0": 0.4067,
+       "y0": 0.6065,
+       "x1": 0.7741,
+       "y1": 0.6189
+      },
+      {
+       "x0": 0.7506,
+       "y0": 0.6211,
+       "x1": 0.779,
+       "y1": 0.6275
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b8",
+   "role": "figure_text",
+   "col": -1,
+   "order": 8,
+   "line_from": 36,
+   "line_to": 36,
+   "char_start": 2288,
+   "char_end": 2308,
+   "rect": {
+    "x0": 0.4171,
+    "y0": 0.6475,
+    "x1": 0.6286,
+    "y1": 0.6565
+   },
+   "size": 7.1,
+   "source": "Qwen-VL Qwen-VL-Chat",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-VL Qwen-VL-Chat",
+     "target": "",
+     "from": 0,
+     "to": 20,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4171,
+       "y0": 0.6475,
+       "x1": 0.6286,
+       "y1": 0.6565
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b9",
+   "role": "caption",
+   "col": -1,
+   "order": 9,
+   "line_from": 37,
+   "line_to": 43,
+   "char_start": 2309,
+   "char_end": 2922,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6772,
+    "x1": 0.8262,
+    "y1": 0.7729
+   },
+   "size": 10.0,
+   "source": "Figure 1: Model Lineage of the Qwen Series. We have pretrained the language models, namely QWEN, on massive datasets containing trillions of tokens. We then use SFT and RLHF to align QWEN to human preference and thus we have QWEN -CHAT and specifically its improved version QWEN -CHAT -RLHF. Additionally, we also develop specialized models for coding and mathematics, such as CODE -QWEN, CODE -QWEN -CHAT, and MATH -QWEN -CHAT based on QWEN with similar techniques. Note that we previously released the multimodal LLM, QWEN -VL and QWEN -VL- CHAT (Bai et al., 2023), which are also based on our QWEN base models.",
+   "target": "图 1：Qwen 系列的模型谱系。\n我们在包含数万亿 token 的海量数据集上预训练了语言模型，即 QWEN。\n随后我们使用监督微调（Supervised Finetuning 的缩写）和基于人类反馈的强化学习将 QWEN 与人类偏好对齐，从而得到 QWEN-CHAT，特别是其改进版本 QWEN-CHAT-RLHF。\n此外，我们还基于 QWEN 采用类似技术开发了面向编程和数学的专用模型，如 CODE-QWEN、CODE-QWEN-CHAT 和 MATH-QWEN-CHAT。\n请注意，我们此前发布的多模态大语言模型（LLM）QWEN-VL 和 QWEN-VL-CHAT（Bai et al., 2023）同样基于我们的 QWEN 基座模型（未经对齐微调的基础预训练模型）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 1: Model Lineage of the Qwen Series.",
+     "target": "图 1：Qwen 系列的模型谱系。",
+     "from": 0,
+     "to": 43,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6772,
+       "x1": 0.4859,
+       "y1": 0.6898
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We have pretrained the language models, namely QWEN, on massive datasets containing trillions of tokens.",
+     "target": "我们在包含数万亿 token 的海量数据集上预训练了语言模型，即 QWEN。",
+     "from": 44,
+     "to": 148,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.4931,
+       "y0": 0.6772,
+       "x1": 0.8241,
+       "y1": 0.6898
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.6911,
+       "x1": 0.5819,
+       "y1": 0.7037
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We then use SFT and RLHF to align QWEN to human preference and thus we have QWEN -CHAT and specifically its improved version QWEN -CHAT -RLHF.",
+     "target": "随后我们使用监督微调（Supervised Finetuning 的缩写）和基于人类反馈的强化学习将 QWEN 与人类偏好对齐，从而得到 QWEN-CHAT，特别是其改进版本 QWEN-CHAT-RLHF。",
+     "from": 149,
+     "to": 291,
+     "line_from": 38,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.589,
+       "y0": 0.6911,
+       "x1": 0.8235,
+       "y1": 0.7037
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.7049,
+       "x1": 0.8235,
+       "y1": 0.7175
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.7188,
+       "x1": 0.2942,
+       "y1": 0.7314
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Additionally, we also develop specialized models for coding and mathematics, such as CODE -QWEN, CODE -QWEN -CHAT, and MATH -QWEN -CHAT based on QWEN with similar techniques.",
+     "target": "此外，我们还基于 QWEN 采用类似技术开发了面向编程和数学的专用模型，如 CODE-QWEN、CODE-QWEN-CHAT 和 MATH-QWEN-CHAT。",
+     "from": 292,
+     "to": 466,
+     "line_from": 40,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.3011,
+       "y0": 0.7188,
+       "x1": 0.8256,
+       "y1": 0.7314
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7326,
+       "x1": 0.8238,
+       "y1": 0.7452
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7465,
+       "x1": 0.2586,
+       "y1": 0.759
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Note that we previously released the multimodal LLM, QWEN -VL and QWEN -VL- CHAT (Bai et al., 2023), which are also based on our QWEN base models.",
+     "target": "请注意，我们此前发布的多模态大语言模型（LLM）QWEN-VL 和 QWEN-VL-CHAT（Bai et al., 2023）同样基于我们的 QWEN 基座模型（未经对齐微调的基础预训练模型）。",
+     "from": 467,
+     "to": 613,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.2661,
+       "y0": 0.7465,
+       "x1": 0.8262,
+       "y1": 0.759
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.7603,
+       "x1": 0.6561,
+       "y1": 0.7729
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "SFT",
+     "zh": "监督微调"
+    },
+    {
+     "term": "base model",
+     "zh": "基座模型"
+    }
+   ]
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 44,
+   "line_to": 52,
+   "char_start": 2923,
+   "char_end": 3744,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.801,
+    "x1": 0.8256,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "Despite their impressive capabilities, LLMs are often criticized for their lack of reproducibility, steerability, and accessibility to service providers. In this work, we are pleased to present and release the initial version of our LLM series, QWEN. QWEN is a moniker that derives from the Chinese phrase Qianwen, which translates to “thousands of prompts” and conveys the notion of embracing a wide range of inquiries. QWEN is a comprehensive language model series that encompasses distinct models with varying parameter counts. The model series include the base pretrained language models, chat models finetuned with human alignment techniques, i.e., supervised finetuning (SFT), reinforcement learning with human feedback (RLHF), etc., as well as specialized models in coding and math. The details are outlined below:",
+   "target": "尽管能力令人印象深刻，大语言模型仍常因缺乏可复现性、可控性以及对服务提供方的可及性而受到批评。\n在本工作中，我们很高兴展示并发布我们的大语言模型系列QWEN的初始版本。\nQWEN这一名称源自中文词语“千问”，意为“thousands of prompts”（成千上万的提示词），传达出拥抱广泛 inquiries 的理念。\nQWEN是一个全面的语言模型系列，包含参数量各异的多个模型。\n该模型系列包括基础预训练语言模型、采用人类对齐技术微调的对话模型，即监督微调（SFT）、基于人类反馈的强化学习（RLHF）等，以及编码和数学领域的专用模型。\n详情概述如下：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Despite their impressive capabilities, LLMs are often criticized for their lack of reproducibility, steerability, and accessibility to service providers.",
+     "target": "尽管能力令人印象深刻，大语言模型仍常因缺乏可复现性、可控性以及对服务提供方的可及性而受到批评。",
+     "from": 0,
+     "to": 153,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.801,
+       "x1": 0.8256,
+       "y1": 0.8136
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8148,
+       "x1": 0.5031,
+       "y1": 0.8274
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In this work, we are pleased to present and release the initial version of our LLM series, QWEN.",
+     "target": "在本工作中，我们很高兴展示并发布我们的大语言模型系列QWEN的初始版本。",
+     "from": 154,
+     "to": 250,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.5092,
+       "y0": 0.8148,
+       "x1": 0.8235,
+       "y1": 0.8274
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8287,
+       "x1": 0.4641,
+       "y1": 0.8412
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "QWEN is a moniker that derives from the Chinese phrase Qianwen, which translates to “thousands of prompts” and conveys the notion of embracing a wide range of inquiries.",
+     "target": "QWEN这一名称源自中文词语“千问”，意为“thousands of prompts”（成千上万的提示词），传达出拥抱广泛 inquiries 的理念。",
+     "from": 251,
+     "to": 420,
+     "line_from": 46,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.4706,
+       "y0": 0.8287,
+       "x1": 0.8235,
+       "y1": 0.8412
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8425,
+       "x1": 0.8235,
+       "y1": 0.8551
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8563,
+       "x1": 0.3019,
+       "y1": 0.8689
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "QWEN is a comprehensive language model series that encompasses distinct models with varying parameter counts.",
+     "target": "QWEN是一个全面的语言模型系列，包含参数量各异的多个模型。",
+     "from": 421,
+     "to": 530,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.3085,
+       "y0": 0.8563,
+       "x1": 0.8235,
+       "y1": 0.8689
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.8702,
+       "x1": 0.3762,
+       "y1": 0.8827
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "The model series include the base pretrained language models, chat models finetuned with human alignment techniques, i.e., supervised finetuning (SFT), reinforcement learning with human feedback (RLHF), etc., as well as specialized models in coding and math.",
+     "target": "该模型系列包括基础预训练语言模型、采用人类对齐技术微调的对话模型，即监督微调（SFT）、基于人类反馈的强化学习（RLHF）等，以及编码和数学领域的专用模型。",
+     "from": 531,
+     "to": 789,
+     "line_from": 49,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.3829,
+       "y0": 0.8702,
+       "x1": 0.8235,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.8235,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.7965,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "The details are outlined below:",
+     "target": "详情概述如下：",
+     "from": 790,
+     "to": 821,
+     "line_from": 51,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.8033,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9117,
+       "x1": 0.3483,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 11,
+  "translated": 6,
+  "cached": 5,
+  "failed": 0,
+  "override": 0,
+  "skipped": 5,
+  "skipped_zh": 0,
+  "sentences": 26,
+  "sentences_translated": 23,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

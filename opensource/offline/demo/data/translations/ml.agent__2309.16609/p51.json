@@ -1,0 +1,371 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 51,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.162,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.162,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 18,
+   "char_start": 0,
+   "char_end": 694,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.107,
+    "x1": 0.7388,
+    "y1": 0.3708
+   },
+   "size": 9.0,
+   "source": "Qwen-14B-Chat (SFT) 你 可 以 使 用 Python 的 re 模 块 来 实 现 这 个 正 则 表 达 式 匹 配 。 以 下 是 一个 简 单 的 例 子 ： import re def match phone numbers(phone numbers): pattern = r’ˆ139d9$’ return [phone number for phone number in phone numbers if re.match(pattern , phone number)] phone numbers = [’13912345678’, ’13923456789’, ’ 13934567890’, ’13945678901’, ’13956789012’, ’13967890123 ’, ’13978901234’, ’13989012345’, ’13990123456’, ’ 13900000000’] print (match phone numbers(phone numbers)) 在 这 个 例 子 中 ， 我 们 定 义了一个 正 则 表 达 式 模 式 ’ˆ139d9$’ ， 它 匹 配 以 139 开 头 ， 后 面 跟 着 9 个任 意 数 字 ， 最 后 以 0 结 尾 的 字 符 串 。 然 后 我 们 使 用 re.match() 函 数 来 检 查 每 个 电 话 号 码 是 否 匹 配 这 个 模 式 。 如 果 匹 配 ， 我 们 就将 这 个 电 话 号 码 添 加 到 结 果 列 表 中 。",
+   "target": "QWEN-14B-Chat（监督微调）你可以使用 Python 的 re 模块来实现这个正则表达式匹配。\n以下是一个简单的例子：import re def match phone numbers(phone numbers): pattern = r'ˆ139d9$' return [phone number for phone number in phone numbers if re.match(pattern , phone number)] phone numbers = ['13912345678', '13923456789', ' 13934567890', '13945678901', '13956789012', '13967890123 ', '13978901234', '13989012345', '13990123456', ' 13900000000'] print (match phone numbers(phone numbers)) 在这个例子中，我们定义了一个正则表达式模式 'ˆ139d9$'，它匹配以 139 开头，后面跟着 9 个任意数字，最后以 0 结尾的字符串。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-14B-Chat (SFT) 你 可 以 使 用 Python 的 re 模 块 来 实 现 这 个 正 则 表 达 式 匹 配 。",
+     "target": "QWEN-14B-Chat（监督微调）你可以使用 Python 的 re 模块来实现这个正则表达式匹配。",
+     "from": 0,
+     "to": 71,
+     "line_from": 0,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.1094,
+       "x1": 0.3371,
+       "y1": 0.1207
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.107,
+       "x1": 0.7388,
+       "y1": 0.1208
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1196,
+       "x1": 0.4917,
+       "y1": 0.1319
+      },
+      {
+       "x0": 0.3854,
+       "y0": 0.185,
+       "x1": 0.5154,
+       "y1": 0.1963
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.1975,
+       "x1": 0.6492,
+       "y1": 0.2089
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.21,
+       "x1": 0.4121,
+       "y1": 0.2214
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "以 下 是 一个 简 单 的 例 子 ： import re def match phone numbers(phone numbers): pattern = r’ˆ139d9$’ return [phone number for phone number in phone numbers if re.match(pattern , phone number)] phone numbers = [’13912345678’, ’13923456789’, ’ 13934567890’, ’13945678901’, ’13956789012’, ’13967890123 ’, ’13978901234’, ’13989012345’, ’13990123456’, ’ 13900000000’] print (match phone numbers(phone numbers)) 在 这 个 例 子 中 ， 我 们 定 义了一个 正 则 表 达 式 模 式 ’ˆ139d9$’ ， 它 匹 配 以 139 开 头 ， 后 面 跟 着 9 个任 意 数 字 ， 最 后 以 0 结 尾 的 字 符 串 。",
+     "target": "以下是一个简单的例子：import re def match phone numbers(phone numbers): pattern = r'ˆ139d9$' return [phone number for phone number in phone numbers if re.match(pattern , phone number)] phone numbers = ['13912345678', '13923456789', ' 13934567890', '13945678901', '13956789012', '13967890123 ', '13978901234', '13989012345', '13990123456', ' 13900000000'] print (match phone numbers(phone numbers)) 在这个例子中，我们定义了一个正则表达式模式 'ˆ139d9$'，它匹配以 139 开头，后面跟着 9 个任意数字，最后以 0 结尾的字符串。",
+     "from": 72,
+     "to": 580,
+     "line_from": 4,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1471,
+       "x1": 0.4121,
+       "y1": 0.1585
+      },
+      {
+       "x0": 0.3534,
+       "y0": 0.1723,
+       "x1": 0.6177,
+       "y1": 0.1837
+      },
+      {
+       "x0": 0.4186,
+       "y0": 0.21,
+       "x1": 0.6797,
+       "y1": 0.2214
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2353,
+       "x1": 0.6692,
+       "y1": 0.2466
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2479,
+       "x1": 0.7306,
+       "y1": 0.2592
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2604,
+       "x1": 0.6677,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.273,
+       "x1": 0.4437,
+       "y1": 0.2843
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.2855,
+       "x1": 0.6317,
+       "y1": 0.2969
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3091,
+       "x1": 0.7388,
+       "y1": 0.3229
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3217,
+       "x1": 0.7388,
+       "y1": 0.3355
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3343,
+       "x1": 0.7388,
+       "y1": 0.348
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3469,
+       "x1": 0.7388,
+       "y1": 0.3592
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3594,
+       "x1": 0.4559,
+       "y1": 0.3708
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 19,
+   "line_to": 35,
+   "char_start": 695,
+   "char_end": 1486,
+   "rect": {
+    "x0": 0.3528,
+    "y0": 0.3745,
+    "x1": 0.7407,
+    "y1": 0.6374
+   },
+   "size": 9.0,
+   "source": "You can use the re module of Python to implement this regular expression matching. Here is a simple example: import re def match phone numbers(phone numbers): pattern = r’ˆ139d9$’ return [phone number for phone number in phone numbers if re.match(pattern , phone number)] phone numbers = [’13912345678’, ’13923456789’, ’ 13934567890’, ’13945678901’, ’13956789012’, ’13967890123 ’, ’13978901234’, ’13989012345’, ’13990123456’, ’ 13900000000’] print (match phone numbers(phone numbers)) In this example, we define a regular expression pattern ’ˆ139d9$’, which matches a string starting with 139, followed by nine arbitrary digits and ending with 0. Then we use the re.match() function to check if each phone number matches this pattern. If it does, we add this phone number to the result list.",
+   "target": "你可以使用 Python 的 re 模块来实现这个正则表达式匹配。\n以下是一个简单的例子：import re def match phone numbers(phone numbers): pattern = r'ˆ139d9$' return [phone number for phone number in phone numbers if re.match(pattern , phone number)] phone numbers = ['13912345678', '13923456789', ' 13934567890', '13945678901', '13956789012', '13967890123 ', '13978901234', '13989012345', '13990123456', ' 13900000000'] print (match phone numbers(phone numbers)) 在这个例子中，我们定义了一个正则表达式模式 'ˆ139d9$'，它匹配以 139 开头，后面跟着 9 个任意数字，最后以 0 结尾的字符串。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "You can use the re module of Python to implement this regular expression matching.",
+     "target": "你可以使用 Python 的 re 模块来实现这个正则表达式匹配。",
+     "from": 0,
+     "to": 82,
+     "line_from": 19,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.3745,
+       "x1": 0.7391,
+       "y1": 0.3858
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.387,
+       "x1": 0.4754,
+       "y1": 0.3984
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4121,
+       "x1": 0.4121,
+       "y1": 0.4235
+      },
+      {
+       "x0": 0.3534,
+       "y0": 0.4373,
+       "x1": 0.6177,
+       "y1": 0.4487
+      },
+      {
+       "x0": 0.3854,
+       "y0": 0.4499,
+       "x1": 0.5154,
+       "y1": 0.4613
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.4624,
+       "x1": 0.6492,
+       "y1": 0.4738
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.475,
+       "x1": 0.4839,
+       "y1": 0.4864
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Here is a simple example: import re def match phone numbers(phone numbers): pattern = r’ˆ139d9$’ return [phone number for phone number in phone numbers if re.match(pattern , phone number)] phone numbers = [’13912345678’, ’13923456789’, ’ 13934567890’, ’13945678901’, ’13956789012’, ’13967890123 ’, ’13978901234’, ’13989012345’, ’13990123456’, ’ 13900000000’] print (match phone numbers(phone numbers)) In this example, we define a regular expression pattern ’ˆ139d9$’, which matches a string starting with 139, followed by nine arbitrary digits and ending with 0.",
+     "target": "以下是一个简单的例子：import re def match phone numbers(phone numbers): pattern = r'ˆ139d9$' return [phone number for phone number in phone numbers if re.match(pattern , phone number)] phone numbers = ['13912345678', '13923456789', ' 13934567890', '13945678901', '13956789012', '13967890123 ', '13978901234', '13989012345', '13990123456', ' 13900000000'] print (match phone numbers(phone numbers)) 在这个例子中，我们定义了一个正则表达式模式 'ˆ139d9$'，它匹配以 139 开头，后面跟着 9 个任意数字，最后以 0 结尾的字符串。",
+     "from": 83,
+     "to": 646,
+     "line_from": 20,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.4815,
+       "y0": 0.387,
+       "x1": 0.6341,
+       "y1": 0.3984
+      },
+      {
+       "x0": 0.4904,
+       "y0": 0.475,
+       "x1": 0.6797,
+       "y1": 0.4864
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5003,
+       "x1": 0.6692,
+       "y1": 0.5116
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5128,
+       "x1": 0.7306,
+       "y1": 0.5242
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5254,
+       "x1": 0.6677,
+       "y1": 0.5367
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.538,
+       "x1": 0.4437,
+       "y1": 0.5493
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.5505,
+       "x1": 0.6317,
+       "y1": 0.5619
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5757,
+       "x1": 0.7407,
+       "y1": 0.587
+      },
+      {
+       "x0": 0.3528,
+       "y0": 0.5883,
+       "x1": 0.7394,
+       "y1": 0.5996
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6009,
+       "x1": 0.7389,
+       "y1": 0.6122
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6135,
+       "x1": 0.7388,
+       "y1": 0.6248
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.626,
+       "x1": 0.5853,
+       "y1": 0.6374
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 2,
+  "translated": 2,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 4,
+  "sentences_translated": 4,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

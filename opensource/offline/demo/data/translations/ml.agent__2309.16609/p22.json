@@ -1,0 +1,682 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 22,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.194,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.194,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 154,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8238,
+    "y1": 0.1325
+   },
+   "size": 10.0,
+   "source": "have the potential to revolutionize the field of coding by providing developers with powerful tools for code comprehension, generation, and related tasks.",
+   "target": "有潜力通过为开发者提供强大的代码理解、生成及相关任务工具，彻底改变编程领域。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "have the potential to revolutionize the field of coding by providing developers with powerful tools for code comprehension, generation, and related tasks.",
+     "target": "有潜力通过为开发者提供强大的代码理解、生成及相关任务工具，彻底改变编程领域。",
+     "from": 0,
+     "to": 154,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.8238,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1199,
+       "x1": 0.5083,
+       "y1": 0.1325
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "heading",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 2,
+   "char_start": 155,
+   "char_end": 178,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.1515,
+    "x1": 0.3922,
+    "y1": 0.1641
+   },
+   "size": 10.0,
+   "source": "6.5 LLM FOR MATHEMATICS",
+   "target": "6.5 大语言模型在数学中的应用",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6.5 LLM FOR MATHEMATICS",
+     "target": "6.5 大语言模型在数学中的应用",
+     "from": 0,
+     "to": 23,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.1515,
+       "x1": 0.3922,
+       "y1": 0.1641
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 3,
+   "line_to": 18,
+   "char_start": 179,
+   "char_end": 1754,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.1774,
+    "x1": 0.8264,
+    "y1": 0.3975
+   },
+   "size": 10.0,
+   "source": "LLMs with a certain model scale have been found to possess the ability to perform mathematical reasoning (Wei et al., 2022b; Suzgun et al., 2022). In order to encourage LLMs to achieve better performance on math-related tasks, researchers have employed techniques such as chain-of-thought prompting (Wei et al., 2022c) and scratchpad (Nye et al., 2021), which have shown promising results. Additionally, self-consistency (Wang et al., 2022) and least-to-most prompting (Zhou et al., 2022) have further improved the performance of these models on these tasks. However, prompt engineering is a time-consuming process that requires a lot of trial and error, and it is still difficult for LLMs to consistently perform well or achieve satisfactory results in solving mathematical problems. Moreover, simply scaling the data and model size is not an efficient way to improve a model’s mathematical reasoning abilities. Instead, pretraining on math-related corpora has been shown to consistently enhance these capabilities (Hendrycks et al., 2021; Lewkowycz et al., 2022; Taylor et al., 2022; Lightman et al., 2023). Additionally, fine-tuning on math-related instruction-following datasets (Si et al., 2023; Yuan et al., 2023a; Luo et al., 2023a; Yue et al., 2023; Chern et al., 2023a; Yu et al., 2023), has also been effective and more cost-effective than math-specific pretraining. Despite their limitations in terms of accuracy, LLMs still have significant potential to assist users with practical mathematical problems. There is ample scope for further development in this area.",
+   "target": "研究发现，具有一定模型规模的大语言模型具备进行数学推理的能力（Wei et al., 2022b; Suzgun et al., 2022）。\n为了促使大语言模型在数学相关任务上取得更好的表现，研究人员采用了思维链提示（Wei et al., 2022c）和草稿本（Nye et al., 2021）等技术，这些技术已展现出良好的效果。\n此外，自一致性（Wang et al., 2022）和从易到难提示（Zhou et al., 2022）进一步提升了这些模型在这些任务上的表现。\n然而，提示词工程是一个耗时的过程，需要大量试错，且大语言模型在解决数学问题时仍难以持续表现良好或取得令人满意的结果。\n此外，单纯扩大数据和模型规模并非提升模型数学推理能力的有效途径。\n相反，在数学相关语料上进行预训练已被证明能够持续增强这些能力（Hendrycks et al., 2021; Lewkowycz et al., 2022; Taylor et al., 2022; Lightman et al., 2023）。\n此外，在数学相关的指令遵循数据集上进行微调（Si et al., 2023; Yuan et al., 2023a; Luo et al., 2023a; Yue et al., 2023; Chern et al., 2023a; Yu et al., 2023）同样有效，且比数学专用预训练更具成本效益。\n尽管在准确性方面存在局限，大语言模型在帮助用户解决实际数学问题方面仍具有显著潜力。\n该领域仍有充足的进一步发展空间。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "LLMs with a certain model scale have been found to possess the ability to perform mathematical reasoning (Wei et al., 2022b; Suzgun et al., 2022).",
+     "target": "研究发现，具有一定模型规模的大语言模型具备进行数学推理的能力（Wei et al., 2022b; Suzgun et al., 2022）。",
+     "from": 0,
+     "to": 146,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1774,
+       "x1": 0.8235,
+       "y1": 0.19
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1912,
+       "x1": 0.5204,
+       "y1": 0.2038
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In order to encourage LLMs to achieve better performance on math-related tasks, researchers have employed techniques such as chain-of-thought prompting (Wei et al., 2022c) and scratchpad (Nye et al., 2021), which have shown promising results.",
+     "target": "为了促使大语言模型在数学相关任务上取得更好的表现，研究人员采用了思维链提示（Wei et al., 2022c）和草稿本（Nye et al., 2021）等技术，这些技术已展现出良好的效果。",
+     "from": 147,
+     "to": 389,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.5271,
+       "y0": 0.1912,
+       "x1": 0.8238,
+       "y1": 0.2038
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2051,
+       "x1": 0.8235,
+       "y1": 0.2177
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2189,
+       "x1": 0.8264,
+       "y1": 0.2315
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Additionally, self-consistency (Wang et al., 2022) and least-to-most prompting (Zhou et al., 2022) have further improved the performance of these models on these tasks.",
+     "target": "此外，自一致性（Wang et al., 2022）和从易到难提示（Zhou et al., 2022）进一步提升了这些模型在这些任务上的表现。",
+     "from": 390,
+     "to": 558,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1759,
+       "y0": 0.2327,
+       "x1": 0.8246,
+       "y1": 0.2453
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2466,
+       "x1": 0.6367,
+       "y1": 0.2592
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "However, prompt engineering is a time-consuming process that requires a lot of trial and error, and it is still difficult for LLMs to consistently perform well or achieve satisfactory results in solving mathematical problems.",
+     "target": "然而，提示词工程是一个耗时的过程，需要大量试错，且大语言模型在解决数学问题时仍难以持续表现良好或取得令人满意的结果。",
+     "from": 559,
+     "to": 784,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.6434,
+       "y0": 0.2466,
+       "x1": 0.8235,
+       "y1": 0.2592
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2604,
+       "x1": 0.8235,
+       "y1": 0.273
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2743,
+       "x1": 0.7613,
+       "y1": 0.2868
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Moreover, simply scaling the data and model size is not an efficient way to improve a model’s mathematical reasoning abilities.",
+     "target": "此外，单纯扩大数据和模型规模并非提升模型数学推理能力的有效途径。",
+     "from": 785,
+     "to": 912,
+     "line_from": 10,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.7678,
+       "y0": 0.2743,
+       "x1": 0.8256,
+       "y1": 0.2868
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2881,
+       "x1": 0.8235,
+       "y1": 0.3007
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3019,
+       "x1": 0.3114,
+       "y1": 0.3145
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Instead, pretraining on math-related corpora has been shown to consistently enhance these capabilities (Hendrycks et al., 2021; Lewkowycz et al., 2022; Taylor et al., 2022; Lightman et al., 2023).",
+     "target": "相反，在数学相关语料上进行预训练已被证明能够持续增强这些能力（Hendrycks et al., 2021; Lewkowycz et al., 2022; Taylor et al., 2022; Lightman et al., 2023）。",
+     "from": 913,
+     "to": 1109,
+     "line_from": 12,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.3182,
+       "y0": 0.3019,
+       "x1": 0.8241,
+       "y1": 0.3145
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3158,
+       "x1": 0.8249,
+       "y1": 0.3284
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3296,
+       "x1": 0.3253,
+       "y1": 0.3422
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Additionally, fine-tuning on math-related instruction-following datasets (Si et al., 2023; Yuan et al., 2023a; Luo et al., 2023a; Yue et al., 2023; Chern et al., 2023a; Yu et al., 2023), has also been effective and more cost-effective than math-specific pretraining.",
+     "target": "此外，在数学相关的指令遵循数据集上进行微调（Si et al., 2023; Yuan et al., 2023a; Luo et al., 2023a; Yue et al., 2023; Chern et al., 2023a; Yu et al., 2023）同样有效，且比数学专用预训练更具成本效益。",
+     "from": 1110,
+     "to": 1376,
+     "line_from": 14,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.3318,
+       "y0": 0.3296,
+       "x1": 0.8235,
+       "y1": 0.3422
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3434,
+       "x1": 0.8256,
+       "y1": 0.356
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3573,
+       "x1": 0.7332,
+       "y1": 0.3699
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Despite their limitations in terms of accuracy, LLMs still have significant potential to assist users with practical mathematical problems.",
+     "target": "尽管在准确性方面存在局限，大语言模型在帮助用户解决实际数学问题方面仍具有显著潜力。",
+     "from": 1377,
+     "to": 1516,
+     "line_from": 16,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.7397,
+       "y0": 0.3573,
+       "x1": 0.8238,
+       "y1": 0.3699
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3711,
+       "x1": 0.8235,
+       "y1": 0.3837
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.385,
+       "x1": 0.3226,
+       "y1": 0.3975
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "There is ample scope for further development in this area.",
+     "target": "该领域仍有充足的进一步发展空间。",
+     "from": 1517,
+     "to": 1575,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.3292,
+       "y0": 0.385,
+       "x1": 0.7143,
+       "y1": 0.3975
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 19,
+   "line_to": 19,
+   "char_start": 1755,
+   "char_end": 1767,
+   "rect": {
+    "x0": 0.177,
+    "y0": 0.4195,
+    "x1": 0.3192,
+    "y1": 0.4346
+   },
+   "size": 12.0,
+   "source": "7 CONCLUSION",
+   "target": "7 结论",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "7 CONCLUSION",
+     "target": "7 结论",
+     "from": 0,
+     "to": 12,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.177,
+       "y0": 0.4195,
+       "x1": 0.3192,
+       "y1": 0.4346
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 20,
+   "line_to": 27,
+   "char_start": 1768,
+   "char_end": 2538,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4513,
+    "x1": 0.8262,
+    "y1": 0.5607
+   },
+   "size": 10.0,
+   "source": "In this report, we present the QWEN series of large language models, which showcase the latest advancements in natural language processing. With 14B, 7B, and 1.8B parameters, these models have been pre-trained on massive amounts of data, including trillions of tokens, and fine-tuned using cutting-edge techniques such as SFT and RLHF. Additionally, the QWEN series includes specialized models for coding and mathematics, such as CODE -QWEN, CODE -QWEN -CHAT, and MATH -QWEN - CHAT, which have been trained on domain-specific data to excel in their respective fields. Our results demonstrate that the QWEN series is competitive with existing open-source models and even matches the performance of some proprietary models on comprehensive benchmarks and human evaluation.",
+   "target": "在本报告中，我们介绍了 QWEN 系列大语言模型，展示了自然语言处理领域的最新进展。\n这些模型分别拥有 14B、7B 和 1.8B 参数，在海量数据（包括数万亿 token）上进行了预训练，并使用监督微调（SFT）和基于人类反馈的强化学习（RLHF）等前沿技术进行了微调。\n此外，QWEN 系列还包括面向编程和数学的专用模型，如 CODE -QWEN、CODE -QWEN -CHAT 和 MATH -QWEN - CHAT，这些模型在领域特定数据上进行了训练，以在其各自领域表现出色。\n我们的结果表明，QWEN 系列与现有开源模型相比具有竞争力，在综合基准测试和人工评估中甚至能与部分闭源模型的性能相媲美。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In this report, we present the QWEN series of large language models, which showcase the latest advancements in natural language processing.",
+     "target": "在本报告中，我们介绍了 QWEN 系列大语言模型，展示了自然语言处理领域的最新进展。",
+     "from": 0,
+     "to": 139,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4513,
+       "x1": 0.8235,
+       "y1": 0.4639
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4651,
+       "x1": 0.4859,
+       "y1": 0.4777
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "With 14B, 7B, and 1.8B parameters, these models have been pre-trained on massive amounts of data, including trillions of tokens, and fine-tuned using cutting-edge techniques such as SFT and RLHF.",
+     "target": "这些模型分别拥有 14B、7B 和 1.8B 参数，在海量数据（包括数万亿 token）上进行了预训练，并使用监督微调（SFT）和基于人类反馈的强化学习（RLHF）等前沿技术进行了微调。",
+     "from": 140,
+     "to": 335,
+     "line_from": 21,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.493,
+       "y0": 0.4651,
+       "x1": 0.8235,
+       "y1": 0.4777
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.479,
+       "x1": 0.8235,
+       "y1": 0.4916
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4928,
+       "x1": 0.4798,
+       "y1": 0.5054
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Additionally, the QWEN series includes specialized models for coding and mathematics, such as CODE -QWEN, CODE -QWEN -CHAT, and MATH -QWEN - CHAT, which have been trained on domain-specific data to excel in their respective fields.",
+     "target": "此外，QWEN 系列还包括面向编程和数学的专用模型，如 CODE -QWEN、CODE -QWEN -CHAT 和 MATH -QWEN - CHAT，这些模型在领域特定数据上进行了训练，以在其各自领域表现出色。",
+     "from": 336,
+     "to": 567,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.4865,
+       "y0": 0.4928,
+       "x1": 0.8235,
+       "y1": 0.5054
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5067,
+       "x1": 0.8262,
+       "y1": 0.5192
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.5205,
+       "x1": 0.7474,
+       "y1": 0.5331
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Our results demonstrate that the QWEN series is competitive with existing open-source models and even matches the performance of some proprietary models on comprehensive benchmarks and human evaluation.",
+     "target": "我们的结果表明，QWEN 系列与现有开源模型相比具有竞争力，在综合基准测试和人工评估中甚至能与部分闭源模型的性能相媲美。",
+     "from": 568,
+     "to": 770,
+     "line_from": 25,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.7538,
+       "y0": 0.5205,
+       "x1": 0.8235,
+       "y1": 0.5331
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5343,
+       "x1": 0.8235,
+       "y1": 0.5469
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5482,
+       "x1": 0.8224,
+       "y1": 0.5607
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 28,
+   "line_to": 34,
+   "char_start": 2539,
+   "char_end": 3200,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.5696,
+    "x1": 0.8235,
+    "y1": 0.6652
+   },
+   "size": 10.0,
+   "source": "We believe that the open access of QWEN will foster collaboration and innovation within the community, enabling researchers and developers to build upon our work and push the boundaries of what is possible with language models. By providing these models to the public, we hope to inspire new research and applications that will further advance the field and contribute to our understanding of the variables and techniques introduced in realistic settings. In a nutshell, the QWEN series represents a major milestone in our development of large language models, and we are excited to see how it will be used to drive progress and innovation in the years to come.",
+   "target": "我们相信，QWEN的开放获取将促进社区内的协作与创新，使研究人员和开发者能够在我们工作的基础上继续发展，并拓展语言模型所能达到的边界。\n通过向公众提供这些模型，我们希望激发新的研究与应用，从而进一步推动该领域的发展，并有助于我们理解在现实环境中引入的变量与技术。\n简而言之，QWEN系列代表了我们在大语言模型发展中的一个重要里程碑，我们期待看到它在未来几年如何被用于推动进步与创新。",
+   "sentences": [
+    {
+     "i": 4,
+     "source": "We believe that the open access of QWEN will foster collaboration and innovation within the community, enabling researchers and developers to build upon our work and push the boundaries of what is possible with language models.",
+     "target": "我们相信，QWEN的开放获取将促进社区内的协作与创新，使研究人员和开发者能够在我们工作的基础上继续发展，并拓展语言模型所能达到的边界。",
+     "from": 771,
+     "to": 998,
+     "line_from": 28,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.5696,
+       "x1": 0.8235,
+       "y1": 0.5821
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5834,
+       "x1": 0.8235,
+       "y1": 0.596
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.5972,
+       "x1": 0.427,
+       "y1": 0.6098
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "By providing these models to the public, we hope to inspire new research and applications that will further advance the field and contribute to our understanding of the variables and techniques introduced in realistic settings.",
+     "target": "通过向公众提供这些模型，我们希望激发新的研究与应用，从而进一步推动该领域的发展，并有助于我们理解在现实环境中引入的变量与技术。",
+     "from": 999,
+     "to": 1226,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.4336,
+       "y0": 0.5972,
+       "x1": 0.8235,
+       "y1": 0.6098
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6111,
+       "x1": 0.8235,
+       "y1": 0.6236
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6249,
+       "x1": 0.5622,
+       "y1": 0.6375
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "In a nutshell, the QWEN series represents a major milestone in our development of large language models, and we are excited to see how it will be used to drive progress and innovation in the years to come.",
+     "target": "简而言之，QWEN系列代表了我们在大语言模型发展中的一个重要里程碑，我们期待看到它在未来几年如何被用于推动进步与创新。",
+     "from": 1227,
+     "to": 1432,
+     "line_from": 32,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.5684,
+       "y0": 0.6249,
+       "x1": 0.8235,
+       "y1": 0.6375
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6387,
+       "x1": 0.8235,
+       "y1": 0.6513
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6526,
+       "x1": 0.5785,
+       "y1": 0.6652
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 6,
+  "translated": 6,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 19,
+  "sentences_translated": 19,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

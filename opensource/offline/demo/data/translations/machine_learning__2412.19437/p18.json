@@ -1,0 +1,951 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 18,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.268,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.268,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 339,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.1047,
+    "x1": 0.884,
+    "y1": 0.166
+   },
+   "size": 10.9,
+   "source": "values across prior iterations to infer the current value. In order to ensure accurate scales and simplify the framework, we calculate the maximum absolute value online for each 1x128 activation tile or 128x128 weight block. Based on it, we derive the scaling factor and then quantize the activation or weight online into the FP8 format.",
+   "target": "根据先前迭代的值来推断当前值。\n为确保缩放因子准确并简化框架，我们对每个 1x128 激活块或 128x128 权重块在线计算最大绝对值。\n在此基础上，我们推导出缩放因子，然后在线将激活或权重量化为 FP8 格式。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "values across prior iterations to infer the current value.",
+     "target": "根据先前迭代的值来推断当前值。",
+     "from": 0,
+     "to": 58,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.1047,
+       "x1": 0.5744,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In order to ensure accurate scales and simplify the framework, we calculate the maximum absolute value online for each 1x128 activation tile or 128x128 weight block.",
+     "target": "为确保缩放因子准确并简化框架，我们对每个 1x128 激活块或 128x128 权重块在线计算最大绝对值。",
+     "from": 59,
+     "to": 224,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.5822,
+       "y0": 0.1047,
+       "x1": 0.8809,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.119,
+       "x1": 0.884,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.1351,
+       "x1": 0.4044,
+       "y1": 0.1499
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Based on it, we derive the scaling factor and then quantize the activation or weight online into the FP8 format.",
+     "target": "在此基础上，我们推导出缩放因子，然后在线将激活或权重量化为 FP8 格式。",
+     "from": 225,
+     "to": 337,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.4123,
+       "y0": 0.1351,
+       "x1": 0.8809,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.5325,
+       "y1": 0.166
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "heading",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 4,
+   "char_start": 340,
+   "char_end": 386,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1878,
+    "x1": 0.5274,
+    "y1": 0.2008
+   },
+   "size": 10.9,
+   "source": "3.3.3. Low-Precision Storage and Communication",
+   "target": "3.3.3.\n低精度存储与通信",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.3.3.",
+     "target": "3.3.3.",
+     "from": 0,
+     "to": 6,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1878,
+       "x1": 0.1723,
+       "y1": 0.2008
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Low-Precision Storage and Communication",
+     "target": "低精度存储与通信",
+     "from": 7,
+     "to": 46,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1811,
+       "y0": 0.1878,
+       "x1": 0.5274,
+       "y1": 0.2008
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 5,
+   "line_to": 7,
+   "char_start": 387,
+   "char_end": 587,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2147,
+    "x1": 0.881,
+    "y1": 0.2598
+   },
+   "size": 10.9,
+   "source": "In conjunction with our FP8 training framework, we further reduce the memory consumption and communication overhead by compressing cached activations and optimizer states into lower-precision formats.",
+   "target": "结合我们的 FP8训练 框架，我们通过将缓存的激活和优化器状态压缩为更低精度的格式，进一步降低内存消耗和通信开销。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In conjunction with our FP8 training framework, we further reduce the memory consumption and communication overhead by compressing cached activations and optimizer states into lower-precision formats.",
+     "target": "结合我们的 FP8训练 框架，我们通过将缓存的激活和优化器状态压缩为更低精度的格式，进一步降低内存消耗和通信开销。",
+     "from": 0,
+     "to": 200,
+     "line_from": 5,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2147,
+       "x1": 0.8809,
+       "y1": 0.2276
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2307,
+       "x1": 0.881,
+       "y1": 0.2437
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2468,
+       "x1": 0.317,
+       "y1": 0.2598
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 8,
+   "line_to": 12,
+   "char_start": 588,
+   "char_end": 992,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2882,
+    "x1": 0.881,
+    "y1": 0.3657
+   },
+   "size": 10.9,
+   "source": "Low-Precision Optimizer States. We adopt the BF16 data format instead of FP32 to track the first and second moments in the AdamW (Loshchilov and Hutter, 2017) optimizer, without incurring observable performance degradation. However, the master weights (stored by the optimizer) and gradients (used for batch size accumulation) are still retained in FP32 to ensure numerical stability throughout training.",
+   "target": "低精度优化器状态。\n我们采用 BF16 数据格式而非 FP32 来跟踪 AdamW（Loshchilov and Hutter, 2017）优化器中的一阶和二阶矩，且未造成可观察的性能下降。\n然而，主权重（由优化器存储）和梯度（用于批量大小累积）仍保留在 FP32 中，以确保整个训练过程中的数值稳定性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Low-Precision Optimizer States.",
+     "target": "低精度优化器状态。",
+     "from": 0,
+     "to": 31,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2882,
+       "x1": 0.3815,
+       "y1": 0.3013
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We adopt the BF16 data format instead of FP32 to track the first and second moments in the AdamW (Loshchilov and Hutter, 2017) optimizer, without incurring observable performance degradation.",
+     "target": "我们采用 BF16 数据格式而非 FP32 来跟踪 AdamW（Loshchilov and Hutter, 2017）优化器中的一阶和二阶矩，且未造成可观察的性能下降。",
+     "from": 32,
+     "to": 223,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.3899,
+       "y0": 0.2882,
+       "x1": 0.881,
+       "y1": 0.3013
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3045,
+       "x1": 0.881,
+       "y1": 0.3174
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3206,
+       "x1": 0.5087,
+       "y1": 0.3335
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "However, the master weights (stored by the optimizer) and gradients (used for batch size accumulation) are still retained in FP32 to ensure numerical stability throughout training.",
+     "target": "然而，主权重（由优化器存储）和梯度（用于批量大小累积）仍保留在 FP32 中，以确保整个训练过程中的数值稳定性。",
+     "from": 224,
+     "to": 404,
+     "line_from": 10,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.5173,
+       "y0": 0.3206,
+       "x1": 0.881,
+       "y1": 0.3335
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3367,
+       "x1": 0.8809,
+       "y1": 0.3496
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3528,
+       "x1": 0.4415,
+       "y1": 0.3657
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 13,
+   "line_to": 19,
+   "char_start": 993,
+   "char_end": 1574,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.3925,
+    "x1": 0.8842,
+    "y1": 0.5187
+   },
+   "size": 10.9,
+   "source": "Low-Precision Activation. As illustrated in Figure 6, the Wgrad operation is performed in FP8. To reduce the memory consumption, it is a natural choice to cache activations in FP8 format for the backward pass of the Linear operator. However, special considerations are taken on several operators for low-cost high-precision training: (1) Inputs of the Linear after the attention operator. These activations are also used in the backward pass of the attention operator, which makes it sensitive to precision. We adopt a customized E5M6 data format exclusively for these activations.",
+   "target": "低精度激活。\n如图 6 所示，Wgrad 操作以 FP8 执行。\n为降低内存消耗，以 FP8 格式缓存激活用于 Linear 算子的反向传播是一种自然选择。\n然而，为低成本高精度训练，对若干算子采取了特殊考虑：（1）注意力算子之后 Linear 的输入。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Low-Precision Activation.",
+     "target": "低精度激活。",
+     "from": 0,
+     "to": 25,
+     "line_from": 13,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3925,
+       "x1": 0.3225,
+       "y1": 0.4073
+      },
+      {
+       "x0": 0.1643,
+       "y0": 0.4717,
+       "x1": 0.3713,
+       "y1": 0.4865
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "As illustrated in Figure 6, the Wgrad operation is performed in FP8.",
+     "target": "如图 6 所示，Wgrad 操作以 FP8 执行。",
+     "from": 26,
+     "to": 94,
+     "line_from": 13,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.3307,
+       "y0": 0.3925,
+       "x1": 0.8842,
+       "y1": 0.4073
+      },
+      {
+       "x0": 0.3796,
+       "y0": 0.4717,
+       "x1": 0.8351,
+       "y1": 0.4865
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.4896,
+       "x1": 0.2654,
+       "y1": 0.5026
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "To reduce the memory consumption, it is a natural choice to cache activations in FP8 format for the backward pass of the Linear operator.",
+     "target": "为降低内存消耗，以 FP8 格式缓存激活用于 Linear 算子的反向传播是一种自然选择。",
+     "from": 95,
+     "to": 232,
+     "line_from": 14,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.4104,
+       "x1": 0.881,
+       "y1": 0.4233
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4247,
+       "x1": 0.5,
+       "y1": 0.4394
+      },
+      {
+       "x0": 0.2738,
+       "y0": 0.4896,
+       "x1": 0.8351,
+       "y1": 0.5026
+      },
+      {
+       "x0": 0.1643,
+       "y0": 0.5039,
+       "x1": 0.7179,
+       "y1": 0.5187
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "However, special considerations are taken on several operators for low-cost high-precision training: (1) Inputs of the Linear after the attention operator.",
+     "target": "然而，为低成本高精度训练，对若干算子采取了特殊考虑：（1）注意力算子之后 Linear 的输入。",
+     "from": 233,
+     "to": 388,
+     "line_from": 15,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.5085,
+       "y0": 0.4247,
+       "x1": 0.881,
+       "y1": 0.4394
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4426,
+       "x1": 0.5546,
+       "y1": 0.4555
+      },
+      {
+       "x0": 0.726,
+       "y0": 0.5039,
+       "x1": 0.8383,
+       "y1": 0.5187
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 20,
+   "line_to": 22,
+   "char_start": 1575,
+   "char_end": 1811,
+   "rect": {
+    "x0": 0.1641,
+    "y0": 0.52,
+    "x1": 0.8374,
+    "y1": 0.5669
+   },
+   "size": 10.9,
+   "source": "Additionally, these activations will be converted from an 1x128 quantization tile to an 128x1 tile in the backward pass. To avoid introducing extra quantization error, all the scaling factors are round scaled, i.e., integral power of 2.",
+   "target": "此外，这些激活在反向传播中将从 1x128 量化块转换为 128x1 块。\n为避免引入额外的量化误差，所有缩放因子均采用舍入缩放，即 2 的整数次幂。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Additionally, these activations will be converted from an 1x128 quantization tile to an 128x1 tile in the backward pass.",
+     "target": "此外，这些激活在反向传播中将从 1x128 量化块转换为 128x1 块。",
+     "from": 0,
+     "to": 120,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1641,
+       "y0": 0.52,
+       "x1": 0.8351,
+       "y1": 0.5348
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.5361,
+       "x1": 0.4519,
+       "y1": 0.5508
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To avoid introducing extra quantization error, all the scaling factors are round scaled, i.e., integral power of 2.",
+     "target": "为避免引入额外的量化误差，所有缩放因子均采用舍入缩放，即 2 的整数次幂。",
+     "from": 121,
+     "to": 236,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.4601,
+       "y0": 0.5361,
+       "x1": 0.8374,
+       "y1": 0.5508
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.554,
+       "x1": 0.6738,
+       "y1": 0.5669
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 23,
+   "line_to": 26,
+   "char_start": 1812,
+   "char_end": 2135,
+   "rect": {
+    "x0": 0.1643,
+    "y0": 0.5744,
+    "x1": 0.8382,
+    "y1": 0.6359
+   },
+   "size": 10.9,
+   "source": "(2) Inputs of the SwiGLU operator in MoE. To further reduce the memory cost, we cache the inputs of the SwiGLU operator and recompute its output in the backward pass. These activations are also stored in FP8 with our fine-grained quantization method, striking a balance between memory efficiency and computational accuracy.",
+   "target": "（2）MoE 中 SwiGLU 算子的输入。\n为进一步降低内存开销，我们在反向传播中缓存 SwiGLU 算子的输入并重新计算其输出。\n这些激活值同样以 FP8 格式、采用我们的细粒度量化方法存储，从而在内存效率与计算精度之间取得平衡。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "(2) Inputs of the SwiGLU operator in MoE.",
+     "target": "（2）MoE 中 SwiGLU 算子的输入。",
+     "from": 0,
+     "to": 41,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.1643,
+       "y0": 0.5744,
+       "x1": 0.5124,
+       "y1": 0.5876
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To further reduce the memory cost, we cache the inputs of the SwiGLU operator and recompute its output in the backward pass.",
+     "target": "为进一步降低内存开销，我们在反向传播中缓存 SwiGLU 算子的输入并重新计算其输出。",
+     "from": 42,
+     "to": 166,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.5209,
+       "y0": 0.5744,
+       "x1": 0.8351,
+       "y1": 0.5876
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.5907,
+       "x1": 0.8351,
+       "y1": 0.6037
+      },
+      {
+       "x0": 0.1643,
+       "y0": 0.6068,
+       "x1": 0.2057,
+       "y1": 0.6198
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "These activations are also stored in FP8 with our fine-grained quantization method, striking a balance between memory efficiency and computational accuracy.",
+     "target": "这些激活值同样以 FP8 格式、采用我们的细粒度量化方法存储，从而在内存效率与计算精度之间取得平衡。",
+     "from": 167,
+     "to": 323,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.214,
+       "y0": 0.6068,
+       "x1": 0.8351,
+       "y1": 0.6198
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.6229,
+       "x1": 0.8382,
+       "y1": 0.6359
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 27,
+   "line_to": 34,
+   "char_start": 2136,
+   "char_end": 2788,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.6642,
+    "x1": 0.8832,
+    "y1": 0.7901
+   },
+   "size": 10.9,
+   "source": "Low-Precision Communication. Communication bandwidth is a critical bottleneck in the training of MoE models. To alleviate this challenge, we quantize the activation before MoE up-projections into FP8 and then apply dispatch components, which is compatible with FP8 Fprop in MoE up-projections. Like the inputs of the Linear after the attention operator, scaling factors for this activation are integral power of 2. A similar strategy is applied to the activation gradient before MoE down-projections. For both the forward and backward combine components, we retain them in BF16 to preserve training precision in critical parts of the training pipeline.",
+   "target": "低精度通信。\n通信带宽是 MoE 模型训练中的关键瓶颈。\n为缓解这一挑战，我们在 MoE 上投影之前将激活量化为 FP8，然后应用分发组件，这与 MoE 上投影中的 FP8 前向传播兼容。\n与注意力算子之后 Linear 的输入一样，该激活的缩放因子为 2 的整数次幂。\n类似的策略也应用于 MoE 下投影之前的激活梯度。\n对于前向和后向的 combine 组件，我们均保留 BF16 格式，以在训练流程的关键部分保持训练精度。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Low-Precision Communication.",
+     "target": "低精度通信。",
+     "from": 0,
+     "to": 28,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6642,
+       "x1": 0.373,
+       "y1": 0.6774
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Communication bandwidth is a critical bottleneck in the training of MoE models.",
+     "target": "通信带宽是 MoE 模型训练中的关键瓶颈。",
+     "from": 29,
+     "to": 108,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.382,
+       "y0": 0.6642,
+       "x1": 0.8809,
+       "y1": 0.6774
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6805,
+       "x1": 0.3137,
+       "y1": 0.6935
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "To alleviate this challenge, we quantize the activation before MoE up-projections into FP8 and then apply dispatch components, which is compatible with FP8 Fprop in MoE up-projections.",
+     "target": "为缓解这一挑战，我们在 MoE 上投影之前将激活量化为 FP8，然后应用分发组件，这与 MoE 上投影中的 FP8 前向传播兼容。",
+     "from": 109,
+     "to": 293,
+     "line_from": 28,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.3222,
+       "y0": 0.6805,
+       "x1": 0.881,
+       "y1": 0.6935
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6949,
+       "x1": 0.881,
+       "y1": 0.7096
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7109,
+       "x1": 0.3848,
+       "y1": 0.7257
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Like the inputs of the Linear after the attention operator, scaling factors for this activation are integral power of 2.",
+     "target": "与注意力算子之后 Linear 的输入一样，该激活的缩放因子为 2 的整数次幂。",
+     "from": 294,
+     "to": 414,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.3931,
+       "y0": 0.7109,
+       "x1": 0.8832,
+       "y1": 0.7257
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7288,
+       "x1": 0.5903,
+       "y1": 0.7418
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "A similar strategy is applied to the activation gradient before MoE down-projections.",
+     "target": "类似的策略也应用于 MoE 下投影之前的激活梯度。",
+     "from": 415,
+     "to": 500,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.5982,
+       "y0": 0.7288,
+       "x1": 0.881,
+       "y1": 0.7418
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7431,
+       "x1": 0.5254,
+       "y1": 0.7579
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "For both the forward and backward combine components, we retain them in BF16 to preserve training precision in critical parts of the training pipeline.",
+     "target": "对于前向和后向的 combine 组件，我们均保留 BF16 格式，以在训练流程的关键部分保持训练精度。",
+     "from": 501,
+     "to": 652,
+     "line_from": 32,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.5339,
+       "y0": 0.7431,
+       "x1": 0.881,
+       "y1": 0.7579
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.761,
+       "x1": 0.8809,
+       "y1": 0.774
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.7771,
+       "x1": 0.1893,
+       "y1": 0.7901
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "heading",
+   "col": -1,
+   "order": 8,
+   "line_from": 35,
+   "line_to": 35,
+   "char_start": 2789,
+   "char_end": 2818,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8147,
+    "x1": 0.3807,
+    "y1": 0.8276
+   },
+   "size": 10.9,
+   "source": "3.4. Inference and Deployment",
+   "target": "3.4.\n推理与部署",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.4.",
+     "target": "3.4.",
+     "from": 0,
+     "to": 4,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8147,
+       "x1": 0.1551,
+       "y1": 0.8276
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Inference and Deployment",
+     "target": "推理与部署",
+     "from": 5,
+     "to": 29,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1641,
+       "y0": 0.8147,
+       "x1": 0.3807,
+       "y1": 0.8276
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 36,
+   "line_to": 39,
+   "char_start": 2819,
+   "char_end": 3187,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.8414,
+    "x1": 0.8817,
+    "y1": 0.9026
+   },
+   "size": 10.9,
+   "source": "We deploy DeepSeek-V3 on the H800 cluster, where GPUs within each node are interconnected using NVLink, and all GPUs across the cluster are fully interconnected via IB. To simultaneously ensure both the Service-Level Objective (SLO) for online services and high throughput, we employ the following deployment strategy that separates the prefilling and decoding stages.",
+   "target": "我们将 DeepSeek-V3 部署在 H800 集群上，其中每个节点内的 GPU 通过 NVLink 互连，集群中的所有 GPU 通过 IB 实现全互连。\n为同时保证在线服务的服务等级目标（SLO）和高吞吐量，我们采用以下将预填充与解码阶段分离的部署策略。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We deploy DeepSeek-V3 on the H800 cluster, where GPUs within each node are interconnected using NVLink, and all GPUs across the cluster are fully interconnected via IB.",
+     "target": "我们将 DeepSeek-V3 部署在 H800 集群上，其中每个节点内的 GPU 通过 NVLink 互连，集群中的所有 GPU 通过 IB 实现全互连。",
+     "from": 0,
+     "to": 168,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1181,
+       "y0": 0.8414,
+       "x1": 0.881,
+       "y1": 0.8544
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8575,
+       "x1": 0.7387,
+       "y1": 0.8705
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To simultaneously ensure both the Service-Level Objective (SLO) for online services and high throughput, we employ the following deployment strategy that separates the prefilling and decoding stages.",
+     "target": "为同时保证在线服务的服务等级目标（SLO）和高吞吐量，我们采用以下将预填充与解码阶段分离的部署策略。",
+     "from": 169,
+     "to": 368,
+     "line_from": 37,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.7466,
+       "y0": 0.8575,
+       "x1": 0.8817,
+       "y1": 0.8705
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8736,
+       "x1": 0.881,
+       "y1": 0.8865
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8894,
+       "x1": 0.849,
+       "y1": 0.9026
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 10,
+  "translated": 10,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 28,
+  "sentences_translated": 28,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,1673 @@
+# zjnote 规范化学科门类库（v1.13.0 建库；v1.18.0 按本库 1405 篇语料扩容；v2.0.0 覆盖主流理工科）
+#
+# 为什么需要它：原先是 3 个写死的"领域"字符串（optical-interconnect / dc-network / model-perf），
+# 那是本项目语料的私人定制；一旦共享给别人，导入与综述都会跑偏。
+# 这里给出一棵**通用 + 可扩展**的门类树，本库的 3 个域作为"映射"挂到通用门类下。
+#
+# 三层：discipline（门类）→ field（一级）→ topic（方向）
+# 每个节点：slug（稳定 ID，写入 DB/切片 key）/ name（中文）/ aliases / arxiv_cats / keywords
+#
+# ⚠️ v1.18.0（R17-③）扩容依据（实测，不是拍脑袋）：
+#   · 旧树只有 10 个方向，对 1405 篇跑 `classify(title, tldr)` 只有 **55.0%** 能落到方向；
+#     光互连 708 篇里 405 篇（57%）待定/未分类；`dc-network` 112 篇只有 15 篇落对方向；
+#     `hpc.heterogeneous` 因泛词 GPU/kernel/CUDA 误吸 104 篇（65 篇来自 model-perf）。
+#   · 新增方向的名字与关键词来自**语料自身的术语分布**（标题 unigram/bigram 频次 +
+#     旧 29 个关键词聚类的成员标题），目标：方向级覆盖率 ≥85%，误吸 ≤25 篇。
+#   · `hpc.heterogeneous` 关键词**收窄**到"可移植性"语义（Kokkos/SYCL/portability…），
+#     通用 GPU/kernel/CUDA 交给 `ml.hardware` / `ml.training`。
+#
+# ⚠️ v2.0.0（2026-11-25 用户裁决）：**一次覆盖主流理工科**，不做事后查漏补缺。
+#   · 判据先写成可执行自检 `scripts/taxonomy_audit.py --strict`（门类≥14 / 一级≥75 / 方向≥110，
+#     门类 keywords ≥8、一级 keywords ≥10、每个一级至少 1 个方向），再按它扩树；
+#   · 新增门类：electrical（电气）、microelectronics（微电子）、computing（计算科学）、
+#     mechanical（机械）、chemistry（化学与化工）、civil_env（土木与环境）；
+#   · 既有门类下的一级方向全部补上方向节点（原先 materials/physics/info_comm/biomedical/
+#     control/energy/interdisciplinary 的一级只有 keywords、没有 topic，粗分类没有落点）；
+#   · **既有 slug 一个不删不改**（门类/一级/方向三级），保证 DB 里已落库的 doc_tax 不失效；
+#   · 关键词中英混写、领域特异：`model/system/method/data` 这类泛词只在一级层少量兜底，
+#     方向层一律用专指词（分类器 `_kw_weight` 对挂在 >4 个方向的词降权到 0.2，泛词堆不进分）。
+#
+# 迁移口径：老 `documents.domain` 值通过 `legacy_domains` 映射到 topic slug；
+# 无法映射的落 `unclassified`（待定，等用户或自动分类）。
+# **目录不搬**（v1.18.0 用户决策 3）：domain 只表示归档位置，学科分类落 `doc_tax`。
+
+# ══ v1.53.8（2026-12-16）：标准对齐（映射/出处/方法学；不改分类结果）════
+# · version 2 → 3：新增顶层 standards（6 个标准出处）与 mapping_policy；
+#   disciplines/fields 新增 mapping（source/mapping_kind/strength/note）与 standard_codes
+#   （gbt13745/moe2022/arxiv/acm_ccs2012）；topics 不单独写，继承 field（mapping_policy.topic_inherit）。
+# · 所有映射均为「近似映射、非官方认定」；computing 标 mixed（v1.54 拆树）；general/unclassified 不映射。
+# · 既有 slug/name/aliases/keywords/arxiv_cats/legacy_domains/阈值 一个不改；classify 结果不变。
+# ═══════════════════════════════════════════════════════════════════════════
+version: 3
+legacy_domains:
+  optical-interconnect: optics.cpo
+  dc-network: net.dc-network
+  model-perf: ml.efficiency
+  "待分类": unclassified
+
+default_topic: unclassified
+low_confidence_threshold: 0.55      # 低于此值 → 未分类（待定）
+
+standards:
+  - {"id": "gbt13745-2009", "name": "学科分类与代码", "name_en": "Classification and code of disciplines", "issuer": "国家质量监督检验检疫总局、中国国家标准化管理委员会", "version": "GB/T 13745-2009", "issued": "2009-05-06", "effective": "2009-11-01", "status": "现行（2025-03-27 复审继续有效）", "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4C13F521FD6ECB6E5EC026FCD779986E", "role": "primary", "note": "近似映射、非官方认定；引用 3/5 位代码；第 1 号修改单 2012-03-01 实施；第 2 号修改单待核"}
+  - {"id": "moe2022", "name": "研究生教育学科专业目录（2022年）", "issuer": "国务院学位委员会、教育部", "version": "学位〔2022〕15号", "issued": "2022-09-13", "effective": "2023", "url": "http://www.moe.gov.cn/srcsite/A22/moe_833/202209/t20220914_660828.html", "role": "primary", "note": "面向学位授权与研究生培养，非论文分类法；近似映射"}
+  - {"id": "arxiv", "name": "arXiv Category Taxonomy", "issuer": "arXiv", "version": "online（读取日 2026-12-16）", "url": "https://arxiv.org/category_taxonomy", "role": "primary", "note": "作者自选主类目；缺机械/土木/环境工程主类目；近似映射"}
+  - {"id": "acm-ccs-2012", "name": "ACM Computing Classification System (2012)", "issuer": "ACM", "version": "CCS 2012", "issued": "2012", "url": "https://dl.acm.org/ccs", "xml_url": "https://dl.acm.org/pb-assets/dl_ccs/acm_ccs2012-1626988337597.xml", "role": "primary", "note": "13 顶层；仅计算学科，EE 部分覆盖；近似映射"}
+  - {"id": "unesco-isced-f-2013", "name": "ISCED Fields of Education and Training 2013 (ISCED-F 2013)", "issuer": "UNESCO / UNESCO Institute for Statistics (UIS)", "version": "ISCED-F 2013 (UNESCO-UIS 2014)", "url": "https://connect.unevoc.unesco.org/home/tvetipedia+glossary/lang=en/show=term/term=ISCED+Fields+of+Education+and+Training+2013", "role": "reference", "note": "仅文档引用；教育课程/学历统计口径，不参与分类"}
+  - {"id": "oecd-frascati-2015", "name": "Frascati Manual 2015 (Fields of R&D, FORD)", "issuer": "OECD Publishing, Paris", "version": "2015", "url": "https://doi.org/10.1787/9789264239012-en", "role": "reference", "note": "仅文档引用 + 门类级 oecd_ford 参考（不参与分类）"}
+mapping_policy: {"disclaimer": "近似映射、非官方认定（approximate mapping, not an official attribution）；本分类为 zjnote 自建规则体系，标准映射仅用于检索、统计与互操作参考。", "source": "self-built", "mapping_kind": "approximate", "topic_inherit": "field", "unclassified_mapping": "none", "strengths": ["strong", "medium", "weak", "cross", "mixed", "none"], "oecd_ford_note": "oecd_ford 仅在门类级作参考，不参与分类"}
+disciplines:
+  - slug: electronics
+    name: 电子科学与技术
+    keywords: [photonic, optical, laser, photodetector, waveguide, semiconductor, device, optoelectronic, 光电子, 集成电路, 微电子, 电子器件, 真空电子, 量子器件]
+    aliases: [electronics, electrical engineering, EE]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [2]}
+    standard_codes: {"gbt13745": [{"code": "510", "name": "电子与通信技术", "role": "primary"}, {"code": "140", "name": "物理学", "role": "secondary"}, {"code": "416", "name": "自然科学相关工程与技术", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}, {"code": "0803", "name": "光学工程", "role": "secondary"}], "arxiv": {"primary": ["physics.optics", "cond-mat.mes-hall", "physics.app-ph", "eess.SP", "eess.IV"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Hardware", "Applied computing"]}
+    fields:
+      - slug: photonics
+        name: 光电子学
+        aliases: [photonics, optoelectronics, silicon photonics]
+        arxiv_cats: [physics.optics, eess.SP, cs.ET]
+        keywords: [photonic, optical, laser, modulator, waveguide, VCSEL, PIC, silicon photonics, 光子学, 光调制, 波导, 激光器, 光电子集成, photodetector, micro-ring]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "51020", "name": "光电子学与激光技术", "role": "primary"}, {"code": "14030", "name": "光学", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}, {"code": "0803", "name": "光学工程", "role": "secondary"}], "arxiv": {"primary": ["physics.optics"], "secondary": ["eess.SP", "cs.ET"]}, "acm_ccs2012": ["Hardware → Integrated circuits → Interconnect → Photonic and optical interconnect", "Hardware → Emerging technologies → Emerging optical and photonic technologies", "Applied computing → Physical sciences and engineering → Electronics"]}
+        topics:
+          - slug: optics.cpo
+            name: 光互连与共封装光学
+            aliases: [optical interconnect, CPO, co-packaged optics, NPO, LPO]
+            arxiv_cats: [physics.optics, eess.SP, cs.ET]
+            keywords: [optical interconnect, optical interconnects, co-packaged optics, co-packaged, cpo, npo, lpo, optical engine, optical i/o, mid-board, pluggable, optical link, optical links, parallel optics, 800g, 1.6t, bandwidth density, 光互连, 共封装光学]
+          - slug: optics.transmission
+            name: 光传输与调制
+            aliases: [optical transmission, IM-DD, PAM4]
+            arxiv_cats: [physics.optics, eess.SP]
+            keywords: [pam4, pam-4, imdd, im-dd, intensity modulation, direct detection, transmission, equalizer, equalization, dispersion compensation, dsp, short reach, reach, bit error rate, ber, otdm, channel, 光传输, 调制格式]
+          - slug: optics.switching
+            name: 光交换与光网络
+            aliases: [optical switching, OCS]
+            arxiv_cats: [physics.optics, cs.NI]
+            keywords: [optical switch, optical switching, ocs, wss, wavelength selective, circuit switching, optical network, optical networks, polarization diversity, mems switch, burst switching, soa gate, 光交换, 波长选择]
+          - slug: optics.fiber
+            name: 光纤与空芯光纤
+            aliases: [optical fiber, hollow-core fiber, MCF]
+            arxiv_cats: [physics.optics, eess.SP]
+            keywords: [hollow core, hollow-core, anti-resonant, antiresonant, fiber, fibre, fibers, fibres, splicing, splice, multicore, multi-core, few-mode, mode field, mfd, attenuation, fiber loss, fiber design, capillary, cladding, silica, 空芯光纤, 多芯光纤]
+          - slug: optics.silicon-photonics
+            name: 硅基光子集成器件
+            aliases: [silicon photonics, photonic integrated circuit]
+            arxiv_cats: [physics.optics, eess.SP]
+            keywords: [silicon photonics, silicon photonic, microring, micro-ring, ring modulator, mzm, mach-zehnder, modulator, modulators, photodetector, photodiodes, ge-pd, grating coupler, edge coupler, pic, photonic integrated circuit, iii-v, heterogeneous integration, micro-transfer, waveguide, phase shifter, laser array, dfb, vcsel, optical phased array, 硅光, 硅基光子]
+          - slug: optics.coherent
+            name: 相干光通信与DSP
+            aliases: [coherent optical, coherent DSP]
+            arxiv_cats: [eess.SP, physics.optics]
+            keywords: [coherent, qam, 16qam, 64qam, carrier phase, phase noise, cma equalization, probabilistic shaping, constellation, coherent detection, local oscillator, optical ofdm, nonlinear compensation, digital signal processing, 相干光通信]
+          - slug: optics.free-space
+            name: 自由空间与无线光通信
+            aliases: [free-space optics, FSO, visible light communication]
+            arxiv_cats: [eess.SP, physics.optics]
+            keywords: [free-space, free space, fso, visible light, vlc, underwater optical, beam steering, atmospheric turbulence, scintillation, satellite optical, inter-satellite, optical wireless, lidar, 自由空间光通信]
+          - slug: optics.sensing
+            name: 光纤传感与分布式感知
+            aliases: [fiber sensing, DAS, distributed acoustic sensing]
+            arxiv_cats: [eess.SP, physics.ins-det]
+            keywords: [fiber sensing, fibre sensing, distributed acoustic, das, dts, ofdr, brillouin, rayleigh scattering, strain, seismic, earthquake, acoustic sensing, interferometric sensor, fbg, fiber bragg, cryosphere, temperature sensing, 分布式光纤传感]
+          - slug: optics.quantum
+            name: 光量子通信与QKD
+            aliases: [quantum key distribution, QKD, quantum optics]
+            arxiv_cats: [quant-ph, eess.SP]
+            keywords: [quantum key, key distribution, qkd, entanglement, bell state, bell-state, single photon, single-photon, quantum communication, quantum network, qubit, decoy state, photon pair, 量子密钥分发]
+      - slug: microdevices
+        name: 微纳电子器件
+        aliases: [micro/nano devices, nanoelectronics]
+        arxiv_cats: [cond-mat.mes-hall, physics.app-ph, eess.SP]
+        keywords: [nanoelectronics, transistor, nanowire, nanotube, memristor, heterostructure, heterojunction, microelectronics, 微纳器件, 纳米电子, 二维材料器件, 忆阻器, 晶体管]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "51030", "name": "半导体技术", "role": "primary"}, {"code": "14050", "name": "凝聚态物理学", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mes-hall"], "secondary": ["physics.app-ph", "eess.SP"]}, "acm_ccs2012": ["Hardware → Emerging technologies → Analysis and design of emerging devices and systems", "Hardware → Integrated circuits"]}
+        topics:
+          - slug: ee.microdevices
+            name: 微纳电子器件与集成
+            aliases: [micro/nano devices, nanoelectronics, 2D devices]
+            arxiv_cats: [cond-mat.mes-hall, physics.app-ph]
+            keywords: [nanoelectronics, nanowire, nanotube, carbon nanotube, 2d material, mos2, graphene transistor, memristor, heterojunction, heterostructure, nanoscale device, nano device, quantum dot device, single electron transistor, scanning probe, 微纳器件, 纳米线, 忆阻器]
+          - slug: ee.mems
+            name: 微机电系统与传感器
+            aliases: [MEMS, NEMS, microsensor]
+            arxiv_cats: [physics.ins-det, eess.SP]
+            keywords: [mems, nems, microelectromechanical, accelerometer, gyroscope, resonator, cantilever, piezoelectric mems, micromachining, bulk micromachining, surface micromachining, pressure sensor, inertial sensor, microsensor, 微机电系统, 谐振器, 惯性传感器]
+      - slug: semiconductor_devices
+        name: 半导体器件
+        aliases: [semiconductor devices, power semiconductor devices]
+        arxiv_cats: [physics.app-ph, cond-mat.mtrl-sci, eess.SP]
+        keywords: [MOSFET, IGBT, HEMT, GaN, SiC, diode, breakdown voltage, 功率器件, 半导体器件, 异质结, 击穿电压, 肖特基]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "51030", "name": "半导体技术", "role": "primary"}, {"code": "14050", "name": "凝聚态物理学", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}], "arxiv": {"primary": ["physics.app-ph"], "secondary": ["cond-mat.mtrl-sci", "eess.SP"]}, "acm_ccs2012": ["Hardware → Integrated circuits", "Hardware → Very large scale integration design"]}
+        topics:
+          - slug: ee.power-devices
+            name: 功率半导体器件
+            aliases: [power semiconductor, wide-bandgap devices, GaN/SiC devices]
+            arxiv_cats: [physics.app-ph, eess.SP]
+            keywords: [power semiconductor, power device, mosfet, igbt, hemt, gan, sic, gallium nitride, silicon carbide, wide bandgap, wide-bandgap, breakdown voltage, on-resistance, schottky, power diode, double diffusion, 功率器件, 氮化镓, 碳化硅, 击穿电压, 导通电阻]
+          - slug: ee.widebandgap
+            name: 宽禁带与化合物半导体
+            aliases: [wide-bandgap semiconductor, compound semiconductor]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.app-ph]
+            keywords: [wide bandgap, wide-bandgap, compound semiconductor, iii-v, iii-nitride, algan, gan-on-silicon, diamond semiconductor, zno, beta-ga2o3, epitaxy, mocvd, mbe, dislocation density, 宽禁带, 化合物半导体, 外延, 位错]
+      - slug: circuits
+        name: 电路与系统
+        aliases: [circuits and systems, integrated circuits]
+        arxiv_cats: [eess.SP, cs.AR, eess.SY]
+        keywords: [analog circuit, ADC, DAC, PLL, op-amp, amplifier, low power, CMOS, 模拟电路, 模数转换, 锁相环, 低功耗]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "51010", "name": "电子技术", "role": "primary"}, {"code": "51040", "name": "信息处理技术", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}], "arxiv": {"primary": ["eess.SP"], "secondary": ["cs.AR", "eess.SY"]}, "acm_ccs2012": ["Hardware → Very large scale integration design → Analog and mixed-signal circuits", "Hardware → Electronic design automation", "Hardware → Integrated circuits"]}
+        topics:
+          - slug: ee.analog-ic
+            name: 模拟与混合信号集成电路
+            aliases: [analog IC, mixed-signal, data converter]
+            arxiv_cats: [eess.SP, cs.AR]
+            keywords: [analog circuit, analog ic, mixed-signal, mixed signal, adc, dac, pll, phase locked loop, op-amp, operational amplifier, amplifier, ldo, bandgap reference, switched capacitor, sigma-delta, cmos, low power, 模拟电路, 模数转换, 锁相环]
+          - slug: ee.rf-circuit
+            name: 射频与毫米波电路
+            aliases: [RF circuit, mmWave IC, transceiver]
+            arxiv_cats: [eess.SP, physics.app-ph]
+            keywords: [rf circuit, mmwave, millimeter wave, transceiver, lna, power amplifier, mixer, vco, phased array, beamforming ic, s-parameter, impedance matching, rf cmos, siw, 射频电路, 毫米波, 收发机, 功率放大器]
+      - slug: display_tech
+        name: 显示与光电成像技术
+        aliases: [display technology, optoelectronic imaging]
+        arxiv_cats: [physics.optics, eess.IV, physics.app-ph]
+        keywords: [OLED, micro-LED, LCD, display, photodetector array, CMOS image sensor, 显示, 图像传感器, 像素, 背光]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "51020", "name": "光电子学与激光技术", "role": "primary"}, {"code": "51040", "name": "信息处理技术", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}, {"code": "0803", "name": "光学工程", "role": "secondary"}], "arxiv": {"primary": ["eess.IV"], "secondary": ["physics.optics", "physics.app-ph"]}, "acm_ccs2012": ["Hardware → Emerging technologies → Emerging optical and photonic technologies", "Applied computing → Physical sciences and engineering → Electronics"]}
+        topics:
+          - slug: ee.display
+            name: 显示器件与微显示
+            aliases: [display device, micro-LED, OLED display]
+            arxiv_cats: [physics.optics, physics.app-ph]
+            keywords: [oled, micro-led, microled, lcd, display, tft, luminance, quantum dot display, backlight, pixel circuit, emissive display, display panel, 显示器件, 微显示, 发光效率]
+          - slug: ee.image-sensor
+            name: 图像传感器与探测阵列
+            aliases: [CMOS image sensor, photodetector array]
+            arxiv_cats: [eess.IV, physics.optics]
+            keywords: [cmos image sensor, image sensor, photodetector array, spad, single photon avalanche, readout circuit, fill factor, quantum efficiency, dark current, rolling shutter, image sensor, ir detector, focal plane array, 图像传感器, 读出电路, 暗电流]
+  - slug: electrical
+    name: 电气工程
+    keywords: [electrical machine, power electronics, high voltage, inverter, transformer, motor drive, grid connection, 电气工程, 电机, 电力电子, 高电压, 变压器, 并网]
+    aliases: [electrical engineering, power engineering]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [2]}
+    standard_codes: {"gbt13745": [{"code": "470", "name": "动力与电气工程", "role": "primary"}], "moe2022": [{"code": "0808", "name": "电气工程", "role": "primary"}], "arxiv": {"primary": ["eess.SY"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Hardware", "Applied computing", "Networks"]}
+    fields:
+      - slug: machines
+        name: 电机与电器
+        aliases: [electrical machines, motor drives]
+        arxiv_cats: [eess.SY, physics.app-ph]
+        keywords: [induction motor, permanent magnet, PM synchronous, torque, stator, rotor, winding, switched reluctance, electrical machine, 电机, 永磁电机, 转矩, 定子, 转子, 绕组]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "47040", "name": "电气工程", "role": "primary"}], "moe2022": [{"code": "0808", "name": "电气工程", "role": "primary"}], "arxiv": {"primary": ["eess.SY"], "secondary": ["physics.app-ph"]}, "acm_ccs2012": ["Hardware → Power and energy", "Applied computing → Physical sciences and engineering → Engineering"]}
+        topics:
+          - slug: ee.machines
+            name: 电机设计与电磁分析
+            aliases: [electric machine design, electromagnetic analysis]
+            arxiv_cats: [eess.SY, physics.app-ph]
+            keywords: ["electrical machine", "electric machine", "induction motor", "permanent magnet", "permanent-magnet", "pmsm", "switched reluctance", "stator", "rotor", "winding", "torque ripple", "cogging torque", "flux linkage", "air gap", "finite element analysis motor", "电磁设计", "永磁电机", "转矩脉动", "定子", "转子", "绕组", "electromagnetic brake", "eddy current brake", "braking torque", "friction disc", "brake design", "electromagnetic actuator", "磁力制动器", "制动转矩", "摩擦盘"]
+          - slug: ee.drives
+            name: 电机驱动与调速
+            aliases: [motor drive, variable speed drive]
+            arxiv_cats: [eess.SY, eess.SP]
+            keywords: ["motor drive", "variable speed drive", "field oriented control", "direct torque control", "speed control", "sensorless control", "pwm inverter drive", "position sensor", "servo drive", "torque control", "调速", "矢量控制", "直接转矩控制", "无位置传感器", "IPMSM", "interior permanent magnet synchronous motor", "mtpa", "mtpv", "cross-coupling", "magnetic saturation", "finite element analysis", "motor drive simulation", "内嵌式永磁同步电机", "交叉耦合", "磁饱和"]
+          - slug: ee.powerelec
+            name: 电力电子变换器
+            aliases: [power electronics converter, DC-DC converter, multilevel converter]
+            arxiv_cats: [eess.SY, eess.SP]
+            keywords: [power electronics, dc-dc converter, dc/ac inverter, multilevel, modular multilevel, mmc, buck converter, boost converter, soft switching, zero voltage switching, switching loss, duty cycle, converter topology, 电力电子, 变换器, 逆变器, 多电平, 开关损耗]
+          - slug: ee.high-voltage
+            name: 高电压与绝缘技术
+            aliases: [high voltage engineering, insulation]
+            arxiv_cats: [eess.SY, physics.app-ph]
+            keywords: [high voltage, insulation, partial discharge, dielectric breakdown, lightning, surge arrester, bushing, transformer oil, flashover, creepage, electric field stress, 高电压, 绝缘, 局部放电, 击穿, 雷击, 沿面闪络]
+          - slug: ee.grid-connection
+            name: 并网与电能质量
+            aliases: [grid connection, power quality]
+            arxiv_cats: [eess.SY]
+            keywords: [grid connection, grid-connected, grid code, power quality, voltage sag, harmonic distortion, reactive power, inverter control, current control loop, phase locked loop grid, 并网, 电能质量, 谐波, 无功补偿, 低电压穿越]
+      - slug: power_systems_app
+        name: 电力系统运行与控制
+        aliases: [power system operation, grid operation]
+        arxiv_cats: [eess.SY]
+        keywords: [power flow, state estimation, unit commitment, economic dispatch, stability, transmission line, protective relay, 潮流计算, 状态估计, 机组组合, 稳定分析, 继电保护]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "47040", "name": "电气工程", "role": "primary"}, {"code": "48080", "name": "能源系统工程", "role": "secondary"}], "moe2022": [{"code": "0808", "name": "电气工程", "role": "primary"}], "arxiv": {"primary": ["eess.SY"], "secondary": []}, "acm_ccs2012": ["Hardware → Power and energy → Energy distribution → Smart grid", "Hardware → Power and energy → Energy generation and storage", "Networks → Network types → Cyber-physical networks"]}
+        topics:
+          - slug: ee.power-ops
+            name: 电力系统调度与潮流分析
+            aliases: [power system operation, optimal power flow]
+            arxiv_cats: [eess.SY]
+            keywords: ["optimal power flow", "power flow", "unit commitment", "economic dispatch", "state estimation", "contingency analysis", "n-1 security", "load flow", "transmission congestion", "market clearing", "潮流计算", "机组组合", "状态估计", "经济调度", "断面越限", "power system operation", "电力系统运行"]
+          - slug: ee.protection
+            name: 继电保护与稳定控制
+            aliases: [power system protection, transient stability]
+            arxiv_cats: [eess.SY]
+            keywords: [protective relay, relay protection, differential protection, distance relay, fault location, transient stability, small signal stability, low frequency oscillation, wide area monitoring, synchrophasor, 继电保护, 距离保护, 暂态稳定, 低频振荡, 相量测量]
+  - slug: microelectronics
+    name: 微电子学与固体电子学
+    keywords: [integrated circuit, lithography, wafer, ferroelectric, DRAM, flash memory, packaging, reliability, 微电子, 集成电路, 光刻, 晶圆, 铁电, 存储器, 封装]
+    aliases: [microelectronics, solid-state electronics]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [2]}
+    standard_codes: {"gbt13745": [{"code": "510", "name": "电子与通信技术", "role": "primary"}, {"code": "430", "name": "材料科学", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}, {"code": "1401", "name": "集成电路科学与工程", "role": "secondary"}], "arxiv": {"primary": ["cond-mat.mtrl-sci", "cs.AR", "cond-mat.mes-hall", "physics.app-ph"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Hardware", "Information systems", "Applied computing"]}
+    fields:
+      - slug: ferroelectric
+        name: 铁电与新型存储材料
+        aliases: [ferroelectric devices, ferroelectric materials]
+        arxiv_cats: [cond-mat.mtrl-sci, physics.app-ph]
+        keywords: [ferroelectric, HfO2, PZT, BaTiO3, spontaneous polarization, memristor, memristive, resistive switching, 铁电, 铁电畴, 自发极化, 阻变, 忆阻]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "51030", "name": "半导体技术", "role": "primary"}, {"code": "43010", "name": "材料科学基础学科", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mtrl-sci"], "secondary": ["physics.app-ph"]}, "acm_ccs2012": ["Hardware → Emerging technologies → Memory and dense storage", "Hardware → Emerging technologies → Spintronics and magnetic technologies"]}
+        topics:
+          - slug: fer.fe-hfo2
+            name: HfO2基铁电与负电容晶体管
+            aliases: [HfO2 ferroelectric, negative capacitance FET]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.app-ph]
+            keywords: ["ferroelectric", "hfo2", "hafnium oxide", "zirconium doped", "hzo", "negative capacitance", "nc-fet", "ferroelectric fieldeffect", "ferroelectric fet", "remnant polarization", "铁电", "负电容", "氧化铪", "剩余极化", "1t-fefet", "fefet array", "and-type array", "and-type", "write and read operations", "1t1r", "铁电场效应晶体管阵列", "与门型阵列"]
+          - slug: fer.fe-perovskite
+            name: 钙钛矿铁电与畴动力学
+            aliases: [perovskite ferroelectric, domain switching]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.app-ph]
+            keywords: [pzt, batio3, perovskite ferroelectric, ferroelectric domain, domain wall, domain switching, coercive field, curie temperature, piezoresponse force microscopy, 铁电畴, 畴壁, 钙钛矿铁电, 矫顽场]
+          - slug: mem.rram
+            name: 阻变存储与忆阻器
+            aliases: [RRAM, ReRAM, memristor array]
+            arxiv_cats: [cond-mat.mtrl-sci, cs.ET]
+            keywords: [rram, reram, resistive switching, memristor, memristive, conductive filament, hfo2 rram, memory window, neuromorphic device, analog switching, 阻变存储, 忆阻器, 导电丝]
+      - slug: memory_device
+        name: 存储器件与存储芯片
+        aliases: [memory devices, memory chips]
+        arxiv_cats: [cs.AR, cond-mat.mtrl-sci, cs.ET]
+        keywords: [DRAM, SRAM, NAND flash, 3D NAND, MRAM, PCM, eDRAM, memory cell, sense amplifier, 存储器, 存储单元, 闪存, 灵敏放大器]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "51030", "name": "半导体技术", "role": "primary"}, {"code": "52030", "name": "计算机系统结构", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}], "arxiv": {"primary": ["cs.AR"], "secondary": ["cond-mat.mtrl-sci", "cs.ET"]}, "acm_ccs2012": ["Hardware → Emerging technologies → Memory and dense storage", "Hardware → Integrated circuits", "Information systems → Information storage systems"]}
+        topics:
+          - slug: mem.dram
+            name: DRAM与高速缓存电路
+            aliases: [DRAM, SRAM, embedded DRAM]
+            arxiv_cats: [cs.AR, eess.SP]
+            keywords: [dram, sram, edram, memory cell, sense amplifier, bitline, row buffer, refresh, ddr5, hbm, memory bandwidth chip, 6t sram, 存储器, 存储单元, 灵敏放大器, 位线]
+          - slug: mem.nand
+            name: 闪存与三维存储
+            aliases: [NAND flash, 3D NAND]
+            arxiv_cats: [cs.AR, cond-mat.mtrl-sci]
+            keywords: [nand flash, 3d nand, flash memory, floating gate, charge trap, program erase, wear leveling, endurance, retention, wordline, string stacking, 闪存, 存储单元阵列, 擦写, 耐久性]
+          - slug: mem.eemram
+            name: MRAM/PCM/CIM等新型存储
+            aliases: [MRAM, phase change memory, compute in memory]
+            arxiv_cats: [cs.ET, cs.AR, cond-mat.mtrl-sci]
+            keywords: [mram, stt-mram, phase change memory, pcm, pram, ferroelectric ram, feram, compute-in-memory, in-memory computing, crossbar array, sot-mram, 存内计算, 相变存储, 交叉阵列]
+      - slug: device_physics
+        name: 半导体物理与器件建模
+        aliases: [device physics, TCAD]
+        arxiv_cats: [cond-mat.mes-hall, physics.app-ph]
+        keywords: [band structure, carrier mobility, quantum transport, TCAD, drift diffusion, device simulation, scattering, 能带, 载流子迁移率, 量子输运, 器件仿真, 散射]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "14050", "name": "凝聚态物理学", "role": "primary"}, {"code": "51030", "name": "半导体技术", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mes-hall"], "secondary": ["physics.app-ph"]}, "acm_ccs2012": ["Hardware → Emerging technologies → Analysis and design of emerging devices and systems", "Applied computing → Physical sciences and engineering → Physics"]}
+        topics:
+          - slug: dev.physics
+            name: 半导体器件物理与仿真
+            aliases: [device simulation, TCAD, carrier transport]
+            arxiv_cats: [physics.app-ph, cond-mat.mes-hall]
+            keywords: [device simulation, tcad, drift diffusion, carrier mobility, band structure, quantum transport, nonequilibrium green, scattering rate, short channel effect, quantum tunneling, subthreshold, 器件仿真, 载流子迁移率, 量子输运, 短沟道, 隧穿]
+          - slug: dev.quantum-transport
+            name: 量子输运与低维结构
+            aliases: [quantum transport, low-dimensional structures]
+            arxiv_cats: [cond-mat.mes-hall, quant-ph]
+            keywords: [quantum transport, quantum hall, topological insulator, spin transport, magnon, andreev reflection, majorana, ballistic transport, quantum well, 低维结构, 量子霍尔, 自旋输运, 马约拉纳]
+      - slug: nanofab
+        name: 微纳加工与表征
+        aliases: [nanofabrication, micro nanofabrication]
+        arxiv_cats: [physics.ins-det, cond-mat.mtrl-sci]
+        keywords: [nanofabrication, electron beam lithography, focused ion beam, atomic force microscopy, scanning electron microscopy, cleanroom, 微纳加工, 电子束曝光, 聚焦离子束, 原子力显微镜, 扫描电镜, 洁净室]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "51030", "name": "半导体技术", "role": "primary"}, {"code": "43035", "name": "材料合成与加工工艺", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mtrl-sci"], "secondary": ["physics.ins-det"]}, "acm_ccs2012": ["Hardware → Emerging technologies → Analysis and design of emerging devices and systems", "Hardware → Very large scale integration design"]}
+        topics:
+          - slug: fab.characterization
+            name: 微纳加工与表征技术
+            aliases: [nanofabrication, materials characterization]
+            arxiv_cats: [physics.ins-det, cond-mat.mtrl-sci]
+            keywords: [nanofabrication, electron beam lithography, focused ion beam, cleanroom, atomic force microscopy, scanning electron microscopy, transmission electron, x-ray diffraction, 二次离子质谱, 微纳加工, 电子束曝光, 聚焦离子束, 原子力显微镜, 扫描电镜, 透射电镜, X射线衍射]
+      - slug: process
+        name: 集成电路工艺
+        aliases: [semiconductor process, IC fabrication]
+        arxiv_cats: [physics.app-ph, cond-mat.mtrl-sci]
+        keywords: [lithography, etching, deposition, CMP, ion implantation, photoresist, wafer fab, yield, 光刻, 刻蚀, 薄膜沉积, 化学机械抛光, 离子注入, 晶圆, 良率]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "51030", "name": "半导体技术", "role": "primary"}, {"code": "43035", "name": "材料合成与加工工艺", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}], "arxiv": {"primary": ["physics.app-ph"], "secondary": ["cond-mat.mtrl-sci"]}, "acm_ccs2012": ["Hardware → Very large scale integration design", "Hardware → Electronic design automation"]}
+        topics:
+          - slug: proc.litho
+            name: 光刻与图形化工艺
+            aliases: [lithography, patterning, EUV]
+            arxiv_cats: [physics.app-ph, physics.optics]
+            keywords: [lithography, euv lithography, photoresist, immersion lithography, mask, overlay, critical dimension, patterning, direct write, electron beam lithography, 光刻, 光刻胶, 套刻, 关键尺寸]
+          - slug: proc.etch
+            name: 刻蚀与薄膜沉积工艺
+            aliases: [etching, thin film deposition, process integration]
+            arxiv_cats: [physics.app-ph, cond-mat.mtrl-sci]
+            keywords: [etching, reactive ion etching, plasma etch, atomic layer deposition, ald, cvd, pecvd, sputtering, electroplating, cmp, chemical mechanical polishing, 刻蚀, 薄膜沉积, 原子层沉积, 化学机械抛光]
+          - slug: proc.defect
+            name: 工艺缺陷与器件可靠性
+            aliases: [process defect, device reliability]
+            arxiv_cats: [physics.app-ph, cond-mat.mtrl-sci]
+            keywords: [defect density, reliability, bias temperature instability, btsi, hot carrier, electromigration, time dependent dielectric breakdown, tddb, aging, wafer yield, 缺陷密度, 可靠性, 偏置温度不稳定性, 电迁移, 良率]
+      - slug: packaging
+        name: 先进封装与集成
+        aliases: [advanced packaging, heterogeneous integration]
+        arxiv_cats: [cs.AR, physics.app-ph, eess.SP]
+        keywords: [packaging, TSV, flip chip, 2.5D, chiplet, interposer, die attach, thermal management package, 先进封装, 硅通孔, 倒装, 芯粒, 中介层]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "51030", "name": "半导体技术", "role": "primary"}, {"code": "51010", "name": "电子技术", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}], "arxiv": {"primary": ["cs.AR"], "secondary": ["physics.app-ph", "eess.SP"]}, "acm_ccs2012": ["Hardware → Integrated circuits", "Hardware → Communication hardware, interfaces and storage"]}
+        topics:
+          - slug: pkg.tsv
+            name: TSV与2.5D/3D集成
+            aliases: [through silicon via, 2.5D integration, 3D stacking]
+            arxiv_cats: [cs.AR, physics.app-ph]
+            keywords: [tsv, through silicon via, 2.5d, 3d stacking, die stacking, interposer, silicon interposer, hybrid bonding, wafer bonding, micro bump, 硅通孔, 中介层, 混合键合, 晶圆键合]
+          - slug: pkg.chiplet
+            name: Chiplet与异构集成
+            aliases: [chiplet, heterogeneous integration]
+            arxiv_cats: [cs.AR, eess.SP]
+            keywords: [chiplet, chiplets, heterogeneous integration, ucie, die-to-die, known good die, flip chip, fan-out, wafer level package, package substrate, 芯粒, 异构集成, 扇出封装, 芯片间互连]
+  - slug: computer_science
+    name: 计算机科学与技术
+    keywords: [algorithm, computer system, operating system, database, compiler, security, computer architecture, 计算机科学, 计算机系统, 操作系统, 数据库, 编译, 安全]
+    aliases: [computer science, CS]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [1, 2]}
+    standard_codes: {"gbt13745": [{"code": "520", "name": "计算机科学技术", "role": "primary"}, {"code": "413", "name": "信息与系统科学相关工程与技术", "role": "secondary"}], "moe2022": [{"code": "0812", "name": "计算机科学与技术", "role": "primary"}, {"code": "0835", "name": "软件工程", "role": "secondary"}, {"code": "0839", "name": "网络空间安全", "role": "secondary"}], "arxiv": {"primary": ["cs.NI", "cs.LG", "cs.DC", "cs.AR", "cs.CR", "cs.DB", "cs.GR"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Networks", "Security and privacy", "Computing methodologies", "Computer systems organization", "Software and its engineering", "Information systems", "Human-centered computing"]}
+    fields:
+      - slug: networks
+        name: 计算机网络
+        aliases: [networking, data center network]
+        arxiv_cats: [cs.NI, cs.DC]
+        keywords: [network, datacenter, congestion control, RDMA, topology, routing, switch, packet, network stack, SDN, 数据中心网络, 拥塞控制, 路由, 交换机, 网络协议栈]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "52030", "name": "计算机系统结构", "role": "primary"}, {"code": "51050", "name": "通信技术", "role": "secondary"}], "moe2022": [{"code": "0812", "name": "计算机科学与技术", "role": "primary"}], "arxiv": {"primary": ["cs.NI"], "secondary": ["cs.DC"]}, "acm_ccs2012": ["Networks → Network architectures", "Networks → Network protocols", "Networks → Network performance evaluation", "Networks → Network types", "Security and privacy → Network security"]}
+        topics:
+          - slug: net.dc-network
+            name: 数据中心网络
+            aliases: [data center network, DCN]
+            arxiv_cats: [cs.NI, cs.DC]
+            keywords: [datacenter network, data center network, data centre, dcn, rdma, roce, congestion control, ecn, pfc, load balancing, fabric, switch, leaf-spine, spine, fat-tree, packet spraying, incast, network stack, host networking, 数据中心网络, 负载均衡]
+          - slug: net.protocol
+            name: 传输协议与拥塞控制
+            aliases: [transport protocol, congestion control]
+            arxiv_cats: [cs.NI]
+            keywords: [tcp, transport protocol, flow scheduling, in-network, ack, retransmission, quic, reliable transport, pacing, buffer, transport layer, 传输协议, 拥塞控制, 重传]
+          - slug: net.collective
+            name: 集合通信与网络内计算
+            aliases: [collective communication, NCCL, in-network computing]
+            arxiv_cats: [cs.DC, cs.NI]
+            keywords: [collective, collectives, allreduce, all-reduce, all-to-all, alltoall, reduce-scatter, nccl, mpi, multicast, in-network computing, switch aggregation, communication library, signaling, reordering, 集合通信, 网络内计算]
+          - slug: net.optical-dcn
+            name: 光交换数据中心与拓扑
+            aliases: [optical circuit switching in DCN, topology design]
+            arxiv_cats: [cs.NI, cs.DC]
+            keywords: [optical circuit switch, ocs, reconfigurable, topology, topologies, logical topology, superpod, gpu cluster, cluster topology, optical fabric, data center optical, leaf-centric, c-band, 光交换数据中心, 拓扑设计]
+          - slug: net.disaggregation
+            name: 内存与资源解耦池化
+            aliases: [disaggregated memory, resource pooling, CXL]
+            arxiv_cats: [cs.DC, cs.AR]
+            keywords: [disaggregat, disaggregation, memory pooling, pooled memory, cxl, remote memory, memory disaggregation, resource pooling, composable, storage disaggregation, memory tiering, cache offload, 解耦池化, 内存池化]
+          - slug: net.reliability
+            name: 集群可靠性与运维
+            aliases: [cluster reliability, failure management]
+            arxiv_cats: [cs.DC]
+            keywords: [reliability, failure, failures, fault, faults, straggler, silent data corruption, checkpoint, recovery, cluster management, cluster scheduling, job scheduling, maintenance, availability, trace analysis, production cluster, 集群可靠性, 故障管理]
+      - slug: machine_learning
+        name: 机器学习
+        aliases: [machine learning, ML, AI]
+        arxiv_cats: [cs.LG, cs.AI, cs.CL, cs.CV]
+        keywords: [learning, neural, transformer, LLM, training, inference, deep learning, representation learning, 机器学习, 深度学习, 神经网络, 大模型, 推理]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "52020", "name": "人工智能", "role": "primary"}, {"code": "52040", "name": "计算机软件", "role": "secondary"}], "moe2022": [{"code": "0812", "name": "计算机科学与技术", "role": "primary"}], "arxiv": {"primary": ["cs.LG"], "secondary": ["cs.AI", "cs.CL", "cs.CV"]}, "acm_ccs2012": ["Computing methodologies → Machine learning", "Computing methodologies → Artificial intelligence → Natural language processing", "Computing methodologies → Artificial intelligence → Computer vision", "Computing methodologies → Machine learning → Learning paradigms"]}
+        topics:
+          - slug: ml.efficiency
+            name: 模型效率与系统
+            aliases: [model efficiency, LLM systems, model performance]
+            arxiv_cats: [cs.LG, cs.DC, cs.PF]
+            keywords: [efficiency, efficient, performance, throughput, latency, scaling law, pipeline efficiency, co-design, simulator, simulation, profiling, benchmarking, cost, energy efficiency, tokens per second, utilization, overlap, 模型效率, 吞吐, 时延]
+          - slug: ml.serving
+            name: LLM 推理服务与调度
+            aliases: [LLM serving, inference serving]
+            arxiv_cats: [cs.DC, cs.LG]
+            keywords: [serving, inference, llm serving, llm inference, request scheduling, batching, continuous batching, kv cache, prefix caching, paged attention, autoscaling, slo, tail latency, serving system, model serving, inference engine, speculative decoding, disaggregated serving, 推理服务, 请求调度]
+          - slug: ml.training
+            name: 大模型训练系统
+            aliases: [distributed training, training system]
+            arxiv_cats: [cs.DC, cs.LG]
+            keywords: [training, distributed training, pretraining, pre-training, parallelism, data parallel, tensor parallel, pipeline parallel, sequence parallel, expert parallel, megatron, zero, deepspeed, gradient, optimizer, checkpointing, large-scale training, gpu cluster, 分布式训练, 预训练, 并行策略]
+          - slug: ml.moe
+            name: 稀疏专家模型（MoE）
+            aliases: [mixture of experts, MoE]
+            arxiv_cats: [cs.LG, cs.CL]
+            keywords: [mixture of experts, mixture-of-experts, mixture experts, moe, sparse expert, expert selection, expert routing, load balancing, token dropping, capacity factor, sparse activation, top-k routing, switch transformer, 稀疏专家, 专家路由]
+          - slug: ml.compression
+            name: 量化压缩与稀疏化
+            aliases: [quantization, pruning, distillation]
+            arxiv_cats: [cs.LG]
+            keywords: [quantization, quantized, int4, int8, fp8, fp4, pruning, prune, sparsity, sparse, distillation, low-rank, lora, compression, compress, mixed precision, weight-only, awq, gptq, smoothquant, 量化, 剪枝, 蒸馏, 稀疏化]
+          - slug: ml.attention
+            name: 注意力与长上下文
+            aliases: [attention, long context, KV cache]
+            arxiv_cats: [cs.LG, cs.CL]
+            keywords: [attention, flash attention, flashattention, self-attention, kv cache, key-value cache, long context, long-context, context window, sparse attention, sliding window, rope, positional encoding, context extension, infinite context, token pruning, 注意力, 长上下文]
+          - slug: ml.agent
+            name: 智能体与工具使用
+            aliases: [LLM agent, agentic, tool use]
+            arxiv_cats: [cs.AI, cs.CL]
+            keywords: [agent, agents, agentic, tool use, tool calling, function calling, planning, multi-agent, workflow, retrieval augmented, rag, memory agent, llm agent, autonomous, 智能体, 工具调用, 多智能体]
+          - slug: ml.multimodal
+            name: 多模态与感知融合
+            aliases: [multimodal, sensor fusion]
+            arxiv_cats: [cs.CV, cs.LG]
+            keywords: [multimodal, multi-modal, sensor fusion, vision language, vision-language, vlm, image understanding, video understanding, speech, text-to-image, early exit, dynamic routing, 多模态, 视觉语言, 感知融合]
+          - slug: ml.hardware
+            name: 加速器内核与编译
+            aliases: [accelerator kernel, compiler, tensor core]
+            arxiv_cats: [cs.AR, cs.PF, cs.MS]
+            keywords: [kernel, kernels, compiler, compilation, tvm, triton, cuda, tensor core, wgmma, mma, roofline, register, shared memory, fpga, asic, systolic, dnn accelerator, hardware accelerator, code generation, 加速器, 张量核, 算子内核]
+      - slug: hpc
+        name: 高性能计算
+        aliases: [HPC, parallel computing]
+        arxiv_cats: [cs.DC, cs.PF]
+        keywords: [HPC, MPI, OpenMP, CUDA, HIP, GPU, kernel, parallel, exascale, supercomputer, 高性能计算, 并行计算, 超算, 作业调度]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "52030", "name": "计算机系统结构", "role": "primary"}, {"code": "52050", "name": "计算机工程", "role": "secondary"}], "moe2022": [{"code": "0812", "name": "计算机科学与技术", "role": "primary"}], "arxiv": {"primary": ["cs.DC"], "secondary": ["cs.PF"]}, "acm_ccs2012": ["Computing methodologies → Parallel computing methodologies", "Computer systems organization → Architectures → Parallel architectures", "Computer systems organization → Architectures → Distributed architectures"]}
+        topics:
+          - slug: hpc.heterogeneous
+            name: 异构计算与可移植性
+            aliases: [heterogeneous computing, performance portability]
+            arxiv_cats: [cs.DC, cs.PF, cs.MS]
+            keywords: [portability, performance portability, kokkos, sycl, openmp target, openacc, oneapi, vendor-agnostic, vendor agnostic, backend abstraction, heterogeneous, cross-platform, source-to-source, gpu portability, 可移植性, 异构编程]
+      - slug: systems
+        name: 计算机体系结构与系统
+        aliases: [computer systems, computer architecture]
+        arxiv_cats: [cs.AR, cs.OS, cs.DC]
+        keywords: [operating system, virtual machine, hypervisor, cache coherence, memory hierarchy, instruction set, runtime, container, 体系结构, 操作系统, 虚拟机, 缓存一致性, 存储层次, 指令集]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "52030", "name": "计算机系统结构", "role": "primary"}, {"code": "52040", "name": "计算机软件", "role": "secondary"}], "moe2022": [{"code": "0812", "name": "计算机科学与技术", "role": "primary"}], "arxiv": {"primary": ["cs.AR"], "secondary": ["cs.OS", "cs.DC"]}, "acm_ccs2012": ["Computer systems organization → Architectures", "Computer systems organization → Embedded and cyber-physical systems", "Software and its engineering → Software organization and properties → Contextual software domains → Operating systems"]}
+        topics:
+          - slug: sys.arch
+            name: 处理器微架构与存储层次
+            aliases: [microarchitecture, memory hierarchy]
+            arxiv_cats: [cs.AR, cs.PF]
+            keywords: [microarchitecture, cache coherence, memory hierarchy, prefetcher, branch prediction, out-of-order, instruction set, risc-v, superscalar, last level cache, 微架构, 缓存一致性, 分支预测, 乱序执行]
+          - slug: sys.os
+            name: 操作系统与虚拟化
+            aliases: [operating system, virtualization]
+            arxiv_cats: [cs.OS, cs.DC]
+            keywords: [operating system, kernel scheduler, virtual machine, hypervisor, container, namespace, page table, memory management, interrupt, system call, operating system kernel, 操作系统, 虚拟化, 页表, 内存管理]
+          - slug: sys.storage
+            name: 存储系统与文件系统
+            aliases: [storage system, file system]
+            arxiv_cats: [cs.OS, cs.DC]
+            keywords: [storage system, file system, ssd, nvme, log structured, raft, replication, erasure coding, object storage, iops, 存储系统, 文件系统, 固态盘, 纠删码, 复制]
+      - slug: security
+        name: 信息安全与密码学
+        aliases: [security, cybersecurity, cryptography]
+        arxiv_cats: [cs.CR, cs.LO]
+        keywords: [security, cryptography, encryption, side channel, privacy, malware, vulnerability, authentication, 信息安全, 密码学, 加密, 侧信道, 隐私, 漏洞, 认证]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "41320", "name": "信息安全技术", "role": "primary"}, {"code": "52040", "name": "计算机软件", "role": "secondary"}], "moe2022": [{"code": "0839", "name": "网络空间安全", "role": "primary"}, {"code": "0812", "name": "计算机科学与技术", "role": "secondary"}], "arxiv": {"primary": ["cs.CR"], "secondary": ["cs.LO"]}, "acm_ccs2012": ["Security and privacy → Cryptography", "Security and privacy → Systems security", "Security and privacy → Network security", "Security and privacy → Formal methods and theory of security"]}
+        topics:
+          - slug: sec.crypto
+            name: 密码学与安全协议
+            aliases: [cryptography, security protocol]
+            arxiv_cats: [cs.CR]
+            keywords: [cryptography, encryption, homomorphic encryption, zero knowledge, secure multi-party, post-quantum, signature scheme, key exchange, authentication protocol, cipher, 密码学, 同态加密, 零知识证明, 后量子, 安全协议]
+          - slug: sec.systems
+            name: 系统与硬件安全
+            aliases: [systems security, hardware security]
+            arxiv_cats: [cs.CR, cs.AR]
+            keywords: [side channel, side-channel, fault injection, trusted execution, sgx, hardware trojan, memory safety, sanitizer, exploit, fuzzing, 漏洞利用, 侧信道, 故障注入, 可信执行环境, 模糊测试]
+          - slug: sec.ai-security
+            name: AI安全与隐私保护
+            aliases: [AI security, privacy preserving machine learning]
+            arxiv_cats: [cs.CR, cs.LG]
+            keywords: [adversarial example, prompt injection, model extraction, backdoor, membership inference, differential privacy, federated learning privacy, jailbreak, data poisoning, 对抗样本, 提示注入, 后门, 差分隐私, 联邦学习隐私]
+      - slug: data_management
+        name: 数据管理与数据库
+        aliases: [database systems, data management]
+        arxiv_cats: [cs.DB, cs.IR]
+        keywords: [database, query optimization, transaction, index, SQL, key-value store, data lake, retrieval, 数据库, 查询优化, 事务, 索引, 数据湖]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "52040", "name": "计算机软件", "role": "primary"}, {"code": "52060", "name": "计算机应用", "role": "secondary"}], "moe2022": [{"code": "0812", "name": "计算机科学与技术", "role": "primary"}], "arxiv": {"primary": ["cs.DB"], "secondary": ["cs.IR"]}, "acm_ccs2012": ["Information systems → Data management systems", "Information systems → Information retrieval", "Information systems → World Wide Web"]}
+        topics:
+          - slug: db.query
+            name: 查询处理与优化
+            aliases: [query processing, query optimization]
+            arxiv_cats: [cs.DB]
+            keywords: [query optimization, query processing, execution engine, join order, cost model, index scan, columnar, vectorized execution, sql, cardinality estimation, 查询优化, 执行引擎, 列式存储, 基数估计]
+          - slug: db.transaction
+            name: 存储引擎与事务并发
+            aliases: [transaction processing, storage engine, concurrency control]
+            arxiv_cats: [cs.DB]
+            keywords: [transaction, oltp, concurrency control, mvcc, write ahead log, isolation level, key-value store, lsm tree, b-tree, oltp database, 事务, 并发控制, 日志, 存储引擎]
+          - slug: db.vector
+            name: 向量数据库与检索
+            aliases: [vector database, retrieval augmented generation]
+            arxiv_cats: [cs.DB, cs.IR]
+            keywords: [vector database, vector search, ann search, approximate nearest, embedding index, hnsw, retrieval augmented, rag pipeline, hybrid search, 向量数据库, 向量检索, 近似最近邻, 检索增强]
+      - slug: graphics
+        name: 计算机图形学与可视化
+        aliases: [computer graphics, visualization]
+        arxiv_cats: [cs.GR, cs.CV]
+        keywords: [rendering, ray tracing, mesh, texture, animation, simulation, visualization, geometry processing, 渲染, 光线追踪, 网格, 纹理, 动画, 可视化]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "52060", "name": "计算机应用", "role": "primary"}, {"code": "52040", "name": "计算机软件", "role": "secondary"}], "moe2022": [{"code": "0812", "name": "计算机科学与技术", "role": "primary"}], "arxiv": {"primary": ["cs.GR"], "secondary": ["cs.CV"]}, "acm_ccs2012": ["Computing methodologies → Computer graphics", "Human-centered computing → Visualization", "Human-centered computing → Visualization → Visualization application domains → Scientific visualization", "Human-centered computing → Visualization → Visualization application domains → Information visualization", "Human-centered computing → Visualization → Visualization application domains → Visual analytics"]}
+        topics:
+          - slug: cg.rendering
+            name: 渲染与视触知觉
+            aliases: [rendering, neural rendering]
+            arxiv_cats: [cs.GR, cs.CV]
+            keywords: [ray tracing, rendering, neural radiance field, nerf, gaussian splatting, path tracing, global illumination, shader, texture, denoising render, 渲染, 光线追踪, 神经辐射场, 全局光照]
+          - slug: cg.geometry
+            name: 几何处理与三维重建
+            aliases: [geometry processing, 3D reconstruction]
+            arxiv_cats: [cs.GR, cs.CV]
+            keywords: [mesh, geometry processing, point cloud, 3d reconstruction, remeshing, shape matching, parametric surface, loft, sdf, 三维重建, 网格, 点云, 几何建模]
+          - slug: cg.sci-vis
+            name: 科学可视化与仿真动画
+            aliases: [scientific visualization, animation]
+            arxiv_cats: [cs.GR, cs.CV]
+            keywords: [scientific visualization, volume rendering, isosurface, animation, character animation, physics simulation graphics, visual analytics, 科学可视化, 体绘制, 等值面, 动画, 可视化分析]
+  - slug: computing
+    name: 计算科学
+    keywords: [numerical simulation, finite element, finite volume, high performance, solver, numerical analysis, simulation platform, computational science, 计算科学, 数值模拟, 有限元, 求解器, 数值分析]
+    aliases: [computational science, scientific computing]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "mixed", "note": "mixed：9 个 field 中 6 个实为机械/航空/热能（GB/T 460/470/590、教育部 0802/0807/0825）；门类级仅作混合近似映射，v1.54 拆树", "oecd_ford": [1, 2]}
+    standard_codes: {"gbt13745": [{"code": "520", "name": "计算机科学技术", "role": "primary"}, {"code": "110", "name": "数学", "role": "secondary"}, {"code": "460", "name": "机械工程", "role": "secondary"}, {"code": "470", "name": "动力与电气工程", "role": "secondary"}, {"code": "590", "name": "航空、航天科学技术", "role": "secondary"}], "moe2022": [{"code": "0812", "name": "计算机科学与技术", "role": "primary"}, {"code": "0701", "name": "数学", "role": "secondary"}, {"code": "0802", "name": "机械工程", "role": "secondary"}, {"code": "0807", "name": "动力工程及工程热物理", "role": "secondary"}, {"code": "0825", "name": "航空宇航科学与技术", "role": "secondary"}], "arxiv": {"primary": ["cs.NE", "cs.MS", "math.NA", "eess.SY", "physics.app-ph", "cs.RO"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Computing methodologies", "Hardware", "Mathematics of computing", "Applied computing", "Computer systems organization"]}
+    fields:
+      - slug: intelligent_computing
+        name: 智能计算与计算智能
+        aliases: [intelligent computing, computational intelligence]
+        arxiv_cats: [cs.NE, cs.AI, cs.ET]
+        keywords: [evolutionary algorithm, swarm intelligence, fuzzy logic, neural network approximation, reinforcement learning control, metaheuristic, optimization algorithm, 智能计算, 计算智能, 进化算法, 群体智能, 模糊逻辑, 元启发式]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "52020", "name": "人工智能", "role": "primary"}, {"code": "52040", "name": "计算机软件", "role": "secondary"}], "moe2022": [{"code": "1405", "name": "智能科学与技术", "role": "primary"}, {"code": "0812", "name": "计算机科学与技术", "role": "secondary"}], "arxiv": {"primary": ["cs.NE"], "secondary": ["cs.AI", "cs.ET"]}, "acm_ccs2012": ["Computing methodologies → Artificial intelligence", "Computing methodologies → Machine learning → Machine learning approaches → Neural networks", "Hardware → Emerging technologies → Biology-related information processing"]}
+        topics:
+          - slug: ic.evolutionary
+            name: 进化计算与群体智能
+            aliases: [evolutionary computation, swarm intelligence]
+            arxiv_cats: [cs.NE]
+            keywords: ["evolutionary computation", "genetic algorithm", "differential evolution", "particle swarm", "ant colony", "swarm intelligence", "metaheuristic", "memetic algorithm", "multi-objective evolutionary", "nsga-ii", "进化计算", "遗传算法", "粒子群", "群体智能", "多目标进化"]
+          - slug: ic.neurocomputing
+            name: 神经计算与模糊系统
+            aliases: [neurocomputing, fuzzy systems]
+            arxiv_cats: [cs.NE, cs.AI]
+            keywords: [fuzzy logic, fuzzy set, neuro-fuzzy, spiking neural network, reservoir computing, echo state, extreme learning machine, neural network approximation, 模糊逻辑, 脉冲神经网络, 储备池计算]
+          - slug: ic.general
+            name: 智能计算总论
+            arxiv_cats: [cs.AI]
+            keywords: ["intelligent computing", "computing paradigms", "computing paradigm",
+                       "research advances", "challenges and future", "computing architecture trend",
+                       "智能计算", "计算范式", "研究进展与挑战", "人工智能计算"]
+      - slug: scientific_computing
+        name: 科学计算与数值模拟
+        aliases: [scientific computing, numerical simulation]
+        arxiv_cats: [cs.MS, physics.comp-ph, math.NA]
+        keywords: [finite element, finite volume, spectral method, mesh generation, partial differential equation, CFD solver, heat transfer simulation, multiphysics, 科学计算, 有限元, 有限体积, 谱方法, 网格生成, 偏微分方程, 多物理场, 数值模拟]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "11061", "name": "计算数学", "role": "primary"}, {"code": "52060", "name": "计算机应用", "role": "secondary"}], "moe2022": [{"code": "0701", "name": "数学", "role": "primary"}, {"code": "0812", "name": "计算机科学与技术", "role": "secondary"}], "arxiv": {"primary": ["cs.MS"], "secondary": ["physics.comp-ph", "math.NA"]}, "acm_ccs2012": ["Computing methodologies → Modeling and simulation", "Mathematics of computing → Mathematical software", "Applied computing → Physical sciences and engineering"]}
+        topics:
+          - slug: sc.fem
+            name: 有限元与有限体积方法
+            aliases: [finite element method, finite volume method]
+            arxiv_cats: [math.NA, cs.MS]
+            keywords: [finite element, finite element method, fem, finite volume, discontinuous galerkin, spectral element, mesh generation, adaptive refinement, assembling stiffness, weak formulation, 有限元, 有限体积, 间断伽辽金, 网格生成]
+          - slug: sc.pde
+            name: 偏微分方程数值方法与CFD
+            aliases: [numerical PDE, CFD solver]
+            arxiv_cats: [physics.comp-ph, math.NA]
+            keywords: [partial differential equation, cfd solver, turbulence model, navier-stokes, lattice boltzmann, spectral method, high-order scheme, time integration, heat transfer simulation, multiphysics, 偏微分方程, 计算流体力学, 湍流模型, 格子玻尔兹曼, 多物理场]
+          - slug: sc.uq
+            name: 不确定性量化与验证确认
+            aliases: [uncertainty quantification, verification and validation]
+            arxiv_cats: [math.NA, physics.comp-ph]
+            keywords: [uncertainty quantification, surrogate model, polynomial chaos, sensitivity analysis, monte carlo simulation, verification and validation, model calibration, 数字孪生, 不确定性量化, 代理模型, 灵敏度分析, 验证与确认]
+      - slug: numerical
+        name: 数值分析与算法
+        aliases: [numerical analysis, numerical algorithms]
+        arxiv_cats: [math.NA, cs.MS]
+        keywords: [numerical linear algebra, matrix decomposition, iterative solver, sparse matrix, eigenvalue, precision, convergence rate, 数值线性代数, 矩阵分解, 迭代求解, 稀疏矩阵, 特征值, 收敛速度]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "11061", "name": "计算数学", "role": "primary"}, {"code": "11074", "name": "运筹学", "role": "secondary"}], "moe2022": [{"code": "0701", "name": "数学", "role": "primary"}, {"code": "0812", "name": "计算机科学与技术", "role": "secondary"}], "arxiv": {"primary": ["math.NA"], "secondary": ["cs.MS"]}, "acm_ccs2012": ["Mathematics of computing → Mathematical analysis → Numerical analysis", "Mathematics of computing → Mathematical software"]}
+        topics:
+          - slug: num.linalg
+            name: 数值线性代数与迭代求解
+            aliases: [numerical linear algebra, iterative solver]
+            arxiv_cats: [math.NA, cs.MS]
+            keywords: [numerical linear algebra, matrix decomposition, iterative solver, krylov, preconditioner, conjugate gradient, sparse matrix, singular value, eigenvalue algorithm, lu factorization, 数值线性代数, 矩阵分解, 迭代求解, 预条件, 稀疏矩阵]
+          - slug: num.optim
+            name: 数值优化算法
+            aliases: [numerical optimization, gradient method]
+            arxiv_cats: [math.OC, math.NA]
+            keywords: [numerical optimization, gradient descent, newton method, quasi-newton, interior point, convergence rate, line search, trust region, subgradient, proximal method, 数值优化, 梯度下降, 牛顿法, 内点法, 收敛速度]
+      - slug: design
+        name: 机械设计与可靠性
+        aliases: [machine design, mechanical design]
+        arxiv_cats: [eess.SY, physics.app-ph]
+        keywords: [machine element, gear, bearing, fatigue life, topology optimization, design of experiment, structural design, 机械设计, 齿轮, 轴承, 疲劳寿命, 拓扑优化, 结构设计]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "mixed", "note": "错位：实为机械工程（机械设计）；GB/T 46020/教育部 0802；v1.54 拆树/迁移"}
+        standard_codes: {"gbt13745": [{"code": "46020", "name": "机械设计", "role": "primary"}, {"code": "46015", "name": "机械学", "role": "secondary"}], "moe2022": [{"code": "0802", "name": "机械工程", "role": "primary"}], "arxiv": {"primary": ["eess.SY"], "secondary": ["physics.app-ph"]}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Engineering", "Computer systems organization → Embedded and cyber-physical systems"]}
+        topics:
+          - slug: mec.design
+            name: 机械零件与结构设计
+            aliases: [machine elements, structural design]
+            arxiv_cats: [eess.SY, physics.app-ph]
+            keywords: [machine element, gear, gearbox, bearing, shaft, coupling, spring design, bolted joint, mechanical design, structural design, allowable stress, design of experiment, 机械设计, 齿轮, 轴承, 轴系, 结构设计]
+          - slug: mec.reliability
+            name: 疲劳寿命与可靠性设计
+            aliases: [fatigue, structural reliability]
+            arxiv_cats: [physics.app-ph, eess.SY]
+            keywords: [fatigue, fatigue life, crack growth, s-n curve, fracture mechanics, stress concentration, reliability engineering, weibull, creep, damage accumulation, 疲劳, 裂纹扩展, 断裂力学, 可靠性, 蠕变]
+      - slug: dynamics
+        name: 机械动力学与振动
+        aliases: [machine dynamics, vibration]
+        arxiv_cats: [eess.SY, physics.class-ph]
+        keywords: [vibration, modal analysis, rotor dynamics, multibody dynamics, structural dynamics, damping, resonance, 动力学, 模态分析, 转子动力学, 多体动力学, 阻尼, 共振]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "mixed", "note": "错位：实为机械工程（机械学）；GB/T 46015/教育部 0802；v1.54 拆树/迁移"}
+        standard_codes: {"gbt13745": [{"code": "46015", "name": "机械学", "role": "primary"}, {"code": "13020", "name": "振动与波", "role": "secondary"}], "moe2022": [{"code": "0802", "name": "机械工程", "role": "primary"}], "arxiv": {"primary": ["eess.SY"], "secondary": ["physics.class-ph"]}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Engineering", "Computing methodologies → Modeling and simulation"]}
+        topics:
+          - slug: mec.dynamics
+            name: 结构动力学与模态分析
+            aliases: [structural dynamics, modal analysis]
+            arxiv_cats: [physics.class-ph, eess.SY]
+            keywords: [modal analysis, natural frequency, mode shape, structural dynamics, damping ratio, resonance, harmonic response, transfer path analysis, vibration isolation, 模态分析, 固有频率, 振型, 阻尼比, 共振]
+          - slug: mec.rotor
+            name: 转子动力学与多体系统
+            aliases: [rotor dynamics, multibody dynamics]
+            arxiv_cats: [eess.SY, physics.class-ph]
+            keywords: [rotor dynamics, rotordynamics, unbalance, critical speed, multibody dynamics, bearing stiffness, gyroscopic effect, whirl instability, rotor dynamics, 转子动力学, 不平衡, 临界转速, 多体动力学, 涡动]
+      - slug: flight_dynamics
+        name: 航空器动力学与控制
+        aliases: [flight dynamics, aerospace systems]
+        arxiv_cats: [eess.SY, physics.flu-dyn]
+        keywords: [flight dynamics, aerodynamics, unmanned aerial vehicle, attitude control, trajectory planning, rotorcraft, aeroelasticity, 飞行力学, 空气动力学, 无人机, 姿态控制, 轨迹规划, 旋翼]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "mixed", "note": "错位：实为航空宇航（航空器动力学与控制）；GB/T 59015/教育部 0825；v1.54 拆树/迁移"}
+        standard_codes: {"gbt13745": [{"code": "59015", "name": "航空器结构与设计", "role": "primary"}, {"code": "59035", "name": "飞行器控制、导航技术", "role": "secondary"}], "moe2022": [{"code": "0825", "name": "航空宇航科学与技术", "role": "primary"}], "arxiv": {"primary": ["eess.SY"], "secondary": ["physics.flu-dyn"]}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Aerospace", "Computer systems organization → Real-time systems"]}
+        topics:
+          - slug: mec.flight
+            name: 飞行力学与无人机控制
+            aliases: [flight mechanics, UAV control]
+            arxiv_cats: [eess.SY, physics.flu-dyn]
+            keywords: [flight dynamics, uav, unmanned aerial vehicle, rotorcraft, aerodynamics, attitude control, trajectory planning, aeroelasticity, quadrotor, 飞行力学, 无人机, 旋翼, 空气动力学, 姿态控制, 轨迹规划, 四旋翼]
+      - slug: manufacturing
+        name: 机械制造与加工工艺
+        aliases: [manufacturing, machining]
+        arxiv_cats: [eess.SY, physics.app-ph]
+        keywords: [machining, tool wear, additive manufacturing, surface roughness, CNC, precision machining, welding, 机械制造, 加工工艺, 刀具磨损, 增材制造, 表面粗糙度, 精密加工, 焊接]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "mixed", "note": "错位：实为机械工程（机械制造）；GB/T 46025/教育部 0802；v1.54 拆树/迁移"}
+        standard_codes: {"gbt13745": [{"code": "46025", "name": "机械制造工艺与设备", "role": "primary"}, {"code": "46050", "name": "机械制造自动化", "role": "secondary"}], "moe2022": [{"code": "0802", "name": "机械工程", "role": "primary"}], "arxiv": {"primary": ["eess.SY"], "secondary": ["physics.app-ph"]}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Engineering", "Computer systems organization → Embedded and cyber-physical systems"]}
+        topics:
+          - slug: mec.machining
+            name: 切削加工与精密制造
+            aliases: [machining, precision manufacturing]
+            arxiv_cats: [eess.SY, physics.app-ph]
+            keywords: [machining, cutting force, tool wear, surface roughness, cnc, turning, milling, drilling, grinding, precision machining, chatter, 切削加工, 刀具磨损, 表面粗糙度, 精密制造, 颤振]
+          - slug: mec.am
+            name: 增材制造与成形工艺
+            aliases: [additive manufacturing, 3D printing]
+            arxiv_cats: [physics.app-ph, eess.SY]
+            keywords: [additive manufacturing, 3d printing, selective laser melting, slm, fused deposition, powder bed, laser cladding, weld, welding, casting, forging, 增材制造, 3D打印, 选区激光熔化, 焊接, 铸造]
+      - slug: thermal
+        name: 工程热物理与传热
+        aliases: [heat transfer, thermal engineering]
+        arxiv_cats: [physics.app-ph, physics.flu-dyn]
+        keywords: [heat transfer, conjugate heat, convection, radiation, cooling, thermal management, two-phase flow, heat sink, 传热, 对流, 辐射, 冷却, 热管理, 两相流, 散热器]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "mixed", "note": "错位：实为动力工程及工程热物理；GB/T 47010/教育部 0807；v1.54 拆树/迁移"}
+        standard_codes: {"gbt13745": [{"code": "47010", "name": "工程热物理", "role": "primary"}, {"code": "47020", "name": "热工学", "role": "secondary"}], "moe2022": [{"code": "0807", "name": "动力工程及工程热物理", "role": "primary"}], "arxiv": {"primary": ["physics.app-ph"], "secondary": ["physics.flu-dyn"]}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Engineering", "Computing methodologies → Modeling and simulation"]}
+        topics:
+          - slug: mec.heat
+            name: 传热与热管理
+            aliases: [heat transfer, thermal management]
+            arxiv_cats: [physics.app-ph, physics.flu-dyn]
+            keywords: [heat transfer, conjugate heat, convection, radiation, nature convection, forced convection, heat sink, thermal management, thermal resistance, heat pipe, vapor chamber, two-phase flow, 传热, 对流, 热管理, 散热器, 热阻, 两相流]
+          - slug: mec.fluids
+            name: 流体力学与叶轮机械基础
+            aliases: [fluid dynamics, turbomachinery basic]
+            arxiv_cats: [physics.flu-dyn, physics.app-ph]
+            keywords: [fluid dynamics, turbomachinery, boundary layer, cavitation, impeller, compressor, pump, ventilation, laminar flow, reynolds number, 流体力学, 叶轮, 边界层, 空化, 雷诺数]
+      - slug: mechanism
+        name: 机构学与机器人机械
+        aliases: [mechanisms, compliant mechanisms]
+        arxiv_cats: [eess.SY, cs.RO]
+        keywords: [kinematics, parallel mechanism, compliant mechanism, linkage, degrees of freedom, singularity, workspace, 机构学, 运动学, 并联机构, 柔性机构, 连杆, 自由度, 奇异位形, 工作空间]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "mixed", "note": "错位：实为机械工程（机构学与机器人机械）；GB/T 46015/教育部 0802；v1.54 拆树/迁移"}
+        standard_codes: {"gbt13745": [{"code": "46015", "name": "机械学", "role": "primary"}, {"code": "41310", "name": "控制科学与技术", "role": "secondary"}], "moe2022": [{"code": "0802", "name": "机械工程", "role": "primary"}, {"code": "0811", "name": "控制科学与工程", "role": "secondary"}], "arxiv": {"primary": ["cs.RO"], "secondary": ["eess.SY"]}, "acm_ccs2012": ["Computer systems organization → Embedded and cyber-physical systems → Robotics", "Hardware → Emerging technologies → Electromechanical systems", "Hardware → Emerging technologies → Analysis and design of emerging devices and systems"]}
+        topics:
+          - slug: mec.mechanism
+            name: 机构学与并联机构
+            aliases: [mechanism theory, parallel mechanism]
+            arxiv_cats: [eess.SY, cs.RO]
+            keywords: [parallel mechanism, stewart platform, linkage, four-bar, degrees of freedom, singularity, workspace, grashof, cam mechanism, gear train, 机构学, 并联机构, 连杆, 自由度, 奇异位形, 工作空间]
+          - slug: mec.compliant
+            name: 柔性机构与柔顺设计
+            aliases: [compliant mechanism, flexure design]
+            arxiv_cats: [eess.SY, cs.RO]
+            keywords: [compliant mechanism, flexure hinge, pseudo-rigid-body, topology optimization, compliant joint, flexure bearing, pseudo rigid body, 柔性机构, 柔顺铰链, 柔性轴承, 拓扑优化]
+  - slug: materials
+    name: 材料科学与工程
+    keywords: [thin film, barium titanate, lithium niobate, material, alloy, polymer, ceramic, phase transition, synthesis, microstructure, 材料, 薄膜, 合金, 高分子, 陶瓷, 相变, 合成, 微观组织]
+    aliases: [materials science]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [2]}
+    standard_codes: {"gbt13745": [{"code": "430", "name": "材料科学", "role": "primary"}], "moe2022": [{"code": "0805", "name": "材料科学与工程", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mtrl-sci", "cond-mat.soft"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": []}
+    fields:
+      - slug: optical_materials
+        name: 光电材料
+        aliases: [optical materials]
+        arxiv_cats: [cond-mat.mtrl-sci, physics.optics]
+        keywords: [thin film, barium titanate, lithium niobate, material, electro-optic, nonlinear crystal, photonic material, oxide film, 光电材料, 钛酸钡, 铌酸锂, 电光材料, 非线性晶体, 氧化物薄膜]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "43010", "name": "材料科学基础学科", "role": "primary"}, {"code": "43045", "name": "无机非金属材料", "role": "secondary"}], "moe2022": [{"code": "0805", "name": "材料科学与工程", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mtrl-sci"], "secondary": ["physics.optics"]}, "acm_ccs2012": []}
+        topics:
+          - slug: me.optoelectronic
+            name: 电光与非线性光学材料
+            aliases: [electro-optic materials, nonlinear optical materials]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.optics]
+            keywords: [electro-optic, electrooptic, pockels, lithium niobate, linbo3, barium titanate, batio3, chi2 nonlinear, second harmonic generation, nonlinear coefficient, poling, 电光材料, 铌酸锂, 钛酸钡, 二次谐波, 非线性光学]
+          - slug: me.thin-film
+            name: 光电薄膜与集成材料
+            aliases: [thin film, integrated photonic material]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.optics]
+            keywords: [thin film, epitaxial film, oxide film, plasma enhanced chemical, optical loss thin film, material integration, wafer bonding photonic, 薄膜, 外延薄膜, 氧化物薄膜, 薄膜集成, 光学损耗]
+      - slug: metals
+        name: 金属材料
+        aliases: [metallic materials]
+        arxiv_cats: [cond-mat.mtrl-sci]
+        keywords: [alloy, steel, titanium, precipitation hardening, grain boundary, dislocation, metallography, 金属, 合金, 钢, 钛合金, 析出强化, 晶界, 位错, 金相]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "43040", "name": "金属材料", "role": "primary"}], "moe2022": [{"code": "0805", "name": "材料科学与工程", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mtrl-sci"], "secondary": []}, "acm_ccs2012": []}
+        topics:
+          - slug: me.metals
+            name: 金属合金与组织性能
+            aliases: [alloy, microstructure, metallic materials]
+            arxiv_cats: [cond-mat.mtrl-sci]
+            keywords: [alloy, steel, titanium alloy, aluminum alloy, superalloy, precipitation hardening, grain boundary, dislocation, solid solution, phase diagram, metallography, 金属合金, 钢, 钛合金, 晶界, 位错, 相图, 金相]
+          - slug: me.mechanics-material
+            name: 材料力学行为与断裂
+            aliases: [mechanical behavior, fracture, plasticity]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.app-ph]
+            keywords: [yield strength, plasticity, work hardening, ductility, fracture, toughness, creep, fatigue, nanoindentation, constitutive model, 力学性能, 塑性, 加工硬化, 断裂, 蠕变, 纳米压痕, 本构模型]
+      - slug: polymers
+        name: 高分子材料
+        aliases: [polymer materials]
+        arxiv_cats: [cond-mat.soft, cond-mat.mtrl-sci]
+        keywords: [polymer, copolymer, crosslinking, glass transition, hydrogel, elastomer, 高分子, 共聚物, 交联, 玻璃化转变, 水凝胶, 弹性体]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "43050", "name": "有机高分子材料", "role": "primary"}], "moe2022": [{"code": "0805", "name": "材料科学与工程", "role": "primary"}], "arxiv": {"primary": ["cond-mat.soft"], "secondary": ["cond-mat.mtrl-sci"]}, "acm_ccs2012": []}
+        topics:
+          - slug: me.polymer
+            name: 高分子合成与结构表征
+            aliases: [polymer synthesis, polymer structure]
+            arxiv_cats: [cond-mat.soft, cond-mat.mtrl-sci]
+            keywords: [polymer, copolymer, polymerization, molecular weight, crosslinking, glass transition, hydrogel, elastomer, brush polymer, 高分子, 共聚物, 聚合, 分子量, 交联, 玻璃化转变, 水凝胶]
+          - slug: me.composite
+            name: 复合材料与界面
+            aliases: [composite materials, interface engineering]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.app-ph]
+            keywords: [composite, fiber reinforced, interface, filler, laminate, nanocomposite, volume fraction, delamination, 复合材料, 界面, 纤维增强, 层合板, 脱粘]
+      - slug: ceramics
+        name: 无机非金属与陶瓷
+        aliases: [ceramics, inorganic nonmetallic]
+        arxiv_cats: [cond-mat.mtrl-sci]
+        keywords: [ceramic, sintering, grain growth, piezoelectric ceramic, solid oxide, glass, 陶瓷, 烧结, 晶粒长大, 压电陶瓷, 固体氧化物, 玻璃]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "43045", "name": "无机非金属材料", "role": "primary"}], "moe2022": [{"code": "0805", "name": "材料科学与工程", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mtrl-sci"], "secondary": []}, "acm_ccs2012": []}
+        topics:
+          - slug: me.ceramics
+            name: 陶瓷烧结与显微组织
+            aliases: [ceramic processing, sintering]
+            arxiv_cats: [cond-mat.mtrl-sci]
+            keywords: [ceramic, sintering, grain growth, porosity, densiﬁcation, densiﬁcation, solid oxide, glass ceramic, microstructure evolution, 陶瓷, 烧结, 晶粒长大, 孔隙率, 致密化, 显微组织]
+          - slug: me.piezoelectric
+            name: 压电与介电陶瓷
+            aliases: [piezoelectric ceramics, dielectric ceramics]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.app-ph]
+            keywords: [piezoelectric, dielectric constant, pzt, barium titanate, bnt, knn, electromechanical coupling, dielectric loss, 压电陶瓷, 介电常数, 机电耦合系数, 介电损耗]
+      - slug: energy_materials
+        name: 能源材料
+        aliases: [energy materials, battery materials]
+        arxiv_cats: [cond-mat.mtrl-sci, physics.app-ph]
+        keywords: [cathode, anode, solid electrolyte, lithium, photovoltaic, perovskite solar, electrolyte, battery, 能源材料, 正极, 负极, 固态电解质, 锂电, 钙钛矿太阳能, 光伏]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium", "note": "能源材料按材料体系可另入 GB/T 43040/43045/43050（此处仅列主码 43010）"}
+        standard_codes: {"gbt13745": [{"code": "43010", "name": "材料科学基础学科", "role": "primary"}], "moe2022": [{"code": "0805", "name": "材料科学与工程", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mtrl-sci"], "secondary": ["physics.app-ph"]}, "acm_ccs2012": []}
+        topics:
+          - slug: me.battery
+            name: 电池与储能材料
+            aliases: [battery materials, energy storage materials]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.app-ph]
+            keywords: [cathode, anode, solid electrolyte, lithium, sodium ion, solid-state battery, electrolyte interface, sei, coulombic efficiency, energy density, 电池材料, 正极, 负极, 固态电解质, 锂离子, 库仑效率]
+          - slug: me.solar
+            name: 光伏与光电转换材料
+            aliases: [photovoltaic materials, solar cell materials]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.app-ph]
+            keywords: [photovoltaic, perovskite solar, silicon heterojunction, power conversion efficiency, solar cell, p-i-n, passivation, photoluminescence, 光伏, 钙钛矿太阳能, 太阳能电池, 钝化, 光电转换效率]
+      - slug: computational_materials
+        name: 计算材料学
+        aliases: [computational materials, materials informatics]
+        arxiv_cats: [cond-mat.mtrl-sci, physics.comp-ph, cs.MS]
+        keywords: [density functional theory, molecular dynamics, phase field, first principles, high throughput screening, materials genome, 计算材料, 密度泛函, 分子动力学, 相场, 第一性原理, 高通量筛选]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "43010", "name": "材料科学基础学科", "role": "primary"}, {"code": "11061", "name": "计算数学", "role": "secondary"}], "moe2022": [{"code": "0805", "name": "材料科学与工程", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mtrl-sci"], "secondary": ["physics.comp-ph", "cs.MS"]}, "acm_ccs2012": []}
+        topics:
+          - slug: me.dft-md
+            name: 第一性原理与分子动力学
+            aliases: [first principles, molecular dynamics]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.comp-ph]
+            keywords: [density functional theory, dft, molecular dynamics, pseudopotential, kohn-sham, ab initio, force field, lammps, vasp, band gap calculation, 第一性原理, 密度泛函, 分子动力学, 赝势, 力场]
+          - slug: me.multiscale
+            name: 相场与多尺度模拟
+            aliases: [phase field, multiscale modeling]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.comp-ph]
+            keywords: [phase field, multiscale, kinetic monte carlo, dislocation dynamics, crystal plasticity, thin film growth simulation, 相场, 多尺度, 动力学蒙特卡洛, 位错动力学]
+          - slug: me.materials-informatics
+            name: 材料信息学与高通量筛选
+            aliases: [materials informatics, high throughput screening]
+            arxiv_cats: [cond-mat.mtrl-sci, cs.LG]
+            keywords: [high throughput screening, materials genome, materials database, crystal structure prediction, interatomic potential, machine learning potential, descriptor, 材料信息学, 高通量筛选, 材料数据库, 晶体结构预测, 机器学习势]
+  - slug: physics
+    name: 物理学
+    keywords: [condensed matter, quantum, plasma, thermodynamics, statistical physics, electromagnetism, physics, 凝聚态, 量子, 等离子体, 热力学, 统计物理, 电磁学]
+    aliases: [physics]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [1]}
+    standard_codes: {"gbt13745": [{"code": "140", "name": "物理学", "role": "primary"}, {"code": "170", "name": "地球科学", "role": "secondary"}], "moe2022": [{"code": "0702", "name": "物理学", "role": "primary"}, {"code": "0708", "name": "地球物理学", "role": "secondary"}], "arxiv": {"primary": ["physics.app-ph", "cond-mat.mes-hall", "physics.optics", "quant-ph", "physics.geo-ph", "physics.plasm-ph"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": []}
+    fields:
+      - slug: applied_physics
+        name: 应用物理
+        aliases: [applied physics]
+        arxiv_cats: [physics.app-ph, physics.optics]
+        keywords: [device physics, measurement, semiconductor, instrumentation, applied physics, physical measurement, device characterization, 实验物理, 器件物理, 测量, 半导体, 仪器, 器件表征]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "14080", "name": "应用物理学", "role": "primary"}, {"code": "14030", "name": "光学", "role": "secondary"}], "moe2022": [{"code": "0702", "name": "物理学", "role": "primary"}], "arxiv": {"primary": ["physics.app-ph"], "secondary": ["physics.optics"]}, "acm_ccs2012": []}
+        topics:
+          - slug: phys.applied
+            name: 器件物理与实验测量
+            aliases: [device physics, experimental measurement]
+            arxiv_cats: [physics.app-ph, physics.ins-det]
+            keywords: [device physics, device characterization, measurement setup, temperature dependence, electrical characterization, instrumentation, signal conditioning, device fabrication, 器件物理, 器件表征, 实验测量, 仪器, 电学表征]
+      - slug: condensed
+        name: 凝聚态物理
+        aliases: [condensed matter physics]
+        arxiv_cats: [cond-mat.mes-hall, cond-mat.str-el, cond-mat.supr-con]
+        keywords: [band gap, fermi surface, superconductivity, magnetism, topological phase, strong correlation, condensed matter, 凝聚态, 能隙, 费米面, 超导, 磁性, 拓扑相, 强关联]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "14050", "name": "凝聚态物理学", "role": "primary"}], "moe2022": [{"code": "0702", "name": "物理学", "role": "primary"}], "arxiv": {"primary": ["cond-mat.mes-hall"], "secondary": ["cond-mat.str-el", "cond-mat.supr-con"]}, "acm_ccs2012": []}
+        topics:
+          - slug: phys.condensed
+            name: 关联电子与超导
+            aliases: [correlated electrons, superconductivity]
+            arxiv_cats: [cond-mat.str-el, cond-mat.supr-con]
+            keywords: [superconductivity, high-tc, strongly correlated, mott insulator, fermi surface, spin liquid, magnetism, charge density wave, 超导, 强关联, 莫特绝缘体, 费米面, 自旋液体, 电荷密度波]
+          - slug: phys.topological
+            name: 拓扑物态与输运
+            aliases: [topological matter, quantum transport physics]
+            arxiv_cats: [cond-mat.mes-hall, quant-ph]
+            keywords: [topological insulator, majorana, berry phase, quantum anomalous hall, weyl semimetal, edge state, topological phase, band topology, 拓扑绝缘体, 马约拉纳, 贝里相位, 外尔半金属, 边缘态]
+      - slug: optics_phys
+        name: 光学与光子学（物理）
+        aliases: [optics physics, photonics physics]
+        arxiv_cats: [physics.optics, quant-ph]
+        keywords: [diffraction, interference, metasurface, photonic crystal, nonlinear optics, cavity, optomechanics, 光学, 衍射, 干涉, 超表面, 光子晶体, 非线性光学, 谐振腔, 光机械]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "14030", "name": "光学", "role": "primary"}, {"code": "14015", "name": "理论物理学", "role": "secondary"}], "moe2022": [{"code": "0702", "name": "物理学", "role": "primary"}], "arxiv": {"primary": ["physics.optics"], "secondary": ["quant-ph"]}, "acm_ccs2012": []}
+        topics:
+          - slug: phys.optics
+            name: 超表面与纳米光子学
+            aliases: [metasurface, nanophotonics]
+            arxiv_cats: [physics.optics]
+            keywords: [metasurface, metastructure, nanophotonics, plasmonic, surface plasmon, photonic crystal, nanocavity, near field, 超表面, 纳米光子学, 等离激元, 光子晶体, 纳米腔]
+          - slug: phys.optomech
+            name: 腔光力与非线性光学
+            aliases: [optomechanics, nonlinear optics]
+            arxiv_cats: [physics.optics, quant-ph]
+            keywords: [optomechanics, cavity optomechanics, nonlinear optics, kerr comb, four wave mixing, whispering gallery, soliton comb, 光机械, 腔光力, 非线性光学, 克尔光梳, 四波混频]
+      - slug: quantum_phys
+        name: 量子物理
+        aliases: [quantum physics]
+        arxiv_cats: [quant-ph]
+        keywords: [quantum measurement, decoherence, quantum state, quantum information, quantum simulation, quantum algorithm, 量子物理, 量子测量, 退相干, 量子态, 量子信息, 量子算法]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "14015", "name": "理论物理学", "role": "primary"}, {"code": "14030", "name": "光学", "role": "secondary"}], "moe2022": [{"code": "0702", "name": "物理学", "role": "primary"}], "arxiv": {"primary": ["quant-ph"], "secondary": []}, "acm_ccs2012": []}
+        topics:
+          - slug: phys.quantum
+            name: 量子测量与量子信息基础
+            aliases: [quantum measurement, quantum information theory]
+            arxiv_cats: [quant-ph]
+            keywords: [quantum measurement, decoherence, quantum state tomography, entanglement entropy, quantum channel, quantum error correction, quantum algorithm, 量子测量, 退相干, 量子态层析, 量子纠错, 量子信道]
+      - slug: geophysics
+        name: 地球与空间物理
+        aliases: [geophysics, space physics]
+        arxiv_cats: [physics.geo-ph, physics.space-ph]
+        keywords: [seismology, geomagnetism, gravity field, seismic wave, remote sensing, space weather, earthquake source, 地球物理, 地震学, 地磁, 重力场, 地震波, 遥感, 空间天气]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "17020", "name": "固体地球物理学", "role": "primary"}, {"code": "17025", "name": "空间物理学", "role": "secondary"}], "moe2022": [{"code": "0708", "name": "地球物理学", "role": "primary"}, {"code": "0702", "name": "物理学", "role": "secondary"}], "arxiv": {"primary": ["physics.geo-ph"], "secondary": ["physics.space-ph"]}, "acm_ccs2012": []}
+        topics:
+          - slug: geo.seismology
+            name: 地震学与地球内部探测
+            aliases: [seismology, geophysical inverse problem]
+            arxiv_cats: [physics.geo-ph]
+            keywords: [seismology, seismic wave, earthquake source, earthquake location, gravity field, geomagnetism, geophysical inverse, inversion tomography, 地震学, 地震波, 震源, 重力场, 地磁, 层析成像, 反演]
+          - slug: geo.space
+            name: 空间物理与太阳活动
+            aliases: [space physics, space weather]
+            arxiv_cats: [physics.space-ph]
+            keywords: [space weather, solar wind, magnetosphere, ionosphere, geomagnetic storm, solar activity, radiation belt, 空间天气, 太阳风, 磁层, 电离层, 地磁暴, 辐射带]
+      - slug: plasma
+        name: 等离子体与核物理
+        aliases: [plasma physics, nuclear physics]
+        arxiv_cats: [physics.plasm-ph, nucl-ex, physics.acc-ph]
+        keywords: [plasma, magnetohydrodynamics, fusion, tokamak, neutron, nuclear reaction, particle accelerator, 等离子体, 磁流体, 聚变, 托卡马克, 中子, 核反应, 加速器]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "14055", "name": "等离子体物理学", "role": "primary"}, {"code": "14065", "name": "原子核物理学", "role": "secondary"}], "moe2022": [{"code": "0702", "name": "物理学", "role": "primary"}], "arxiv": {"primary": ["physics.plasm-ph"], "secondary": ["nucl-ex", "physics.acc-ph"]}, "acm_ccs2012": []}
+        topics:
+          - slug: phys.plasma
+            name: 等离子体物理与聚变
+            aliases: [plasma physics, fusion plasma]
+            arxiv_cats: [physics.plasm-ph]
+            keywords: [plasma, magnetohydrodynamics, tokamak, fusion, magnetic confinement, plasma instability, electric discharge, sheath, 等离子体, 磁流体, 托卡马克, 磁约束, 放电, 鞘层]
+          - slug: phys.nuclear
+            name: 核物理与粒子加速器
+            aliases: [nuclear physics, particle accelerator]
+            arxiv_cats: [nucl-ex, physics.acc-ph]
+            keywords: [nuclear reaction, neutron, radioisotope, fission, gamma ray, particle accelerator, beam dynamics, detector physics, 核反应, 中子, 裂变, 伽马射线, 加速器, 束流动力学]
+  - slug: chemistry
+    name: 化学与化工
+    keywords: [molecule, reaction, synthesis, catalyst, spectroscopy, electrochemistry, chemical engineering, 化学, 化工, 分子, 反应, 合成, 催化, 光谱, 电化学]
+    aliases: [chemistry, chemical engineering]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [1, 2]}
+    standard_codes: {"gbt13745": [{"code": "150", "name": "化学", "role": "primary"}, {"code": "530", "name": "化学工程", "role": "secondary"}], "moe2022": [{"code": "0703", "name": "化学", "role": "primary"}, {"code": "0817", "name": "化学工程与技术", "role": "secondary"}], "arxiv": {"primary": ["physics.chem-ph", "q-bio.BM", "cond-mat.mtrl-sci"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": []}
+    fields:
+      - slug: physical_chem
+        name: 物理化学
+        aliases: [physical chemistry]
+        arxiv_cats: [physics.chem-ph, physics.atm-clus]
+        keywords: [thermodynamics, kinetics, electrochemistry, spectroscopy, surface chemistry, quantum chemistry, 反应动力学, 电化学, 光谱, 表面化学, 量子化学, 热力学]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "15030", "name": "物理化学", "role": "primary"}], "moe2022": [{"code": "0703", "name": "化学", "role": "primary"}], "arxiv": {"primary": ["physics.chem-ph"], "secondary": ["physics.atm-clus"]}, "acm_ccs2012": []}
+        topics:
+          - slug: chem.physical
+            name: 反应动力学与电化学
+            aliases: [reaction kinetics, electrochemistry]
+            arxiv_cats: [physics.chem-ph]
+            keywords: [reaction kinetics, activation energy, rate constant, electrochemistry, cyclic voltammetry, overpotential, electrocatalysis, electrode potential, reaction kinetics, 动力学, 活化能, 速率常数, 电化学, 循环伏安, 过电位, 电催化]
+          - slug: chem.spectroscopy
+            name: 光谱与量子化学
+            aliases: [spectroscopy, quantum chemistry]
+            arxiv_cats: [physics.chem-ph, physics.atm-clus]
+            keywords: [spectroscopy, raman, infrared spectrum, nmr, xps, density functional, quantum chemistry, electronic structure calculation, 分子动力学, 光谱, 拉曼, 红外光谱, 核磁, X射线光电子能谱, 量子化学]
+      - slug: cheminformatics
+        name: 化学信息学与计算化学
+        aliases: [cheminformatics, computational chemistry]
+        arxiv_cats: [physics.chem-ph, q-bio.BM, cs.LG]
+        keywords: [cheminformatics, molecular descriptor, QSAR, graph neural network molecule, reaction prediction, retrosynthesis, chemical database, 化学信息学, 分子描述符, 构效关系, 图神经网络分子, 反应预测, 逆合成]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "15030", "name": "物理化学", "role": "primary"}, {"code": "18037", "name": "分子生物学", "role": "secondary"}], "moe2022": [{"code": "0703", "name": "化学", "role": "primary"}], "arxiv": {"primary": ["q-bio.BM"], "secondary": ["physics.chem-ph", "cs.LG"]}, "acm_ccs2012": []}
+        topics:
+          - slug: chem.cheminf
+            name: 分子表示与反应预测
+            aliases: [molecular representation, reaction prediction]
+            arxiv_cats: [physics.chem-ph, cs.LG]
+            keywords: [cheminformatics, molecular descriptor, qsar, molecular graph, graph neural network molecule, reaction prediction, retrosynthesis, chemical database, smiles, sparse autoencoder molecule, 化学信息学, 分子描述符, 构效关系, 分子图, 反应预测, 逆合成]
+      - slug: materials_chem
+        name: 材料化学
+        aliases: [materials chemistry]
+        arxiv_cats: [cond-mat.mtrl-sci, physics.chem-ph]
+        keywords: [nanoparticle, self-assembly, crystal structure, surface functionalization, mof, coordination polymer, 纳米颗粒, 自组装, 晶体结构, 表面修饰, 金属有机框架, 配位聚合物]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "15065", "name": "材料化学", "role": "primary"}], "moe2022": [{"code": "0703", "name": "化学", "role": "primary"}, {"code": "0805", "name": "材料科学与工程", "role": "secondary"}], "arxiv": {"primary": ["cond-mat.mtrl-sci"], "secondary": ["physics.chem-ph"]}, "acm_ccs2012": []}
+        topics:
+          - slug: chem.materials
+            name: 纳米材料与自组装
+            aliases: [nanomaterials, self-assembly]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.chem-ph]
+            keywords: [nanoparticle, nanocrystal, self-assembly, colloidal synthesis, quantum dot, hydrothermal, sol-gel, surfactant, 纳米材料, 自组装, 胶体合成, 量子点, 水热, 溶胶凝胶, 表面活性剂]
+          - slug: chem.mof
+            name: 多孔材料与MOF框架
+            aliases: [porous materials, metal organic frameworks]
+            arxiv_cats: [cond-mat.mtrl-sci, physics.chem-ph]
+            keywords: [metal organic framework, mof, coordination polymer, zeolite, porous material, surface area bet, adsorption isotherm, metal organic framework, 金属有机框架, 配位聚合物, 分子筛, 多孔材料, 比表面积, 吸附]
+      - slug: catalysis
+        name: 催化与化学工程
+        aliases: [catalysis, chemical engineering]
+        arxiv_cats: [physics.chem-ph, cond-mat.mtrl-sci]
+        keywords: [catalyst, catalytic, reactor, selectivity, turnover frequency, process design, distillation, separation, 催化, 催化剂, 反应器, 选择性, 转化频率, 过程设计, 精馏, 分离]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium"}
+        standard_codes: {"gbt13745": [{"code": "15030", "name": "物理化学", "role": "primary"}, {"code": "53024", "name": "化学反应工程", "role": "secondary"}], "moe2022": [{"code": "0817", "name": "化学工程与技术", "role": "primary"}, {"code": "0703", "name": "化学", "role": "secondary"}], "arxiv": {"primary": ["physics.chem-ph"], "secondary": ["cond-mat.mtrl-sci"]}, "acm_ccs2012": []}
+        topics:
+          - slug: chem.catalysis
+            name: 多相与均相催化
+            aliases: [heterogeneous catalysis, homogeneous catalysis]
+            arxiv_cats: [physics.chem-ph, cond-mat.mtrl-sci]
+            keywords: [catalyst, catalytic, heterogeneous catalysis, selectivity, conversion, turnover frequency, catalyst deactivation, coke, single atom catalyst, 催化, 催化剂, 选择性, 转化率, 转化频率, 催化剂失活, 单原子催化]
+          - slug: chem.reactor
+            name: 反应器与过程分离工程
+            aliases: [chemical reactor, separation process]
+            arxiv_cats: [physics.chem-ph, eess.SY]
+            keywords: [reactor, chemical reactor, process design, distillation, membrane separation, adsorption separation, mass transfer, residence time, 反应器, 过程设计, 精馏, 膜分离, 传质, 停留时间]
+          - slug: chem.electrocatalysis
+            name: 电催化与能源转化
+            aliases: [electrocatalysis, energy conversion]
+            arxiv_cats: [physics.chem-ph, cond-mat.mtrl-sci]
+            keywords: [electrocatalysis, oxygen evolution, hydrogen evolution, co2 reduction, fuel cell, electrolyzer, faradaic efficiency, 电催化, 析氧, 析氢, 二氧化碳还原, 燃料电池, 电解槽, 法拉第效率]
+  - slug: info_comm
+    name: 信息与通信工程
+    keywords: [communication, signal processing, coding, wireless, network protocol, antenna, spectrum, modulation, 信息与通信, 通信系统, 信号处理, 编码, 无线通信, 天线, 频谱, 调制]
+    aliases: [information and communication engineering]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [2]}
+    standard_codes: {"gbt13745": [{"code": "510", "name": "电子与通信技术", "role": "primary"}, {"code": "520", "name": "计算机科学技术", "role": "secondary"}], "moe2022": [{"code": "0810", "name": "信息与通信工程", "role": "primary"}], "arxiv": {"primary": ["eess.SP", "cs.NI"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Hardware", "Applied computing", "Networks", "Computing methodologies"]}
+    fields:
+      - slug: comm_systems
+        name: 通信系统
+        aliases: [communication systems]
+        arxiv_cats: [eess.SP, cs.IT]
+        keywords: [modulation, channel, coding, MIMO, synchronization, channel model, channel estimation, bit error rate, equalization, multiplexing, 通信系统, 调制, 信道, 编码, 同步, 多址]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "51050", "name": "通信技术", "role": "primary"}, {"code": "51040", "name": "信息处理技术", "role": "secondary"}], "moe2022": [{"code": "0810", "name": "信息与通信工程", "role": "primary"}], "arxiv": {"primary": ["eess.SP"], "secondary": ["cs.IT"]}, "acm_ccs2012": ["Hardware → Communication hardware, interfaces and storage", "Hardware → Communication hardware, interfaces and storage → Signal processing systems", "Applied computing → Physical sciences and engineering → Telecommunications"]}
+        topics:
+          - slug: comm.modulation
+            name: 调制编码与信道建模
+            aliases: [modulation coding, channel modeling]
+            arxiv_cats: [eess.SP, cs.IT]
+            keywords: [modulation, coding, ldpc, polar code, turbo code, channel coding, channel estimation, channel model, bit error rate, equalization, 调制, 编码, 信道估计, 信道建模, 误码率, 均衡]
+          - slug: comm.mimo
+            name: MIMO与多用户通信
+            aliases: [MIMO, multi-user communication]
+            arxiv_cats: [eess.SP, cs.IT]
+            keywords: [mimo, massive mimo, precoding, beamforming, spatial multiplexing, multi-user, non-orthogonal multiple access, noma, signal detection, MIMO, 大规模MIMO, 预编码, 波束成形, 多用户, 多址]
+      - slug: wireless
+        name: 无线通信与频谱
+        aliases: [wireless communication, radio access]
+        arxiv_cats: [eess.SP, cs.IT, eess.SY]
+        keywords: [wireless, antenna, propagation, spectrum, 5G, 6G, OFDM, radio resource, wireless channel, 无线通信, 天线, 传播, 频谱, 射频资源]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "51050", "name": "通信技术", "role": "primary"}, {"code": "51070", "name": "雷达工程", "role": "secondary"}], "moe2022": [{"code": "0810", "name": "信息与通信工程", "role": "primary"}], "arxiv": {"primary": ["eess.SP"], "secondary": ["cs.IT", "eess.SY"]}, "acm_ccs2012": ["Networks → Network types → Wireless access networks", "Networks → Network components → Wireless access points, base stations and infrastructure", "Hardware → Communication hardware, interfaces and storage", "Applied computing → Physical sciences and engineering → Telecommunications"]}
+        topics:
+          - slug: comm.wireless
+            name: 无线信道传播与射频资源
+            aliases: [wireless channel, radio resource management]
+            arxiv_cats: [eess.SP, eess.SY]
+            keywords: [wireless channel, propagation, path loss, small scale fading, ofdm, ofdma, subcarrier, spectral efficiency, radio resource, resource allocation, 无线电, 无线信道, 传播, 衰落, 正交频分复用, 频谱效率, 资源分配]
+          - slug: comm.antenna
+            name: 天线与射频前端
+            aliases: [antenna design, RF front end]
+            arxiv_cats: [eess.SP, physics.app-ph]
+            keywords: [antenna, antenna array, patch antenna, metamaterial absorber, radar cross section, s-parameter, rf front end, antenna array, 天线, 阵列天线, 微带天线, 超材料, 雷达散射截面, 射频前端]
+      - slug: networking_protocol
+        name: 通信网络与协议
+        aliases: [communication networking, network protocols]
+        arxiv_cats: [cs.NI, eess.SP]
+        keywords: [protocol, mac protocol, scheduling, handover, network slice, internet of things, satellite network, network protocol, 通信网络, 协议, 媒体访问控制, 调度, 切换, 网络切片, 物联网, 卫星网络]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "51050", "name": "通信技术", "role": "primary"}, {"code": "52030", "name": "计算机系统结构", "role": "secondary"}], "moe2022": [{"code": "0810", "name": "信息与通信工程", "role": "primary"}], "arxiv": {"primary": ["cs.NI"], "secondary": ["eess.SP"]}, "acm_ccs2012": ["Networks → Network protocols", "Networks → Network architectures", "Networks → Network services"]}
+        topics:
+          - slug: comm.mac
+            name: MAC协议与资源调度
+            aliases: [MAC protocol, resource scheduling]
+            arxiv_cats: [cs.NI, eess.SP]
+            keywords: [mac protocol, contention, scheduling, handover, network slice, qos, admission control, wireless access, 媒体访问控制, 切换, 网络切片, 接入控制, 服务质量]
+          - slug: comm.iot
+            name: 物联网与低功耗广域网
+            aliases: [IoT networking, low power wide area]
+            arxiv_cats: [cs.NI, eess.SP]
+            keywords: [iot, internet of things, nb-iot, lorawan, bluetooth low energy, zigbee, tag, rfid, energy harvesting sensor, 物联网, 低功耗广域网, 射频识别, 能量采集]
+      - slug: electromagnetics
+        name: 电磁场与微波技术
+        aliases: [electromagnetics, microwave engineering]
+        arxiv_cats: [eess.SP, physics.app-ph]
+        keywords: [electromagnetic, microwave, radar, waveguide component, metamaterial, computational electromagnetics, antenna theory, 电磁场, 微波, 雷达, 波导, 超材料, 计算电磁学]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium", "note": "ACM CCS 对电磁场与微波理论覆盖很弱；以 GB/T/arXiv 为主"}
+        standard_codes: {"gbt13745": [{"code": "14040", "name": "无线电物理", "role": "primary"}, {"code": "51070", "name": "雷达工程", "role": "secondary"}], "moe2022": [{"code": "0810", "name": "信息与通信工程", "role": "primary"}], "arxiv": {"primary": ["eess.SP"], "secondary": ["physics.app-ph"]}, "acm_ccs2012": ["Hardware → Communication hardware, interfaces and storage", "Applied computing → Physical sciences and engineering → Electronics", "Applied computing → Physical sciences and engineering → Telecommunications"]}
+        topics:
+          - slug: em.microwave
+            name: 微波毫米波器件与雷达
+            aliases: [microwave devices, radar]
+            arxiv_cats: [eess.SP, physics.app-ph]
+            keywords: [microwave, millimeter wave component, radar, radar signal, filter microstrip, waveguide component, metamaterial, frequency selective surface, computational electromagnetics, 微波, 毫米波, 雷达, 波导, 超材料, 频率选择表面, 计算电磁学]
+      - slug: signal_proc
+        name: 信号处理
+        aliases: [signal processing]
+        arxiv_cats: [eess.SP, eess.AS]
+        keywords: [filter, Fourier transform, estimation, detection, adaptive filter, spectral analysis, sensor array, 信号处理, 滤波器, 傅里叶变换, 估计, 检测, 自适应滤波, 谱分析, 传感器阵列]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "51040", "name": "信息处理技术", "role": "primary"}, {"code": "51050", "name": "通信技术", "role": "secondary"}], "moe2022": [{"code": "0810", "name": "信息与通信工程", "role": "primary"}], "arxiv": {"primary": ["eess.SP"], "secondary": ["eess.AS"]}, "acm_ccs2012": ["Hardware → Communication hardware, interfaces and storage → Signal processing systems → Digital signal processing", "Computing methodologies → Artificial intelligence → Natural language processing → Speech recognition", "Applied computing → Physical sciences and engineering → Telecommunications"]}
+        topics:
+          - slug: sp.filter
+            name: 滤波与谱分析
+            aliases: [filtering, spectral analysis]
+            arxiv_cats: [eess.SP]
+            keywords: [adaptive filter, kalman filter, wiener filter, spectral analysis, fourier transform, wavelet transform, sampling rate, narrowband interference, 滤波器, 自适应滤波, 卡尔曼滤波, 谱分析, 小波变换, 采样率]
+          - slug: sp.sensor-array
+            name: 阵列信号处理与波束形成
+            aliases: [array signal processing, beamforming]
+            arxiv_cats: [eess.SP]
+            keywords: [array signal processing, beamforming, direction of arrival, doa, spatial spectrum, sensor array, matched field, 阵列信号处理, 波束形成, 到达方向, 空间谱, 传感器阵列]
+          - slug: sp.speech
+            name: 语音与音频处理
+            aliases: [speech processing, audio signal processing]
+            arxiv_cats: [eess.AS, eess.SP]
+            keywords: [speech recognition, speech enhancement, speech synthesis, audio codec, acoustic echo cancellation, source separation, voice activity, 语音识别, 语音增强, 音频编解码, 回声消除, 声源分离]
+  - slug: control
+    name: 控制科学与工程
+    keywords: [control, feedback, stability, state estimation, autonomous system, robotics, industrial automation, 控制, 反馈, 稳定性, 状态估计, 自主系统, 机器人, 工业自动化]
+    aliases: [control engineering]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [2]}
+    standard_codes: {"gbt13745": [{"code": "413", "name": "信息与系统科学相关工程与技术", "role": "primary"}, {"code": "120", "name": "信息科学与系统科学", "role": "secondary"}], "moe2022": [{"code": "0811", "name": "控制科学与工程", "role": "primary"}], "arxiv": {"primary": ["eess.SY", "cs.RO"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Computing methodologies", "Mathematics of computing", "Applied computing", "Computer systems organization", "Information systems"]}
+    fields:
+      - slug: control_theory
+        name: 控制理论
+        aliases: [control theory]
+        arxiv_cats: [eess.SY, math.OC]
+        keywords: [control, optimization, scheduling, feedback, stability analysis, optimal control, model predictive control, state feedback, robust control, 控制理论, 稳定性分析, 最优控制, 模型预测控制, 状态反馈, 鲁棒控制]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "12030", "name": "控制理论", "role": "primary"}, {"code": "41310", "name": "控制科学与技术", "role": "secondary"}], "moe2022": [{"code": "0811", "name": "控制科学与工程", "role": "primary"}], "arxiv": {"primary": ["eess.SY"], "secondary": ["math.OC"]}, "acm_ccs2012": ["Computing methodologies → Artificial intelligence → Control methods → Computational control theory", "Mathematics of computing → Mathematical analysis → Mathematical optimization", "Applied computing → Physical sciences and engineering → Engineering"]}
+        topics:
+          - slug: ctrl.mpc
+            name: 模型预测与最优控制
+            aliases: [model predictive control, optimal control]
+            arxiv_cats: [eess.SY, math.OC]
+            keywords: [model predictive control, mpc, optimal control, lqr, receding horizon, constraint handling, trajectory optimization, dynamic programming, 模型预测控制, 最优控制, 滚动时域, 轨迹优化, 动态规划]
+          - slug: ctrl.robust
+            name: 鲁棒与自适应控制
+            aliases: [robust control, adaptive control]
+            arxiv_cats: [eess.SY, math.OC]
+            keywords: [robust control, h-infinity, adaptive control, sliding mode control, lyapunov stability, disturbance observer, state feedback, gain scheduling, 鲁棒控制, 自适应控制, 滑模控制, 李雅普诺夫稳定性, 干扰观测器]
+      - slug: robotics_ctrl
+        name: 机器人学与控制
+        aliases: [robotics, robot control]
+        arxiv_cats: [cs.RO, eess.SY]
+        keywords: [robot, manipulator, grasping, mobile robot, SLAM, trajectory tracking, kinematics control, humanoid, 机器人, 机械臂, 抓取, 移动机器人, 轨迹跟踪, 人形机器人]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "41310", "name": "控制科学与技术", "role": "primary"}, {"code": "52020", "name": "人工智能", "role": "secondary"}], "moe2022": [{"code": "0811", "name": "控制科学与工程", "role": "primary"}], "arxiv": {"primary": ["cs.RO"], "secondary": ["eess.SY"]}, "acm_ccs2012": ["Computer systems organization → Embedded and cyber-physical systems → Robotics → Robotic control", "Computer systems organization → Embedded and cyber-physical systems → Robotics → Robotic autonomy"]}
+        topics:
+          - slug: ctrl.robot-manip
+            name: 机械臂运动控制与抓取
+            aliases: [manipulator control, robotic grasping]
+            arxiv_cats: [cs.RO, eess.SY]
+            keywords: [manipulator, robot arm, end effector, inverse kinematics, grasping, grasp planning, dexterous hand, impedance control, force control, 机械臂, 末端执行器, 逆运动学, 抓取, 灵巧手, 阻抗控制, 力控制]
+          - slug: ctrl.mobile-robot
+            name: 移动机器人与定位建图
+            aliases: [mobile robot, SLAM, navigation]
+            arxiv_cats: [cs.RO]
+            keywords: [mobile robot, slam, localization, path planning, navigation, lidar odometry, visual slam, obstacle avoidance, 移动机器人, 定位建图, 路径规划, 导航, 避障]
+      - slug: autonomous
+        name: 自主系统与自动驾驶
+        aliases: [autonomous systems, autonomous driving]
+        arxiv_cats: [cs.RO, eess.SY, cs.CV]
+        keywords: [autonomous driving, perception, planning decision, vehicle control, multi-agent coordination, simulation environment, 自动驾驶, 感知, 规划决策, 车辆控制, 多智能体协同, 仿真环境]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "41310", "name": "控制科学与技术", "role": "primary"}, {"code": "58070", "name": "交通运输系统工程", "role": "secondary"}], "moe2022": [{"code": "0811", "name": "控制科学与工程", "role": "primary"}], "arxiv": {"primary": ["cs.RO"], "secondary": ["eess.SY", "cs.CV"]}, "acm_ccs2012": ["Computer systems organization → Embedded and cyber-physical systems → Robotics → Robotic autonomy", "Computing methodologies → Artificial intelligence → Computer vision", "Computer systems organization → Embedded and cyber-physical systems"]}
+        topics:
+          - slug: auto.driving
+            name: 自动驾驶感知与规划决策
+            aliases: [autonomous driving, perception planning]
+            arxiv_cats: [cs.RO, cs.CV, eess.SY]
+            keywords: [autonomous driving, perception, planning decision, behavior planning, trajectory prediction, motion planning, end-to-end driving, bird eye view, 自动驾驶, 感知, 规划决策, 行为规划, 轨迹预测, 运动规划]
+          - slug: auto.multi-agent
+            name: 多智能体协同与编队
+            aliases: [multi-agent coordination, formation control]
+            arxiv_cats: [eess.SY, cs.RO]
+            keywords: [multi-agent coordination, formation control, consensus control, flocking, swarm, distributed control, consensus algorithm, multi-agent system, 多智能体协同, 编队控制, 一致性控制, 集群, 分布式控制]
+      - slug: system_identification
+        name: 系统辨识与学习控制
+        aliases: [system identification, learning control]
+        arxiv_cats: [eess.SY, cs.LG]
+        keywords: [system identification, parameter estimation, data-driven control, reinforcement learning control, iterative learning control, transfer function, 状态空间辨识, 系统辨识, 参数估计, 学习控制, 迭代学习, 传递函数]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "12030", "name": "控制理论", "role": "primary"}, {"code": "41310", "name": "控制科学与技术", "role": "secondary"}], "moe2022": [{"code": "0811", "name": "控制科学与工程", "role": "primary"}], "arxiv": {"primary": ["eess.SY"], "secondary": ["cs.LG"]}, "acm_ccs2012": ["Computing methodologies → Machine learning", "Computing methodologies → Artificial intelligence → Control methods", "Mathematics of computing → Probability and statistics"]}
+        topics:
+          - slug: ctrl.sysid
+            name: 系统辨识与学习控制
+            aliases: [system identification, learning-based control]
+            arxiv_cats: [eess.SY, cs.LG]
+            keywords: [system identification, parameter estimation, state space identification, transfer function estimation, reinforcement learning control, iterative learning control, data-driven control, online identification, 系统辨识, 参数估计, 状态空间辨识, 传递函数辨识, 学习控制, 迭代学习控制, 数据驱动控制]
+      - slug: industrial_ctrl
+        name: 工业控制与自动化
+        aliases: [industrial automation, process control]
+        arxiv_cats: [eess.SY]
+        keywords: [industrial control, PLC, SCADA, process control, PID control, fault diagnosis, digital twin, manufacturing execution, 工业控制, 可编程逻辑控制器, 过程控制, PID, 故障诊断, 数字孪生, 制造执行系统]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "41310", "name": "控制科学与技术", "role": "primary"}, {"code": "52060", "name": "计算机应用", "role": "secondary"}], "moe2022": [{"code": "0811", "name": "控制科学与工程", "role": "primary"}], "arxiv": {"primary": ["eess.SY"], "secondary": []}, "acm_ccs2012": ["Information systems → Information systems applications → Process control systems", "Computer systems organization → Real-time systems", "Computer systems organization → Embedded and cyber-physical systems"]}
+        topics:
+          - slug: ctrl.process
+            name: 过程控制与回路整定
+            aliases: [process control, control loop tuning]
+            arxiv_cats: [eess.SY]
+            keywords: [process control, pid control, plc, control loop, loop tuning, cascade control, feedforward control, scada, 过程控制, PID, 回路整定, 串级控制, 前馈控制]
+          - slug: ctrl.fault
+            name: 故障诊断与容错控制
+            aliases: [fault diagnosis, fault tolerant control]
+            arxiv_cats: [eess.SY]
+            keywords: [fault diagnosis, fault detection, fault tolerant control, anomaly detection, residual generation, sensor fault, condition monitoring, digital twin, 故障诊断, 故障检测, 容错控制, 异常检测, 状态监测, 数字孪生]
+  - slug: energy
+    name: 能源与动力工程
+    keywords: [power system, energy conversion, renewable energy, combustion, turbine, grid, energy engineering, 能源动力, 电力系统, 能量转换, 可再生能源, 燃烧, 透平, 电网]
+    aliases: [energy engineering]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [2]}
+    standard_codes: {"gbt13745": [{"code": "470", "name": "动力与电气工程", "role": "primary"}, {"code": "480", "name": "能源科学技术", "role": "secondary"}], "moe2022": [{"code": "0807", "name": "动力工程及工程热物理", "role": "primary"}, {"code": "0858", "name": "能源动力", "role": "secondary"}], "arxiv": {"primary": ["eess.SY", "physics.app-ph", "physics.flu-dyn"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Hardware", "Networks", "Applied computing", "Computing methodologies"]}
+    fields:
+      - slug: power_systems
+        name: 电力系统
+        aliases: [power systems]
+        arxiv_cats: [eess.SY]
+        keywords: [power grid, renewable, dispatch, wind farm, power delivery, power supply, microgrid, energy storage, 电力系统, 电网, 可再生能源, 调度, 风电场, 微电网, 储能]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "47040", "name": "电气工程", "role": "primary"}, {"code": "48080", "name": "能源系统工程", "role": "secondary"}], "moe2022": [{"code": "0808", "name": "电气工程", "role": "primary"}, {"code": "0807", "name": "动力工程及工程热物理", "role": "secondary"}], "arxiv": {"primary": ["eess.SY"], "secondary": []}, "acm_ccs2012": ["Hardware → Power and energy → Energy distribution", "Hardware → Power and energy → Energy generation and storage", "Networks → Network types → Cyber-physical networks"]}
+        topics:
+          - slug: energy.microgrid
+            name: 微电网与并网调度
+            aliases: [microgrid, grid dispatch]
+            arxiv_cats: [eess.SY]
+            keywords: [microgrid, islanded operation, grid dispatch, demand response, peer to peer, energy storage dispatch, distributed generation, scheduling optimization energy, 微电网, 孤岛运行, 电力调度, 需求响应, 能量管理, 分布式发电]
+          - slug: energy.resilience
+            name: 电力系统弹性与故障恢复
+            aliases: [power system resilience, restoration]
+            arxiv_cats: [eess.SY]
+            keywords: [resilience, restoration, fault recovery, blackout, cascading failure, hardening, outage, resilience metric, 弹性, 恢复, 故障恢复, 停电, 连锁故障, 中断]
+      - slug: renewable
+        name: 新能源与储能
+        aliases: [renewable energy, energy storage systems]
+        arxiv_cats: [physics.app-ph, eess.SY]
+        keywords: [photovoltaic system, wind turbine, energy storage, fuel cell, hydrogen, converter control, renewable, 光伏系统, 风力机, 储能, 燃料电池, 电解水制氢, 变流器控制, 可再生能源]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "48060", "name": "一次能源", "role": "primary"}, {"code": "48040", "name": "储能技术", "role": "secondary"}], "moe2022": [{"code": "0807", "name": "动力工程及工程热物理", "role": "primary"}, {"code": "0858", "name": "能源动力", "role": "secondary"}], "arxiv": {"primary": ["physics.app-ph"], "secondary": ["eess.SY"]}, "acm_ccs2012": ["Hardware → Power and energy → Energy generation and storage → Renewable energy", "Hardware → Power and energy → Energy generation and storage → Reusable energy storage", "Hardware → Power and energy → Energy generation and storage → Fuel-based energy"]}
+        topics:
+          - slug: energy.pv-wind
+            name: 光伏与风电系统
+            aliases: [photovoltaic system, wind energy conversion]
+            arxiv_cats: [physics.app-ph, eess.SY]
+            keywords: [photovoltaic system, pv system, maximum power point, mppt, wind turbine, wind farm, converter control, grid connected inverter, 光伏系统, 最大功率点, 风力机, 风电场, 变流器控制, 并网逆变器]
+          - slug: energy.storage
+            name: 电池储能与氢能
+            aliases: [battery energy storage, hydrogen energy]
+            arxiv_cats: [eess.SY, physics.app-ph]
+            keywords: [battery energy storage, energy storage system, battery management, state of charge, state of health, fuel cell, hydrogen, electrolyzer, 储能, 电池管理, 荷电状态, 健康状态, 燃料电池, 氢能, 电解槽]
+      - slug: combustion
+        name: 燃烧学
+        aliases: [combustion, combustion science]
+        arxiv_cats: [physics.flu-dyn, physics.chem-ph]
+        keywords: [combustion, flame, ignition, emission, soot, burner, premixed, 燃烧, 火焰, 点火, 排放, 碳烟, 燃烧器, 预混]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium", "note": "ACM CCS 不覆盖燃烧物理；仅 Engineering/Modeling and simulation（弱）"}
+        standard_codes: {"gbt13745": [{"code": "47010", "name": "工程热物理", "role": "primary"}, {"code": "48010", "name": "能源化学", "role": "secondary"}], "moe2022": [{"code": "0807", "name": "动力工程及工程热物理", "role": "primary"}], "arxiv": {"primary": ["physics.flu-dyn"], "secondary": ["physics.chem-ph"]}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Engineering", "Computing methodologies → Modeling and simulation"]}
+        topics:
+          - slug: energy.combustion
+            name: 层流/湍流燃烧与排放
+            aliases: [turbulent combustion, emissions]
+            arxiv_cats: [physics.flu-dyn, physics.chem-ph]
+            keywords: [combustion, flame, premixed flame, laminar flame speed, turbulent combustion, ignition, soot, nox, emission, burner, 燃烧, 火焰, 点火, 碳烟, 氮氧化物, 排放]
+      - slug: thermal_eng
+        name: 动力机械与热能工程
+        aliases: [turbomachinery, thermal power engineering]
+        arxiv_cats: [physics.app-ph, eess.SY]
+        keywords: [gas turbine, steam turbine, compressor, boiler, combined cycle, heat exchanger, thermal efficiency, engine, 燃气轮机, 汽轮机, 压缩机, 锅炉, 联合循环, 换热器, 循环效率, 发动机]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "ACM CCS 对热能工程覆盖弱；仅 Engineering/Power and energy（弱）"}
+        standard_codes: {"gbt13745": [{"code": "47030", "name": "动力机械工程", "role": "primary"}, {"code": "47020", "name": "热工学", "role": "secondary"}], "moe2022": [{"code": "0807", "name": "动力工程及工程热物理", "role": "primary"}], "arxiv": {"primary": ["physics.app-ph"], "secondary": ["eess.SY"]}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Engineering", "Hardware → Power and energy"]}
+        topics:
+          - slug: energy.turbomachinery
+            name: 燃气轮机与循环效率
+            aliases: [gas turbine, power cycle]
+            arxiv_cats: [physics.app-ph, eess.SY]
+            keywords: [gas turbine, steam turbine, compressor, combined cycle, thermal efficiency, boiler, heat exchanger, rankine cycle, 燃气轮机, 汽轮机, 压缩机, 联合循环, 换热器, 朗肯循环]
+          - slug: energy.engine
+            name: 内燃机与动力传动
+            aliases: [internal combustion engine, powertrain]
+            arxiv_cats: [physics.app-ph, eess.SY]
+            keywords: [internal combustion engine, engine, combustion engine, turbocharging, exhaust, powertrain, hybrid powertrain, emission control, 内燃机, 涡轮增压, 排气, 动力传动, 混合动力, 排放控制]
+  - slug: civil_env
+    name: 土木工程与环境工程
+    keywords: [structural engineering, geotechnical, concrete, seismic, water treatment, transportation, construction, 土木工程, 环境工程, 结构工程, 岩土, 混凝土, 抗震, 水处理, 交通, 施工]
+    aliases: [civil engineering, environmental engineering]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "土木+环境+交通三学科并入（GB/T 560/610/580；教育部 0814/0830/0823）；门类级并列映射", "oecd_ford": [2]}
+    standard_codes: {"gbt13745": [{"code": "560", "name": "土木建筑工程", "role": "primary"}, {"code": "610", "name": "环境科学技术及资源科学技术", "role": "secondary"}, {"code": "580", "name": "交通运输工程", "role": "secondary"}], "moe2022": [{"code": "0814", "name": "土木工程", "role": "primary"}, {"code": "0830", "name": "环境科学与工程", "role": "secondary"}, {"code": "0823", "name": "交通运输工程", "role": "secondary"}], "arxiv": {"primary": ["physics.app-ph", "physics.geo-ph", "eess.SY"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Applied computing", "Computing methodologies", "Computer systems organization"]}
+    fields:
+      - slug: structures
+        name: 结构与防灾
+        aliases: [structural engineering, disaster prevention]
+        arxiv_cats: [physics.app-ph, eess.SY]
+        keywords: [reinforced concrete, seismic design, steel structure, structural health monitoring, finite element structure, load bearing, 结构工程, 钢筋混凝土, 抗震设计, 钢结构, 结构健康监测, 承载力]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "arXiv 无土木工程主类目，借 physics.app-ph/eess.SY；CCS 仅 Engineering（弱）；非官方映射"}
+        standard_codes: {"gbt13745": [{"code": "56030", "name": "工程结构", "role": "primary"}, {"code": "56035", "name": "土木建筑结构", "role": "secondary"}], "moe2022": [{"code": "0814", "name": "土木工程", "role": "primary"}], "arxiv": {"primary": ["physics.app-ph"], "secondary": ["eess.SY"]}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Engineering"]}
+        topics:
+          - slug: civil.structures
+            name: 结构分析与设计
+            aliases: [structural analysis, concrete structures]
+            arxiv_cats: [physics.app-ph, eess.SY]
+            keywords: [reinforced concrete, steel structure, structural analysis, load bearing, bridges, structural design, finite element structure, beam column, 结构分析, 钢筋混凝土, 钢结构, 承载力, 梁柱, 桥梁]
+          - slug: civil.seismic
+            name: 抗震与结构健康监测
+            aliases: [seismic engineering, structural health monitoring]
+            arxiv_cats: [physics.app-ph, eess.SY]
+            keywords: [seismic design, earthquake, structural health monitoring, damage detection, vibration shm, seismic fragility, base isolation, damping device, 抗震, 地震, 结构健康监测, 损伤识别, 隔震, 阻尼器]
+      - slug: geotech
+        name: 岩土与地下工程
+        aliases: [geotechnical engineering]
+        arxiv_cats: [physics.geo-ph]
+        keywords: [soil mechanics, foundation, slope stability, tunnel, constitutive model soil, ground improvement, 岩土工程, 土力学, 基础, 边坡稳定, 隧道, 地基处理]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "medium", "note": "arXiv 借 physics.geo-ph；CCS 借 Earth and atmospheric sciences（弱）"}
+        standard_codes: {"gbt13745": [{"code": "56015", "name": "土木建筑工程基础学科", "role": "primary"}, {"code": "17050", "name": "地质学", "role": "secondary"}], "moe2022": [{"code": "0814", "name": "土木工程", "role": "primary"}], "arxiv": {"primary": ["physics.geo-ph"], "secondary": []}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Earth and atmospheric sciences"]}
+        topics:
+          - slug: civil.geotech
+            name: 土力学与地基基础
+            aliases: [soil mechanics, foundation engineering]
+            arxiv_cats: [physics.geo-ph]
+            keywords: [soil mechanics, foundation, bearing capacity, consolidation, slope stability, shear strength, ground improvement, pile foundation, 土力学, 地基, 承载力, 固结, 边坡稳定, 抗剪强度, 桩基]
+          - slug: civil.tunnel
+            name: 隧道与地下结构
+            aliases: [tunnelling, underground structures]
+            arxiv_cats: [physics.geo-ph]
+            keywords: [tunnel, tunnelling, shield tunneling, excavation, rock mass, lining, subsidence, underground structure, 隧道, 盾构, 开挖, 岩体, 衬砌, 沉降, 地下结构]
+      - slug: environmental
+        name: 环境工程
+        aliases: [environmental engineering]
+        arxiv_cats: [physics.app-ph, physics.chem-ph]
+        keywords: [wastewater, water treatment, air pollution, adsorption, membrane bioreactor, environmental remediation, carbon emission, 环境工程, 污水处理, 空气污染, 吸附, 膜生物反应器, 环境修复, 碳排放]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "arXiv 无环境工程主类目，借 physics.app-ph/physics.chem-ph；CCS 仅 Earth and atmospheric sciences（弱）"}
+        standard_codes: {"gbt13745": [{"code": "61030", "name": "环境工程学", "role": "primary"}, {"code": "61020", "name": "环境学", "role": "secondary"}], "moe2022": [{"code": "0830", "name": "环境科学与工程", "role": "primary"}, {"code": "0814", "name": "土木工程", "role": "secondary"}], "arxiv": {"primary": ["physics.app-ph"], "secondary": ["physics.chem-ph"]}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Earth and atmospheric sciences", "Computing methodologies → Modeling and simulation"]}
+        topics:
+          - slug: civil.water
+            name: 水处理与污水资源化
+            aliases: [water treatment, wastewater treatment]
+            arxiv_cats: [physics.app-ph, physics.chem-ph]
+            keywords: [wastewater, water treatment, membrane bioreactor, adsorption, nutrient removal, desalination, activated sludge, disinfection, 污水处理, 水处理, 膜生物反应器, 吸附, 脱氮除磷, 海水淡化, 活性污泥]
+          - slug: civil.air
+            name: 大气污染与碳减排
+            aliases: [air pollution, carbon emission]
+            arxiv_cats: [physics.chem-ph, physics.app-ph]
+            keywords: [air pollution, pm2.5, atmospheric chemistry, carbon emission, decarbonization, co2 capture, emission inventory, vehicular emission, 空气污染, 大气化学, 碳排放, 碳捕集, 排放清单, 机动车排放]
+      - slug: transport
+        name: 交通运输工程
+        aliases: [transportation engineering]
+        arxiv_cats: [eess.SY, cs.AI]
+        keywords: [traffic flow, transportation network, traffic signal, rail transit, pavement, route planning, 交通流, 交通网络, 交通信号, 轨道交通, 路面, 路径规划]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "arXiv 借 eess.SY；CCS 借 Engineering（弱）"}
+        standard_codes: {"gbt13745": [{"code": "58070", "name": "交通运输系统工程", "role": "primary"}, {"code": "58010", "name": "道路工程", "role": "secondary"}], "moe2022": [{"code": "0823", "name": "交通运输工程", "role": "primary"}, {"code": "0814", "name": "土木工程", "role": "secondary"}], "arxiv": {"primary": ["eess.SY"], "secondary": ["cs.AI"]}, "acm_ccs2012": ["Applied computing → Physical sciences and engineering → Engineering", "Computer systems organization → Embedded and cyber-physical systems"]}
+        topics:
+          - slug: civil.traffic
+            name: 交通流与信号控制
+            aliases: [traffic flow, traffic signal control]
+            arxiv_cats: [eess.SY, cs.AI]
+            keywords: [traffic flow, transportation network, traffic signal, traffic assignment, congestion, traffic control, od matrix, traffic simulation, 交通流, 交通网络, 交通信号, 交通分配, 拥堵, 交通仿真]
+          - slug: civil.transit
+            name: 轨道与路面交通工程
+            aliases: [rail transit, pavement engineering]
+            arxiv_cats: [eess.SY, physics.app-ph]
+            keywords: [rail transit, metro, high speed rail, pavement, route planning, public transit, vehicle routing, traffic safety, 轨道交通, 地铁, 路面, 路径规划, 公交, 交通安全]
+  - slug: biomedical
+    name: 生物医学工程
+    keywords: [biomedical, medical imaging, biomechanics, neural engineering, biosignal, 生物医学, 医学影像, 生物力学, 神经工程, 生物信号, 生物信息]
+    aliases: [biomedical engineering]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "跨工学/理学/医学；以 41660/0831 为主", "oecd_ford": [2, 3]}
+    standard_codes: {"gbt13745": [{"code": "416", "name": "自然科学相关工程与技术", "role": "primary"}, {"code": "180", "name": "生物学", "role": "secondary"}, {"code": "320", "name": "临床医学", "role": "secondary"}], "moe2022": [{"code": "0831", "name": "生物医学工程", "role": "primary"}, {"code": "0710", "name": "生物学", "role": "secondary"}, {"code": "1001", "name": "基础医学", "role": "secondary"}, {"code": "1002", "name": "临床医学", "role": "secondary"}], "arxiv": {"primary": ["eess.IV", "eess.SP", "physics.bio-ph", "q-bio.QM"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Computing methodologies", "Applied computing", "Hardware", "Computer systems organization"]}
+    fields:
+      - slug: biomedical_imaging
+        name: 生物医学影像
+        aliases: [biomedical imaging]
+        arxiv_cats: [eess.IV, q-bio.QM]
+        keywords: [imaging, OCT, microscopy, diagnosis, image reconstruction, medical image segmentation, computed tomography, MRI, 医学影像, 光学相干断层, 显微镜, 诊断, 图像重建, 医学图像分割]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "41660", "name": "生物医学工程学", "role": "primary"}, {"code": "32011", "name": "临床诊断学", "role": "secondary"}], "moe2022": [{"code": "0831", "name": "生物医学工程", "role": "primary"}], "arxiv": {"primary": ["eess.IV"], "secondary": ["q-bio.QM"]}, "acm_ccs2012": ["Computing methodologies → Artificial intelligence → Computer vision", "Applied computing → Life and medical sciences", "Hardware → Emerging technologies → Biology-related information processing"]}
+        topics:
+          - slug: bio.oct
+            name: 光学相干断层与显微成像
+            aliases: [OCT, microscopy]
+            arxiv_cats: [eess.IV, physics.optics]
+            keywords: [optical coherence tomography, oct, confocal microscopy, fluorescence microscopy, super resolution imaging, two photon, image reconstruction, 医学影像, 光学相干断层, 共聚焦, 荧光显微, 超分辨, 图像重建]
+          - slug: bio.ct-mri
+            name: CT/MRI与超声成像
+            aliases: [computed tomography, MRI, ultrasound imaging]
+            arxiv_cats: [eess.IV, physics.med-ph]
+            keywords: [computed tomography, mri, ultrasound, pet imaging, image segmentation, medical image segmentation, deep learning reconstruction, 辐射剂量, 计算机断层, 磁共振, 超声成像, 图像分割, 重建]
+      - slug: biosignals
+        name: 生物医学信号与健康监测
+        aliases: [biomedical signals, wearable health]
+        arxiv_cats: [eess.SP, q-bio.QM]
+        keywords: [ECG, EMG, photoplethysmography, wearable sensor, vital sign, physiological signal, health monitoring, 心电, 肌电, 光电容积脉搏波, 可穿戴, 生命体征, 生理信号, 健康监测]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "41660", "name": "生物医学工程学", "role": "primary"}, {"code": "51040", "name": "信息处理技术", "role": "secondary"}], "moe2022": [{"code": "0831", "name": "生物医学工程", "role": "primary"}], "arxiv": {"primary": ["eess.SP"], "secondary": ["q-bio.QM"]}, "acm_ccs2012": ["Hardware → Communication hardware, interfaces and storage → Signal processing systems", "Applied computing → Life and medical sciences → Health informatics"]}
+        topics:
+          - slug: bio.biosignal
+            name: 心电肌电等生理信号分析
+            aliases: [ECG, EMG, physiological signal processing]
+            arxiv_cats: [eess.SP, q-bio.QM]
+            keywords: [ecg, emg, photoplethysmography, vital sign, physiological signal, heart rate variability, arrhythmia detection, sleep staging, wearable sensor, 心电, 肌电, 光电容积脉搏波, 生命体征, 生理信号, 心率变异性, 心律失常, 睡眠分期, 可穿戴]
+      - slug: neural_eng
+        name: 神经工程与脑机接口
+        aliases: [neural engineering, brain computer interface]
+        arxiv_cats: [eess.SP, q-bio.NC]
+        keywords: [EEG, BCI, neural signal, spike sorting, neurostimulation, brain computer, electrophysiology, neural decoding, 脑电图, 脑机接口, 神经信号, 脉冲分类, 神经刺激, 神经解码]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "ACM CCS 覆盖 Sensors and actuators/Bio-embedded electronics（部分）"}
+        standard_codes: {"gbt13745": [{"code": "41660", "name": "生物医学工程学", "role": "primary"}, {"code": "18047", "name": "神经生物学", "role": "secondary"}], "moe2022": [{"code": "0831", "name": "生物医学工程", "role": "primary"}], "arxiv": {"primary": ["eess.SP"], "secondary": ["q-bio.NC"]}, "acm_ccs2012": ["Computer systems organization → Embedded and cyber-physical systems → Sensors and actuators", "Hardware → Emerging technologies → Biology-related information processing → Bio-embedded electronics", "Computing methodologies → Machine learning"]}
+        topics:
+          - slug: bio.bci
+            name: 脑机接口与神经解码
+            aliases: [brain computer interface, neural decoding]
+            arxiv_cats: [eess.SP, q-bio.NC]
+            keywords: [brain computer interface, bci, eeg, neural decoding, electrocorticography, neural signal, decoding kinetics, neurostimulation, 脑机接口, 脑电, 神经解码, 神经信号, 神经刺激]
+          - slug: bio.neurodata
+            name: 神经数据与电生理分析
+            aliases: [electrophysiology, neural data analysis]
+            arxiv_cats: [q-bio.NC, eess.SP]
+            keywords: [spike sorting, electrophysiology, patch clamp, calcium imaging, multi electrode array, neural network analysis biology, firing rate, 脉冲分类, 电生理, 膜片钳, 钙成像, 多电极阵列, 放电率]
+      - slug: biomechanics
+        name: 生物力学与生物材料
+        aliases: [biomechanics, biomaterials]
+        arxiv_cats: [physics.bio-ph, cond-mat.soft]
+        keywords: [biomechanics, tissue engineering, scaffold, implant, soft tissue, hemodynamics, biocompatibility, biomaterial, 生物力学, 组织工程, 支架, 植入物, 软组织, 血液动力学, 生物相容性, 生物材料]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "ACM CCS 仅 Computational biology/Electromechanical systems（弱）；以 GB/T/arXiv 为主"}
+        standard_codes: {"gbt13745": [{"code": "41660", "name": "生物医学工程学", "role": "primary"}, {"code": "13041", "name": "生物力学", "role": "secondary"}], "moe2022": [{"code": "0831", "name": "生物医学工程", "role": "primary"}], "arxiv": {"primary": ["physics.bio-ph"], "secondary": ["cond-mat.soft"]}, "acm_ccs2012": ["Applied computing → Life and medical sciences → Computational biology", "Hardware → Emerging technologies → Electromechanical systems"]}
+        topics:
+          - slug: bio.biomaterials
+            name: 生物材料与组织工程
+            aliases: [biomaterials, tissue engineering]
+            arxiv_cats: [cond-mat.soft, physics.bio-ph]
+            keywords: [biomaterial, tissue engineering, scaffold, biocompatibility, hydrogel biomaterial, implant, regenmedicine, cell-material interaction, 生物材料, 组织工程, 支架, 生物相容性, 水凝胶, 植入物]
+          - slug: bio.hemodynamics
+            name: 血液动力学与生物流体
+            aliases: [hemodynamics, biological fluid mechanics]
+            arxiv_cats: [physics.bio-ph, physics.flu-dyn]
+            keywords: [hemodynamics, blood flow, arterial wall, wall shear stress, cardiovascular, soft tissue mechanics, mri flow, stenosis, 血液动力学, 血流, 壁面剪切应力, 心血管, 软组织力学, 狭窄]
+      - slug: bioinformatics
+        name: 生物信息与计算生物学
+        aliases: [bioinformatics, computational biology]
+        arxiv_cats: [q-bio.QM, q-bio.GN, q-bio.BM]
+        keywords: [genome, sequencing, protein structure, gene expression, alignment, phylogenetics, molecular docking, 基因组, 测序, 蛋白质结构, 基因表达, 序列比对, 系统发育, 分子对接]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong"}
+        standard_codes: {"gbt13745": [{"code": "18037", "name": "分子生物学", "role": "primary"}, {"code": "18039", "name": "专题生物学研究", "role": "secondary"}], "moe2022": [{"code": "0710", "name": "生物学", "role": "primary"}, {"code": "0831", "name": "生物医学工程", "role": "secondary"}], "arxiv": {"primary": ["q-bio.QM"], "secondary": ["q-bio.GN", "q-bio.BM"]}, "acm_ccs2012": ["Applied computing → Life and medical sciences → Bioinformatics", "Applied computing → Life and medical sciences → Computational biology", "Applied computing → Life and medical sciences → Genomics", "Applied computing → Life and medical sciences → Systems biology"]}
+        topics:
+          - slug: bio.genomics
+            name: 基因组与转录组分析
+            aliases: [genomics, transcriptomics]
+            arxiv_cats: [q-bio.GN]
+            keywords: [genome, sequencing, transcriptome, rna seq, gene expression, variant calling, alignment, single cell rna, 基因组, 测序, 转录组, 基因表达, 变异检测, 序列比对, 单细胞测序]
+          - slug: bio.protein
+            name: 蛋白质结构与分子模拟
+            aliases: [protein structure, molecular simulation]
+            arxiv_cats: [q-bio.BM, physics.bio-ph]
+            keywords: [protein structure, protein folding, molecular docking, molecular dynamics simulation, phylogenetics, binding affinity, alphafold, 蛋白质结构, 蛋白质折叠, 分子对接, 分子动力学模拟, 结合亲和力, 系统发育]
+  - slug: math
+    name: 数学
+    keywords: [theorem, proof, algebra, analysis, probability, numerical, mathematics, 数学, 定理, 证明, 代数, 分析, 概率, 统计]
+    aliases: [mathematics]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "oecd_ford": [1]}
+    standard_codes: {"gbt13745": [{"code": "110", "name": "数学", "role": "primary"}, {"code": "910", "name": "统计学", "role": "secondary"}], "moe2022": [{"code": "0701", "name": "数学", "role": "primary"}, {"code": "0714", "name": "统计学", "role": "secondary"}], "arxiv": {"primary": ["math.OC", "math.AP", "math.AG", "math.PR", "stat.ME"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Mathematics of computing", "Applied computing", "Information systems"]}
+    fields:
+      - slug: optimization
+        name: 运筹与优化
+        aliases: [optimization]
+        arxiv_cats: [math.OC, cs.MS]
+        keywords: [optimization, evolutionary, quantum-inspired, genetic algorithm, wind farm, layout optimization, benchmark, convex optimization, linear programming, integer programming, 运筹学, 优化, 凸优化, 线性规划, 整数规划, 调度优化]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "ACM CCS 覆盖 Mathematical optimization/Operations research（部分）"}
+        standard_codes: {"gbt13745": [{"code": "11074", "name": "运筹学", "role": "primary"}, {"code": "11061", "name": "计算数学", "role": "secondary"}], "moe2022": [{"code": "0701", "name": "数学", "role": "primary"}], "arxiv": {"primary": ["math.OC"], "secondary": ["cs.MS"]}, "acm_ccs2012": ["Mathematics of computing → Mathematical analysis → Mathematical optimization", "Applied computing → Operations research", "Mathematics of computing → Discrete mathematics"]}
+        topics:
+          - slug: math.optimization
+            name: 进化与组合优化
+            aliases: [evolutionary optimization, combinatorial optimization]
+            arxiv_cats: [math.OC, cs.MS, cs.NE]
+            keywords: [evolutionary, genetic algorithm, quantum-inspired, qiea, wind farm, layout optimization, hyperparameter, combinatorial optimization, metaheuristic, simulated annealing, particle swarm, 进化计算, 组合优化, 布局优化]
+          - slug: math.convex
+            name: 凸优化与连续优化理论
+            aliases: [convex optimization, continuous optimization]
+            arxiv_cats: [math.OC]
+            keywords: [convex optimization, linear programming, semidefinite programming, duality, subgradient method, stochastic optimization, admm, saddle point, 凸优化, 线性规划, 半定规划, 对偶, 随机优化]
+          - slug: math.scheduling
+            name: 图论与组合调度
+            aliases: [graph theory, combinatorial scheduling]
+            arxiv_cats: [math.CO, cs.DM]
+            keywords: [graph theory, combinatorial, matching, network flow, scheduling problem, approximation algorithm, matching theory, integer programming, 图论, 组合优化, 匹配, 网络流, 调度问题, 近似算法, 整数规划]
+      - slug: analysis
+        name: 分析与微分方程
+        aliases: [mathematical analysis, differential equations]
+        arxiv_cats: [math.AP, math.CA]
+        keywords: [partial differential equation, functional analysis, harmonic analysis, real analysis, asymptotics, Hilbert space, partial differential equation, 数学分析, 偏微分方程, 泛函分析, 调和分析, 实分析, 渐近分析, 希尔伯特空间]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "ACM CCS 仅 Mathematical analysis/Continuous mathematics（部分）"}
+        standard_codes: {"gbt13745": [{"code": "11034", "name": "数学分析", "role": "primary"}, {"code": "11044", "name": "常微分方程", "role": "secondary"}, {"code": "11047", "name": "偏微分方程", "role": "secondary"}], "moe2022": [{"code": "0701", "name": "数学", "role": "primary"}], "arxiv": {"primary": ["math.AP"], "secondary": ["math.CA"]}, "acm_ccs2012": ["Mathematics of computing → Mathematical analysis", "Mathematics of computing → Continuous mathematics"]}
+        topics:
+          - slug: math.analysis
+            name: 泛函分析与算子理论
+            aliases: [functional analysis, operator theory]
+            arxiv_cats: [math.FA, math.CA]
+            keywords: [functional analysis, hilbert space, banach space, operator theory, spectral theory, distribution theory, compact operator, 泛函分析, 希尔伯特空间, 巴拿赫空间, 算子理论, 谱理论]
+          - slug: math.pde
+            name: 偏微分方程与调和分析
+            aliases: [partial differential equations, harmonic analysis]
+            arxiv_cats: [math.AP, math.CA]
+            keywords: [partial differential equation, elliptic equation, parabolic equation, hyperbolic conservation, weak solution, sobolev space, harmonic analysis, 偏微分方程, 椭圆方程, 弱解, 索伯列夫空间, 调和分析]
+      - slug: algebra
+        name: 代数与几何
+        aliases: [algebra, geometry]
+        arxiv_cats: [math.AG, math.NT, math.RT]
+        keywords: [algebraic geometry, number theory, representation theory, commutative algebra, category theory, moduli space, 代数几何, 数论, 表示论, 交换代数, 范畴论, 模空间]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "ACM CCS 对代数/几何覆盖有限；以 GB/T/arXiv 为主"}
+        standard_codes: {"gbt13745": [{"code": "11021", "name": "代数学", "role": "primary"}, {"code": "11024", "name": "代数几何学", "role": "secondary"}, {"code": "11027", "name": "几何学", "role": "secondary"}], "moe2022": [{"code": "0701", "name": "数学", "role": "primary"}], "arxiv": {"primary": ["math.AG"], "secondary": ["math.NT", "math.RT"]}, "acm_ccs2012": ["Mathematics of computing → Discrete mathematics"]}
+        topics:
+          - slug: math.algebra
+            name: 代数结构与表示论
+            aliases: [algebraic structures, representation theory]
+            arxiv_cats: [math.RT, math.RA]
+            keywords: [representation theory, lie algebra, commutative algebra, category theory, homological algebra, group theory, rɪŋ theory, ring theory, 表示论, 李代数, 交换代数, 范畴论, 同调代数, 群论, 环论]
+          - slug: math.geometry
+            name: 代数几何与数论
+            aliases: [algebraic geometry, number theory]
+            arxiv_cats: [math.AG, math.NT]
+            keywords: [algebraic geometry, number theory, moduli space, scheme theory, cohomology, elliptic curve, arithmetic geometry, zeta function, 代数几何, 数论, 模空间, 层上同调, 椭圆曲线, 算术几何]
+      - slug: probability
+        name: 概率论与随机过程
+        aliases: [probability theory, stochastic processes]
+        arxiv_cats: [math.PR]
+        keywords: [stochastic process, random variable, martingale, Brownian motion, large deviations, measure theory, 概率论, 随机过程, 随机变量, 鞅, 布朗运动, 大偏差, 测度论]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "ACM CCS 仅 Probability and statistics"}
+        standard_codes: {"gbt13745": [{"code": "11064", "name": "概率论", "role": "primary"}], "moe2022": [{"code": "0701", "name": "数学", "role": "primary"}], "arxiv": {"primary": ["math.PR"], "secondary": []}, "acm_ccs2012": ["Mathematics of computing → Probability and statistics"]}
+        topics:
+          - slug: math.probability
+            name: 随机过程与极限理论
+            aliases: [stochastic processes, limit theorems]
+            arxiv_cats: [math.PR]
+            keywords: [stochastic process, martingale, brownian motion, large deviations, random walk, limit theorem, central limit theorem, measure theory, 随机过程, 鞅, 布朗运动, 大偏差, 随机游走, 极限定理, 测度论]
+      - slug: statistics
+        name: 统计与数据科学
+        aliases: [statistics, statistical inference]
+        arxiv_cats: [stat.ME, stat.ML]
+        keywords: [statistical inference, hypothesis testing, regression, Bayesian inference, causal inference, survival analysis, bootstrap, 缺测, 统计推断, 假设检验, 回归, 贝叶斯推断, 因果推断, 生存分析, 自助法]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "strong", "note": "ACM CCS 覆盖 Probability and statistics/Data mining（部分）"}
+        standard_codes: {"gbt13745": [{"code": "11067", "name": "数理统计学", "role": "primary"}, {"code": "91035", "name": "科学技术统计学", "role": "secondary"}], "moe2022": [{"code": "0714", "name": "统计学", "role": "primary"}, {"code": "0701", "name": "数学", "role": "secondary"}], "arxiv": {"primary": ["stat.ME"], "secondary": ["stat.ML"]}, "acm_ccs2012": ["Mathematics of computing → Probability and statistics → Statistical paradigms", "Information systems → Information systems applications → Data mining"]}
+        topics:
+          - slug: math.statistics
+            name: 统计推断与假设检验
+            aliases: [statistical inference, hypothesis testing]
+            arxiv_cats: [stat.ME, stat.TH]
+            keywords: [statistical inference, hypothesis testing, confidence interval, likelihood, bootstrap, bayesian inference, asymptotic normality, 统计推断, 假设检验, 置信区间, 似然, 贝叶斯推断, 渐近正态]
+          - slug: math.causality
+            name: 因果推断与实验设计
+            aliases: [causal inference, experimental design]
+            arxiv_cats: [stat.ME, stat.ML]
+            keywords: [causal inference, potential outcome, instrumental variable, propensity score, randomized controlled trial, regression discontinuity, survival analysis, 因果推断, 潜在结果, 工具变量, 倾向得分, 随机对照试验, 断点回归, 生存分析]
+  - slug: interdisciplinary
+    name: 交叉学科
+    keywords: [quantum, AI for science, photonic computing, neuromorphic, interdisciplinary, multidisciplinary, 交叉学科, 科学智能, 光子计算, 类脑计算, 多学科]
+    aliases: [interdisciplinary]
+    mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "cross", "note": "跨域：按组成学科并列代码（多主码）；近似映射，非官方认定", "oecd_ford": [1, 2]}
+    standard_codes: {"gbt13745": [{"code": "140", "name": "物理学", "role": "primary"}, {"code": "510", "name": "电子与通信技术", "role": "primary"}, {"code": "520", "name": "计算机科学技术", "role": "primary"}, {"code": "430", "name": "材料科学", "role": "primary"}], "moe2022": [{"code": "1401", "name": "集成电路科学与工程", "role": "primary"}, {"code": "1405", "name": "智能科学与技术", "role": "primary"}, {"code": "1406", "name": "纳米科学与工程", "role": "primary"}], "arxiv": {"primary": ["quant-ph", "cs.LG", "physics.optics"], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": ["Hardware", "Computer systems organization", "Theory of computation", "Security and privacy", "Computing methodologies", "Applied computing"]}
+    fields:
+      - slug: quantum
+        name: 量子信息与量子计算
+        aliases: [quantum computing, quantum information]
+        arxiv_cats: [quant-ph, cs.ET]
+        keywords: [quantum, qubit, quantum-inspired, QIEA, quantum computing, quantum gate, quantum information, quantum advantage, 量子, 量子比特, 量子计算, 量子门, 量子信息, 量子优势]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "cross", "note": "跨域：量子信息/量子计算跨物理学、计算机、电子；多标准并列，近似映射"}
+        standard_codes: {"gbt13745": [{"code": "14015", "name": "理论物理学", "role": "primary"}, {"code": "52030", "name": "计算机系统结构", "role": "secondary"}], "moe2022": [{"code": "0702", "name": "物理学", "role": "primary"}, {"code": "0812", "name": "计算机科学与技术", "role": "secondary"}], "arxiv": {"primary": ["quant-ph"], "secondary": ["cs.ET"]}, "acm_ccs2012": ["Hardware → Emerging technologies → Quantum technologies → Quantum computation", "Computer systems organization → Architectures → Other architectures → Quantum computing", "Theory of computation → Models of computation → Quantum computation theory", "Security and privacy → Cryptography"]}
+        topics:
+          - slug: qic.qubit
+            name: 超导与硅基量子比特
+            aliases: [superconducting qubit, semiconductor qubit]
+            arxiv_cats: [quant-ph, cond-mat.mes-hall]
+            keywords: [qubit, superconducting qubit, transmon, quantum dot qubit, spin qubit, charge qubit, qubit coherence, quantum gate, 量子比特, 超导量子比特, 量子点, 自旋量子比特, 量子门, 退相干时间]
+          - slug: qic.circuit
+            name: 量子算法与误差缓解
+            aliases: [quantum algorithm, quantum error mitigation]
+            arxiv_cats: [quant-ph, cs.ET]
+            keywords: [quantum algorithm, quantum circuit, quantum error correction, variational quantum, qaoa, quantum advantage, quantum simulation, 量子算法, 量子线路, 量子纠错, 变分量子线路, 量子模拟]
+          - slug: qic.quantum-inspired
+            name: 量子启发优化（QIEA）
+            aliases: [quantum-inspired heuristic, QIEA]
+            arxiv_cats: [quant-ph, cs.NE]
+            keywords: [quantum-inspired, qiea, quantum genetic, quantum evolutionary, quantum annealing heuristic, qubit-based evolution, 量子启发式, 量子进化算法, 量子遗传, 量子退火]
+      - slug: ai4science
+        name: AI for Science
+        aliases: [AI for science, scientific machine learning]
+        arxiv_cats: [cs.LG, physics.comp-ph, q-bio.QM]
+        keywords: [physics-informed neural network, scientific machine learning, neural operator, surrogate model, AI for science, symbolic regression, 科学智能, 物理信息神经网络, 神经算子, 代理模型, 符号回归]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "cross", "note": "跨域：AI+科学计算；GB/T 52020 + 52060；教育部 1405/0812；近似映射"}
+        standard_codes: {"gbt13745": [{"code": "52020", "name": "人工智能", "role": "primary"}, {"code": "52060", "name": "计算机应用", "role": "secondary"}], "moe2022": [{"code": "1405", "name": "智能科学与技术", "role": "primary"}, {"code": "0812", "name": "计算机科学与技术", "role": "secondary"}], "arxiv": {"primary": ["cs.LG"], "secondary": ["physics.comp-ph", "q-bio.QM"]}, "acm_ccs2012": ["Computing methodologies → Machine learning", "Applied computing → Physical sciences and engineering → Physics", "Applied computing → Physical sciences and engineering → Chemistry", "Applied computing → Life and medical sciences"]}
+        topics:
+          - slug: a4s.pinn
+            name: 物理信息神经网络与神经算子
+            aliases: [physics-informed neural network, neural operator]
+            arxiv_cats: [cs.LG, physics.comp-ph]
+            keywords: [physics-informed neural network, pinn, neural operator, deeponet, fourier neural operator, scientific machine learning, differentiable simulation, 物理信息神经网络, 神经算子, 可微仿真, 科学机器学习]
+          - slug: a4s.symbolic
+            name: 科学发现与符号回归
+            aliases: [scientific discovery, symbolic regression]
+            arxiv_cats: [cs.LG, cs.AI]
+            keywords: [symbolic regression, equation discovery, automated scientific discovery, automated experiment, hypothesis generation, AI for science, 符号回归, 方程发现, 自动实验, 科学发现, 假设生成]
+      - slug: photonic_computing
+        name: 光子计算与类脑计算
+        aliases: [photonic computing, neuromorphic computing]
+        arxiv_cats: [physics.optics, cs.ET, cs.NE]
+        keywords: [photonic computing, optical neural network, neuromorphic, spiking neural network, analog computing, in-memory computing, 光子计算, 光学神经网络, 类脑计算, 脉冲神经网络, 模拟计算, 存内计算]
+        mapping: {"source": "mapped", "mapping_kind": "approximate", "strength": "cross", "note": "跨域：光子计算/类脑计算跨电子、计算机、物理；多标准并列，近似映射"}
+        standard_codes: {"gbt13745": [{"code": "51020", "name": "光电子学与激光技术", "role": "primary"}, {"code": "52030", "name": "计算机系统结构", "role": "secondary"}], "moe2022": [{"code": "0809", "name": "电子科学与技术", "role": "primary"}, {"code": "1401", "name": "集成电路科学与工程", "role": "secondary"}], "arxiv": {"primary": ["physics.optics"], "secondary": ["cs.ET", "cs.NE"]}, "acm_ccs2012": ["Hardware → Emerging technologies → Emerging optical and photonic technologies", "Hardware → Integrated circuits → Interconnect → Photonic and optical interconnect", "Computer systems organization → Architectures → Other architectures"]}
+        topics:
+          - slug: pcom.optical-nn
+            name: 光学神经网络与光计算
+            aliases: [optical neural network, photonic computing]
+            arxiv_cats: [physics.optics, cs.ET]
+            keywords: [optical neural network, photonic computing, photonic neural network, mzi mesh, diffractive neural network, optical matrix multiplication, analog optical computing, 光学神经网络, 光子计算, 光学矩阵乘法, 衍射神经网络, 模拟光计算]
+          - slug: pcom.neuromorphic
+            name: 类脑计算与脉冲神经网络
+            aliases: [neuromorphic computing, spiking neural network]
+            arxiv_cats: [cs.NE, cs.ET]
+            keywords: [neuromorphic, spiking neural network, snn, event-driven, memristive computing, in-memory computing, analog computing, 类脑计算, 脉冲神经网络, 事件驱动, 忆阻计算, 存内计算]
+  - slug: general
+    name: 综合与未分类
+    keywords: [general, unclassified, miscellaneous, other, pending, 其他, 综合, 未分类, 待定, 杂项]
+    aliases: [general, unclassified]
+    mapping: {"source": "self-built", "mapping_kind": "none", "strength": "none", "note": "系统保留门类（综合/待定/未分类）；不映射任何标准"}
+    standard_codes: {"gbt13745": [], "moe2022": [], "arxiv": {"primary": [], "note": "汇总自 fields 的 arXiv 主类目"}, "acm_ccs2012": []}
+    fields:
+      - slug: pending
+        name: 待定
+        aliases: [pending]
+        arxiv_cats: []
+        keywords: [pending, unclassified, unclear, to be determined, 待定, 未分类, 未确定, 杂项, 其他, 待补充, 待归类]
+        mapping: {"source": "self-built", "mapping_kind": "none", "strength": "none", "note": "系统保留门类（待定/未分类）；不映射任何标准"}
+        standard_codes: {"gbt13745": [], "moe2022": [], "arxiv": {"primary": [], "secondary": []}, "acm_ccs2012": []}
+        topics:
+          - slug: unclassified
+            name: 未分类（待定）
+            aliases: [unclassified, pending]
+            arxiv_cats: []
+            keywords: []

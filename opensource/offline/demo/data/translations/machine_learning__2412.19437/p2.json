@@ -1,0 +1,201 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 2,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.291,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.291,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "title",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 8,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1027,
+    "x1": 0.2085,
+    "y1": 0.1181
+   },
+   "size": 13.0,
+   "source": "Contents",
+   "target": "目录",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Contents",
+     "target": "目录",
+     "from": 0,
+     "to": 8,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1027,
+       "x1": 0.2085,
+       "y1": 0.1181
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 5,
+   "line_to": 8,
+   "char_start": 28,
+   "char_end": 139,
+   "rect": {
+    "x0": 0.1458,
+    "y0": 0.1459,
+    "x1": 0.8429,
+    "y1": 0.8964
+   },
+   "size": 10.9,
+   "source": "Architecture Basic Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Multi-Head Latent Attention\nIntroduction\n2.1.1\n2.1.2 . . . . . . . . . . . . . . . . . . . . . . . . . . DeepSeekMoE with Auxiliary-Loss-Free Load Balancing . . . . . . . . . . Multi-Token Prediction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Infrastructures Compute Clusters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Training Framework . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.2.1 DualPipe and Computation-Communication Overlap . . . . . . . . . . . . 3.2.2 Efficient Implementation of Cross-Node All-to-All Communication . . . . 3.2.3 Extremely Memory Saving with Minimal Overhead . . . . . . . . . . . . . FP8 Training . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.3.1 Mixed Precision Framework . . . . . . . . . . . . . . . . . . . . . . . . . . 3.3.2 Improved Precision from Quantization and Multiplication . . . . . . . . . 3.3.3 Low-Precision Storage and Communication . . . . . . . . . . . . . . . . . Inference and Deployment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.4.1 Prefilling . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.4.2 Decoding . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Suggestions on Hardware Design . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.5.1 Communication Hardware . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.5.2 Compute Hardware . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Pre-Training Data Construction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Hyper-Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Long Context Extension . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Evaluations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4.4.1 Evaluation Benchmarks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4.4.2 Evaluation Results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Discussion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4.5.1 Ablation Studies for Multi-Token Prediction 4.5.2 Ablation Studies for the Auxiliary-Loss-Free Balancing Strategy . . . . . .",
+   "target": "架构 基础架构 多头潜在注意力\n\n引言\n\n2.1.1\n\n2.1.2 具有无辅助损失负载均衡的DeepSeekMoE 多token预测\n\n基础设施（支撑训练与推理的硬件与系统设施） 计算集群（由大量GPU互联组成的训练集群） 训练框架（组织训练流程的软件系统） 3.2.1 DualPipe（双向流水线并行的训练调度算法）与计算通信重叠（计算与通信并行以隐藏通信开销） 3.2.2 跨节点（涉及不同服务器节点之间的通信）全对全通信（专家并行中token分发与汇聚的通信）的高效实现 3.2.3 以最小开销实现极致内存节省 FP8训练（使用8位浮点精度进行模型训练） 3.3.1 混合精度框架（不同运算采用不同数值精度的方案） 3.3.2 通过量化（用低精度表示数值以减少开销）与乘法提升精度 3.3.3 低精度存储（以低位宽格式保存激活与参数）与通信 推理与部署（模型上线服务时的运行环节） 3.4.1 预填充（并行处理输入提示以生成首token） 3.4.2 解码（逐token自回归生成输出的过程） 硬件设计建议 3.5.1 通信硬件 3.5.2 计算硬件 预训练数据构建 超参数 长上下文扩展（提升模型可处理序列长度的技术） 评估 4.4.1 评估基准测试 4.4.2 评估结果 讨论 4.5.1 多token预测的消融实验（逐一移除组件以验证其作用） 4.5.2 无辅助损失负载均衡策略的消融实验",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block",
+   "explain": [
+    {
+     "term": "Infrastructures",
+     "zh": "基础设施"
+    },
+    {
+     "term": "Compute Clusters",
+     "zh": "计算集群"
+    },
+    {
+     "term": "Training Framework",
+     "zh": "训练框架"
+    },
+    {
+     "term": "DualPipe",
+     "zh": "DualPipe"
+    },
+    {
+     "term": "Computation-Communication Overlap",
+     "zh": "计算通信重叠"
+    },
+    {
+     "term": "All-to-All Communication",
+     "zh": "全对全通信"
+    },
+    {
+     "term": "Cross-Node",
+     "zh": "跨节点"
+    },
+    {
+     "term": "FP8 Training",
+     "zh": "FP8训练"
+    },
+    {
+     "term": "Mixed Precision Framework",
+     "zh": "混合精度框架"
+    },
+    {
+     "term": "Quantization",
+     "zh": "量化"
+    },
+    {
+     "term": "Low-Precision Storage",
+     "zh": "低精度存储"
+    },
+    {
+     "term": "Inference and Deployment",
+     "zh": "推理与部署"
+    },
+    {
+     "term": "Prefilling",
+     "zh": "预填充"
+    },
+    {
+     "term": "Decoding",
+     "zh": "解码"
+    },
+    {
+     "term": "Long Context Extension",
+     "zh": "长上下文扩展"
+    },
+    {
+     "term": "Ablation Studies",
+     "zh": "消融实验"
+    }
+   ]
+  },
+  {
+   "block_id": "b43",
+   "line_from": 104,
+   "line_to": 104,
+   "char_start": 2511,
+   "char_end": 2544,
+   "rect": {
+    "x0": 0.6184,
+    "y0": 0.8609,
+    "x1": 0.8429,
+    "y1": 0.8739
+   },
+   "role": "junk",
+   "source": ". . . . . . . . . . . . . . . . .",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  }
+ ],
+ "stats": {
+  "blocks": 3,
+  "translated": 2,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 1,
+  "sentences_translated": 1,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

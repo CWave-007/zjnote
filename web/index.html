@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zjnote · 本地科研工作台</title>
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">
+    <span class="logo">zjnote</span>
+    <span class="sub" id="libpath">本地科研阅读与问答工作台</span>
+  </div>
+  <nav id="nav">
+    <button data-view="papers" class="active">文献池</button>
+    <button data-view="reader">阅读器</button>
+    <button data-view="ask">问答</button>
+    <button data-view="survey">综述</button>
+    <button data-view="notes">笔记</button>
+    <button data-view="recommend">推荐</button>
+    <button data-view="settings">设置</button>
+  </nav>
+  <!-- v1.35.0（第 34 轮·P4）：常驻「任务历史」入口。没有任务时它也是一个可点的按钮；
+       有任务时同一按钮叠加进度徽标（用户第 4 条："点击两者都是同一个指向"）。 -->
+  <span id="sys-health" class="sys-health" hidden title="系统状态"><i class="dot"></i><span id="sys-health-text">正常</span></span>
+  <button id="taskbar" class="taskbar" title="任务历史（进行中 + 已完成；切页不会中断）">
+    <span class="spinner small" id="taskbar-spin" hidden></span><span id="taskbar-text">任务历史</span>
+  </button>
+  <div class="stat" id="topstat"></div>
+  <div id="taskpop" class="menu" hidden></div>
+</header>
+
+<div id="advice-bar" hidden></div>
+<div id="bootbar" hidden></div>
+<!-- v1.52.0：模型能力横幅（无可用 Key 时在开始任何 AI 任务前提示；不阻断本地能力） -->
+<div id="llm-bar" hidden></div>
+
+<main id="stage">
+  <section id="view-papers" class="view active">
+    <aside class="side">
+      <input id="p-q" type="search" placeholder="搜索标题 / arXiv / bibkey（/ 聚焦）">
+      <div class="filters" id="p-filters"></div>
+      <!-- v1.18.0（R17-③）：规范门类筛选（学科分类，来自 doc_tax）+ 我的分类（手动） -->
+      <div class="filters" id="p-taxbox">
+        <div class="muted small" style="margin:8px 0 4px">学科方向</div>
+        <select id="p-tax" style="width:100%"><option value="">全部方向</option></select>
+      </div>
+      <div id="p-cols" class="cols-panel" aria-label="我的分类"></div>
+    </aside>
+    <div class="content">
+      <div class="toolbar">
+        <button id="p-filters-toggle" class="small ghost" hidden>筛选</button>
+        <span id="p-count" class="muted"></span>
+        <span id="p-health" class="muted small"></span>
+        <span class="grow"></span>
+        <span class="tb-group" id="p-filtergroup">
+        <span id="p-trchips" class="chips" role="group" aria-label="按译文筛选">
+          <button class="chip" data-tr="" aria-pressed="true">全部</button>
+          <button class="chip" data-tr="1"
+                  title="只要有任意一页已译就算已译；卡上的「已译 n/m」是已译页数">✓ 已译</button>
+          <button class="chip" data-tr="0">未译</button>
+        </span>
+        <!-- v1.48.0（B2-04）：按文献类型筛选 + 「待补」快捷筛选（meta_status=pending） -->
+        <select id="p-doctype" title="按文献类型筛选（论文/学位论文/专著/报告/其他）">
+          <option value="">类型：全部</option>
+          <option value="paper">类型：论文</option>
+          <option value="thesis">类型：学位论文</option>
+          <option value="book">类型：专著</option>
+          <option value="report">类型：报告</option>
+          <option value="slides">类型：幻灯片</option>
+          <option value="unknown">类型：其他（未知/未判定）</option>
+        </select>
+        <button id="p-pending" class="chip" aria-pressed="false"
+                title="只看元数据待补的文献（meta_status=pending：类型未定或标题/作者有硬缺陷）">⚠ 待补</button>
+        <select id="p-translated" title="按译文筛选" hidden>
+        <option value="">译文：全部</option>
+        <option value="1">译文：已译</option>
+        <option value="0">译文：未译</option>
+      </select>
+      <select id="p-sort" title="排序（默认：入库时间 ↓）">
+        <option value="added:desc">入库时间 ↓</option>
+        <option value="added:asc">入库时间 ↑</option>
+        <option value="year:desc">发表时间 ↓</option>
+        <option value="year:asc">发表时间 ↑</option>
+        <option value="title:asc">标题 A→Z</option>
+      </select>
+      </span>
+      <span class="tb-group tb-actions">
+      <span class="colmenu-wrap">
+        <!-- v1.37.0（C1/诉求 1）：**删掉重复的「加入分类」按钮** —— 统一从「批量处理 ▾」进入。
+             `#p-colmenu` 容器保留（`addSelectedToCollection()` 仍复用它），只是不再有自己的按钮。 -->
+        <button id="p-seldel" class="small danger" hidden
+                title="彻底删除勾选的文献（不可恢复，需二次确认）">删除所选</button>
+        <!-- v1.36.0（B1/诉求 4）：统一「批量处理 ▾」——把精读与翻译的分支收进一个下拉菜单 -->
+      <button id="p-batchmenu" class="small ghost" title="批量处理：精读 / 翻译 / 加入分类">批量处理 ▾</button>
+      <div id="p-batchpop" class="menu" hidden></div>
+      <button id="p-batchtr" class="small" hidden title="批量翻译：默认只翻缺译文的页，可勾选强制重译；启动前先报预算">
+          批量翻译</button>
+        <div id="p-colmenu" class="menu" hidden></div>
+      </span>
+      <button id="p-import" class="primary small">＋ 导入文献</button>
+      <button id="p-refresh" class="ghost" title="刷新列表">刷新</button>
+      </span>
+      </div>
+      <div id="p-selbar" class="selbar" hidden>
+        <span id="p-selcount" class="muted small">已选 0 篇</span>
+        <span class="grow"></span>
+        <button id="p-selall" class="small ghost">全选本页</button>
+        <!-- v1.36.0（L1/诉求 6）：跨页全选。标题里写清"当前筛选下共几篇"，避免误选。 -->
+        <button id="p-selall-all" class="small ghost" title="选中当前筛选条件下的全部文献（跨页）">全选所有</button>
+        <button id="p-selnone" class="small ghost">取消选择</button>
+      </div>
+      <div id="p-list" class="list"></div>
+      <!-- v1.54.0（用户侧视觉审计）：库很小时（demo 3 篇）给一条"下一步"引导，避免半屏空白像空壳；
+           真实大库（>5 篇）自动隐藏。 -->
+      <div id="p-guide" class="card" hidden style="margin:10px 0;padding:14px 16px;text-align:left">
+        <div style="font-weight:600;margin-bottom:4px">库还小？先用 3 篇 demo 走一遍核心机制</div>
+        <div class="muted small">阅读器：图内文字悬停中文、公式/图卡回源、表格原样卡；综述：约 17s 生成大纲 → 约 2–3 分钟按大纲成文；问答：带引用核验与强/弱锚定。</div>
+        <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+          <button class="small primary" id="p-guide-read">打开第一篇看阅读器</button>
+          <button class="small" id="p-guide-survey">去生成综述大纲</button>
+          <button class="small ghost" id="p-guide-ask">去问一句</button>
+        </div>
+      </div>
+      <div class="pager">
+        <button id="p-prev" class="ghost">‹ 上一页</button>
+        <span id="p-page" class="muted"></span>
+        <button id="p-next" class="ghost">下一页 ›</button>
+      </div>
+    </div>
+    <aside id="p-detail" class="drawer" hidden></aside>
+  </section>
+
+  <section id="view-reader" class="view">
+    <div class="reader-bar">
+      <button id="r-back" class="ghost small" title="返回上一页（Esc）">‹ 返回</button>
+      <select id="r-doc" title="选择文献"></select>
+      <span class="sep"></span>
+      <button id="r-prev" class="icon" title="上一页（←）">‹</button>
+      <span id="r-pageno" class="pageno">1 / 1</span>
+      <button id="r-next" class="icon" title="下一页（→）">›</button>
+      <input id="r-jump" type="number" min="1" placeholder="跳页" title="输入页码回车跳转">
+      <span class="grow"></span>
+      <!-- v1.34.0（第 33 轮·P3）：两本术语表常驻入口（用户："就在页面上端比较空的位置加两个按钮"）。
+           点开是工具条下方的下拉面板（不覆盖正文，见 .gloss-panel）；再点收起。 -->
+      <button id="r-gloss-doc" class="ghost small" aria-expanded="false"
+              title="本文术语表（按英文首字母排序）">本文术语 ▾</button>
+      <button id="r-gloss-dom" class="ghost small" aria-expanded="false"
+              title="本领域术语表（聚合该领域各篇论文的术语表）">领域术语 ▾</button>
+      <button id="r-translate" class="small" title="翻译本页全部段落">翻译本页</button>
+      <!-- v1.36.0（R1/诉求 5）：整篇翻译。点击先弹估算（dry_run），再按当前"不译参考文献/附录"设置开跑。 -->
+      <button id="r-translate-doc" class="primary small" title="翻译全文（先估算页数与预算，可跳过参考文献/附录）">翻译本文</button>
+      <button id="r-more" class="ghost small" title="更多操作">更多 ▾</button>
+    </div>
+
+    <div id="r-gloss-panel" class="gloss-panel" hidden aria-live="polite"></div>
+
+    <div class="reader-bar reader-bar-2">
+      <span class="ctl-label">阅读形态</span>
+      <div class="seg" id="r-mode-seg" role="group" aria-label="阅读形态">
+        <button data-mode="compare" class="on" aria-pressed="true" title="左原文 右译文，逐段对齐（推荐）">对照</button>
+        <button data-mode="flow" aria-pressed="false" title="只读译文，连续排版">通读</button>
+      </div>
+      <span class="ctl-label">译文</span>
+      <span class="ctl-label" title="v1.9.0 起只保留逐段翻译：整段原文对应整段译文，上下文不丢">逐段对照</span>
+      <span class="ctl-label">版面</span>
+      <div class="seg" id="r-layout-seg" role="group" aria-label="版面模式">
+        <button data-layout="auto" class="on" aria-pressed="true" title="按当前页自动判定单栏/双栏">自动</button>
+        <button data-layout="one" aria-pressed="false" title="整页显示（单栏论文）">单栏</button>
+        <button data-layout="two" aria-pressed="false" title="按栏裁切、左栏→右栏（双栏论文）">双栏</button>
+      </div>
+      <button id="r-col-prev" class="icon hide-sm" title="上一栏">⇤</button>
+      <span id="r-collabel" class="muted small hide-sm">—</span>
+      <button id="r-col-next" class="icon hide-sm" title="下一栏">⇥</button>
+      <span class="sep"></span>
+      <label class="muted small" title="翻页后自动翻译"><input type="checkbox" id="r-auto" checked> 自动翻译</label>
+      <button id="r-follow" class="ghost small" data-follow aria-pressed="false"
+              title="跟译：滚动译文时带动原文（默认关闭——两侧各自独立滚动）">跟译</button>
+      <select id="r-lang" title="目标语言"></select>
+      <span class="grow"></span>
+      <span id="r-status" class="muted small">未翻译</span>
+      <span id="r-cursor" class="muted small"></span>
+      <span id="r-quality" class="badge-q" hidden></span>
+    </div>
+
+    <div class="reader">
+      <div class="pane pane-pdf" id="pane-pdf">
+        <div id="r-pdf-state" class="pdf-state" aria-live="polite"><span class="spinner"></span><span id="r-pdf-state-text">正在载入 PDF…</span></div>
+        <div class="pdf-clip" id="r-clip">
+          <div class="page-box" id="r-pagebox">
+            <canvas id="r-canvas"></canvas>
+            <div id="r-textlayer" class="textlayer"></div>
+            <div id="r-overlay" class="overlay"></div>
+            <div id="r-cover" class="cover-layer" hidden></div>
+          </div>
+          <!-- 裁剪区底部留白：让每页最后一段也能滚到视口中间（V12 对齐契约） -->
+          <div id="r-clip-pad" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="splitter" id="r-split" title="拖动调整左右宽度"></div>
+      <div class="pane pane-text" id="pane-text">
+        <div class="pane-head">
+          <span class="muted small" id="r-panehint">逐段对照（点击任一侧联动；悬停仅描边）</span>
+          <span class="grow"></span>
+          <button id="r-copy" class="ghost small">复制译文</button>
+          <button id="r-export" class="ghost small hide-sm">导出本页</button>
+        </div>
+        <div id="r-rail" class="rail"></div>
+        <div id="r-flow" class="flow" hidden></div>
+        <div id="r-figures" class="figures"></div>
+      </div>
+    </div>
+
+    <div id="r-more-menu" class="menu" hidden>
+      <button data-act="openpdf">打开原始 PDF</button>
+      <button data-act="figures">图内文字翻译</button>
+      <button data-act="glossary">本文术语表</button>
+      <!-- v1.19.0（R18-⑥）：翻译范围就地切换（与设置页同一个配置项） -->
+      <button data-act="skiprefs" id="r-skip-refs">不翻译参考文献 ✓</button>
+      <button data-act="skipapp" id="r-skip-appendix">不翻译附录 ✓</button>
+      <button data-act="debug">对齐诊断（debug）</button>
+      <button data-act="help">快捷键</button>
+      <div class="menu-row r-zoom-row" aria-label="缩放">
+        <button id="r-zoom-out" class="icon" title="缩小">−</button>
+        <span id="r-zoomlabel" class="muted small">适应宽度</span>
+        <button id="r-zoom-in" class="icon" title="放大">+</button>
+        <button id="r-fit" class="ghost small">整页</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="import-mask" class="modal-mask" hidden>
+    <div class="modal" role="dialog" aria-modal="true" style="max-width:560px">
+      <h3 style="margin:2px 0 10px">导入文献</h3>
+      <div id="imp-llm-banner" class="small" style="margin:0 0 8px;padding:7px 9px;border-radius:7px;background:#fff8e6;border:1px solid #f3d48a" hidden></div>
+      <label class="small" style="display:flex;gap:8px;align-items:center;margin:0 0 8px;color:#344054">
+        <input type="checkbox" id="imp-meta-only">
+        <span>仅导入元数据（不生成笔记/翻译/综述提案，不调用模型）</span>
+      </label>
+      <div class="form-row"><label>PDF 文件</label><input type="file" id="imp-files" multiple accept="application/pdf"></div>
+      <div class="form-row"><label>arXiv 号</label><input id="imp-arxiv" placeholder="2401.00001，可多行/逗号分隔"></div>
+      <!-- v1.26.0（S6）：**从 Zotero 导入**（CSL-JSON / BibTeX 文件；只导元数据，PDF 待补） -->
+      <div class="form-row">
+        <label>从 Zotero 导入</label>
+        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
+          <input type="file" id="imp-zot-file" accept=".json,.bib,.bibtex,application/json,text/plain">
+          <button class="small ghost" id="imp-zot-preview" disabled title="先选择 .json/.bib 文件">预览去重</button>
+          <button class="small" id="imp-zot-run" disabled title="先选择 .json/.bib 文件">导入 Zotero 条目</button>
+          <button class="small ghost" id="imp-zot-undo" hidden>回滚本次</button>
+        </div>
+        <div class="muted small" style="margin-top:3px">支持 Zotero 导出的 CSL JSON / BibTeX；只导元数据（PDF 待补）。</div>
+        <div id="imp-zot-out" class="muted small" style="margin-top:4px"></div>
+      </div>
+      <div class="form-row"><label>目标门类</label>
+        <select id="imp-domain" title="选大门类；系统会按标题/摘要/精读自动细化到方向，不确定则落「未分类（待定）」">
+          <option value="auto" selected>自动分类（推荐）</option>
+          <option value="electronics">电子科学与技术</option>
+          <option value="computer_science">计算机科学与技术</option>
+          <option value="materials">材料科学与工程</option>
+          <option value="physics">物理学</option>
+          <option value="info_comm">信息与通信工程</option>
+          <option value="biomedical">生物医学工程</option>
+          <option value="control">控制科学与工程</option>
+          <option value="energy">能源与动力工程</option>
+          <option value="math">数学</option>
+          <option value="interdisciplinary">交叉学科</option>
+          <option value="unclassified">未分类（待定）</option>
+        </select></div>
+      <div class="form-row"><label>精读笔记</label>
+        <select id="imp-note">
+          <option value="none">不生成</option>
+          <option value="tldr" selected>TL;DR（快，用量少）</option>
+          <option value="full">完整精读（较慢，用量大）</option>
+        </select></div>
+      <!-- v1.36.0（P1）：复核项改「短标签 + 灰色说明」两行结构。
+           旧写法把长句塞在复选框右边，实测在 1440/390 两档都会在**词中间**换行
+           （"按页/计费"、"综述增/量提案"）。说明文字改用 text-wrap:pretty，短句优先。 -->
+      <div class="form-row imp-check"><label>整篇翻译</label>
+        <label class="imp-opt"><input type="checkbox" id="imp-translate">
+          <span class="imp-opt-main">翻译全文</span>
+          <span class="imp-opt-sub">按页计费，长文慎选</span></label></div>
+      <div class="form-row imp-check"><label>综述联动</label>
+        <label class="imp-opt"><input type="checkbox" id="imp-propose">
+          <span class="imp-opt-main">更新综述增量</span>
+          <span class="imp-opt-sub">会消耗 API；默认不勾，也可攒一波后手动更新</span></label></div>
+      <div class="muted small" id="imp-flow" style="margin:6px 0 2px">流程：上传 → 识别(标题/arXiv) → 元数据 → 建索引 → 精读/翻译。可失败重试。</div>
+      <div id="imp-status" class="muted small" style="margin-top:8px"></div>
+      <!-- v1.36.0（P2）：按钮行与字段行同一基线（旧实现按钮比字段低一截，看着粗糙） -->
+      <div class="imp-foot">
+        <button class="ghost" data-x="cancel">取消</button>
+        <button class="primary" data-x="ok">开始导入</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="view-ask" class="view">
+    <aside id="a-threads" class="ask-threads" aria-label="问答历史"></aside>
+    <div class="ask-wrap">
+      <div class="ask-box">
+        <div id="a-ctx" class="ctx-chip" hidden></div>
+        <textarea id="a-q" rows="2" placeholder="向整个文献库提问（带引用核验；Enter 发送，Shift+Enter 换行）"></textarea>
+        <div class="ask-actions" id="a-routebar">
+          <label class="muted small">来源 <select id="a-route-prof" style="max-width:150px"></select></label>
+          <label class="muted small">模型 <select id="a-route-model" style="max-width:190px"></select></label>
+          <label class="muted small">思考 <select id="a-route-think">
+            <option value="off">不思考</option><option value="low">低</option>
+            <option value="high">高</option></select></label>
+          <span id="a-route-state" class="muted small"></span>
+          <!-- v1.18.0（R17-②）：`提问` 按钮从独立一行移到本行最右——它单独占一行纯属浪费版面。
+               两个死开关（查询改写/LLM 重排）已在 v1.17.0 删除，那一行因此只剩一个按钮。
+               `.grow` 把按钮顶到右端；≤520px 下三个 select 收缩、按钮不换行（见 app.css）。 -->
+          <span class="grow"></span>
+          <button id="a-go" class="primary">提问</button>
+        </div>
+      </div>
+      <!-- v1.17.0（R16-②）：「最近提问（本机保存）」整块下线：它占掉整行，历史已经在左侧"历史会话"里。 -->
+      <div id="ask-examples" class="toolbar" style="padding-top:0">
+        <span class="muted small">试试：</span>
+        <button class="small ghost" data-ex="共封装光学引擎相对可插拔光模块的功耗优势是什么？">CPO 的功耗优势</button>
+        <button class="small ghost" data-ex="MoE 推理的负载均衡方法有哪些？">MoE 负载均衡</button>
+        <button class="small ghost" data-ex="硅光调制器近两年的带宽进展">硅光调制器带宽</button>
+        <button class="small ghost" data-ex="VCSEL 阵列在多芯光纤耦合中的进展">多芯光纤 VCSEL</button>
+      </div>
+      <div id="a-empty" class="ask-empty">
+        <h2>从一个问题开始</h2>
+        <p>基于本地文献库 · 引用可回溯到页 · 依据不足会明确拒答</p>
+        <div class="ask-empty-ex">
+          <button class="small" data-ex="共封装光学引擎相对可插拔光模块的功耗优势是什么？">CPO 的功耗优势</button>
+          <button class="small" data-ex="MoE 推理的负载均衡方法有哪些？">MoE 负载均衡</button>
+          <button class="small" data-ex="硅光调制器近两年的带宽进展">硅光调制器带宽</button>
+        </div>
+      </div>
+      <div id="a-out" class="ask-out"></div>
+    </div>
+  </section>
+
+  <section id="view-survey" class="view">
+    <!-- v1.19.0 三栏：左=切片/版本选择 + 切片列表；中=综述正文；右=目录（≥1280 常驻）
+         结构由 app.css 的 grid-template-areas 单一真源定义，不再用 @media 补丁拼 -->
+    <aside class="sv-left" id="s-left" aria-label="领域与版本">
+      <div class="sv-left-ctx">
+        <label class="ctl-label" id="s-runs-label">切片 / 版本</label>
+        <!-- v1.22.0（R21-④）：版本下拉改成自绘列表，**置顶按钮就在列表里**（原生 select 放不了按钮） -->
+        <div class="vpick" id="s-vpick">
+          <button id="s-runs" class="vpick-btn" aria-haspopup="listbox" aria-expanded="false"
+                  aria-labelledby="s-runs-label"><span class="vpick-cur">载入版本…</span><span class="chev">▾</span></button>
+          <div id="s-runs-menu" class="vpick-menu" role="listbox" hidden></div>
+        </div>
+      </div>
+      <div class="sv-left-slices">
+        <div class="toolbar"><span class="muted small">切片</span>
+          <span class="grow"></span>
+          <button id="s-rescan" class="ghost small">重扫</button></div>
+        <input id="s-filter" class="sv-filter" placeholder="搜索切片…">
+        <div id="s-slices" class="slice-list"></div>
+      </div>
+    </aside>
+    <div class="sv-main" id="s-main">
+      <div class="sv-bar">
+        <!-- v1.23.0（R22-③）：工具条改**两级**（用户确认方案 B）。
+             旧版平铺 6 个按钮，其中"2 个候选"从未产出过版本、"清理过渡版本"90% 的切片用不上、
+             "对比版本"只在有新版本时有意义 —— 按钮数量应当与"当前上下文"对齐，而不是把能力全摊开。
+             主路径 2 个：生成大纲（质量杠杆）/ 生成新版本；其余进「更多」，或挪进版本下拉。 -->
+        <select id="s-scope" class="small" hidden
+                title="本次大纲/成文的范围：大切片默认抽样 60 篇；全量更慢更贵"
+                style="max-width:190px;margin-right:4px"></select>
+        <button id="s-outline" class="primary small"
+                title="先让模型给出写作大纲（子主题 + 每篇归组），确认后再成文">生成大纲</button>
+        <button id="s-compile" class="small" title="生成新版本：有有效大纲时按大纲；无有效大纲时生成自动骨架（会提示）">生成新版本</button>
+        <div class="more-wrap">
+          <button id="s-more" class="ghost small" aria-haspopup="menu" aria-expanded="false"
+                  title="低频/实验性动作">更多 ▾</button>
+          <div id="s-more-menu" class="more-menu" role="menu" hidden>
+            <button id="s-propose" class="ghost small" role="menuitem">
+              增量提案 <span class="muted small">（实验）</span></button>
+            <button id="s-cand" class="ghost small" role="menuitem">生成 2 个候选</button>
+            <button id="s-info-toggle" class="ghost small" role="menuitem"
+                    title="窄屏下显示/隐藏目录栏">显示 / 隐藏目录</button>
+          </div>
+        </div>
+        <span id="s-meta" class="sv-meta"></span>
+        <div id="s-score-detail" class="sv-scoredet"></div>
+      </div>
+      <div id="s-badges" class="sv-badges" hidden></div>
+      <div id="s-outline-box" class="outlinebox" hidden></div>
+      <div id="s-proposals" class="proposals"></div>
+      <div id="s-diff" class="diffbox" hidden></div>
+      <article id="s-body" class="md sv-article"></article>
+    </div>
+    <aside id="s-info" class="sv-right" aria-label="目录与信息"></aside>
+  </section>
+
+  <section id="view-notes" class="view">
+    <div class="content wide">
+      <div class="toolbar">
+        <input id="n-filter" type="search" placeholder="按文档/内容过滤">
+        <button id="n-sync" class="ghost">从 md 回读</button>
+        <span class="grow"></span>
+        <span id="n-count" class="muted small"></span>
+      </div>
+      <div id="n-list" class="list"></div>
+    </div>
+  </section>
+
+  <section id="view-recommend" class="view">
+    <div class="content wide">
+      <div class="toolbar">
+        <span class="muted small" id="rec-meta">每日推荐</span>
+        <span class="grow"></span>
+        <button id="rec-hist" class="ghost" title="回看往期推荐（本地长期缓存）">历史</button>
+        <button id="rec-run" class="primary">生成今日推荐</button>
+      </div>
+      <div id="rec-drawer" class="drawer" hidden></div>
+      <div id="rec-selbar" class="selbar" hidden>
+        <span id="rec-selcount" class="muted small">已选 0 条</span>
+        <span class="grow"></span>
+        <button id="rec-selall" class="small ghost">全选</button>
+        <button id="rec-selnone" class="small ghost">取消选择</button>
+        <button id="rec-ingest-all" class="small" title="批量加入文献池（自动分类 + 精读笔记）">
+          批量加入文献池
+        </button>
+      </div>
+      <div id="rec-out"></div>
+    </div>
+  </section>
+
+  <section id="view-settings" class="view">
+    <div class="content wide">
+      <div class="set-grid">
+        <div class="set-col">
+          <div class="set-head">
+            <h3>模型来源</h3>
+            <span class="grow"></span>
+            <button id="set-add-provider" class="ghost small">＋ 新增来源</button>
+          </div>
+          <div id="set-provider-list" class="prov-list">
+            <!-- v1.22.0（R21-③）：**静态骨架**。设置页的"载入好久"里有一大截是等 JS 启动，
+                 先把占位写进 HTML，用户点进来立刻有东西（JS 起来后原地替换）。 -->
+            <div class="skel-list">
+              <div class="skel-row"><span class="skel-dot"></span><span class="skel-bar"></span></div>
+              <div class="skel-row"><span class="skel-dot"></span><span class="skel-bar"></span></div>
+            </div></div>
+          <div id="set-provider-form" class="prov-form"></div>
+          <h3>长期缓存 <span class="muted small">（翻译等 LLM 产出，可手动删除）</span></h3>
+          <div class="toolbar">
+            <span id="set-cache-stat" class="muted small"></span>
+            <span class="grow"></span>
+            <select id="set-cache-task">
+              <option value="">全部任务</option>
+              <option value="translate">翻译</option>
+              <option value="ask">问答</option>
+              <option value="survey_compile">综述编译</option>
+              <option value="figure_ocr">图内文字</option>
+              <option value="query_rewrite">检索改写</option>
+              <option value="rerank">重排</option>
+              <option value="qa_judge">质量评审</option>
+            </select>
+            <button id="set-cache-purge" class="danger small">清空所选</button>
+          </div>
+          <div id="set-cache-list"><div class="empty muted">统计缓存…</div></div>
+        </div>
+        <div class="set-col">
+          <h3>任务路由 <span class="muted small">（哪个任务用哪个来源/模型）</span></h3>
+          <div class="muted small hide-lg" style="margin:2px 0 4px">小屏可左右滑动表格查看全部列（来源 / 模型 / 思考 / token）。</div>
+          <div id="set-routes"><span class="muted small">载入路由…</span></div>
+          <h3>研究兴趣 <span class="muted small">（与文献导入、每日推荐、综述切片联动）</span></h3>
+          <div id="set-interest" class="muted small">载入中…</div>
+          <h3>翻译范围 <span class="muted small">（长文献省钱用；随时可改，下一批翻译生效）</span></h3>
+          <div id="set-scope" class="scope-box">
+            <label class="small"><input type="checkbox" id="set-skip-refs"> 不翻译<span
+              class="muted">参考文献</span></label>
+            <label class="small"><input type="checkbox" id="set-skip-appendix"> 不翻译<span
+              class="muted">附录</span></label>
+            <span id="set-scope-state" class="muted small"></span>
+          </div>
+          <h3>术语表增强翻译 <span class="muted small">（每篇一次建模；图内文字也用它）</span></h3>
+          <div id="set-docterms" class="scope-box">
+            <label class="small"><input type="checkbox" id="set-doc-terms" checked>
+              开启（同一术语全文统一译法，首次出现给一次解释）</label>
+            <label class="small muted">建模思考档
+              <select id="set-doc-terms-think">
+                <option value="">默认</option>
+                <option value="low">低（快）</option>
+                <option value="high">高（更准，更慢）</option>
+              </select></label>
+            <span id="set-docterms-state" class="muted small"></span>
+          </div>
+          <h3>用量上限 <span class="muted small">（按 token 计；0 = 不限制）</span></h3>
+          <div id="set-budget"><span class="muted small">载入用量上限…</span></div>
+          <div class="muted small" style="margin-top:8px">
+            密钥保存在库根 <code>secrets.json</code>（已 gitignore），页面只显示掩码；也支持环境变量/<code>.env</code>。
+          </div>
+          <h3>token 用量 <span class="muted small">（近 30 天，按任务）</span></h3>
+          <div id="set-cost"><div class="empty muted">统计用量…</div></div>
+          <h3>后台任务</h3>
+          <div id="set-jobs"><div class="empty muted">载入任务…</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

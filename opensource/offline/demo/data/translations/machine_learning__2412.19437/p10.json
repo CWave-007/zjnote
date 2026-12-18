@@ -1,0 +1,1041 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 10,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.0,
+  "gutter_score": 0.871,
+  "signals": {
+   "seg_ratio": 1.0,
+   "scan": 0.871,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.36,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "figure_text",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 13,
+   "rect": {
+    "x0": 0.1242,
+    "y0": 0.1046,
+    "x1": 0.1882,
+    "y1": 0.1128
+   },
+   "size": 6.9,
+   "source": "Target Tokens",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Target Tokens\nℒMTP 1\nℒMTP 2\nconcatenation concatenation\nMain Model MTP Module 1 MTP Module 2 (Next Token Prediction) (Next2 Token Prediction) (Next3 Token Prediction) Output Head Shared Output Head Shared Output Head Transformer Block Transformer Block Transformer Transformer Block Block ··· Transformer Transformer Block Block × × 𝐿𝐿 𝐿𝐿 Linear Projection Linear Projection Transformer Block × 𝐿𝐿",
+     "target": "",
+     "from": 0,
+     "to": 397,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1242,
+       "y0": 0.1046,
+       "x1": 0.1882,
+       "y1": 0.1128
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1",
+   "role": "figure_text",
+   "col": -1,
+   "order": 1,
+   "line_from": 17,
+   "line_to": 35,
+   "char_start": 141,
+   "char_end": 496,
+   "rect": {
+    "x0": 0.1641,
+    "y0": 0.1431,
+    "x1": 0.878,
+    "y1": 0.2701
+   },
+   "size": 6.9,
+   "source": "ℒMTP 1 ℒMTP 2 concatenation concatenation Main Model MTP Module 1 MTP Module 2 (Next Token Prediction) (Next2 Token Prediction) (Next3 Token Prediction) Output Head Shared Output Head Shared Output Head Transformer Block Transformer Block Transformer Transformer Block Block ··· Transformer Transformer Block Block × × 𝐿𝐿 𝐿𝐿 Linear Projection Linear Projection Transformer Block × 𝐿𝐿",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Target Tokens\nℒMTP 1\nℒMTP 2\nconcatenation concatenation\nMain Model MTP Module 1 MTP Module 2 (Next Token Prediction) (Next2 Token Prediction) (Next3 Token Prediction) Output Head Shared Output Head Shared Output Head Transformer Block Transformer Block Transformer Transformer Block Block ··· Transformer Transformer Block Block × × 𝐿𝐿 𝐿𝐿 Linear Projection Linear Projection Transformer Block × 𝐿𝐿",
+     "target": "",
+     "from": 0,
+     "to": 397,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1242,
+       "y0": 0.1046,
+       "x1": 0.1882,
+       "y1": 0.1128
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "role": "figure_text",
+   "col": -1,
+   "order": 2,
+   "line_from": 1,
+   "line_to": 12,
+   "char_start": 14,
+   "char_end": 73,
+   "rect": {
+    "x0": 0.2066,
+    "y0": 0.1211,
+    "x1": 0.8063,
+    "y1": 0.1309
+   },
+   "size": 5.1,
+   "source": "𝑡𝑡 2 𝑡𝑡 3 𝑡𝑡 4 𝑡𝑡 5 𝑡𝑡 3 𝑡𝑡 4 𝑡𝑡 5 𝑡𝑡 6 𝑡𝑡 4 𝑡𝑡 5 𝑡𝑡 6 𝑡𝑡 7",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "𝑡𝑡 2 𝑡𝑡 3 𝑡𝑡 4 𝑡𝑡 5 𝑡𝑡 3 𝑡𝑡 4 𝑡𝑡 5 𝑡𝑡 6 𝑡𝑡 4 𝑡𝑡 5 𝑡𝑡 6 𝑡𝑡 7",
+     "target": "",
+     "from": 0,
+     "to": 59,
+     "line_from": 1,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.2066,
+       "y0": 0.1211,
+       "x1": 0.2159,
+       "y1": 0.1308
+      },
+      {
+       "x0": 0.2434,
+       "y0": 0.1211,
+       "x1": 0.2527,
+       "y1": 0.1308
+      },
+      {
+       "x0": 0.2802,
+       "y0": 0.1211,
+       "x1": 0.2895,
+       "y1": 0.1308
+      },
+      {
+       "x0": 0.317,
+       "y0": 0.1211,
+       "x1": 0.3263,
+       "y1": 0.1308
+      },
+      {
+       "x0": 0.4476,
+       "y0": 0.1211,
+       "x1": 0.457,
+       "y1": 0.1308
+      },
+      {
+       "x0": 0.4844,
+       "y0": 0.1211,
+       "x1": 0.4938,
+       "y1": 0.1308
+      },
+      {
+       "x0": 0.5212,
+       "y0": 0.1211,
+       "x1": 0.5306,
+       "y1": 0.1308
+      },
+      {
+       "x0": 0.558,
+       "y0": 0.1211,
+       "x1": 0.5674,
+       "y1": 0.1308
+      },
+      {
+       "x0": 0.6865,
+       "y0": 0.1212,
+       "x1": 0.6959,
+       "y1": 0.1309
+      },
+      {
+       "x0": 0.7233,
+       "y0": 0.1212,
+       "x1": 0.7327,
+       "y1": 0.1309
+      },
+      {
+       "x0": 0.7601,
+       "y0": 0.1212,
+       "x1": 0.7695,
+       "y1": 0.1309
+      },
+      {
+       "x0": 0.7969,
+       "y0": 0.1212,
+       "x1": 0.8063,
+       "y1": 0.1309
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b3",
+   "role": "figure_text",
+   "col": -1,
+   "order": 3,
+   "line_from": 13,
+   "line_to": 15,
+   "char_start": 74,
+   "char_end": 130,
+   "rect": {
+    "x0": 0.2188,
+    "y0": 0.1314,
+    "x1": 0.7968,
+    "y1": 0.1405
+   },
+   "size": 7.7,
+   "source": "Cross-Entropy Loss Cross-Entropy Loss Cross-Entropy Loss",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Cross-Entropy Loss Cross-Entropy Loss Cross-Entropy Loss",
+     "target": "",
+     "from": 0,
+     "to": 56,
+     "line_from": 13,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.2188,
+       "y0": 0.1314,
+       "x1": 0.3169,
+       "y1": 0.1405
+      },
+      {
+       "x0": 0.4594,
+       "y0": 0.1314,
+       "x1": 0.5575,
+       "y1": 0.1405
+      },
+      {
+       "x0": 0.6987,
+       "y0": 0.1314,
+       "x1": 0.7968,
+       "y1": 0.1405
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b4",
+   "role": "figure_text",
+   "col": -1,
+   "order": 4,
+   "line_from": 16,
+   "line_to": 16,
+   "char_start": 131,
+   "char_end": 140,
+   "rect": {
+    "x0": 0.3547,
+    "y0": 0.1478,
+    "x1": 0.3831,
+    "y1": 0.1576
+   },
+   "size": 5.1,
+   "source": "ℒ𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "ℒ𝑀𝑀𝑀𝑀𝑀𝑀𝑀𝑀",
+     "target": "",
+     "from": 0,
+     "to": 9,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.3547,
+       "y0": 0.1478,
+       "x1": 0.3831,
+       "y1": 0.1576
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b5",
+   "role": "figure_text",
+   "col": -1,
+   "order": 5,
+   "line_from": 38,
+   "line_to": 38,
+   "char_start": 525,
+   "char_end": 534,
+   "rect": {
+    "x0": 0.3078,
+    "y0": 0.2697,
+    "x1": 0.3344,
+    "y1": 0.2877
+   },
+   "size": 7.7,
+   "source": "× × 𝐿𝐿 𝐿𝐿",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "× × 𝐿𝐿 𝐿𝐿",
+     "target": "",
+     "from": 0,
+     "to": 9,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.3078,
+       "y0": 0.2697,
+       "x1": 0.3344,
+       "y1": 0.2877
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b6",
+   "line_from": 39,
+   "line_to": 48,
+   "char_start": 535,
+   "char_end": 641,
+   "rect": {
+    "x0": 0.119,
+    "x1": 0.881,
+    "y0": 0.2697,
+    "y1": 0.3813
+   },
+   "role": "junk",
+   "source": "RMSNorm RMSNorm RMSNorm RMSNorm Embedding Layer Shared Embedding Layer Shared Embedding Layer Input Tokens",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b7",
+   "role": "caption",
+   "col": -1,
+   "order": 7,
+   "line_from": 49,
+   "line_to": 49,
+   "char_start": 642,
+   "char_end": 670,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3447,
+    "x1": 0.2995,
+    "y1": 0.3653
+   },
+   "size": 10.9,
+   "source": "Figure 3 | 𝑡𝑡 Illustration 1",
+   "target": "图3 | 𝑡𝑡 图示 1",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 3 | 𝑡𝑡 Illustration 1",
+     "target": "图3 | 𝑡𝑡 图示 1",
+     "from": 0,
+     "to": 28,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3447,
+       "x1": 0.2995,
+       "y1": 0.3653
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "line_from": 50,
+   "line_to": 57,
+   "char_start": 671,
+   "char_end": 789,
+   "rect": {
+    "x0": 0.2443,
+    "y0": 0.3447,
+    "x1": 0.881,
+    "y1": 0.3653
+   },
+   "role": "junk",
+   "source": "𝑡𝑡 2 𝑡𝑡 3 of 𝑡𝑡 4 our Multi-Token 𝑡𝑡 2 Prediction 𝑡𝑡 3 𝑡𝑡 4 𝑡𝑡 5 (MTP) implementation. 𝑡𝑡 3 𝑡𝑡 4 𝑡𝑡 5 We 𝑡𝑡 6 keep the",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b9",
+   "line_from": 58,
+   "line_to": 58,
+   "char_start": 790,
+   "char_end": 859,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3684,
+    "x1": 0.6729,
+    "y1": 0.3813
+   },
+   "role": "figure",
+   "source": "complete causal chain for the prediction of each token at each depth.",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 59,
+   "line_to": 64,
+   "char_start": 860,
+   "char_end": 1329,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.4097,
+    "x1": 0.8832,
+    "y1": 0.5033
+   },
+   "size": 10.9,
+   "source": "Node-Limited Routing. Like the device-limited routing used by DeepSeek-V2, DeepSeek-V3 also uses a restricted routing mechanism to limit communication costs during training. In short, we ensure that each token will be sent to at most 𝑀 nodes, which are selected according to the sum of the highest 𝐾 𝑀 𝑟 affinity scores of the experts distributed on each node. Under this constraint, our MoE training framework can nearly achieve full computation-communication overlap.",
+   "target": "节点受限路由。\n与 DeepSeek-V2 使用的设备受限路由类似，DeepSeek-V3 也采用受限路由机制来限制训练过程中的通信开销。\n简而言之，我们确保每个 token 至多被发送到 𝑀 个节点，这些节点根据分布在各节点上的专家中最高 𝐾 𝑀 𝑟 个亲和度分数之和来选择。\n在该约束下，我们的 MoE 训练框架几乎可以实现完全的计算通信重叠。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Node-Limited Routing.",
+     "target": "节点受限路由。",
+     "from": 0,
+     "to": 21,
+     "line_from": 59,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4097,
+       "x1": 0.3051,
+       "y1": 0.4229
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Like the device-limited routing used by DeepSeek-V2, DeepSeek-V3 also uses a restricted routing mechanism to limit communication costs during training.",
+     "target": "与 DeepSeek-V2 使用的设备受限路由类似，DeepSeek-V3 也采用受限路由机制来限制训练过程中的通信开销。",
+     "from": 22,
+     "to": 173,
+     "line_from": 59,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.3139,
+       "y0": 0.4097,
+       "x1": 0.881,
+       "y1": 0.4229
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.426,
+       "x1": 0.8036,
+       "y1": 0.439
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In short, we ensure that each token will be sent to at most 𝑀 nodes, which are selected according to the sum of the highest 𝐾 𝑀 𝑟 affinity scores of the experts distributed on each node.",
+     "target": "简而言之，我们确保每个 token 至多被发送到 𝑀 个节点，这些节点根据分布在各节点上的专家中最高 𝐾 𝑀 𝑟 个亲和度分数之和来选择。",
+     "from": 174,
+     "to": 360,
+     "line_from": 60,
+     "line_to": 62,
+     "rects": [
+      {
+       "x0": 0.8116,
+       "y0": 0.426,
+       "x1": 0.8832,
+       "y1": 0.439
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.4395,
+       "x1": 0.881,
+       "y1": 0.455
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.453,
+       "x1": 0.7936,
+       "y1": 0.472
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Under this constraint, our MoE training framework can nearly achieve full computation-communication overlap.",
+     "target": "在该约束下，我们的 MoE 训练框架几乎可以实现完全的计算通信重叠。",
+     "from": 361,
+     "to": 469,
+     "line_from": 62,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.8015,
+       "y0": 0.453,
+       "x1": 0.8809,
+       "y1": 0.472
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4743,
+       "x1": 0.881,
+       "y1": 0.4872
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4904,
+       "x1": 0.1855,
+       "y1": 0.5033
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 65,
+   "line_to": 68,
+   "char_start": 1330,
+   "char_end": 1678,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5324,
+    "x1": 0.881,
+    "y1": 0.5939
+   },
+   "size": 10.9,
+   "source": "No Token-Dropping. Due to the effective load balancing strategy, DeepSeek-V3 keeps a good load balance during its full training. Therefore, DeepSeek-V3 does not drop any tokens during training. In addition, we also implement specific deployment strategies to ensure inference load balance, so DeepSeek-V3 also does not drop tokens during inference.",
+   "target": "不丢弃 token。\n得益于有效的负载均衡策略，DeepSeek-V3 在整个训练过程中保持了良好的负载均衡。\n因此，DeepSeek-V3 在训练过程中不丢弃任何 token。\n此外，我们还实施了特定的部署策略以确保推理负载均衡，因此 DeepSeek-V3 在推理过程中同样不丢弃 token。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "No Token-Dropping.",
+     "target": "不丢弃 token。",
+     "from": 0,
+     "to": 18,
+     "line_from": 65,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5324,
+       "x1": 0.2731,
+       "y1": 0.5456
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Due to the effective load balancing strategy, DeepSeek-V3 keeps a good load balance during its full training.",
+     "target": "得益于有效的负载均衡策略，DeepSeek-V3 在整个训练过程中保持了良好的负载均衡。",
+     "from": 19,
+     "to": 128,
+     "line_from": 65,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.2817,
+       "y0": 0.5324,
+       "x1": 0.881,
+       "y1": 0.5456
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5487,
+       "x1": 0.4303,
+       "y1": 0.5617
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Therefore, DeepSeek-V3 does not drop any tokens during training.",
+     "target": "因此，DeepSeek-V3 在训练过程中不丢弃任何 token。",
+     "from": 129,
+     "to": 193,
+     "line_from": 66,
+     "line_to": 67,
+     "rects": [
+      {
+       "x0": 0.4385,
+       "y0": 0.5487,
+       "x1": 0.8809,
+       "y1": 0.5617
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5648,
+       "x1": 0.1904,
+       "y1": 0.5778
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In addition, we also implement specific deployment strategies to ensure inference load balance, so DeepSeek-V3 also does not drop tokens during inference.",
+     "target": "此外，我们还实施了特定的部署策略以确保推理负载均衡，因此 DeepSeek-V3 在推理过程中同样不丢弃 token。",
+     "from": 194,
+     "to": 348,
+     "line_from": 67,
+     "line_to": 68,
+     "rects": [
+      {
+       "x0": 0.1984,
+       "y0": 0.5648,
+       "x1": 0.881,
+       "y1": 0.5778
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5809,
+       "x1": 0.6762,
+       "y1": 0.5939
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "heading",
+   "col": -1,
+   "order": 12,
+   "line_from": 69,
+   "line_to": 69,
+   "char_start": 1679,
+   "char_end": 1706,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.62,
+    "x1": 0.3527,
+    "y1": 0.633
+   },
+   "size": 10.9,
+   "source": "2.2. Multi-Token Prediction",
+   "target": "2.2.\n多token预测",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.2.",
+     "target": "2.2.",
+     "from": 0,
+     "to": 4,
+     "line_from": 69,
+     "line_to": 69,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.62,
+       "x1": 0.1536,
+       "y1": 0.633
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Multi-Token Prediction",
+     "target": "多token预测",
+     "from": 5,
+     "to": 27,
+     "line_from": 69,
+     "line_to": 69,
+     "rects": [
+      {
+       "x0": 0.1623,
+       "y0": 0.62,
+       "x1": 0.3527,
+       "y1": 0.633
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 70,
+   "line_to": 77,
+   "char_start": 1707,
+   "char_end": 2452,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.6468,
+    "x1": 0.8828,
+    "y1": 0.7724
+   },
+   "size": 10.9,
+   "source": "Inspired by Gloeckle et al. (2024), we investigate and set a Multi-Token Prediction (MTP) objective for DeepSeek-V3, which extends the prediction scope to multiple future tokens at each position. On the one hand, an MTP objective densifies the training signals and may improve data efficiency. On the other hand, MTP may enable the model to pre-plan its representations for better prediction of future tokens. Figure 3 illustrates our implementation of MTP. Different from Gloeckle et al. (2024), which parallelly predicts 𝐷 additional tokens using independent output heads, we sequentially predict additional tokens and keep the complete causal chain at each prediction depth. We introduce the details of our MTP implementation in this section.",
+   "target": "受 Gloeckle et al. (2024) 启发，我们为 DeepSeek-V3 研究并设定了多token预测（MTP）目标，将每个位置的预测范围扩展到多个未来 token。\n一方面，MTP 目标使训练信号更加密集，可能提升数据效率。\n另一方面，MTP 可能使模型能够预先规划其表示，从而更好地预测未来 token。\n图3展示了我们对 MTP 的实现。\n与 Gloeckle et al. (2024) 使用独立输出头并行预测 𝐷 个额外 token 不同，我们顺序预测额外 token，并在每个预测深度保持完整的因果链。\n本节介绍我们的 MTP 实现的细节。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Inspired by Gloeckle et al. (2024), we investigate and set a Multi-Token Prediction (MTP) objective for DeepSeek-V3, which extends the prediction scope to multiple future tokens at each position.",
+     "target": "受 Gloeckle et al. (2024) 启发，我们为 DeepSeek-V3 研究并设定了多token预测（MTP）目标，将每个位置的预测范围扩展到多个未来 token。",
+     "from": 0,
+     "to": 195,
+     "line_from": 70,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6468,
+       "x1": 0.8828,
+       "y1": 0.6597
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6629,
+       "x1": 0.881,
+       "y1": 0.6758
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.6789,
+       "x1": 0.1947,
+       "y1": 0.6919
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "On the one hand, an MTP objective densifies the training signals and may improve data efficiency.",
+     "target": "一方面，MTP 目标使训练信号更加密集，可能提升数据效率。",
+     "from": 196,
+     "to": 293,
+     "line_from": 72,
+     "line_to": 73,
+     "rects": [
+      {
+       "x0": 0.2032,
+       "y0": 0.6789,
+       "x1": 0.881,
+       "y1": 0.6919
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.695,
+       "x1": 0.2515,
+       "y1": 0.708
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "On the other hand, MTP may enable the model to pre-plan its representations for better prediction of future tokens.",
+     "target": "另一方面，MTP 可能使模型能够预先规划其表示，从而更好地预测未来 token。",
+     "from": 294,
+     "to": 409,
+     "line_from": 73,
+     "line_to": 74,
+     "rects": [
+      {
+       "x0": 0.2598,
+       "y0": 0.695,
+       "x1": 0.8809,
+       "y1": 0.708
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7111,
+       "x1": 0.4254,
+       "y1": 0.7241
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Figure 3 illustrates our implementation of MTP.",
+     "target": "图3展示了我们对 MTP 的实现。",
+     "from": 410,
+     "to": 457,
+     "line_from": 74,
+     "line_to": 74,
+     "rects": [
+      {
+       "x0": 0.4332,
+       "y0": 0.7111,
+       "x1": 0.8024,
+       "y1": 0.7241
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Different from Gloeckle et al. (2024), which parallelly predicts 𝐷 additional tokens using independent output heads, we sequentially predict additional tokens and keep the complete causal chain at each prediction depth.",
+     "target": "与 Gloeckle et al. (2024) 使用独立输出头并行预测 𝐷 个额外 token 不同，我们顺序预测额外 token，并在每个预测深度保持完整的因果链。",
+     "from": 458,
+     "to": 677,
+     "line_from": 74,
+     "line_to": 77,
+     "rects": [
+      {
+       "x0": 0.8103,
+       "y0": 0.7111,
+       "x1": 0.881,
+       "y1": 0.7241
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7247,
+       "x1": 0.881,
+       "y1": 0.7402
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7433,
+       "x1": 0.8809,
+       "y1": 0.7563
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7594,
+       "x1": 0.2989,
+       "y1": 0.7724
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "We introduce the details of our MTP implementation in this section.",
+     "target": "本节介绍我们的 MTP 实现的细节。",
+     "from": 678,
+     "to": 745,
+     "line_from": 77,
+     "line_to": 77,
+     "rects": [
+      {
+       "x0": 0.3071,
+       "y0": 0.7594,
+       "x1": 0.8549,
+       "y1": 0.7724
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 78,
+   "line_to": 82,
+   "char_start": 2453,
+   "char_end": 2949,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7991,
+    "x1": 0.8813,
+    "y1": 0.8799
+   },
+   "size": 10.9,
+   "source": "MTP Modules. To be specific, our MTP implementation uses 𝐷 sequential modules to predict 𝐷 additional tokens. The 𝑘 -th MTP module consists of a shared embedding layer Emb (·), a shared output head OutHead (·), a Transformer block TRM𝑘 (·), and a projection matrix 𝑀𝑘 ∈ R𝑑 × 2 𝑑. For the 𝑖 -th input token 𝑡𝑖, at the 𝑘 -th prediction depth, we first combine the representation of the 𝑖 -th token at the (𝑘 − 1 ) -th depth h𝑘 𝑖 − 1 ∈ R𝑑 and the embedding of the (𝑖 + 𝑘) -th token 𝐸𝑚𝑏 (𝑡𝑖 + 𝑘) ∈ R𝑑",
+   "target": "MTP 模块。\n具体而言，我们的 MTP 实现使用 𝐷 个顺序模块来预测 𝐷 个额外的词元。\n第 𝑘 个 MTP 模块由一个共享嵌入层 Emb (·)、一个共享输出头 OutHead (·)、一个 Transformer 块 TRM𝑘 (·) 以及一个投影矩阵 𝑀𝑘 ∈ R𝑑 × 2 𝑑 组成。对于第 𝑖 个输入词元 𝑡𝑖，在第 𝑘 个预测深度上，我们首先将第 𝑖 个词元在第 (𝑘 − 1 ) 个深度上的表示 h𝑘 𝑖 − 1 ∈ R𝑑 与第 (𝑖 + 𝑘) 个词元的嵌入 𝐸𝑚𝑏 (𝑡𝑖 + 𝑘) ∈ R𝑑 进行组合",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "MTP Modules.",
+     "target": "MTP 模块。",
+     "from": 0,
+     "to": 12,
+     "line_from": 78,
+     "line_to": 78,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7991,
+       "x1": 0.2206,
+       "y1": 0.8146
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To be specific, our MTP implementation uses 𝐷 sequential modules to predict 𝐷 additional tokens.",
+     "target": "具体而言，我们的 MTP 实现使用 𝐷 个顺序模块来预测 𝐷 个额外的词元。",
+     "from": 13,
+     "to": 109,
+     "line_from": 78,
+     "line_to": 79,
+     "rects": [
+      {
+       "x0": 0.229,
+       "y0": 0.7991,
+       "x1": 0.8808,
+       "y1": 0.8146
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8152,
+       "x1": 0.2649,
+       "y1": 0.8307
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The 𝑘 -th MTP module consists of a shared embedding layer Emb (·), a shared output head OutHead (·), a Transformer block TRM𝑘 (·), and a projection matrix 𝑀𝑘 ∈ R𝑑 × 2 𝑑. For the 𝑖 -th input token 𝑡𝑖, at the 𝑘 -th prediction depth, we first combine the representation of the 𝑖 -th token at the (𝑘 − 1 ) -th depth h𝑘 𝑖 − 1 ∈ R𝑑 and the embedding of the (𝑖 + 𝑘) -th token 𝐸𝑚𝑏 (𝑡𝑖 + 𝑘) ∈ R𝑑",
+     "target": "第 𝑘 个 MTP 模块由一个共享嵌入层 Emb (·)、一个共享输出头 OutHead (·)、一个 Transformer 块 TRM𝑘 (·) 以及一个投影矩阵 𝑀𝑘 ∈ R𝑑 × 2 𝑑 组成。对于第 𝑖 个输入词元 𝑡𝑖，在第 𝑘 个预测深度上，我们首先将第 𝑖 个词元在第 (𝑘 − 1 ) 个深度上的表示 h𝑘 𝑖 − 1 ∈ R𝑑 与第 (𝑖 + 𝑘) 个词元的嵌入 𝐸𝑚𝑏 (𝑡𝑖 + 𝑘) ∈ R𝑑 进行组合",
+     "from": 110,
+     "to": 496,
+     "line_from": 79,
+     "line_to": 82,
+     "rects": [
+      {
+       "x0": 0.273,
+       "y0": 0.8152,
+       "x1": 0.881,
+       "y1": 0.8307
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8298,
+       "x1": 0.8813,
+       "y1": 0.8468
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8474,
+       "x1": 0.881,
+       "y1": 0.8629
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.862,
+       "x1": 0.8795,
+       "y1": 0.8799
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 15,
+  "translated": 6,
+  "cached": 9,
+  "failed": 0,
+  "override": 0,
+  "skipped": 9,
+  "skipped_zh": 0,
+  "sentences": 26,
+  "sentences_translated": 20,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,1458 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 23,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.982,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.982,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "reference",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 254,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1041,
+    "x1": 0.8235,
+    "y1": 0.1698
+   },
+   "size": 10.0,
+   "source": "REFERENCES Loubna Ben Allal, Raymond Li, Denis Kocetkov, Chenghao Mou, Christopher Akiki, Carlos Munoz Ferrandis, Niklas Muennighoff, Mayank Mishra, Alex Gu, Manan Dey, et al. SantaCoder: Don’t reach for the stars! arXiv preprint arXiv:2301.03988 , 2023.",
+   "target": "参考文献 Loubna Ben Allal, Raymond Li, Denis Kocetkov, Chenghao Mou, Christopher Akiki, Carlos Munoz Ferrandis, Niklas Muennighoff, Mayank Mishra, Alex Gu, Manan Dey, et al. SantaCoder: Don’t reach for the stars!\narXiv preprint arXiv:2301.03988 , 2023.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "REFERENCES Loubna Ben Allal, Raymond Li, Denis Kocetkov, Chenghao Mou, Christopher Akiki, Carlos Munoz Ferrandis, Niklas Muennighoff, Mayank Mishra, Alex Gu, Manan Dey, et al. SantaCoder: Don’t reach for the stars!",
+     "target": "参考文献 Loubna Ben Allal, Raymond Li, Denis Kocetkov, Chenghao Mou, Christopher Akiki, Carlos Munoz Ferrandis, Niklas Muennighoff, Mayank Mishra, Alex Gu, Manan Dey, et al. SantaCoder: Don’t reach for the stars!",
+     "from": 0,
+     "to": 214,
+     "line_from": 0,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.177,
+       "y0": 0.1041,
+       "x1": 0.2864,
+       "y1": 0.1192
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1295,
+       "x1": 0.8235,
+       "y1": 0.1421
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1434,
+       "x1": 0.8235,
+       "y1": 0.1559
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1569,
+       "x1": 0.3224,
+       "y1": 0.1698
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2301.03988 , 2023.",
+     "target": "arXiv preprint arXiv:2301.03988 , 2023.",
+     "from": 215,
+     "to": 254,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3289,
+       "y0": 0.1569,
+       "x1": 0.5819,
+       "y1": 0.1698
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 7,
+   "char_start": 255,
+   "char_end": 576,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1844,
+    "x1": 0.8262,
+    "y1": 0.2385
+   },
+   "size": 10.0,
+   "source": "Ebtesam Almazrouei, Hamza Alobeidli, Abdulaziz Alshamsi, Alessandro Cappelli, Ruxandra Cojocaru, Merouane Debbah, Etienne Goffinet, Daniel Heslow, Julien Launay, Quentin Malartic, Badreddine Noune, Baptiste Pannier, and Guilherme Penedo. Falcon-40B: An open large language model with state-of-the-art performance, 2023.",
+   "target": "Ebtesam Almazrouei, Hamza Alobeidli, Abdulaziz Alshamsi, Alessandro Cappelli, Ruxandra Cojocaru, Merouane Debbah, Etienne Goffinet, Daniel Heslow, Julien Launay, Quentin Malartic, Badreddine Noune, Baptiste Pannier, and Guilherme Penedo.\nFalcon-40B: 一个具有最先进性能的开源大语言模型（Large Language Model），2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Ebtesam Almazrouei, Hamza Alobeidli, Abdulaziz Alshamsi, Alessandro Cappelli, Ruxandra Cojocaru, Merouane Debbah, Etienne Goffinet, Daniel Heslow, Julien Launay, Quentin Malartic, Badreddine Noune, Baptiste Pannier, and Guilherme Penedo.",
+     "target": "Ebtesam Almazrouei, Hamza Alobeidli, Abdulaziz Alshamsi, Alessandro Cappelli, Ruxandra Cojocaru, Merouane Debbah, Etienne Goffinet, Daniel Heslow, Julien Launay, Quentin Malartic, Badreddine Noune, Baptiste Pannier, and Guilherme Penedo.",
+     "from": 0,
+     "to": 237,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1844,
+       "x1": 0.8262,
+       "y1": 0.197
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1982,
+       "x1": 0.8256,
+       "y1": 0.2108
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2121,
+       "x1": 0.5835,
+       "y1": 0.2247
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Falcon-40B: An open large language model with state-of-the-art performance, 2023.",
+     "target": "Falcon-40B: 一个具有最先进性能的开源大语言模型（Large Language Model），2023。",
+     "from": 238,
+     "to": 319,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.5904,
+       "y0": 0.2121,
+       "x1": 0.8235,
+       "y1": 0.2247
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2259,
+       "x1": 0.4984,
+       "y1": 0.2385
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 8,
+   "line_to": 9,
+   "char_start": 577,
+   "char_end": 758,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2531,
+    "x1": 0.8264,
+    "y1": 0.2795
+   },
+   "size": 10.0,
+   "source": "Rohan Anil, Andrew M Dai, Orhan Firat, Melvin Johnson, Dmitry Lepikhin, Alexandre Passos, Siamak Shakeri, Emanuel Taropa, Paige Bailey, Zhifeng Chen, et al. PaLM 2 technical report.",
+   "target": "Rohan Anil, Andrew M Dai, Orhan Firat, Melvin Johnson, Dmitry Lepikhin, Alexandre Passos, Siamak Shakeri, Emanuel Taropa, Paige Bailey, Zhifeng Chen, et al. PaLM 2 technical report.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Rohan Anil, Andrew M Dai, Orhan Firat, Melvin Johnson, Dmitry Lepikhin, Alexandre Passos, Siamak Shakeri, Emanuel Taropa, Paige Bailey, Zhifeng Chen, et al. PaLM 2 technical report.",
+     "target": "Rohan Anil, Andrew M Dai, Orhan Firat, Melvin Johnson, Dmitry Lepikhin, Alexandre Passos, Siamak Shakeri, Emanuel Taropa, Paige Bailey, Zhifeng Chen, et al. PaLM 2 technical report.",
+     "from": 0,
+     "to": 181,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2531,
+       "x1": 0.8256,
+       "y1": 0.2657
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.267,
+       "x1": 0.8264,
+       "y1": 0.2795
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 10,
+   "line_to": 10,
+   "char_start": 759,
+   "char_end": 798,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.2805,
+    "x1": 0.4535,
+    "y1": 0.2934
+   },
+   "size": 10.0,
+   "source": "arXiv preprint arXiv:2305.10403 , 2023.",
+   "target": "arXiv preprint arXiv:2305.10403 , 2023.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:2305.10403 , 2023.",
+     "target": "arXiv preprint arXiv:2305.10403 , 2023.",
+     "from": 0,
+     "to": 39,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.2805,
+       "x1": 0.4535,
+       "y1": 0.2934
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 12,
+   "line_to": 12,
+   "char_start": 810,
+   "char_end": 836,
+   "rect": {
+    "x0": 0.2652,
+    "y0": 0.308,
+    "x1": 0.4548,
+    "y1": 0.3206
+   },
+   "size": 10.0,
+   "source": "Introducing Claude, 2023a.",
+   "target": "Introducing Claude, 2023a.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Introducing Claude, 2023a.",
+     "target": "Introducing Claude, 2023a.",
+     "from": 0,
+     "to": 26,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.2652,
+       "y0": 0.308,
+       "x1": 0.4548,
+       "y1": 0.3206
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "contact",
+   "col": -1,
+   "order": 5,
+   "line_from": 11,
+   "line_to": 19,
+   "char_start": 837,
+   "char_end": 894,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3071,
+    "x1": 0.8304,
+    "y1": 0.3755
+   },
+   "size": 10.0,
+   "source": "URL https://www.anthropic.com/index/ introducing-claude .\nAnthropic.\nURL https://www-files. anthropic.com/production/images/Model-Card-Claude-2.pdf.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://www.anthropic.com/index/ introducing-claude .",
+     "target": "URL https://www.anthropic.com/index/ introducing-claude .",
+     "from": 0,
+     "to": 57,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.4721,
+       "y0": 0.3071,
+       "x1": 0.8255,
+       "y1": 0.3206
+      },
+      {
+       "x0": 0.1928,
+       "y0": 0.321,
+       "x1": 0.3734,
+       "y1": 0.3344
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 16,
+   "line_to": 16,
+   "char_start": 906,
+   "char_end": 915,
+   "rect": {
+    "x0": 0.2644,
+    "y0": 0.349,
+    "x1": 0.3313,
+    "y1": 0.3616
+   },
+   "size": 10.0,
+   "source": "Claude 2.",
+   "target": "Claude 2.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Claude 2.",
+     "target": "Claude 2.",
+     "from": 0,
+     "to": 9,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.2644,
+       "y0": 0.349,
+       "x1": 0.3313,
+       "y1": 0.3616
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 17,
+   "line_to": 17,
+   "char_start": 916,
+   "char_end": 951,
+   "rect": {
+    "x0": 0.3477,
+    "y0": 0.349,
+    "x1": 0.5967,
+    "y1": 0.3616
+   },
+   "size": 10.0,
+   "source": "Technical report, Anthropic, 2023b.",
+   "target": "Technical report, Anthropic, 2023b.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Technical report, Anthropic, 2023b.",
+     "target": "Technical report, Anthropic, 2023b.",
+     "from": 0,
+     "to": 35,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.3477,
+       "y0": 0.349,
+       "x1": 0.5967,
+       "y1": 0.3616
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "reference",
+   "col": -1,
+   "order": 8,
+   "line_from": 20,
+   "line_to": 22,
+   "char_start": 1032,
+   "char_end": 1289,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3901,
+    "x1": 0.8256,
+    "y1": 0.4303
+   },
+   "size": 10.0,
+   "source": "Vamsi Aribandi, Yi Tay, Tal Schuster, Jinfeng Rao, Huaixiu Steven Zheng, Sanket Vaibhav Mehta, Honglei Zhuang, Vinh Q Tran, Dara Bahri, Jianmo Ni, et al. ExT5: Towards extreme multi-task scaling for transfer learning. arXiv preprint arXiv:2111.10952 , 2021.",
+   "target": "Vamsi Aribandi, Yi Tay, Tal Schuster, Jinfeng Rao, Huaixiu Steven Zheng, Sanket Vaibhav Mehta, Honglei Zhuang, Vinh Q Tran, Dara Bahri, Jianmo Ni, et al. ExT5: Towards extreme multi-task scaling for transfer learning.\narXiv preprint arXiv:2111.10952 , 2021.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Vamsi Aribandi, Yi Tay, Tal Schuster, Jinfeng Rao, Huaixiu Steven Zheng, Sanket Vaibhav Mehta, Honglei Zhuang, Vinh Q Tran, Dara Bahri, Jianmo Ni, et al. ExT5: Towards extreme multi-task scaling for transfer learning.",
+     "target": "Vamsi Aribandi, Yi Tay, Tal Schuster, Jinfeng Rao, Huaixiu Steven Zheng, Sanket Vaibhav Mehta, Honglei Zhuang, Vinh Q Tran, Dara Bahri, Jianmo Ni, et al. ExT5: Towards extreme multi-task scaling for transfer learning.",
+     "from": 0,
+     "to": 217,
+     "line_from": 20,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3901,
+       "x1": 0.8256,
+       "y1": 0.4027
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4039,
+       "x1": 0.8239,
+       "y1": 0.4165
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4175,
+       "x1": 0.386,
+       "y1": 0.4303
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2111.10952 , 2021.",
+     "target": "arXiv preprint arXiv:2111.10952 , 2021.",
+     "from": 218,
+     "to": 257,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.3925,
+       "y0": 0.4175,
+       "x1": 0.6438,
+       "y1": 0.4303
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "affiliation",
+   "col": -1,
+   "order": 9,
+   "line_from": 23,
+   "line_to": 25,
+   "char_start": 1290,
+   "char_end": 1528,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.445,
+    "x1": 0.8256,
+    "y1": 0.4852
+   },
+   "size": 10.0,
+   "source": "Amanda Askell, Yuntao Bai, Anna Chen, Dawn Drain, Deep Ganguli, Tom Henighan, Andy Jones, Nicholas Joseph, Ben Mann, Nova DasSarma, et al. A general language assistant as a laboratory for alignment. arXiv preprint arXiv:2112.00861 , 2021.",
+   "target": "Amanda Askell, Yuntao Bai, Anna Chen, Dawn Drain, Deep Ganguli, Tom Henighan, Andy Jones, Nicholas Joseph, Ben Mann, Nova DasSarma, et al. A general language assistant as a laboratory for alignment.\narXiv preprint arXiv:2112.00861 , 2021.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Amanda Askell, Yuntao Bai, Anna Chen, Dawn Drain, Deep Ganguli, Tom Henighan, Andy Jones, Nicholas Joseph, Ben Mann, Nova DasSarma, et al. A general language assistant as a laboratory for alignment.",
+     "target": "Amanda Askell, Yuntao Bai, Anna Chen, Dawn Drain, Deep Ganguli, Tom Henighan, Andy Jones, Nicholas Joseph, Ben Mann, Nova DasSarma, et al. A general language assistant as a laboratory for alignment.",
+     "from": 0,
+     "to": 198,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.445,
+       "x1": 0.8256,
+       "y1": 0.4575
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4588,
+       "x1": 0.8241,
+       "y1": 0.4714
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4723,
+       "x1": 0.2857,
+       "y1": 0.4852
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2112.00861 , 2021.",
+     "target": "arXiv preprint arXiv:2112.00861 , 2021.",
+     "from": 199,
+     "to": 238,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.2924,
+       "y0": 0.4723,
+       "x1": 0.5516,
+       "y1": 0.4852
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "reference",
+   "col": -1,
+   "order": 10,
+   "line_from": 26,
+   "line_to": 28,
+   "char_start": 1529,
+   "char_end": 1761,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4998,
+    "x1": 0.8256,
+    "y1": 0.5401
+   },
+   "size": 10.0,
+   "source": "Jacob Austin, Augustus Odena, Maxwell Nye, Maarten Bosma, Henryk Michalewski, David Dohan, Ellen Jiang, Carrie Cai, Michael Terry, Quoc Le, et al. Program synthesis with large language models. arXiv preprint arXiv:2108.07732 , 2021.",
+   "target": "Jacob Austin, Augustus Odena, Maxwell Nye, Maarten Bosma, Henryk Michalewski, David Dohan, Ellen Jiang, Carrie Cai, Michael Terry, Quoc Le, et al. Program synthesis with large language models.\narXiv preprint arXiv:2108.07732 , 2021.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jacob Austin, Augustus Odena, Maxwell Nye, Maarten Bosma, Henryk Michalewski, David Dohan, Ellen Jiang, Carrie Cai, Michael Terry, Quoc Le, et al. Program synthesis with large language models.",
+     "target": "Jacob Austin, Augustus Odena, Maxwell Nye, Maarten Bosma, Henryk Michalewski, David Dohan, Ellen Jiang, Carrie Cai, Michael Terry, Quoc Le, et al. Program synthesis with large language models.",
+     "from": 0,
+     "to": 192,
+     "line_from": 26,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4998,
+       "x1": 0.8256,
+       "y1": 0.5124
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5137,
+       "x1": 0.8235,
+       "y1": 0.5263
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5272,
+       "x1": 0.24,
+       "y1": 0.5401
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2108.07732 , 2021.",
+     "target": "arXiv preprint arXiv:2108.07732 , 2021.",
+     "from": 193,
+     "to": 232,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.2468,
+       "y0": 0.5272,
+       "x1": 0.5105,
+       "y1": 0.5401
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 29,
+   "line_to": 29,
+   "char_start": 1762,
+   "char_end": 1770,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5547,
+    "x1": 0.244,
+    "y1": 0.5673
+   },
+   "size": 10.0,
+   "source": "AutoGPT.",
+   "target": "AutoGPT。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "AutoGPT.",
+     "target": "AutoGPT。",
+     "from": 0,
+     "to": 8,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5547,
+       "x1": 0.244,
+       "y1": 0.5673
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 12,
+   "line_from": 30,
+   "line_to": 30,
+   "char_start": 1771,
+   "char_end": 1831,
+   "rect": {
+    "x0": 0.2563,
+    "y0": 0.5547,
+    "x1": 0.6957,
+    "y1": 0.5673
+   },
+   "size": 10.0,
+   "source": "AutoGPT: The heart of the open-source agent ecosystem, 2023.",
+   "target": "AutoGPT：开源智能体生态系统的核心，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "AutoGPT: The heart of the open-source agent ecosystem, 2023.",
+     "target": "AutoGPT：开源智能体生态系统的核心，2023。",
+     "from": 0,
+     "to": 60,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.2563,
+       "y0": 0.5547,
+       "x1": 0.6957,
+       "y1": 0.5673
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "contact",
+   "col": -1,
+   "order": 13,
+   "line_from": 31,
+   "line_to": 32,
+   "char_start": 1832,
+   "char_end": 1886,
+   "rect": {
+    "x0": 0.1928,
+    "y0": 0.5539,
+    "x1": 0.8255,
+    "y1": 0.5811
+   },
+   "size": 10.0,
+   "source": "URL https:// github.com/Significant-Gravitas/Auto-GPT.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https:// github.com/Significant-Gravitas/Auto-GPT.",
+     "target": "URL https:// github.com/Significant-Gravitas/Auto-GPT.",
+     "from": 0,
+     "to": 54,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.708,
+       "y0": 0.5539,
+       "x1": 0.8255,
+       "y1": 0.5673
+      },
+      {
+       "x0": 0.1928,
+       "y0": 0.5677,
+       "x1": 0.5891,
+       "y1": 0.5811
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 33,
+   "line_to": 33,
+   "char_start": 1887,
+   "char_end": 1942,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5958,
+    "x1": 0.6023,
+    "y1": 0.6083
+   },
+   "size": 10.0,
+   "source": "Lei Jimmy Ba, Jamie Ryan Kiros, and Geoffrey E. Hinton.",
+   "target": "Lei Jimmy Ba、Jamie Ryan Kiros 和 Geoffrey E. Hinton。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Lei Jimmy Ba, Jamie Ryan Kiros, and Geoffrey E. Hinton.",
+     "target": "Lei Jimmy Ba、Jamie Ryan Kiros 和 Geoffrey E. Hinton。",
+     "from": 0,
+     "to": 55,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5958,
+       "x1": 0.6023,
+       "y1": 0.6083
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 15,
+   "line_from": 34,
+   "line_to": 34,
+   "char_start": 1943,
+   "char_end": 1963,
+   "rect": {
+    "x0": 0.6205,
+    "y0": 0.5958,
+    "x1": 0.7636,
+    "y1": 0.6083
+   },
+   "size": 10.0,
+   "source": "Layer normalization.",
+   "target": "层归一化。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Layer normalization.",
+     "target": "层归一化。",
+     "from": 0,
+     "to": 20,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.6205,
+       "y0": 0.5958,
+       "x1": 0.7636,
+       "y1": 0.6083
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "contact",
+   "col": -1,
+   "order": 16,
+   "line_from": 35,
+   "line_to": 36,
+   "char_start": 1964,
+   "char_end": 2028,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.5955,
+    "x1": 0.8256,
+    "y1": 0.6222
+   },
+   "size": 10.0,
+   "source": "CoRR, abs/1607.06450, 2016. URL http://arxiv.org/abs/1607.06450.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "CoRR, abs/1607.06450, 2016.",
+     "target": "CoRR, abs/1607.06450, 2016.",
+     "from": 0,
+     "to": 27,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.7817,
+       "y0": 0.5955,
+       "x1": 0.8256,
+       "y1": 0.6083
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6087,
+       "x1": 0.3729,
+       "y1": 0.6222
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "URL http://arxiv.org/abs/1607.06450.",
+     "target": "URL http://arxiv.org/abs/1607.06450.",
+     "from": 28,
+     "to": 64,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.3815,
+       "y0": 0.6087,
+       "x1": 0.6904,
+       "y1": 0.6222
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b17",
+   "role": "body",
+   "col": -1,
+   "order": 17,
+   "line_from": 37,
+   "line_to": 41,
+   "char_start": 2029,
+   "char_end": 2432,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6368,
+    "x1": 0.8243,
+    "y1": 0.7047
+   },
+   "size": 10.0,
+   "source": "Jinze Bai, Rui Men, Hao Yang, Xuancheng Ren, Kai Dang, Yichang Zhang, Xiaohuan Zhou, Peng Wang, Sinan Tan, An Yang andf Zeyu Cui, Yu Han, Shuai Bai, Wenbin Ge, Jianxin Ma, Junyang Lin, Jingren Zhou, and Chang Zhou. OFASys: A multi-modal multi-task learning system for building generalist models. CoRR, abs/2212.04408, 2022a. doi: 10.48550/arXiv.2212.04408. URL https://doi.org/10.48550/arXiv.2212.04408.",
+   "target": "Jinze Bai、Rui Men、Hao Yang、Xuancheng Ren、Kai Dang、Yichang Zhang、Xiaohuan Zhou、Peng Wang、Sinan Tan、An Yang andf Zeyu Cui、Yu Han、Shuai Bai、Wenbin Ge、Jianxin Ma、Junyang Lin、Jingren Zhou 和 Chang Zhou。\nOFASys：用于构建通用模型的多模态多任务学习系统。\nCoRR, abs/2212.04408, 2022a。\ndoi: 10.48550/arXiv。\n2212.04408。\nURL https://doi.org/10.48550/arXiv。\n2212.04408。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jinze Bai, Rui Men, Hao Yang, Xuancheng Ren, Kai Dang, Yichang Zhang, Xiaohuan Zhou, Peng Wang, Sinan Tan, An Yang andf Zeyu Cui, Yu Han, Shuai Bai, Wenbin Ge, Jianxin Ma, Junyang Lin, Jingren Zhou, and Chang Zhou.",
+     "target": "Jinze Bai、Rui Men、Hao Yang、Xuancheng Ren、Kai Dang、Yichang Zhang、Xiaohuan Zhou、Peng Wang、Sinan Tan、An Yang andf Zeyu Cui、Yu Han、Shuai Bai、Wenbin Ge、Jianxin Ma、Junyang Lin、Jingren Zhou 和 Chang Zhou。",
+     "from": 0,
+     "to": 214,
+     "line_from": 37,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6368,
+       "x1": 0.8235,
+       "y1": 0.6494
+      },
+      {
+       "x0": 0.192,
+       "y0": 0.6506,
+       "x1": 0.8235,
+       "y1": 0.6632
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6645,
+       "x1": 0.4393,
+       "y1": 0.6771
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "OFASys: A multi-modal multi-task learning system for building generalist models.",
+     "target": "OFASys：用于构建通用模型的多模态多任务学习系统。",
+     "from": 215,
+     "to": 295,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.4466,
+       "y0": 0.6645,
+       "x1": 0.8238,
+       "y1": 0.6771
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.678,
+       "x1": 0.3781,
+       "y1": 0.6909
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2212.04408, 2022a.",
+     "target": "CoRR, abs/2212.04408, 2022a。",
+     "from": 296,
+     "to": 324,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.3849,
+       "y0": 0.678,
+       "x1": 0.5772,
+       "y1": 0.6909
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "doi: 10.48550/arXiv.",
+     "target": "doi: 10.48550/arXiv。",
+     "from": 325,
+     "to": 345,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.584,
+       "y0": 0.678,
+       "x1": 0.7213,
+       "y1": 0.6909
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "2212.04408.",
+     "target": "2212.04408。",
+     "from": 345,
+     "to": 356,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.7213,
+       "y0": 0.678,
+       "x1": 0.7968,
+       "y1": 0.6909
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv。",
+     "from": 357,
+     "to": 392,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.8037,
+       "y0": 0.678,
+       "x1": 0.8243,
+       "y1": 0.6909
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6913,
+       "x1": 0.4913,
+       "y1": 0.7047
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "2212.04408.",
+     "target": "2212.04408。",
+     "from": 392,
+     "to": 403,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.4913,
+       "y0": 0.6913,
+       "x1": 0.5973,
+       "y1": 0.7047
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b18",
+   "role": "body",
+   "col": -1,
+   "order": 18,
+   "line_from": 42,
+   "line_to": 45,
+   "char_start": 2433,
+   "char_end": 2757,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7194,
+    "x1": 0.8256,
+    "y1": 0.7735
+   },
+   "size": 10.0,
+   "source": "Jinze Bai, Shuai Bai, Shusheng Yang, Shijie Wang, Sinan Tan, Peng Wang, Junyang Lin, Chang Zhou, and Jingren Zhou. Qwen-VL: A versatile vision-language model for understanding, localization, text reading, and beyond. CoRR , abs/2308.12966, 2023. doi: 10.48550/arXiv.2308.12966. URL https://doi.org/10.48550/arXiv.2308.12966.",
+   "target": "Jinze Bai、Shuai Bai、Shusheng Yang、Shijie Wang、Sinan Tan、Peng Wang、Junyang Lin、Chang Zhou 和 Jingren Zhou。\nQwen-VL：用于理解、定位、文本阅读及更多任务的多功能视觉语言模型。\nCoRR, abs/2308.12966, 2023。\ndoi: 10.48550/arXiv。\n2308.12966。\nURL https://doi.org/10.48550/arXiv。\n2308.12966。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jinze Bai, Shuai Bai, Shusheng Yang, Shijie Wang, Sinan Tan, Peng Wang, Junyang Lin, Chang Zhou, and Jingren Zhou.",
+     "target": "Jinze Bai、Shuai Bai、Shusheng Yang、Shijie Wang、Sinan Tan、Peng Wang、Junyang Lin、Chang Zhou 和 Jingren Zhou。",
+     "from": 0,
+     "to": 114,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7194,
+       "x1": 0.8256,
+       "y1": 0.7319
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7332,
+       "x1": 0.3084,
+       "y1": 0.7458
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Qwen-VL: A versatile vision-language model for understanding, localization, text reading, and beyond.",
+     "target": "Qwen-VL：用于理解、定位、文本阅读及更多任务的多功能视觉语言模型。",
+     "from": 115,
+     "to": 216,
+     "line_from": 43,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.3152,
+       "y0": 0.7332,
+       "x1": 0.8256,
+       "y1": 0.7458
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7468,
+       "x1": 0.3681,
+       "y1": 0.7596
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR , abs/2308.12966, 2023.",
+     "target": "CoRR, abs/2308.12966, 2023。",
+     "from": 217,
+     "to": 245,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.3752,
+       "y0": 0.7468,
+       "x1": 0.5717,
+       "y1": 0.7596
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "doi: 10.48550/arXiv.",
+     "target": "doi: 10.48550/arXiv。",
+     "from": 246,
+     "to": 266,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.5787,
+       "y0": 0.7468,
+       "x1": 0.719,
+       "y1": 0.7596
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "2308.12966.",
+     "target": "2308.12966。",
+     "from": 266,
+     "to": 277,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.719,
+       "y0": 0.7468,
+       "x1": 0.7962,
+       "y1": 0.7596
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv。",
+     "from": 278,
+     "to": 313,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.8032,
+       "y0": 0.7468,
+       "x1": 0.8243,
+       "y1": 0.7596
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.76,
+       "x1": 0.4913,
+       "y1": 0.7735
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "2308.12966.",
+     "target": "2308.12966。",
+     "from": 313,
+     "to": 324,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.4913,
+       "y0": 0.76,
+       "x1": 0.5973,
+       "y1": 0.7735
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b19",
+   "role": "body",
+   "col": -1,
+   "order": 19,
+   "line_from": 46,
+   "line_to": 48,
+   "char_start": 2758,
+   "char_end": 3032,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7881,
+    "x1": 0.8256,
+    "y1": 0.8283
+   },
+   "size": 10.0,
+   "source": "Yuntao Bai, Andy Jones, Kamal Ndousse, Amanda Askell, Anna Chen, Nova DasSarma, Dawn Drain, Stanislav Fort, Deep Ganguli, Tom Henighan, et al. Training a helpful and harmless assistant with reinforcement learning from human feedback. arXiv preprint arXiv:2204.05862 , 2022b.",
+   "target": "Yuntao Bai, Andy Jones, Kamal Ndousse, Amanda Askell, Anna Chen, Nova DasSarma, Dawn Drain, Stanislav Fort, Deep Ganguli, Tom Henighan, et al. 基于人类反馈的强化学习训练一个有用且无害的助手。\narXiv preprint arXiv:2204.05862，2022b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yuntao Bai, Andy Jones, Kamal Ndousse, Amanda Askell, Anna Chen, Nova DasSarma, Dawn Drain, Stanislav Fort, Deep Ganguli, Tom Henighan, et al. Training a helpful and harmless assistant with reinforcement learning from human feedback.",
+     "target": "Yuntao Bai, Andy Jones, Kamal Ndousse, Amanda Askell, Anna Chen, Nova DasSarma, Dawn Drain, Stanislav Fort, Deep Ganguli, Tom Henighan, et al. 基于人类反馈的强化学习训练一个有用且无害的助手。",
+     "from": 0,
+     "to": 233,
+     "line_from": 46,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7881,
+       "x1": 0.8256,
+       "y1": 0.8007
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8019,
+       "x1": 0.8235,
+       "y1": 0.8145
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8155,
+       "x1": 0.4868,
+       "y1": 0.8283
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2204.05862 , 2022b.",
+     "target": "arXiv preprint arXiv:2204.05862，2022b。",
+     "from": 234,
+     "to": 274,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.4936,
+       "y0": 0.8155,
+       "x1": 0.7672,
+       "y1": 0.8283
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b20",
+   "role": "body",
+   "col": -1,
+   "order": 20,
+   "line_from": 49,
+   "line_to": 51,
+   "char_start": 3033,
+   "char_end": 3280,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.843,
+    "x1": 0.8258,
+    "y1": 0.8832
+   },
+   "size": 10.0,
+   "source": "Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, Jackson Kernion, Andy Jones, Anna Chen, Anna Goldie, Azalia Mirhoseini, Cameron McKinnon, et al. Constitutional AI: Harmlessness from AI feedback. arXiv preprint arXiv:2212.08073 , 2022c.",
+   "target": "Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, Jackson Kernion, Andy Jones, Anna Chen, Anna Goldie, Azalia Mirhoseini, Cameron McKinnon, et al. 宪法AI：从AI反馈中获得无害性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, Jackson Kernion, Andy Jones, Anna Chen, Anna Goldie, Azalia Mirhoseini, Cameron McKinnon, et al. Constitutional AI: Harmlessness from AI feedback.",
+     "target": "Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, Jackson Kernion, Andy Jones, Anna Chen, Anna Goldie, Azalia Mirhoseini, Cameron McKinnon, et al. 宪法AI：从AI反馈中获得无害性。",
+     "from": 0,
+     "to": 206,
+     "line_from": 49,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.843,
+       "x1": 0.8256,
+       "y1": 0.8555
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.8568,
+       "x1": 0.8258,
+       "y1": 0.8694
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8703,
+       "x1": 0.68,
+       "y1": 0.8832
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b21",
+   "role": "reference",
+   "col": -1,
+   "order": 21,
+   "line_from": 52,
+   "line_to": 53,
+   "char_start": 3281,
+   "char_end": 3410,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8978,
+    "x1": 0.8264,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "Iz Beltagy, Matthew E Peters, and Arman Cohan. Longformer: The long-document transformer. arXiv preprint arXiv:2004.05150 , 2020.",
+   "target": "Iz Beltagy, Matthew E Peters, and Arman Cohan。\nLongformer：长文档变换器。\narXiv preprint arXiv:2004.05150，2020。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Iz Beltagy, Matthew E Peters, and Arman Cohan.",
+     "target": "Iz Beltagy, Matthew E Peters, and Arman Cohan。",
+     "from": 0,
+     "to": 46,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.5124,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Longformer: The long-document transformer.",
+     "target": "Longformer：长文档变换器。",
+     "from": 47,
+     "to": 89,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.5197,
+       "y0": 0.8978,
+       "x1": 0.8264,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2004.05150 , 2020.",
+     "target": "arXiv preprint arXiv:2004.05150，2020。",
+     "from": 90,
+     "to": 129,
+     "line_from": 53,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.9114,
+       "x1": 0.4535,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 22,
+  "translated": 19,
+  "cached": 3,
+  "failed": 0,
+  "override": 0,
+  "skipped": 3,
+  "skipped_zh": 0,
+  "sentences": 43,
+  "sentences_translated": 43,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

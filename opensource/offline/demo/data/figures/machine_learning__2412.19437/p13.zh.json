@@ -1,0 +1,1778 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 13,
+ "target": "zh",
+ "regions_sig": "c2be0ab9ba65107f",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1191,
+    "y0": 0.1012,
+    "x1": 0.8807,
+    "y1": 0.1944,
+    "reason": "ink:region",
+    "crop_meta": {
+     "mode": "expand",
+     "reason": "thin+cluster+caption_incl",
+     "ink_keep": 1.386,
+     "fig_rect_layout": {
+      "x0": 0.1231,
+      "y0": 0.1012,
+      "x1": 0.8767,
+      "y1": 0.1944
+     }
+    }
+   },
+   "reason": "ink:region",
+   "crop_meta": {
+    "mode": "expand",
+    "reason": "thin+cluster+caption_incl",
+    "ink_keep": 1.386,
+    "fig_rect_layout": {
+     "x0": 0.1231,
+     "y0": 0.1012,
+     "x1": 0.8767,
+     "y1": 0.1944
+    }
+   },
+   "texts": [
+    {
+     "source": "Device 0",
+     "target": "设备 0",
+     "box": [
+      0.001,
+      0.04,
+      0.048,
+      0.1
+     ],
+     "box_page": [
+      0.1259,
+      0.1039,
+      0.1569,
+      0.1093
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Device 1",
+     "target": "设备 1",
+     "box": [
+      0.001,
+      0.14,
+      0.048,
+      0.2
+     ],
+     "box_page": [
+      0.126,
+      0.1124,
+      0.1569,
+      0.1177
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Device 2",
+     "target": "设备 2",
+     "box": [
+      0.001,
+      0.24,
+      0.048,
+      0.3
+     ],
+     "box_page": [
+      0.126,
+      0.1208,
+      0.1569,
+      0.1262
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Device 3",
+     "target": "设备 3",
+     "box": [
+      0.001,
+      0.34,
+      0.048,
+      0.4
+     ],
+     "box_page": [
+      0.126,
+      0.1293,
+      0.1569,
+      0.1346
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Device 4",
+     "target": "设备 4",
+     "box": [
+      0.001,
+      0.44,
+      0.048,
+      0.5
+     ],
+     "box_page": [
+      0.126,
+      0.1377,
+      0.1569,
+      0.1431
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Device 5",
+     "target": "设备 5",
+     "box": [
+      0.001,
+      0.54,
+      0.048,
+      0.6
+     ],
+     "box_page": [
+      0.126,
+      0.1462,
+      0.1569,
+      0.1515
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Device 6",
+     "target": "设备 6",
+     "box": [
+      0.001,
+      0.64,
+      0.048,
+      0.7
+     ],
+     "box_page": [
+      0.126,
+      0.1546,
+      0.1569,
+      0.16
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Device 7",
+     "target": "设备 7",
+     "box": [
+      0.001,
+      0.74,
+      0.048,
+      0.8
+     ],
+     "box_page": [
+      0.1259,
+      0.1631,
+      0.1569,
+      0.1684
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Time",
+     "target": "时间",
+     "box": [
+      0.001,
+      0.84,
+      0.025,
+      0.9
+     ],
+     "box_page": [
+      0.1326,
+      0.1703,
+      0.1684,
+      0.1769
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "→",
+     "target": "→",
+     "box": [
+      0.026,
+      0.84,
+      0.034,
+      0.9
+     ],
+     "box_page": [
+      0.1389,
+      0.1795,
+      0.145,
+      0.1851
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "0",
+     "target": "0",
+     "box": [
+      0.05,
+      0.04,
+      0.056,
+      0.1
+     ],
+     "box_page": [
+      0.1518,
+      0.1027,
+      0.1594,
+      0.1102
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "box": [
+      0.065,
+      0.04,
+      0.071,
+      0.1
+     ],
+     "box_page": [
+      0.1738,
+      0.1037,
+      0.178,
+      0.1091
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "box": [
+      0.08,
+      0.04,
+      0.086,
+      0.1
+     ],
+     "box_page": [
+      0.1846,
+      0.1037,
+      0.1889,
+      0.1091
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "box": [
+      0.095,
+      0.04,
+      0.101,
+      0.1
+     ],
+     "box_page": [
+      0.1955,
+      0.1037,
+      0.1997,
+      0.1091
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "box": [
+      0.11,
+      0.04,
+      0.116,
+      0.1
+     ],
+     "box_page": [
+      0.2064,
+      0.1037,
+      0.2106,
+      0.1091
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "box": [
+      0.125,
+      0.04,
+      0.131,
+      0.1
+     ],
+     "box_page": [
+      0.2172,
+      0.1037,
+      0.2215,
+      0.1091
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "6",
+     "target": "6",
+     "box": [
+      0.14,
+      0.04,
+      0.146,
+      0.1
+     ],
+     "box_page": [
+      0.2281,
+      0.1037,
+      0.2323,
+      0.1091
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "box": [
+      0.185,
+      0.04,
+      0.191,
+      0.1
+     ],
+     "box_page": [
+      0.1558,
+      0.1362,
+      0.1594,
+      0.1691
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.335,
+      0.04,
+      0.341,
+      0.1
+     ],
+     "box_page": [
+      0.3742,
+      0.1049,
+      0.3788,
+      0.1105
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "box": [
+      0.38,
+      0.04,
+      0.386,
+      0.1
+     ],
+     "box_page": [
+      0.1376,
+      0.1111,
+      0.1427,
+      0.1271
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.395,
+      0.04,
+      0.401,
+      0.1
+     ],
+     "box_page": [
+      0.4199,
+      0.1049,
+      0.4245,
+      0.1105
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "box": [
+      0.44,
+      0.04,
+      0.446,
+      0.1
+     ],
+     "box_page": [
+      0.1517,
+      0.1193,
+      0.1594,
+      0.1271
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "box": [
+      0.5,
+      0.04,
+      0.506,
+      0.1
+     ],
+     "box_page": [
+      0.1524,
+      0.1274,
+      0.1594,
+      0.136
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "box": [
+      0.56,
+      0.04,
+      0.566,
+      0.1
+     ],
+     "box_page": [
+      0.1516,
+      0.1362,
+      0.1592,
+      0.1441
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "box": [
+      0.62,
+      0.04,
+      0.626,
+      0.1
+     ],
+     "box_page": [
+      0.1517,
+      0.1445,
+      0.1594,
+      0.1525
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "6",
+     "target": "6",
+     "box": [
+      0.68,
+      0.04,
+      0.686,
+      0.1
+     ],
+     "box_page": [
+      0.1948,
+      0.1529,
+      0.2127,
+      0.1867
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.725,
+      0.04,
+      0.731,
+      0.1
+     ],
+     "box_page": [
+      0.6713,
+      0.1049,
+      0.6758,
+      0.1105
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.74,
+      0.04,
+      0.746,
+      0.1
+     ],
+     "box_page": [
+      0.6827,
+      0.1049,
+      0.6873,
+      0.1105
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.755,
+      0.04,
+      0.761,
+      0.1
+     ],
+     "box_page": [
+      0.6941,
+      0.1049,
+      0.6987,
+      0.1105
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "6",
+     "target": "6",
+     "box": [
+      0.14,
+      0.14,
+      0.146,
+      0.2
+     ],
+     "box_page": [
+      0.1516,
+      0.1529,
+      0.1592,
+      0.1606
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "box": [
+      0.245,
+      0.14,
+      0.251,
+      0.2
+     ],
+     "box_page": [
+      0.3476,
+      0.1037,
+      0.3519,
+      0.1091
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.305,
+      0.14,
+      0.311,
+      0.2
+     ],
+     "box_page": [
+      0.3514,
+      0.1142,
+      0.356,
+      0.1198
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.365,
+      0.14,
+      0.371,
+      0.2
+     ],
+     "box_page": [
+      0.3971,
+      0.1142,
+      0.4017,
+      0.1198
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.665,
+      0.14,
+      0.671,
+      0.2
+     ],
+     "box_page": [
+      0.6256,
+      0.1142,
+      0.6301,
+      0.1198
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.695,
+      0.14,
+      0.701,
+      0.2
+     ],
+     "box_page": [
+      0.6484,
+      0.1142,
+      0.653,
+      0.1198
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.71,
+      0.14,
+      0.716,
+      0.2
+     ],
+     "box_page": [
+      0.6598,
+      0.1142,
+      0.6644,
+      0.1198
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.725,
+      0.14,
+      0.731,
+      0.2
+     ],
+     "box_page": [
+      0.6713,
+      0.1142,
+      0.6758,
+      0.1198
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.74,
+      0.14,
+      0.746,
+      0.2
+     ],
+     "box_page": [
+      0.6827,
+      0.1142,
+      0.6873,
+      0.1198
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.32,
+      0.24,
+      0.326,
+      0.3
+     ],
+     "box_page": [
+      0.3628,
+      0.1236,
+      0.3674,
+      0.1292
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.38,
+      0.24,
+      0.386,
+      0.3
+     ],
+     "box_page": [
+      0.4085,
+      0.1236,
+      0.4131,
+      0.1292
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.665,
+      0.24,
+      0.671,
+      0.3
+     ],
+     "box_page": [
+      0.6256,
+      0.1236,
+      0.6301,
+      0.1292
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.695,
+      0.24,
+      0.701,
+      0.3
+     ],
+     "box_page": [
+      0.6484,
+      0.1236,
+      0.653,
+      0.1292
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.71,
+      0.24,
+      0.716,
+      0.3
+     ],
+     "box_page": [
+      0.6598,
+      0.1236,
+      0.6644,
+      0.1292
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.725,
+      0.24,
+      0.731,
+      0.3
+     ],
+     "box_page": [
+      0.6713,
+      0.1236,
+      0.6758,
+      0.1292
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.38,
+      0.34,
+      0.386,
+      0.4
+     ],
+     "box_page": [
+      0.4454,
+      0.1037,
+      0.4496,
+      0.1091
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.44,
+      0.34,
+      0.446,
+      0.4
+     ],
+     "box_page": [
+      0.4542,
+      0.1329,
+      0.4588,
+      0.1385
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.665,
+      0.34,
+      0.671,
+      0.4
+     ],
+     "box_page": [
+      0.6256,
+      0.1329,
+      0.6301,
+      0.1385
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.68,
+      0.34,
+      0.686,
+      0.4
+     ],
+     "box_page": [
+      0.637,
+      0.1329,
+      0.6416,
+      0.1385
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.695,
+      0.34,
+      0.701,
+      0.4
+     ],
+     "box_page": [
+      0.6484,
+      0.1329,
+      0.653,
+      0.1385
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.71,
+      0.34,
+      0.716,
+      0.4
+     ],
+     "box_page": [
+      0.6598,
+      0.1329,
+      0.6644,
+      0.1385
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.395,
+      0.44,
+      0.401,
+      0.5
+     ],
+     "box_page": [
+      0.4199,
+      0.1422,
+      0.4245,
+      0.1478
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.455,
+      0.44,
+      0.461,
+      0.5
+     ],
+     "box_page": [
+      0.4656,
+      0.1422,
+      0.4702,
+      0.1478
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.62,
+      0.44,
+      0.626,
+      0.5
+     ],
+     "box_page": [
+      0.5913,
+      0.1422,
+      0.5959,
+      0.1478
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.68,
+      0.44,
+      0.686,
+      0.5
+     ],
+     "box_page": [
+      0.637,
+      0.1422,
+      0.6416,
+      0.1478
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.695,
+      0.44,
+      0.701,
+      0.5
+     ],
+     "box_page": [
+      0.6484,
+      0.1422,
+      0.653,
+      0.1478
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.71,
+      0.44,
+      0.716,
+      0.5
+     ],
+     "box_page": [
+      0.6598,
+      0.1422,
+      0.6644,
+      0.1478
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.41,
+      0.54,
+      0.416,
+      0.6
+     ],
+     "box_page": [
+      0.4314,
+      0.1515,
+      0.4359,
+      0.1571
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.47,
+      0.54,
+      0.476,
+      0.6
+     ],
+     "box_page": [
+      0.4771,
+      0.1515,
+      0.4816,
+      0.1571
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.575,
+      0.54,
+      0.581,
+      0.6
+     ],
+     "box_page": [
+      0.557,
+      0.1515,
+      0.5616,
+      0.1571
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.635,
+      0.54,
+      0.641,
+      0.6
+     ],
+     "box_page": [
+      0.6027,
+      0.1515,
+      0.6073,
+      0.1571
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.65,
+      0.54,
+      0.656,
+      0.6
+     ],
+     "box_page": [
+      0.6141,
+      0.1515,
+      0.6187,
+      0.1571
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.665,
+      0.54,
+      0.671,
+      0.6
+     ],
+     "box_page": [
+      0.6256,
+      0.1515,
+      0.6301,
+      0.1571
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.68,
+      0.54,
+      0.686,
+      0.6
+     ],
+     "box_page": [
+      0.637,
+      0.1515,
+      0.6416,
+      0.1571
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.425,
+      0.64,
+      0.431,
+      0.7
+     ],
+     "box_page": [
+      0.4428,
+      0.1608,
+      0.4473,
+      0.1664
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.485,
+      0.64,
+      0.491,
+      0.7
+     ],
+     "box_page": [
+      0.4885,
+      0.1608,
+      0.493,
+      0.1664
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.53,
+      0.64,
+      0.536,
+      0.7
+     ],
+     "box_page": [
+      0.5227,
+      0.1608,
+      0.5273,
+      0.1664
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.59,
+      0.64,
+      0.596,
+      0.7
+     ],
+     "box_page": [
+      0.5684,
+      0.1608,
+      0.573,
+      0.1664
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.605,
+      0.64,
+      0.611,
+      0.7
+     ],
+     "box_page": [
+      0.5799,
+      0.1608,
+      0.5844,
+      0.1664
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.425,
+      0.74,
+      0.431,
+      0.8
+     ],
+     "box_page": [
+      0.4428,
+      0.1702,
+      0.4473,
+      0.1758
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.485,
+      0.74,
+      0.491,
+      0.8
+     ],
+     "box_page": [
+      0.4885,
+      0.1702,
+      0.493,
+      0.1758
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "8",
+     "target": "8",
+     "box": [
+      0.53,
+      0.74,
+      0.536,
+      0.8
+     ],
+     "box_page": [
+      0.5227,
+      0.1702,
+      0.5273,
+      0.1758
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.59,
+      0.74,
+      0.596,
+      0.8
+     ],
+     "box_page": [
+      0.5684,
+      0.1702,
+      0.573,
+      0.1758
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.605,
+      0.74,
+      0.611,
+      0.8
+     ],
+     "box_page": [
+      0.5799,
+      0.1702,
+      0.5844,
+      0.1758
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "Backward for input",
+     "target": "输入反向传播",
+     "box": [
+      0.36,
+      0.88,
+      0.435,
+      0.94
+     ],
+     "box_page": [
+      0.3531,
+      0.1801,
+      0.4222,
+      0.1855
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Backward for weights",
+     "target": "权重反向传播",
+     "box": [
+      0.505,
+      0.88,
+      0.59,
+      0.94
+     ],
+     "box_page": [
+      0.4458,
+      0.1801,
+      0.5251,
+      0.1855
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Overlapped forward & Backward",
+     "target": "重叠的前向与反向",
+     "box": [
+      0.66,
+      0.88,
+      0.775,
+      0.94
+     ],
+     "box_page": [
+      0.5677,
+      0.18,
+      0.6857,
+      0.1854
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 2,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.1191,
+    "y0": 0.1012,
+    "x1": 0.8807,
+    "y1": 0.1944
+   },
+   "crop_dpi": 200,
+   "crop_sha": "24510305683b5af8",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 228,
+    "texts": 76,
+    "snapped": 22,
+    "precise": 29,
+    "ocr": 128,
+    "pixels": 0,
+    "vlm": 47,
+    "ocr_boxes": 14,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "fit_sliced": 128,
+    "extra": 4,
+    "extra_added": 4,
+    "deduped": 121,
+    "line_merged": 4,
+    "extra_translated": 21,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "symbol": 73,
+    "prose": 3
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 76,
+  "translated": 76,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "garbage": 27,
+  "renderable": 12
+ },
+ "terms_sig": "689dda00ac84",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1191,
+    "y0": 0.1012,
+    "x1": 0.8807,
+    "y1": 0.1944
+   },
+   "binding_missing": false,
+   "texts_total": 76,
+   "texts_renderable": 12,
+   "reason": "ink:region",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 12,
+   "texts_translatable": 3,
+   "texts_kept_as_is": 64,
+   "texts_missing_zh": 0,
+   "texts_acronym": 0,
+   "texts_axis_title": 0
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

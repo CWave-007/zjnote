@@ -1,0 +1,349 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 39,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.124,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.124,
+   "scan": 0.0,
+   "gutter_word": 0.59,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": "page"
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 165,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.1031,
+    "x1": 0.8235,
+    "y1": 0.1296
+   },
+   "size": 10.0,
+   "source": "Table 16: Results on the datasets concerning knowledge and understanding. Specifically, we report the results on BoolQ, CommonsenseQA, NaturalQuestions, and LAMBADA.",
+   "target": "表 16：在知识与理解相关数据集上的结果。\n具体而言，我们报告在 BoolQ、CommonsenseQA、NaturalQuestions 和 LAMBADA 上的结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 16: Results on the datasets concerning knowledge and understanding.",
+     "target": "表 16：在知识与理解相关数据集上的结果。",
+     "from": 0,
+     "to": 73,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.1031,
+       "x1": 0.7012,
+       "y1": 0.1158
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Specifically, we report the results on BoolQ, CommonsenseQA, NaturalQuestions, and LAMBADA.",
+     "target": "具体而言，我们报告在 BoolQ、CommonsenseQA、NaturalQuestions 和 LAMBADA 上的结果。",
+     "from": 74,
+     "to": 165,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.7084,
+       "y0": 0.1031,
+       "x1": 0.8235,
+       "y1": 0.1158
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.117,
+       "x1": 0.7242,
+       "y1": 0.1296
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.2108,
+    "y0": 0.1356,
+    "x1": 0.7794,
+    "y1": 0.4616
+   },
+   "size": 10.0,
+   "source": "Model | Params | BoolQ | CommonsenseQA | NaturalQuestions | LAMBADA\n | 7B | 75.0 | 61.8 | 11.6 | 70.0\nMPT\n | 7B | 67.5 | 20.8 | 15.7 | -\nFalcon\nChatGLM2 | 6B | 79.0 | 65.4 | 9.7 | 54.3\n | 7B | 64.1 | 59.8 | 8.9 | 67.0\nInternLM\n | 20B | 87.5 | 70.6 | 25.2 | 71.8\nXVERSE | 13B | 64.2 | 62.2 | 0.3 | 48.2\n | 7B | 63.2 | 63.0 | 9.4 | 73.3\nBaichuan2\n | 13B | 67.0 | 65.6 | 16.3 | 74.0\n | 7B | 76.5 | 64.9 | 16.8 | 73.3\n | 13B | 78.7 | 67.4 | 20.2 | 75.2\nLLaMA\n | 33B | 84.4 | 72.5 | 30.9 | 77.2\n | 65B | 86.6 | 74.1 | 33.4 | 77.7\n | 7B | 77.4 | 66.5 | 19.1 | 73.3\nLLAMA 2 | 13B | 82.4 | 67.3 | 24.9 | 76.5\n | 70B | 87.7 | 78.5 | 34.2 | 78.9\nStableBeluga2 | 70B | 89.4 | 72.6 | 25.1 | 71.3\n | 1.8B | 68.0 | 60.1 | 3.2 | 58.4\nQWEN | 7B | 76.4 | 66.8 | 17.4 | 67.9\n | 14B | 86.2 | 70.3 | 23.9 | 71.1",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b34",
+   "role": "caption",
+   "col": -1,
+   "order": 2,
+   "line_from": 113,
+   "line_to": 114,
+   "char_start": 744,
+   "char_end": 889,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.4849,
+    "x1": 0.8235,
+    "y1": 0.5114
+   },
+   "size": 10.0,
+   "source": "Table 17: Results on the datasets related to natural language reasoning. Specifically, we report the results on HellaSwag, PIQA, SIQA, and OCNLI.",
+   "target": "表 17：在自然语言推理相关数据集上的结果。\n具体而言，我们报告在 HellaSwag、PIQA、SIQA 和 OCNLI 上的结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 17: Results on the datasets related to natural language reasoning.",
+     "target": "表 17：在自然语言推理相关数据集上的结果。",
+     "from": 0,
+     "to": 72,
+     "line_from": 113,
+     "line_to": 113,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.4849,
+       "x1": 0.6616,
+       "y1": 0.4976
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Specifically, we report the results on HellaSwag, PIQA, SIQA, and OCNLI.",
+     "target": "具体而言，我们报告在 HellaSwag、PIQA、SIQA 和 OCNLI 上的结果。",
+     "from": 73,
+     "to": 145,
+     "line_from": 113,
+     "line_to": 114,
+     "rects": [
+      {
+       "x0": 0.6684,
+       "y0": 0.4849,
+       "x1": 0.8235,
+       "y1": 0.4976
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4989,
+       "x1": 0.5204,
+       "y1": 0.5114
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t1",
+   "role": "table",
+   "col": -1,
+   "order": 3,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.286,
+    "y0": 0.5174,
+    "x1": 0.7042,
+    "y1": 0.8245
+   },
+   "size": 10.0,
+   "source": "Model | Params | HellaSwag | PIQA | SIQA | OCNLI\nMPT | 7B | 76.4 | 80.6 | 48.5 | 30.0\nFalcon | 7B | 74.1 | 76.7 | 47.2 | -\nChatGLM2 | 6B | 57.0 | 69.6 | 64.3 | 33.1\n | 7B | 70.6 | 77.9 | 60.5 | 37.5\nInternLM\n | 20B | 78.1 | 80.3 | 72.8 | 42.5\n | 7B | 67.0 | 76.2 | 44.4 | 30.3\nBaichuan2\n | 13B | 70.8 | 78.1 | 44.3 | 30.0\n | 7B | 76.1 | 79.8 | 48.9 | 33.6\n | 13B | 79.2 | 80.1 | 52.5 | 32.1\nLLaMA\n | 33B | 82.8 | 82.3 | 57.8 | 30.7\n | 65B | 84.2 | 82.8 | 61.2 | 44.9\n | 7B | 77.2 | 78.8 | 48.5 | 32.1\nLLAMA 2 | 13B | 80.7 | 80.5 | 54.8 | 34.1\n | 70B | 85.3 | 82.8 | 64.8 | 46.5\nStableBeluga2 | 70B | 84.1 | 83.3 | 78.1 | 48.3\n | 1.8B | 56.7 | 73.3 | 56.1 | 39.0\nQWEN | 7B | 75.1 | 77.9 | 69.9 | 47.4\n | 14B | 80.2 | 79.9 | 77.9 | 57.9",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b120",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 220,
+   "line_to": 221,
+   "char_start": 1423,
+   "char_end": 1544,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.8608,
+    "x1": 0.8264,
+    "y1": 0.8874
+   },
+   "size": 10.0,
+   "source": "• SIQA (Sap et al., 2019) This is an NLI dataset evaluating social commonsense intelligence. We report zero-shot results.",
+   "target": "• SIQA（Sap et al., 2019）这是一个评估社会常识智能的 NLI 数据集。\n我们报告零样本结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• SIQA (Sap et al., 2019) This is an NLI dataset evaluating social commonsense intelligence.",
+     "target": "• SIQA（Sap et al., 2019）这是一个评估社会常识智能的 NLI 数据集。",
+     "from": 0,
+     "to": 92,
+     "line_from": 220,
+     "line_to": 220,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.8608,
+       "x1": 0.8264,
+       "y1": 0.8735
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We report zero-shot results.",
+     "target": "我们报告零样本结果。",
+     "from": 93,
+     "to": 121,
+     "line_from": 221,
+     "line_to": 221,
+     "rects": [
+      {
+       "x0": 0.2343,
+       "y0": 0.8748,
+       "x1": 0.4138,
+       "y1": 0.8874
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b121",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 222,
+   "line_to": 223,
+   "char_start": 1545,
+   "char_end": 1643,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.8976,
+    "x1": 0.8235,
+    "y1": 0.9241
+   },
+   "size": 10.0,
+   "source": "• OCNLI (Hu et al., 2020) This is an NLI dataset focusing on Chinese. We report zero-shot results.",
+   "target": "• OCNLI（Hu et al., 2020）这是一个聚焦中文的 NLI 数据集。\n我们报告零样本结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• OCNLI (Hu et al., 2020) This is an NLI dataset focusing on Chinese.",
+     "target": "• OCNLI（Hu et al., 2020）这是一个聚焦中文的 NLI 数据集。",
+     "from": 0,
+     "to": 69,
+     "line_from": 222,
+     "line_to": 222,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.8976,
+       "x1": 0.6882,
+       "y1": 0.9103
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We report zero-shot results.",
+     "target": "我们报告零样本结果。",
+     "from": 70,
+     "to": 98,
+     "line_from": 222,
+     "line_to": 223,
+     "rects": [
+      {
+       "x0": 0.6949,
+       "y0": 0.8976,
+       "x1": 0.8235,
+       "y1": 0.9103
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.9115,
+       "x1": 0.2816,
+       "y1": 0.9241
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 6,
+  "translated": 4,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 0,
+  "sentences": 8,
+  "sentences_translated": 8,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,1029 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 46,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.333,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.333,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 97,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.1071,
+    "x1": 0.7852,
+    "y1": 0.132
+   },
+   "size": 9.0,
+   "source": "Qwen-14B-Chat (RLHF) 有 一 天 ， 小 明 去 超 市 买 水 果 。 他 挑 选 了一 篮 子 新 鲜 的 苹 果 和 986 香 蕉 ， 然 后 走 向 收 银 台 。",
+   "target": "Qwen-14B-Chat (RLHF) 有 一 天 ， 小 明 去 超 市 买 水 果 。 他 挑 选 了一 篮 子 新 鲜 的 苹 果 和 986 香 蕉 ， 然 后 走 向 收 银 台 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-14B-Chat (RLHF) 有 一 天 ， 小 明 去 超 市 买 水 果 。",
+     "target": "Qwen-14B-Chat (RLHF) 有 一 天 ， 小 明 去 超 市 买 水 果 。",
+     "from": 0,
+     "to": 46,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.1071,
+       "x1": 0.557,
+       "y1": 0.1208
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "他 挑 选 了一 篮 子 新 鲜 的 苹 果 和 986 香 蕉 ， 然 后 走 向 收 银 台 。",
+     "target": "他 挑 选 了一 篮 子 新 鲜 的 苹 果 和 986 香 蕉 ， 然 后 走 向 收 银 台 。",
+     "from": 47,
+     "to": 97,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.5649,
+       "y0": 0.1071,
+       "x1": 0.7852,
+       "y1": 0.1208
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1197,
+       "x1": 0.5145,
+       "y1": 0.132
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 17,
+   "char_start": 98,
+   "char_end": 808,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.1456,
+    "x1": 0.7388,
+    "y1": 0.4151
+   },
+   "size": 9.0,
+   "source": "收 银 员 小 王 看 到 小 明 手 中 的 水 果 ， 突 然 大 声 喊 道 ： “ 哇 ， 你 的 水 果 好 新 鲜 啊 ！ 你 是 从 哪 里 买 的 ？ ” 小 明 愣 了一下 ， 心 想 ： “ 难 道 我 买 水 果 的 技 巧 被 发 现 了 ？ ” 于 是 他 得 意 地 回 答 ： “ 我 刚刚 从 果 园 里 摘 的 ， 保 证 新 鲜 ！ ” 小 王 听 了 ， 忍 不 住 笑 了 起 来 ： “ 你 可 真 逗 ， 这 是 超 市 里 的 水 果 ， 不 是 你 家 果 园 里 的 。 ” 小 明 听 了 ， 顿 时 傻 眼 了 。 他 尴尬 地 解 释 道 ： “ 啊 ， 对 不 起 ， 我 太 紧 张 了 ， 以为 这 是 我 的 水 果 。 ” 小 王 笑 着 安 慰 道 ： “ 没 事 没 事 ， 我 们 都 搞 错 了 。 不 过 ， 你 的 水 果 确 实 很 好 ， 我 们 超 市 里 的 水 果 也 都 是 新 鲜 的 。 ” 小 明 听 了 ， 松 了一 口 气 ， 心 情 也 好 了 起 来 。 他付了 钱 ， 提 着 水 果 离 开 了 超 市 ， 心 里 想 着 ： “ 下 次 再 买 水 果 ， 一 定 要 更 加 小 心 ， 不 要 闹 出 笑 话 了 ！ ” One day, Xiao Ming went to the supermarket to buy fruits. He picked a basket of fresh apples and bananas, and then headed towards the cashier.",
+   "target": "收银员小王看到小明手中的水果，突然大声喊道：“哇，你的水果好新鲜啊！\n你是从哪里买的？\n”小明愣了一下，心想：“难道我买水果的技巧被发现了？\n”于是他得意地回答：“我刚刚从果园里摘的，保证新鲜！\n”小王听了，忍不住笑了起来：“你可真逗，这是超市里的水果，不是你家果园里的。\n”小明听了，顿时傻眼了。\n他尴尬地解释道：“啊，对不起，我太紧张了，以为这是我的水果。\n”小王笑着安慰道：“没事没事，我们都搞错了。\n不过，你的水果确实很好，我们超市里的水果也都是新鲜的。\n”小明听了，松了一口气，心情也好了起来。\n他付了钱，提着水果离开了超市，心里想着：“下次再买水果，一定要更加小心，不要闹出笑话了！\n有一天，小明去超市买水果。\n他挑了一篮子新鲜的苹果和香蕉，然后走向收银台。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "收 银 员 小 王 看 到 小 明 手 中 的 水 果 ， 突 然 大 声 喊 道 ： “ 哇 ， 你 的 水 果 好 新 鲜 啊 ！",
+     "target": "收银员小王看到小明手中的水果，突然大声喊道：“哇，你的水果好新鲜啊！",
+     "from": 0,
+     "to": 67,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1456,
+       "x1": 0.7388,
+       "y1": 0.1594
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1582,
+       "x1": 0.4628,
+       "y1": 0.172
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "你 是 从 哪 里 买 的 ？",
+     "target": "你是从哪里买的？",
+     "from": 68,
+     "to": 83,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.4701,
+       "y0": 0.1582,
+       "x1": 0.5796,
+       "y1": 0.172
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "” 小 明 愣 了一下 ， 心 想 ： “ 难 道 我 买 水 果 的 技 巧 被 发 现 了 ？",
+     "target": "”小明愣了一下，心想：“难道我买水果的技巧被发现了？",
+     "from": 84,
+     "to": 133,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.5869,
+       "y0": 0.1582,
+       "x1": 0.5942,
+       "y1": 0.172
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1841,
+       "x1": 0.7086,
+       "y1": 0.1979
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "” 于 是 他 得 意 地 回 答 ： “ 我 刚刚 从 果 园 里 摘 的 ， 保 证 新 鲜 ！",
+     "target": "”于是他得意地回答：“我刚刚从果园里摘的，保证新鲜！",
+     "from": 134,
+     "to": 184,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.7161,
+       "y0": 0.1841,
+       "x1": 0.7388,
+       "y1": 0.1979
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1967,
+       "x1": 0.6887,
+       "y1": 0.2105
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "” 小 王 听 了 ， 忍 不 住 笑 了 起 来 ： “ 你 可 真 逗 ， 这 是 超 市 里 的 水 果 ， 不 是 你 家 果 园 里 的 。",
+     "target": "”小王听了，忍不住笑了起来：“你可真逗，这是超市里的水果，不是你家果园里的。",
+     "from": 185,
+     "to": 260,
+     "line_from": 5,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.696,
+       "y0": 0.1967,
+       "x1": 0.7033,
+       "y1": 0.2105
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2227,
+       "x1": 0.7388,
+       "y1": 0.2365
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2353,
+       "x1": 0.5064,
+       "y1": 0.2491
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "” 小 明 听 了 ， 顿 时 傻 眼 了 。",
+     "target": "”小明听了，顿时傻眼了。",
+     "from": 261,
+     "to": 284,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.5137,
+       "y0": 0.2353,
+       "x1": 0.521,
+       "y1": 0.2491
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2613,
+       "x1": 0.5152,
+       "y1": 0.2751
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "他 尴尬 地 解 释 道 ： “ 啊 ， 对 不 起 ， 我 太 紧 张 了 ， 以为 这 是 我 的 水 果 。",
+     "target": "他尴尬地解释道：“啊，对不起，我太紧张了，以为这是我的水果。",
+     "from": 285,
+     "to": 342,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.5229,
+       "y0": 0.2613,
+       "x1": 0.7388,
+       "y1": 0.2751
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2739,
+       "x1": 0.5645,
+       "y1": 0.2877
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "” 小 王 笑 着 安 慰 道 ： “ 没 事 没 事 ， 我 们 都 搞 错 了 。",
+     "target": "”小王笑着安慰道：“没事没事，我们都搞错了。",
+     "from": 343,
+     "to": 386,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.5721,
+       "y0": 0.2739,
+       "x1": 0.5796,
+       "y1": 0.2877
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2999,
+       "x1": 0.6632,
+       "y1": 0.3137
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "不 过 ， 你 的 水 果 确 实 很 好 ， 我 们 超 市 里 的 水 果 也 都 是 新 鲜 的 。",
+     "target": "不过，你的水果确实很好，我们超市里的水果也都是新鲜的。",
+     "from": 387,
+     "to": 440,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.6708,
+       "y0": 0.2999,
+       "x1": 0.7388,
+       "y1": 0.3137
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3125,
+       "x1": 0.6675,
+       "y1": 0.3263
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "” 小 明 听 了 ， 松 了一 口 气 ， 心 情 也 好 了 起 来 。",
+     "target": "”小明听了，松了一口气，心情也好了起来。",
+     "from": 441,
+     "to": 479,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.6748,
+       "y0": 0.3125,
+       "x1": 0.6821,
+       "y1": 0.3263
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3385,
+       "x1": 0.6424,
+       "y1": 0.3509
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "他付了 钱 ， 提 着 水 果 离 开 了 超 市 ， 心 里 想 着 ： “ 下 次 再 买 水 果 ， 一 定 要 更 加 小 心 ， 不 要 闹 出 笑 话 了 ！",
+     "target": "他付了钱，提着水果离开了超市，心里想着：“下次再买水果，一定要更加小心，不要闹出笑话了！",
+     "from": 480,
+     "to": 565,
+     "line_from": 12,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.6505,
+       "y0": 0.3385,
+       "x1": 0.7388,
+       "y1": 0.3509
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3511,
+       "x1": 0.7388,
+       "y1": 0.3648
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3636,
+       "x1": 0.5064,
+       "y1": 0.3774
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "” One day, Xiao Ming went to the supermarket to buy fruits.",
+     "target": "有一天，小明去超市买水果。",
+     "from": 566,
+     "to": 625,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.5137,
+       "y0": 0.3636,
+       "x1": 0.521,
+       "y1": 0.3774
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3787,
+       "x1": 0.7195,
+       "y1": 0.39
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "source": "He picked a basket of fresh apples and bananas, and then headed towards the cashier.",
+     "target": "他挑了一篮子新鲜的苹果和香蕉，然后走向收银台。",
+     "from": 626,
+     "to": 710,
+     "line_from": 15,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.726,
+       "y0": 0.3787,
+       "x1": 0.7388,
+       "y1": 0.39
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3912,
+       "x1": 0.7388,
+       "y1": 0.4026
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4038,
+       "x1": 0.4688,
+       "y1": 0.4151
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 18,
+   "line_to": 37,
+   "char_start": 809,
+   "char_end": 1892,
+   "rect": {
+    "x0": 0.3514,
+    "y0": 0.429,
+    "x1": 0.7407,
+    "y1": 0.7422
+   },
+   "size": 9.0,
+   "source": "The cashier, Xiao Wang, saw the fruits in Xiao Ming’s hands and suddenly shouted, ”Wow, your fruits are so fresh! Where did you buy them from?” Xiao Ming was stunned for a moment and thought to himself, ”Could it be that my fruit-buying skills have been discovered?” So he proudly replied, ”I just picked them from the orchard, guaranteed fresh!” Upon hearing this, Xiao Wang couldn’t help but laugh and said, “You’re really funny. These are fruits from the supermarket, not from your own orchard.” Xiao Ming, upon listening, was immediately dumbfounded. He awkwardly explained, “Oh, I’m sorry, I was too nervous, and I thought these were my fruits.” Xiao Wang smiled and comforted him, saying, “It’s alright, it’s alright. We both made a mistake. However, your fruits are indeed very good, and the fruits in our supermarket are also fresh.” Upon hearing this, Xiao Ming breathed a sigh of relief, and his mood improved. He paid the money, carried the fruits, and left the supermarket, thinking, “Next time I buy fruits, I must be more careful and avoid making such a funny mistake!”",
+   "target": "收银员小王看到小明手中的水果，突然喊道：“哇，你的水果好新鲜啊！\n你是从哪里买的？\n”小明愣了一下，心想：“难道我买水果的技巧被发现了？\n于是他自豪地回答说：“我刚从果园里摘的，保证新鲜！\n”听到这话，小王忍不住笑了，说：“你真逗。\n这些是超市里的水果，不是你自己果园里的。\n”小明一听，顿时愣住了。\n他尴尬地解释说：“哦，对不起，我太紧张了，还以为这些是我的水果。\n”小王笑着安慰他说：“没事，没事。\n我们俩都弄错了。\n不过你的水果确实很好，我们超市的水果也很新鲜。\n”听到这话，小明松了一口气，心情也好了起来。\n他付了钱，提着水果，离开了超市，心想：“下次买水果，我一定要小心点，别再犯这么搞笑的错误了！\n”",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The cashier, Xiao Wang, saw the fruits in Xiao Ming’s hands and suddenly shouted, ”Wow, your fruits are so fresh!",
+     "target": "收银员小王看到小明手中的水果，突然喊道：“哇，你的水果好新鲜啊！",
+     "from": 0,
+     "to": 113,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.429,
+       "x1": 0.7389,
+       "y1": 0.4403
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4416,
+       "x1": 0.6532,
+       "y1": 0.4529
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Where did you buy them from?",
+     "target": "你是从哪里买的？",
+     "from": 114,
+     "to": 142,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.6593,
+       "y0": 0.4416,
+       "x1": 0.7389,
+       "y1": 0.4529
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4541,
+       "x1": 0.4464,
+       "y1": 0.4655
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "” Xiao Ming was stunned for a moment and thought to himself, ”Could it be that my fruit-buying skills have been discovered?",
+     "target": "”小明愣了一下，心想：“难道我买水果的技巧被发现了？",
+     "from": 142,
+     "to": 265,
+     "line_from": 20,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.4464,
+       "y0": 0.4541,
+       "x1": 0.4531,
+       "y1": 0.4655
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4793,
+       "x1": 0.7407,
+       "y1": 0.4906
+      },
+      {
+       "x0": 0.3514,
+       "y0": 0.4919,
+       "x1": 0.7154,
+       "y1": 0.5032
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "” So he proudly replied, ”I just picked them from the orchard, guaranteed fresh!",
+     "target": "于是他自豪地回答说：“我刚从果园里摘的，保证新鲜！",
+     "from": 265,
+     "to": 345,
+     "line_from": 22,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.7154,
+       "y0": 0.4919,
+       "x1": 0.7389,
+       "y1": 0.5032
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5045,
+       "x1": 0.7388,
+       "y1": 0.5158
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.517,
+       "x1": 0.3882,
+       "y1": 0.5284
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "” Upon hearing this, Xiao Wang couldn’t help but laugh and said, “You’re really funny.",
+     "target": "”听到这话，小王忍不住笑了，说：“你真逗。",
+     "from": 345,
+     "to": 431,
+     "line_from": 24,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.3882,
+       "y0": 0.517,
+       "x1": 0.394,
+       "y1": 0.5284
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5422,
+       "x1": 0.7407,
+       "y1": 0.5535
+      },
+      {
+       "x0": 0.3514,
+       "y0": 0.5548,
+       "x1": 0.4785,
+       "y1": 0.5661
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "These are fruits from the supermarket, not from your own orchard.",
+     "target": "这些是超市里的水果，不是你自己果园里的。",
+     "from": 432,
+     "to": 497,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.4846,
+       "y0": 0.5548,
+       "x1": 0.7388,
+       "y1": 0.5661
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5674,
+       "x1": 0.4921,
+       "y1": 0.5787
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "” Xiao Ming, upon listening, was immediately dumbfounded.",
+     "target": "”小明一听，顿时愣住了。",
+     "from": 497,
+     "to": 554,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.4921,
+       "y0": 0.5674,
+       "x1": 0.4984,
+       "y1": 0.5787
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5925,
+       "x1": 0.7189,
+       "y1": 0.6038
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "He awkwardly explained, “Oh, I’m sorry, I was too nervous, and I thought these were my fruits.",
+     "target": "他尴尬地解释说：“哦，对不起，我太紧张了，还以为这些是我的水果。",
+     "from": 555,
+     "to": 649,
+     "line_from": 28,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.7255,
+       "y0": 0.5925,
+       "x1": 0.7388,
+       "y1": 0.6038
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6051,
+       "x1": 0.7388,
+       "y1": 0.6164
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6177,
+       "x1": 0.5242,
+       "y1": 0.629
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "” Xiao Wang smiled and comforted him, saying, “It’s alright, it’s alright.",
+     "target": "”小王笑着安慰他说：“没事，没事。",
+     "from": 649,
+     "to": 723,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.5242,
+       "y0": 0.6177,
+       "x1": 0.5301,
+       "y1": 0.629
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6428,
+       "x1": 0.7388,
+       "y1": 0.6541
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6554,
+       "x1": 0.4015,
+       "y1": 0.6667
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "We both made a mistake.",
+     "target": "我们俩都弄错了。",
+     "from": 724,
+     "to": 747,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.4075,
+       "y0": 0.6554,
+       "x1": 0.5461,
+       "y1": 0.6667
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "However, your fruits are indeed very good, and the fruits in our supermarket are also fresh.",
+     "target": "不过你的水果确实很好，我们超市的水果也很新鲜。",
+     "from": 748,
+     "to": 840,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.5521,
+       "y0": 0.6554,
+       "x1": 0.7388,
+       "y1": 0.6667
+      },
+      {
+       "x0": 0.353,
+       "y0": 0.668,
+       "x1": 0.6958,
+       "y1": 0.6793
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "” Upon hearing this, Xiao Ming breathed a sigh of relief, and his mood improved.",
+     "target": "”听到这话，小明松了一口气，心情也好了起来。",
+     "from": 840,
+     "to": 920,
+     "line_from": 33,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.6958,
+       "y0": 0.668,
+       "x1": 0.7015,
+       "y1": 0.6793
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6931,
+       "x1": 0.7388,
+       "y1": 0.7045
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7057,
+       "x1": 0.4403,
+       "y1": 0.717
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "source": "He paid the money, carried the fruits, and left the supermarket, thinking, “Next time I buy fruits, I must be more careful and avoid making such a funny mistake!",
+     "target": "他付了钱，提着水果，离开了超市，心想：“下次买水果，我一定要小心点，别再犯这么搞笑的错误了！",
+     "from": 921,
+     "to": 1082,
+     "line_from": 35,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.4466,
+       "y0": 0.7057,
+       "x1": 0.7388,
+       "y1": 0.717
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7183,
+       "x1": 0.7388,
+       "y1": 0.7296
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7309,
+       "x1": 0.6347,
+       "y1": 0.7422
+      }
+     ]
+    },
+    {
+     "i": 13,
+     "source": "”",
+     "target": "”",
+     "from": 1082,
+     "to": 1083,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.6347,
+       "y0": 0.7309,
+       "x1": 0.6408,
+       "y1": 0.7422
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "line_from": 38,
+   "line_to": 38,
+   "char_start": 1893,
+   "char_end": 1900,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.7606,
+    "x1": 0.247,
+    "y1": 0.7719
+   },
+   "role": "junk",
+   "source": "GPT-3.5",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 39,
+   "line_to": 41,
+   "char_start": 1901,
+   "char_end": 1989,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.7582,
+    "x1": 0.7388,
+    "y1": 0.7832
+   },
+   "size": 9.0,
+   "source": "在 超 市 的 水 果 区 ， 小 明 看 到 了一 盒 红 苹 果 和 一 盒 绿 苹 果 。 他 拿 着 两 盒 苹 果 走 到 收 银 台 前 排 队 结 账 。",
+   "target": "在 超 市 的 水 果 区 ， 小 明 看 到 了一 盒 红 苹 果 和 一 盒 绿 苹 果 。 他 拿 着 两 盒 苹 果 走 到 收 银 台 前 排 队 结 账 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "在 超 市 的 水 果 区 ， 小 明 看 到 了一 盒 红 苹 果 和 一 盒 绿 苹 果 。",
+     "target": "在 超 市 的 水 果 区 ， 小 明 看 到 了一 盒 红 苹 果 和 一 盒 绿 苹 果 。",
+     "from": 0,
+     "to": 48,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.7582,
+       "x1": 0.7234,
+       "y1": 0.7706
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "他 拿 着 两 盒 苹 果 走 到 收 银 台 前 排 队 结 账 。",
+     "target": "他 拿 着 两 盒 苹 果 走 到 收 银 台 前 排 队 结 账 。",
+     "from": 49,
+     "to": 84,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.7311,
+       "y0": 0.7582,
+       "x1": 0.7388,
+       "y1": 0.7706
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7708,
+       "x1": 0.6024,
+       "y1": 0.7832
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 42,
+   "line_to": 46,
+   "char_start": 1990,
+   "char_end": 2181,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.7968,
+    "x1": 0.7388,
+    "y1": 0.8863
+   },
+   "size": 9.0,
+   "source": "收 银 员 看着 小 明 手 里 的 两 盒 苹 果 说 ： “ 这 位 小 朋 友 ， 你 知 道 红 苹 果 和 绿 苹 果有 什么 区 别 吗 ？ ” 小 明 想 了一下 ， 然 后 笑 着 回 答 ： “ 当 然 知 道 了 ！ 红 苹 果 是 情 侣 ， 绿 苹 果 是 单 身 狗 。 ” 收 银 员 被 小 明 的 回 答 逗 乐了 ， 忍 不 住 笑 了 出 来 。",
+   "target": "收 银 员 看着 小 明 手 里 的 两 盒 苹 果 说 ： “ 这 位 小 朋 友 ， 你 知 道 红 苹 果 和 绿 苹 果有 什么 区 别 吗 ？ ” 小 明 想 了一下 ， 然 后 笑 着 回 答 ： “ 当 然 知 道 了 ！ 红 苹 果 是 情 侣 ， 绿 苹 果 是 单 身 狗 。 ” 收 银 员 被 小 明 的 回 答 逗 乐了 ， 忍 不 住 笑 了 出 来 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "收 银 员 看着 小 明 手 里 的 两 盒 苹 果 说 ： “ 这 位 小 朋 友 ， 你 知 道 红 苹 果 和 绿 苹 果有 什么 区 别 吗 ？",
+     "target": "收 银 员 看着 小 明 手 里 的 两 盒 苹 果 说 ： “ 这 位 小 朋 友 ， 你 知 道 红 苹 果 和 绿 苹 果有 什么 区 别 吗 ？",
+     "from": 0,
+     "to": 76,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.7968,
+       "x1": 0.7388,
+       "y1": 0.8106
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8094,
+       "x1": 0.5492,
+       "y1": 0.8232
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "” 小 明 想 了一下 ， 然 后 笑 着 回 答 ： “ 当 然 知 道 了 ！",
+     "target": "” 小 明 想 了一下 ， 然 后 笑 着 回 答 ： “ 当 然 知 道 了 ！",
+     "from": 77,
+     "to": 118,
+     "line_from": 43,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.5571,
+       "y0": 0.8094,
+       "x1": 0.5649,
+       "y1": 0.8232
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8354,
+       "x1": 0.6601,
+       "y1": 0.8492
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "红 苹 果 是 情 侣 ， 绿 苹 果 是 单 身 狗 。",
+     "target": "红 苹 果 是 情 侣 ， 绿 苹 果 是 单 身 狗 。",
+     "from": 119,
+     "to": 148,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.668,
+       "y0": 0.8354,
+       "x1": 0.7388,
+       "y1": 0.8492
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.848,
+       "x1": 0.4917,
+       "y1": 0.8618
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "” 收 银 员 被 小 明 的 回 答 逗 乐了 ， 忍 不 住 笑 了 出 来 。",
+     "target": "” 收 银 员 被 小 明 的 回 答 逗 乐了 ， 忍 不 住 笑 了 出 来 。",
+     "from": 149,
+     "to": 191,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.499,
+       "y0": 0.848,
+       "x1": 0.5063,
+       "y1": 0.8618
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.874,
+       "x1": 0.661,
+       "y1": 0.8863
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  }
+ ],
+ "stats": {
+  "blocks": 6,
+  "translated": 5,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 4,
+  "skipped_zh": 3,
+  "sentences": 35,
+  "sentences_translated": 35,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

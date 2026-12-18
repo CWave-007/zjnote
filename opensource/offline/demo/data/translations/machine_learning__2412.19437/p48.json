@@ -1,0 +1,254 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 48,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.9,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.9,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "title",
+   "col": -1,
+   "order": 0,
+   "line_from": 4,
+   "line_to": 5,
+   "char_start": 363,
+   "char_end": 448,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1939,
+    "x1": 0.8846,
+    "y1": 0.2258
+   },
+   "size": 13.0,
+   "source": "C. Expert Specialization Patterns of the 16B Aux-Loss-Based and Aux-Loss- Free Models",
+   "target": "C. 16B 基于辅助损失与无辅助损失模型的专家专业化模式",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "C. Expert Specialization Patterns of the 16B Aux-Loss-Based and Aux-Loss- Free Models",
+     "target": "C. 16B 基于辅助损失与无辅助损失模型的专家专业化模式",
+     "from": 0,
+     "to": 85,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1939,
+       "x1": 0.8846,
+       "y1": 0.2258
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 362,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1047,
+    "x1": 0.8813,
+    "y1": 0.166
+   },
+   "size": 10.9,
+   "source": "model divergence on an MoE model comprising approximately 16B total parameters, trained for around 300B tokens. We hypothesize that this sensitivity arises because activation gradients are highly imbalanced among tokens, resulting in token-correlated outliers (Xi et al., 2023). These outliers cannot be effectively managed by a block-wise quantization approach.",
+   "target": "在总参数约 16B 的 MoE 模型上的模型差异，训练约 300B tokens。\n我们假设这种敏感性源于激活梯度在不同 token 之间高度不平衡，从而产生与 token 相关的离群值（Xi et al., 2023）。\n这些离群值无法通过分块量化（将张量按块分别量化的方法）有效处理。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "model divergence on an MoE model comprising approximately 16B total parameters, trained for around 300B tokens.",
+     "target": "在总参数约 16B 的 MoE 模型上的模型差异，训练约 300B tokens。",
+     "from": 0,
+     "to": 111,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.8813,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1208,
+       "x1": 0.2698,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We hypothesize that this sensitivity arises because activation gradients are highly imbalanced among tokens, resulting in token-correlated outliers (Xi et al., 2023).",
+     "target": "我们假设这种敏感性源于激活梯度在不同 token 之间高度不平衡，从而产生与 token 相关的离群值（Xi et al., 2023）。",
+     "from": 112,
+     "to": 278,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.2777,
+       "y0": 0.1208,
+       "x1": 0.881,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1369,
+       "x1": 0.8329,
+       "y1": 0.1499
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "These outliers cannot be effectively managed by a block-wise quantization approach.",
+     "target": "这些离群值无法通过分块量化（将张量按块分别量化的方法）有效处理。",
+     "from": 279,
+     "to": 362,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.8409,
+       "y0": 0.1369,
+       "x1": 0.881,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.7541,
+       "y1": 0.166
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 6,
+   "line_to": 8,
+   "char_start": 449,
+   "char_end": 696,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.2425,
+    "x1": 0.884,
+    "y1": 0.2876
+   },
+   "size": 10.9,
+   "source": "We record the expert load of the 16B auxiliary-loss-based baseline and the auxiliary-loss-free model on the Pile test set. The auxiliary-loss-free model tends to have greater expert specialization across all layers, as demonstrated in Figure 10.",
+   "target": "我们记录了 16B 基于辅助损失的基线模型和无辅助损失模型在 Pile 测试集上的专家负载。\n如图 10 所示，无辅助损失模型在所有层上往往具有更强的专家专业化。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We record the expert load of the 16B auxiliary-loss-based baseline and the auxiliary-loss-free model on the Pile test set.",
+     "target": "我们记录了 16B 基于辅助损失的基线模型和无辅助损失模型在 Pile 测试集上的专家负载。",
+     "from": 0,
+     "to": 122,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1181,
+       "y0": 0.2425,
+       "x1": 0.881,
+       "y1": 0.2554
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2586,
+       "x1": 0.3298,
+       "y1": 0.2715
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The auxiliary-loss-free model tends to have greater expert specialization across all layers, as demonstrated in Figure 10.",
+     "target": "如图 10 所示，无辅助损失模型在所有层上往往具有更强的专家专业化。",
+     "from": 123,
+     "to": 245,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.3376,
+       "y0": 0.2586,
+       "x1": 0.884,
+       "y1": 0.2715
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2747,
+       "x1": 0.5315,
+       "y1": 0.2876
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 3,
+  "translated": 3,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 6,
+  "sentences_translated": 6,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

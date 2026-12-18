@@ -1,0 +1,487 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 4,
+ "target": "zh",
+ "regions_sig": "5dc6a0f35ffafa17",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.2859,
+    "y0": 0.0899,
+    "x1": 0.7671,
+    "y1": 0.3422,
+    "reason": "ink:region",
+    "crop_meta": {
+     "mode": "asis",
+     "reason": "fig_rect",
+     "ink_keep": null,
+     "fig_rect_layout": null
+    }
+   },
+   "reason": "ink:region",
+   "crop_meta": {
+    "mode": "asis",
+    "reason": "fig_rect",
+    "ink_keep": null,
+    "fig_rect_layout": null
+   },
+   "texts": [
+    {
+     "source": "Dot-Product Attention",
+     "target": "点积注意力",
+     "box": [
+      0.005,
+      0.005,
+      0.295,
+      0.045
+     ],
+     "box_page": [
+      0.2889,
+      0.0896,
+      0.435,
+      0.1022
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "MatMul",
+     "target": "MatMul",
+     "box": [
+      0.07,
+      0.17,
+      0.155,
+      0.215
+     ],
+     "box_page": [
+      0.3315,
+      0.1341,
+      0.3746,
+      0.1452
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "SoftMax",
+     "target": "SoftMax",
+     "box": [
+      0.02,
+      0.27,
+      0.11,
+      0.315
+     ],
+     "box_page": [
+      0.3003,
+      0.1599,
+      0.3492,
+      0.1724
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "Mask (opt.)",
+     "target": "掩码（可选）",
+     "box": [
+      0.01,
+      0.365,
+      0.125,
+      0.41
+     ],
+     "box_page": [
+      0.292,
+      0.1857,
+      0.3572,
+      0.1993
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Scale",
+     "target": "缩放",
+     "box": [
+      0.04,
+      0.46,
+      0.11,
+      0.505
+     ],
+     "box_page": [
+      0.3072,
+      0.2115,
+      0.3419,
+      0.224
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "MatMul",
+     "target": "MatMul",
+     "box": [
+      0.02,
+      0.555,
+      0.105,
+      0.6
+     ],
+     "box_page": [
+      0.3021,
+      0.239,
+      0.3474,
+      0.2512
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "Q",
+     "target": "Q",
+     "box": [
+      0.02,
+      0.685,
+      0.04,
+      0.725
+     ],
+     "box_page": [
+      0.2955,
+      0.2627,
+      0.3051,
+      0.2728
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "V",
+     "target": "V",
+     "box": [
+      0.185,
+      0.685,
+      0.205,
+      0.725
+     ],
+     "box_page": [
+      0.3749,
+      0.2627,
+      0.3845,
+      0.2728
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "Multi-Head Attention",
+     "target": "多头注意力",
+     "box": [
+      0.59,
+      0.005,
+      0.855,
+      0.045
+     ],
+     "box_page": [
+      0.5941,
+      0.0896,
+      0.7356,
+      0.1022
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "Linear",
+     "target": "线性",
+     "box": [
+      0.71,
+      0.1,
+      0.785,
+      0.145
+     ],
+     "box_page": [
+      0.6303,
+      0.1181,
+      0.6682,
+      0.1317
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Concat",
+     "target": "拼接",
+     "box": [
+      0.7,
+      0.2,
+      0.785,
+      0.245
+     ],
+     "box_page": [
+      0.6277,
+      0.1504,
+      0.6715,
+      0.1626
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Scaled Dot-Product Attention",
+     "target": "缩放点积注意力",
+     "box": [
+      0.62,
+      0.35,
+      0.885,
+      0.42
+     ],
+     "box_page": [
+      0.5965,
+      0.1896,
+      0.7052,
+      0.2125
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Linear",
+     "target": "线性",
+     "box": [
+      0.595,
+      0.555,
+      0.675,
+      0.6
+     ],
+     "box_page": [
+      0.5736,
+      0.2376,
+      0.612,
+      0.25
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Linear",
+     "target": "线性",
+     "box": [
+      0.705,
+      0.555,
+      0.785,
+      0.6
+     ],
+     "box_page": [
+      0.6281,
+      0.2367,
+      0.6708,
+      0.2503
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Linear",
+     "target": "线性",
+     "box": [
+      0.815,
+      0.555,
+      0.895,
+      0.6
+     ],
+     "box_page": [
+      0.6854,
+      0.2367,
+      0.7256,
+      0.2503
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "V",
+     "target": "V",
+     "box": [
+      0.615,
+      0.735,
+      0.635,
+      0.775
+     ],
+     "box_page": [
+      0.5818,
+      0.2753,
+      0.5915,
+      0.2854
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "Q",
+     "target": "Q",
+     "box": [
+      0.855,
+      0.735,
+      0.875,
+      0.775
+     ],
+     "box_page": [
+      0.6973,
+      0.2753,
+      0.7069,
+      0.2854
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.2859,
+    "y0": 0.0899,
+    "x1": 0.7671,
+    "y1": 0.3422
+   },
+   "crop_dpi": 200,
+   "crop_sha": "4d94d0eae454cb5c",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 14,
+    "texts": 17,
+    "snapped": 2,
+    "precise": 13,
+    "ocr": 14,
+    "pixels": 0,
+    "vlm": 4,
+    "ocr_boxes": 14,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "fit_sliced": 3,
+    "extra": 1,
+    "extra_added": 1,
+    "deduped": 2,
+    "line_merged": 2,
+    "extra_translated": 9,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "term": 2,
+    "symbol": 14,
+    "prose": 1
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 17,
+  "translated": 17,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "garbage": 4,
+  "renderable": 13
+ },
+ "terms_sig": "6b93ebf98b74",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.2859,
+    "y0": 0.0899,
+    "x1": 0.7671,
+    "y1": 0.3422
+   },
+   "binding_missing": false,
+   "texts_total": 17,
+   "texts_renderable": 13,
+   "reason": "ink:region",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 10,
+   "texts_translatable": 1,
+   "texts_kept_as_is": 7,
+   "texts_missing_zh": 0,
+   "texts_acronym": 3,
+   "texts_axis_title": 0
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

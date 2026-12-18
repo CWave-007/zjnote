@@ -1,0 +1,795 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 41,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.969,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.969,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "affiliation",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 21,
+   "char_start": 0,
+   "char_end": 142,
+   "rect": {
+    "x0": 0.1921,
+    "y0": 0.1087,
+    "x1": 0.7848,
+    "y1": 0.3978
+   },
+   "size": 9.0,
+   "source": "The predecessor of Peking University was National Peking University, established in 1898. It is the first national university in modern China.\nGPT-4\nKnowledge\nModel Response\nElo\nIts original purpose was cultivating talents in politics, economics, military, and diplomacy and contributing to China’s modernization process.\n北 京 大 学 的 前 身 是 京 师 大 学 堂 。 The predecessor of Peking University is the Imperial University of Peking.\n世 界 上 现 存 最 高 的 木 塔 是 中 国 什么 塔 ？ What is the tallest wooden tower in the world that still exists in China? Responses\n世 界 上 现 存 最 高 的 木 塔 是 中 国 山 西 应 县 木 塔 。 The tallest existing wooden tower in the world is the Yinxian Wooden Tower in Shanxi, China.",
+   "target": "北京大学的前身是创立于1898年的国立北京大学。\n它是中国近代第一所国立大学。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The predecessor of Peking University was National Peking University, established in 1898.",
+     "target": "北京大学的前身是创立于1898年的国立北京大学。",
+     "from": 0,
+     "to": 89,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.3478,
+       "y0": 0.1087,
+       "x1": 0.7462,
+       "y1": 0.12
+      },
+      {
+       "x0": 0.3478,
+       "y0": 0.1212,
+       "x1": 0.4572,
+       "y1": 0.1326
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "It is the first national university in modern China.",
+     "target": "它是中国近代第一所国立大学。",
+     "from": 90,
+     "to": 142,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.4626,
+       "y0": 0.1212,
+       "x1": 0.747,
+       "y1": 0.1326
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 17,
+   "line_to": 17,
+   "char_start": 546,
+   "char_end": 564,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.3613,
+    "x1": 0.3298,
+    "y1": 0.3726
+   },
+   "size": 9.0,
+   "source": "Qwen-7B-Chat (SFT)",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-7B-Chat (SFT)",
+     "target": "Qwen-7B-Chat (SFT)",
+     "from": 0,
+     "to": 18,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.3613,
+       "x1": 0.3298,
+       "y1": 0.3726
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "formula",
+   "skip_reason": "formula",
+   "skipped": true
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 22,
+   "line_to": 28,
+   "char_start": 702,
+   "char_end": 953,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.4138,
+    "x1": 0.7389,
+    "y1": 0.4765
+   },
+   "size": 9.0,
+   "source": "Qwen-14B-Chat (SFT) 现 存 最 高 的 木 塔 是 中 国 山 西 应 县 木 塔 ， 全 名 为 佛 宫寺 释 迦 塔 。 应 县 木 塔 位 于 山 西 省 朔 州 市应 县县 城 内 西 北 角 的 佛 宫寺 内 ， 建 于 辽 代 清 宁 二 年 （ 1056 年 ）， 金 明昌 六 年 （ 1195 年 ） 增 修 完 毕 ， 是 中 国 现 存 最 高 最 古 的 一 座 木构 塔 式 建 筑 ， 也 是 世 界 现 存 最 高 的 木 结 构 建 筑 。",
+   "target": "Qwen-14B-Chat (SFT) 现 存 最 高 的 木 塔 是 中 国 山 西 应 县 木 塔 ， 全 名 为 佛 宫寺 释 迦 塔 。 应 县 木 塔 位 于 山 西 省 朔 州 市应 县县 城 内 西 北 角 的 佛 宫寺 内 ， 建 于 辽 代 清 宁 二 年 （ 1056 年 ）， 金 明昌 六 年 （ 1195 年 ） 增 修 完 毕 ， 是 中 国 现 存 最 高 最 古 的 一 座 木构 塔 式 建 筑 ， 也 是 世 界 现 存 最 高 的 木 结 构 建 筑 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-14B-Chat (SFT) 现 存 最 高 的 木 塔 是 中 国 山 西 应 县 木 塔 ， 全 名 为 佛 宫寺 释 迦 塔 。",
+     "target": "Qwen-14B-Chat (SFT) 现 存 最 高 的 木 塔 是 中 国 山 西 应 县 木 塔 ， 全 名 为 佛 宫寺 释 迦 塔 。",
+     "from": 0,
+     "to": 72,
+     "line_from": 22,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.4162,
+       "x1": 0.3371,
+       "y1": 0.4275
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4138,
+       "x1": 0.7388,
+       "y1": 0.4262
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4264,
+       "x1": 0.3774,
+       "y1": 0.4388
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "应 县 木 塔 位 于 山 西 省 朔 州 市应 县县 城 内 西 北 角 的 佛 宫寺 内 ， 建 于 辽 代 清 宁 二 年 （ 1056 年 ）， 金 明昌 六 年 （ 1195 年 ） 增 修 完 毕 ， 是 中 国 现 存 最 高 最 古 的 一 座 木构 塔 式 建 筑 ， 也 是 世 界 现 存 最 高 的 木 结 构 建 筑 。",
+     "target": "应 县 木 塔 位 于 山 西 省 朔 州 市应 县县 城 内 西 北 角 的 佛 宫寺 内 ， 建 于 辽 代 清 宁 二 年 （ 1056 年 ）， 金 明昌 六 年 （ 1195 年 ） 增 修 完 毕 ， 是 中 国 现 存 最 高 最 古 的 一 座 木构 塔 式 建 筑 ， 也 是 世 界 现 存 最 高 的 木 结 构 建 筑 。",
+     "from": 73,
+     "to": 246,
+     "line_from": 25,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.3854,
+       "y0": 0.4264,
+       "x1": 0.7389,
+       "y1": 0.4388
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.439,
+       "x1": 0.7388,
+       "y1": 0.4528
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4516,
+       "x1": 0.7388,
+       "y1": 0.4639
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4642,
+       "x1": 0.5438,
+       "y1": 0.4765
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 29,
+   "line_to": 36,
+   "char_start": 954,
+   "char_end": 1448,
+   "rect": {
+    "x0": 0.3526,
+    "y0": 0.4792,
+    "x1": 0.7407,
+    "y1": 0.5786
+   },
+   "size": 9.0,
+   "source": "The tallest existing wooden tower in the world is the Yinxian Wooden Tower, also known as the Shijia Tower of the Fogong Temple. It is inside the Fogong Temple in Yinxian, Shanxi Province, China. The tower was originally built in the second year of the Qingning era of the Liao Dynasty (1056 AD) and completed its expansion in the sixth year of the Jin Dynasty’s Mingchang era (1195 AD). It is the tallest and oldest existing wooden tower in China and the tallest wooden structure in the world.",
+   "target": "世界上现存最高的木塔是应县木塔，又称佛宫寺释迦塔。\n它位于中国山西省应县的佛宫寺内。\n该塔始建于辽代清宁二年（公元1056年），并于金代明昌六年（公元1195年）完成扩建。\n它是中国现存最高、最古老的木塔，也是世界上最高的木结构建筑。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The tallest existing wooden tower in the world is the Yinxian Wooden Tower, also known as the Shijia Tower of the Fogong Temple.",
+     "target": "世界上现存最高的木塔是应县木塔，又称佛宫寺释迦塔。",
+     "from": 0,
+     "to": 128,
+     "line_from": 29,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.4792,
+       "x1": 0.7388,
+       "y1": 0.4905
+      },
+      {
+       "x0": 0.3526,
+       "y0": 0.4918,
+       "x1": 0.7388,
+       "y1": 0.5031
+      },
+      {
+       "x0": 0.3529,
+       "y0": 0.5043,
+       "x1": 0.3934,
+       "y1": 0.5157
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "It is inside the Fogong Temple in Yinxian, Shanxi Province, China.",
+     "target": "它位于中国山西省应县的佛宫寺内。",
+     "from": 129,
+     "to": 195,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.3992,
+       "y0": 0.5043,
+       "x1": 0.7407,
+       "y1": 0.5157
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5169,
+       "x1": 0.39,
+       "y1": 0.5282
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The tower was originally built in the second year of the Qingning era of the Liao Dynasty (1056 AD) and completed its expansion in the sixth year of the Jin Dynasty’s Mingchang era (1195 AD).",
+     "target": "该塔始建于辽代清宁二年（公元1056年），并于金代明昌六年（公元1195年）完成扩建。",
+     "from": 196,
+     "to": 387,
+     "line_from": 32,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.3961,
+       "y0": 0.5169,
+       "x1": 0.7388,
+       "y1": 0.5282
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5295,
+       "x1": 0.7388,
+       "y1": 0.5408
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5421,
+       "x1": 0.7388,
+       "y1": 0.5534
+      },
+      {
+       "x0": 0.3528,
+       "y0": 0.5547,
+       "x1": 0.4131,
+       "y1": 0.566
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "It is the tallest and oldest existing wooden tower in China and the tallest wooden structure in the world.",
+     "target": "它是中国现存最高、最古老的木塔，也是世界上最高的木结构建筑。",
+     "from": 388,
+     "to": 494,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4192,
+       "y0": 0.5547,
+       "x1": 0.7389,
+       "y1": 0.566
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5672,
+       "x1": 0.6562,
+       "y1": 0.5786
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 37,
+   "line_to": 54,
+   "char_start": 1449,
+   "char_end": 2470,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.5946,
+    "x1": 0.7889,
+    "y1": 0.8222
+   },
+   "size": 9.0,
+   "source": "Qwen-14B-Chat (RLHF) 世 界 上 现 存 最 高 的 木 塔 是 中 国 的 应 县 木 塔 ， 位 于 山 西 省 应 1060 县 。 该 塔 建 于 公元 1056 年 ， 高 67.31 米 ， 共 有 5 层 ， 是 中 国 古 代 建 筑 技 术 的 杰 出 代 表 之一 。 应 县 木 塔 的 建 筑 风 格 独特 ， 采 用 了 许 多 古 代 建 筑 技 术 ， 如 榫 卯 结 构 、 斗 拱 、 悬 挑 等 ， 具 有 很 高 的 艺 术 价 值 和 历史 价 值 。 应 县 木 塔 也 是 中 国 文 化 遗 产 保 护 的 重 点 之一 ， 被 列 为 全 国 重 点 文 物 保 护 单 位 和 世 界 文 化 遗 The tallest existing wooden tower in the world is the Yinxian Wooden Tower in Yinxian, Shanxi Province, China. It was built in the year 1056 AD and stands at a height of 67.31 meters, consisting of 5 floors. This tower is an outstanding representative of ancient Chinese architectural technology. The Yinxian Wooden Tower showcases a unique architectural style and incorporates various ancient construction techniques such as mortise and tenon joints, bracket sets, and cantilever beams, possessing high artistic and historical value. It is also a key cultural heritage site in China, listed as a national key cultural relic protection unit and a UNESCO World Cultural Heritage site.",
+   "target": "QWEN-14B-Chat（基于人类反馈的强化学习）世界上现存最高的木塔是中国的应县木塔，位于山西省应1060县。\n该塔建于公元1056年，高67.31米，共有5层，是中国古代建筑技术的杰出代表之一。\n应县木塔的建筑风格独特，采用了许多古代建筑技术，如榫卯结构、斗拱、悬挑等，具有很高的艺术价值和历史价值。\n应县木塔也是中国文化遗产保护的重点之一，被列为全国重点文物保护单位和世界文化遗世界上现存最高的木塔是位于中国山西省应县的应县木塔。\n它建于公元1056年，高67.31米，由5层组成。\n这座塔是中国古代建筑技术的杰出代表。\n应县木塔展现了独特的建筑风格，融合了榫卯连接、斗拱和悬挑梁等多种古代建造技术，具有很高的艺术和历史价值。\n它也是中国的一处重要文化遗产，被列为全国重点文物保护单位和联合国教科文组织世界文化遗产。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-14B-Chat (RLHF) 世 界 上 现 存 最 高 的 木 塔 是 中 国 的 应 县 木 塔 ， 位 于 山 西 省 应 1060 县 。",
+     "target": "QWEN-14B-Chat（基于人类反馈的强化学习）世界上现存最高的木塔是中国的应县木塔，位于山西省应1060县。",
+     "from": 0,
+     "to": 79,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.5946,
+       "x1": 0.7889,
+       "y1": 0.6083
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6071,
+       "x1": 0.3751,
+       "y1": 0.6209
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "该 塔 建 于 公元 1056 年 ， 高 67.31 米 ， 共 有 5 层 ， 是 中 国 古 代 建 筑 技 术 的 杰 出 代 表 之一 。",
+     "target": "该塔建于公元1056年，高67.31米，共有5层，是中国古代建筑技术的杰出代表之一。",
+     "from": 80,
+     "to": 154,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.3824,
+       "y0": 0.6071,
+       "x1": 0.7388,
+       "y1": 0.6209
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6197,
+       "x1": 0.5421,
+       "y1": 0.6321
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "应 县 木 塔 的 建 筑 风 格 独特 ， 采 用 了 许 多 古 代 建 筑 技 术 ， 如 榫 卯 结 构 、 斗 拱 、 悬 挑 等 ， 具 有 很 高 的 艺 术 价 值 和 历史 价 值 。",
+     "target": "应县木塔的建筑风格独特，采用了许多古代建筑技术，如榫卯结构、斗拱、悬挑等，具有很高的艺术价值和历史价值。",
+     "from": 155,
+     "to": 256,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.55,
+       "y0": 0.6197,
+       "x1": 0.7388,
+       "y1": 0.6321
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6323,
+       "x1": 0.7388,
+       "y1": 0.6446
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6449,
+       "x1": 0.5383,
+       "y1": 0.6572
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "应 县 木 塔 也 是 中 国 文 化 遗 产 保 护 的 重 点 之一 ， 被 列 为 全 国 重 点 文 物 保 护 单 位 和 世 界 文 化 遗 The tallest existing wooden tower in the world is the Yinxian Wooden Tower in Yinxian, Shanxi Province, China.",
+     "target": "应县木塔也是中国文化遗产保护的重点之一，被列为全国重点文物保护单位和世界文化遗世界上现存最高的木塔是位于中国山西省应县的应县木塔。",
+     "from": 257,
+     "to": 444,
+     "line_from": 41,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.5461,
+       "y0": 0.6449,
+       "x1": 0.7388,
+       "y1": 0.6572
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6574,
+       "x1": 0.7388,
+       "y1": 0.6698
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6851,
+       "x1": 0.7388,
+       "y1": 0.6964
+      },
+      {
+       "x0": 0.3526,
+       "y0": 0.6976,
+       "x1": 0.6423,
+       "y1": 0.709
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "It was built in the year 1056 AD and stands at a height of 67.31 meters, consisting of 5 floors.",
+     "target": "它建于公元1056年，高67.31米，由5层组成。",
+     "from": 445,
+     "to": 541,
+     "line_from": 45,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.6484,
+       "y0": 0.6976,
+       "x1": 0.7389,
+       "y1": 0.709
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7102,
+       "x1": 0.7388,
+       "y1": 0.7215
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7228,
+       "x1": 0.4223,
+       "y1": 0.7341
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "This tower is an outstanding representative of ancient Chinese architectural technology.",
+     "target": "这座塔是中国古代建筑技术的杰出代表。",
+     "from": 542,
+     "to": 630,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.4281,
+       "y0": 0.7228,
+       "x1": 0.7388,
+       "y1": 0.7341
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7354,
+       "x1": 0.5728,
+       "y1": 0.7467
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "The Yinxian Wooden Tower showcases a unique architectural style and incorporates various ancient construction techniques such as mortise and tenon joints, bracket sets, and cantilever beams, possessing high artistic and historical value.",
+     "target": "应县木塔展现了独特的建筑风格，融合了榫卯连接、斗拱和悬挑梁等多种古代建造技术，具有很高的艺术和历史价值。",
+     "from": 631,
+     "to": 868,
+     "line_from": 48,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.5795,
+       "y0": 0.7354,
+       "x1": 0.7391,
+       "y1": 0.7467
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7479,
+       "x1": 0.7388,
+       "y1": 0.7593
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7605,
+       "x1": 0.7407,
+       "y1": 0.7718
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7731,
+       "x1": 0.7388,
+       "y1": 0.7844
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7857,
+       "x1": 0.4516,
+       "y1": 0.797
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "It is also a key cultural heritage site in China, listed as a national key cultural relic protection unit and a UNESCO World Cultural Heritage site.",
+     "target": "它也是中国的一处重要文化遗产，被列为全国重点文物保护单位和联合国教科文组织世界文化遗产。",
+     "from": 869,
+     "to": 1017,
+     "line_from": 52,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.4574,
+       "y0": 0.7857,
+       "x1": 0.7407,
+       "y1": 0.797
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7983,
+       "x1": 0.7388,
+       "y1": 0.8096
+      },
+      {
+       "x0": 0.3526,
+       "y0": 0.8108,
+       "x1": 0.5224,
+       "y1": 0.8222
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "line_from": 55,
+   "line_to": 55,
+   "char_start": 2471,
+   "char_end": 2478,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.8405,
+    "x1": 0.247,
+    "y1": 0.8519
+   },
+   "role": "junk",
+   "source": "GPT-3.5",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 56,
+   "line_to": 58,
+   "char_start": 2479,
+   "char_end": 2577,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.8382,
+    "x1": 0.7388,
+    "y1": 0.8645
+   },
+   "size": 9.0,
+   "source": "世 界 上 现 存 最 高 的 木 塔 是 中 国 的 普 陀 山 普 济 寺 塔 ， 也 被 称 为 古 佛 顶 宝 塔 。 该 塔 建 于 1056 年 ， 高 约 70.28 米 。",
+   "target": "世 界 上 现 存 最 高 的 木 塔 是 中 国 的 普 陀 山 普 济 寺 塔 ， 也 被 称 为 古 佛 顶 宝 塔 。 该 塔 建 于 1056 年 ， 高 约 70.28 米 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "世 界 上 现 存 最 高 的 木 塔 是 中 国 的 普 陀 山 普 济 寺 塔 ， 也 被 称 为 古 佛 顶 宝 塔 。",
+     "target": "世 界 上 现 存 最 高 的 木 塔 是 中 国 的 普 陀 山 普 济 寺 塔 ， 也 被 称 为 古 佛 顶 宝 塔 。",
+     "from": 0,
+     "to": 63,
+     "line_from": 56,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.8382,
+       "x1": 0.7388,
+       "y1": 0.8505
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8508,
+       "x1": 0.431,
+       "y1": 0.8645
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "该 塔 建 于 1056 年 ， 高 约 70.28 米 。",
+     "target": "该 塔 建 于 1056 年 ， 高 约 70.28 米 。",
+     "from": 64,
+     "to": 94,
+     "line_from": 58,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.4381,
+       "y0": 0.8508,
+       "x1": 0.65,
+       "y1": 0.8645
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b7",
+   "role": "affiliation",
+   "col": -1,
+   "order": 7,
+   "line_from": 59,
+   "line_to": 62,
+   "char_start": 2578,
+   "char_end": 2814,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.8658,
+    "x1": 0.7388,
+    "y1": 0.9148
+   },
+   "size": 9.0,
+   "source": "The tallest existing wooden tower in the world is the Putuoshan Pujisi Pagoda, also known as the Ancient Baoding Pagoda, located in Putuoshan, China. It was built in the year 1056 AD and stands at a height of approximately 70.28 meters.",
+   "target": "世界上现存最高的木塔是普陀山普济寺塔，又称古宝鼎塔，位于中国普陀山。\n它建于公元1056年，高约70.28米。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The tallest existing wooden tower in the world is the Putuoshan Pujisi Pagoda, also known as the Ancient Baoding Pagoda, located in Putuoshan, China.",
+     "target": "世界上现存最高的木塔是普陀山普济寺塔，又称古宝鼎塔，位于中国普陀山。",
+     "from": 0,
+     "to": 149,
+     "line_from": 59,
+     "line_to": 61,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.8658,
+       "x1": 0.7388,
+       "y1": 0.8771
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8784,
+       "x1": 0.7388,
+       "y1": 0.8897
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8909,
+       "x1": 0.4738,
+       "y1": 0.9023
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "It was built in the year 1056 AD and stands at a height of approximately 70.28 meters.",
+     "target": "它建于公元1056年，高约70.28米。",
+     "from": 150,
+     "to": 236,
+     "line_from": 61,
+     "line_to": 62,
+     "rects": [
+      {
+       "x0": 0.4798,
+       "y0": 0.8909,
+       "x1": 0.7388,
+       "y1": 0.9023
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.9035,
+       "x1": 0.6015,
+       "y1": 0.9148
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 8,
+  "translated": 6,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 4,
+  "skipped_zh": 2,
+  "sentences": 21,
+  "sentences_translated": 21,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

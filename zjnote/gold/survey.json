@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "dimensions": [
+  "evidence_alignment",
+  "no_outside_knowledge",
+  "structure",
+  "terminology",
+  "no_fluff"
+ ],
+ "pass_score": 4.0,
+ "cases": [
+  {
+   "slug": "tax__computer_science",
+   "title": "计算机科学与技术 · 学科切片综述",
+   "papers": 817
+  },
+  {
+   "slug": "tax__computer_science-machine_learning",
+   "title": "计算机科学与技术 › 机器学习 · 学科切片综述",
+   "papers": 730
+  },
+  {
+   "slug": "tax__electronics",
+   "title": "电子科学与技术 · 学科切片综述",
+   "papers": 680
+  }
+ ]
+}

@@ -1,0 +1,767 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 16,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.896,
+  "gutter_score": 0.26,
+  "signals": {
+   "seg_ratio": 0.896,
+   "scan": 0.26,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.58,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "figure_text",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 20,
+   "rect": {
+    "x0": 0.1499,
+    "x1": 0.4961,
+    "y0": 0.1095,
+    "y1": 0.1545
+   },
+   "size": 8.1,
+   "source": "Input Weight\nScaling\nFactor Scaling\nFactor …",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Input Weight Scaling",
+     "target": "",
+     "from": 0,
+     "to": 20,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1499,
+       "y0": 0.1095,
+       "x1": 0.4619,
+       "y1": 0.1191
+      },
+      {
+       "x0": 0.1668,
+       "y0": 0.1254,
+       "x1": 0.2013,
+       "y1": 0.1329
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1",
+   "role": "figure_text",
+   "col": -1,
+   "order": 1,
+   "line_from": 3,
+   "line_to": 3,
+   "char_start": 23,
+   "char_end": 30,
+   "rect": {
+    "x0": 0.6143,
+    "y0": 0.1251,
+    "x1": 0.6798,
+    "y1": 0.1347
+   },
+   "size": 8.1,
+   "source": "WGMMA 1",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "WGMMA 1",
+     "target": "",
+     "from": 0,
+     "to": 7,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.6143,
+       "y0": 0.1251,
+       "x1": 0.6798,
+       "y1": 0.1347
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "role": "figure_text",
+   "col": -1,
+   "order": 2,
+   "line_from": 4,
+   "line_to": 4,
+   "char_start": 31,
+   "char_end": 38,
+   "rect": {
+    "x0": 0.7586,
+    "y0": 0.1252,
+    "x1": 0.8241,
+    "y1": 0.1348
+   },
+   "size": 8.1,
+   "source": "WGMMA 4",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "WGMMA 4",
+     "target": "",
+     "from": 0,
+     "to": 7,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.7586,
+       "y0": 0.1252,
+       "x1": 0.8241,
+       "y1": 0.1348
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b3",
+   "line_from": 8,
+   "line_to": 15,
+   "char_start": 65,
+   "char_end": 132,
+   "rect": {
+    "x0": 0.1585,
+    "x1": 0.8238,
+    "y0": 0.202,
+    "y1": 0.3171
+   },
+   "role": "junk",
+   "source": "Low Prec Acc\nTensor Core\nGEMM Input\nOutput\nTensor Core\nInterval\nOutput Scaling Factor\nCUDA Core FP32 Register",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b4",
+   "role": "figure_text",
+   "col": -1,
+   "order": 4,
+   "line_from": 18,
+   "line_to": 23,
+   "char_start": 179,
+   "char_end": 623,
+   "rect": {
+    "x0": 0.1612,
+    "y0": 0.3239,
+    "x1": 0.8414,
+    "y1": 0.3555
+   },
+   "size": 6.3,
+   "source": "CUDA Core (a) Fine-grained quantization (b) Increasing accumulation precision",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b5",
+   "role": "caption",
+   "col": -1,
+   "order": 5,
+   "line_from": 18,
+   "line_to": 23,
+   "char_start": 179,
+   "char_end": 623,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.3726,
+    "x1": 0.8817,
+    "y1": 0.4355
+   },
+   "size": 6.3,
+   "source": "Figure 7 | (a) We propose a fine-grained quantization method to mitigate quantization errors caused by feature outliers; for illustration simplicity, only Fprop is illustrated. (b) In conjunction with our quantization strategy, we improve the FP8 GEMM precision by promoting to CUDA Cores at an interval of 𝑁 𝐶 = 128 elements MMA for the high-precision accumulation.",
+   "target": "图7 | (a) 我们提出了一种细粒度量化（将高精度数值映射到低精度表示的过程）方法，以缓解特征离群值引起的量化误差；为便于说明，仅展示前向传播（Fprop）。(b) 结合我们的量化策略，我们通过以 𝑁 𝐶 = 128 个元素的间隔将矩阵乘加（MMA）提升至 CUDA 核心进行高精度累加，从而提高了 FP8 通用矩阵乘法（GEMM）的精度。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 24,
+   "line_to": 25,
+   "char_start": 624,
+   "char_end": 802,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4641,
+    "x1": 0.8809,
+    "y1": 0.4931
+   },
+   "size": 10.9,
+   "source": "these high-precision components incur some memory overheads, their impact can be minimized through efficient sharding across multiple DP ranks in our distributed training system.",
+   "target": "这些高精度组件会带来一定的内存开销，但在我们的分布式训练系统中，通过跨多个 DP rank 的高效分片，其影响可以被最小化。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "these high-precision components incur some memory overheads, their impact can be minimized through efficient sharding across multiple DP ranks in our distributed training system.",
+     "target": "这些高精度组件会带来一定的内存开销，但在我们的分布式训练系统中，通过跨多个 DP rank 的高效分片，其影响可以被最小化。",
+     "from": 0,
+     "to": 178,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4641,
+       "x1": 0.8809,
+       "y1": 0.4771
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4802,
+       "x1": 0.8204,
+       "y1": 0.4931
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "heading",
+   "col": -1,
+   "order": 7,
+   "line_from": 26,
+   "line_to": 26,
+   "char_start": 803,
+   "char_end": 865,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5161,
+    "x1": 0.6486,
+    "y1": 0.5291
+   },
+   "size": 10.9,
+   "source": "3.3.2. Improved Precision from Quantization and Multiplication",
+   "target": "3.3.2.\n通过量化和乘法提升精度",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.3.2.",
+     "target": "3.3.2.",
+     "from": 0,
+     "to": 6,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5161,
+       "x1": 0.1703,
+       "y1": 0.5291
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Improved Precision from Quantization and Multiplication",
+     "target": "通过量化和乘法提升精度",
+     "from": 7,
+     "to": 62,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.1788,
+       "y0": 0.5161,
+       "x1": 0.6486,
+       "y1": 0.5291
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 27,
+   "line_to": 29,
+   "char_start": 866,
+   "char_end": 1059,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.543,
+    "x1": 0.884,
+    "y1": 0.5881
+   },
+   "size": 10.9,
+   "source": "Based on our mixed precision FP8 framework, we introduce several strategies to enhance lowprecision training accuracy, focusing on both the quantization method and the multiplication process.",
+   "target": "基于我们的混合精度 FP8 框架，我们引入了若干策略来提升低精度训练精度，重点关注量化方法和乘法过程。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Based on our mixed precision FP8 framework, we introduce several strategies to enhance lowprecision training accuracy, focusing on both the quantization method and the multiplication process.",
+     "target": "基于我们的混合精度 FP8 框架，我们引入了若干策略来提升低精度训练精度，重点关注量化方法和乘法过程。",
+     "from": 0,
+     "to": 191,
+     "line_from": 27,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.543,
+       "x1": 0.884,
+       "y1": 0.5559
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.5591,
+       "x1": 0.881,
+       "y1": 0.572
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.5752,
+       "x1": 0.1835,
+       "y1": 0.5881
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 30,
+   "line_to": 43,
+   "char_start": 1060,
+   "char_end": 2311,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.6172,
+    "x1": 0.884,
+    "y1": 0.8396
+   },
+   "size": 10.9,
+   "source": "Fine-Grained Quantization. In low-precision training frameworks, overflows and underflows are common challenges due to the limited dynamic range of the FP8 format, which is constrained by its reduced exponent bits. As a standard practice, the input distribution is aligned to the representable range of the FP8 format by scaling the maximum absolute value of the input tensor to the maximum representable value of FP8 (Narang et al., 2017). This method makes lowprecision training highly sensitive to activation outliers, which can heavily degrade quantization accuracy. To solve this, we propose a fine-grained quantization method that applies scaling at a more granular level. As illustrated in Figure 7 (a), (1) for activations, we group and scale elements on a 1x128 tile basis (i.e., per token per 128 channels); and (2) for weights, we group and scale elements on a 128x128 block basis (i.e., per 128 input channels per 128 output channels). This approach ensures that the quantization process can better accommodate outliers by adapting the scale according to smaller groups of elements. In Appendix B.2, we further discuss the training instability when we group and scale activations on a block basis in the same way as weights quantization.",
+   "target": "细粒度量化。\n在低精度训练框架中，由于 FP8 格式的动态范围有限（受其较少的指数位所限），上溢和下溢是常见挑战。\n作为一种标准做法，通过将输入张量的最大绝对值缩放到 FP8 的最大可表示值，使输入分布对齐到 FP8 格式的可表示范围（Narang et al., 2017）。\n该方法使低精度训练对激活离群值高度敏感，而激活离群值会严重降低量化精度。\n为解决这一问题，我们提出了一种细粒度量化方法，在更细的粒度级别上应用缩放。\n如图 7 (a) 所示，(1) 对于激活，我们以 1x128 的瓦片为基准对元素进行分组和缩放（即\n，每 token 每 128 个通道）；以及 (2) 对于权重，我们以 128x128 的块为基准对元素进行分组和缩放（即\n，每 128 个输入通道每 128 个输出通道）。\n该方法通过根据更小的元素组调整缩放，确保量化过程能够更好地适应离群值。\n在附录 B.2 中，我们进一步讨论了当我们以与权重量化相同的方式在块级别对激活进行分组和缩放时的训练不稳定性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Fine-Grained Quantization.",
+     "target": "细粒度量化。",
+     "from": 0,
+     "to": 26,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6172,
+       "x1": 0.3416,
+       "y1": 0.6304
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In low-precision training frameworks, overflows and underflows are common challenges due to the limited dynamic range of the FP8 format, which is constrained by its reduced exponent bits.",
+     "target": "在低精度训练框架中，由于 FP8 格式的动态范围有限（受其较少的指数位所限），上溢和下溢是常见挑战。",
+     "from": 27,
+     "to": 214,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.3501,
+       "y0": 0.6172,
+       "x1": 0.8809,
+       "y1": 0.6304
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6335,
+       "x1": 0.8809,
+       "y1": 0.6465
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6496,
+       "x1": 0.3541,
+       "y1": 0.6626
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "As a standard practice, the input distribution is aligned to the representable range of the FP8 format by scaling the maximum absolute value of the input tensor to the maximum representable value of FP8 (Narang et al., 2017).",
+     "target": "作为一种标准做法，通过将输入张量的最大绝对值缩放到 FP8 的最大可表示值，使输入分布对齐到 FP8 格式的可表示范围（Narang et al., 2017）。",
+     "from": 215,
+     "to": 440,
+     "line_from": 32,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.3622,
+       "y0": 0.6496,
+       "x1": 0.881,
+       "y1": 0.6626
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6657,
+       "x1": 0.881,
+       "y1": 0.6787
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6818,
+       "x1": 0.6968,
+       "y1": 0.6948
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "This method makes lowprecision training highly sensitive to activation outliers, which can heavily degrade quantization accuracy.",
+     "target": "该方法使低精度训练对激活离群值高度敏感，而激活离群值会严重降低量化精度。",
+     "from": 441,
+     "to": 570,
+     "line_from": 34,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.705,
+       "y0": 0.6818,
+       "x1": 0.884,
+       "y1": 0.6948
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.6979,
+       "x1": 0.881,
+       "y1": 0.7109
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.714,
+       "x1": 0.1944,
+       "y1": 0.727
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "To solve this, we propose a fine-grained quantization method that applies scaling at a more granular level.",
+     "target": "为解决这一问题，我们提出了一种细粒度量化方法，在更细的粒度级别上应用缩放。",
+     "from": 571,
+     "to": 678,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.2027,
+       "y0": 0.714,
+       "x1": 0.881,
+       "y1": 0.727
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7301,
+       "x1": 0.3283,
+       "y1": 0.7431
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "As illustrated in Figure 7 (a), (1) for activations, we group and scale elements on a 1x128 tile basis (i.e.",
+     "target": "如图 7 (a) 所示，(1) 对于激活，我们以 1x128 的瓦片为基准对元素进行分组和缩放（即",
+     "from": 679,
+     "to": 787,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.3367,
+       "y0": 0.7301,
+       "x1": 0.881,
+       "y1": 0.7431
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7444,
+       "x1": 0.4524,
+       "y1": 0.7592
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": ", per token per 128 channels); and (2) for weights, we group and scale elements on a 128x128 block basis (i.e.",
+     "target": "，每 token 每 128 个通道）；以及 (2) 对于权重，我们以 128x128 的块为基准对元素进行分组和缩放（即",
+     "from": 787,
+     "to": 897,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.4524,
+       "y0": 0.7444,
+       "x1": 0.881,
+       "y1": 0.7592
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7605,
+       "x1": 0.5649,
+       "y1": 0.7752
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": ", per 128 input channels per 128 output channels).",
+     "target": "，每 128 个输入通道每 128 个输出通道）。",
+     "from": 897,
+     "to": 947,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.5649,
+       "y0": 0.7605,
+       "x1": 0.881,
+       "y1": 0.7752
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7784,
+       "x1": 0.2001,
+       "y1": 0.7913
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "This approach ensures that the quantization process can better accommodate outliers by adapting the scale according to smaller groups of elements.",
+     "target": "该方法通过根据更小的元素组调整缩放，确保量化过程能够更好地适应离群值。",
+     "from": 948,
+     "to": 1094,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.2082,
+       "y0": 0.7784,
+       "x1": 0.881,
+       "y1": 0.7913
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7945,
+       "x1": 0.6441,
+       "y1": 0.8074
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "In Appendix B.2, we further discuss the training instability when we group and scale activations on a block basis in the same way as weights quantization.",
+     "target": "在附录 B.2 中，我们进一步讨论了当我们以与权重量化相同的方式在块级别对激活进行分组和缩放时的训练不稳定性。",
+     "from": 1095,
+     "to": 1249,
+     "line_from": 41,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.6526,
+       "y0": 0.7945,
+       "x1": 0.8813,
+       "y1": 0.8074
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8106,
+       "x1": 0.8809,
+       "y1": 0.8235
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.8267,
+       "x1": 0.3549,
+       "y1": 0.8396
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 44,
+   "line_to": 46,
+   "char_start": 2312,
+   "char_end": 2582,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8508,
+    "x1": 0.881,
+    "y1": 0.896
+   },
+   "size": 10.9,
+   "source": "One key modification in our method is the introduction of per-group scaling factors along the inner dimension of GEMM operations. This functionality is not directly supported in the standard FP8 GEMM. However, combined with our precise FP32 accumulation strategy, it can",
+   "target": "我们方法中的一个关键修改是在 GEMM 运算的内层维度上引入逐组缩放因子。\n标准 FP8 GEMM 并不直接支持这一功能。\n然而，结合我们精确的FP32累加策略，它可以",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "One key modification in our method is the introduction of per-group scaling factors along the inner dimension of GEMM operations.",
+     "target": "我们方法中的一个关键修改是在 GEMM 运算的内层维度上引入逐组缩放因子。",
+     "from": 0,
+     "to": 129,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.8508,
+       "x1": 0.881,
+       "y1": 0.8638
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8669,
+       "x1": 0.4456,
+       "y1": 0.8799
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This functionality is not directly supported in the standard FP8 GEMM.",
+     "target": "标准 FP8 GEMM 并不直接支持这一功能。",
+     "from": 130,
+     "to": 200,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.4539,
+       "y0": 0.8669,
+       "x1": 0.881,
+       "y1": 0.8799
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.883,
+       "x1": 0.2749,
+       "y1": 0.896
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "However, combined with our precise FP32 accumulation strategy, it can",
+     "target": "然而，结合我们精确的FP32累加策略，它可以",
+     "from": 201,
+     "to": 270,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.2835,
+       "y0": 0.883,
+       "x1": 0.881,
+       "y1": 0.896
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 11,
+  "translated": 6,
+  "cached": 6,
+  "failed": 0,
+  "override": 0,
+  "skipped": 5,
+  "skipped_zh": 0,
+  "sentences": 20,
+  "sentences_translated": 17,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

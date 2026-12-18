@@ -1,0 +1,165 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "terms": {
+  "DeepSeek-V3": {
+   "zh": "DeepSeek-V3",
+   "note": "本报告发布的大规模MoE语言模型"
+  },
+  "Mixture-of-Experts": {
+   "zh": "混合专家",
+   "note": "按token稀疏激活部分参数的网络结构"
+  },
+  "MoE": {
+   "zh": "MoE",
+   "note": "混合专家架构的英文缩写"
+  },
+  "Multi-head Latent Attention": {
+   "zh": "多头潜在注意力",
+   "note": "以低秩潜在向量压缩KV的注意力机制"
+  },
+  "MLA": {
+   "zh": "MLA",
+   "note": "多头潜在注意力的英文缩写"
+  },
+  "DeepSeekMoE": {
+   "zh": "DeepSeekMoE",
+   "note": "DeepSeek系列采用的细粒度专家架构"
+  },
+  "auxiliary-loss-free": {
+   "zh": "无辅助损失",
+   "note": "不依赖辅助损失实现负载均衡的策略"
+  },
+  "load balancing": {
+   "zh": "负载均衡",
+   "note": "使各专家接收token数均衡的机制"
+  },
+  "multi-token prediction": {
+   "zh": "多token预测",
+   "note": "每个位置同时预测多个后续token的目标"
+  },
+  "Supervised Fine-Tuning": {
+   "zh": "监督微调",
+   "note": "用标注数据对齐模型能力的训练阶段"
+  },
+  "Reinforcement Learning": {
+   "zh": "强化学习",
+   "note": "基于奖励信号进一步优化模型的阶段"
+  },
+  "open-source models": {
+   "zh": "开源模型",
+   "note": "权重公开可获取的模型"
+  },
+  "closed-source models": {
+   "zh": "闭源模型",
+   "note": "仅通过接口访问的商用模型"
+  },
+  "GPU hours": {
+   "zh": "GPU小时",
+   "note": "衡量训练算力消耗的计量单位"
+  },
+  "H800": {
+   "zh": "H800",
+   "note": "训练所用NVIDIA GPU型号"
+  },
+  "loss spikes": {
+   "zh": "损失尖峰",
+   "note": "训练中损失突然异常升高的现象"
+  },
+  "rollbacks": {
+   "zh": "回滚",
+   "note": "退回先前检查点重新训练的操作"
+  },
+  "checkpoints": {
+   "zh": "检查点",
+   "note": "训练中保存的模型参数快照"
+  },
+  "MMLU-Pro": {
+   "zh": "MMLU-Pro",
+   "note": "增强版多学科知识选择题基准"
+  },
+  "GPQA-Diamond": {
+   "zh": "GPQA-Diamond",
+   "note": "高难度研究生级科学问答基准"
+  },
+  "Codeforces": {
+   "zh": "Codeforces",
+   "note": "竞技编程平台，用作代码评测基准"
+  },
+  "SWE-bench Verified": {
+   "zh": "SWE-bench Verified",
+   "note": "真实软件工程问题修复的验证集基准"
+  },
+  "benchmark": {
+   "zh": "基准测试",
+   "note": "用于衡量模型能力的标准化评测"
+  },
+  "Infrastructures": {
+   "zh": "基础设施",
+   "note": "支撑训练与推理的硬件与系统设施"
+  },
+  "Compute Clusters": {
+   "zh": "计算集群",
+   "note": "由大量GPU互联组成的训练集群"
+  },
+  "Training Framework": {
+   "zh": "训练框架",
+   "note": "组织训练流程的软件系统"
+  },
+  "DualPipe": {
+   "zh": "DualPipe",
+   "note": "双向流水线并行的训练调度算法"
+  },
+  "Computation-Communication Overlap": {
+   "zh": "计算通信重叠",
+   "note": "计算与通信并行以隐藏通信开销"
+  },
+  "All-to-All Communication": {
+   "zh": "全对全通信",
+   "note": "专家并行中token分发与汇聚的通信"
+  },
+  "Cross-Node": {
+   "zh": "跨节点",
+   "note": "涉及不同服务器节点之间的通信"
+  },
+  "FP8 Training": {
+   "zh": "FP8训练",
+   "note": "使用8位浮点精度进行模型训练"
+  },
+  "Mixed Precision Framework": {
+   "zh": "混合精度框架",
+   "note": "不同运算采用不同数值精度的方案"
+  },
+  "Quantization": {
+   "zh": "量化",
+   "note": "用低精度表示数值以减少开销"
+  },
+  "Low-Precision Storage": {
+   "zh": "低精度存储",
+   "note": "以低位宽格式保存激活与参数"
+  },
+  "Inference and Deployment": {
+   "zh": "推理与部署",
+   "note": "模型上线服务时的运行环节"
+  },
+  "Prefilling": {
+   "zh": "预填充",
+   "note": "并行处理输入提示以生成首token"
+  },
+  "Decoding": {
+   "zh": "解码",
+   "note": "逐token自回归生成输出的过程"
+  },
+  "Long Context Extension": {
+   "zh": "长上下文扩展",
+   "note": "提升模型可处理序列长度的技术"
+  },
+  "Ablation Studies": {
+   "zh": "消融实验",
+   "note": "逐一移除组件以验证其作用"
+  }
+ },
+ "model": "DeepSeek-V4.1-Flash",
+ "at": "2026-12-14T15:12:20",
+ "prompt_version": "docterms.v1",
+ "updated_at": "2026-12-14T15:12:20"
+}

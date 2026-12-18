@@ -1,0 +1,474 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 5,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.043,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.043,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 333,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5786,
+    "x1": 0.8256,
+    "y1": 0.6328
+   },
+   "size": 10.0,
+   "source": "Figure 2: Performance of GPT-4, GPT-3.5, the previous 13B SOTA, as well as QWEN -14B. We demonstrate the results on 12 datasets covering multiple domains, including language understanding, knowledge, reasoning, etc. QWEN significantly outperforms the previous SOTA of similar model sizes, but still lag behind both GPT-3.5 and GPT-4.",
+   "target": "图2：GPT-4、GPT-3.5、此前13B的SOTA以及QWEN-14B的性能表现。\n我们在涵盖语言理解、知识、推理等多个领域的12个数据集上展示了结果。QWEN显著优于此前相近模型规模的SOTA，但仍落后于GPT-3.5和GPT-4。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 2: Performance of GPT-4, GPT-3.5, the previous 13B SOTA, as well as QWEN -14B.",
+     "target": "图2：GPT-4、GPT-3.5、此前13B的SOTA以及QWEN-14B的性能表现。",
+     "from": 0,
+     "to": 85,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5786,
+       "x1": 0.8014,
+       "y1": 0.5913
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We demonstrate the results on 12 datasets covering multiple domains, including language understanding, knowledge, reasoning, etc. QWEN significantly outperforms the previous SOTA of similar model sizes, but still lag behind both GPT-3.5 and GPT-4.",
+     "target": "我们在涵盖语言理解、知识、推理等多个领域的12个数据集上展示了结果。QWEN显著优于此前相近模型规模的SOTA，但仍落后于GPT-3.5和GPT-4。",
+     "from": 86,
+     "to": 333,
+     "line_from": 0,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.8088,
+       "y0": 0.5786,
+       "x1": 0.8235,
+       "y1": 0.5913
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5923,
+       "x1": 0.8256,
+       "y1": 0.6051
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6064,
+       "x1": 0.8235,
+       "y1": 0.619
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6202,
+       "x1": 0.5082,
+       "y1": 0.6328
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 6,
+   "char_start": 334,
+   "char_end": 594,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.6689,
+    "x1": 0.8235,
+    "y1": 0.7092
+   },
+   "size": 10.0,
+   "source": "of types, domains, and tasks. Our dataset is designed to meet these requirements and includes public web documents, encyclopedia, books, codes, etc. Additionally, our dataset is multilingual, with a significant portion of the data being in English and Chinese.",
+   "target": "涵盖多种类型、领域和任务。\n我们的数据集旨在满足这些要求，包含公开网络文档、百科、书籍、代码等。此外，我们的数据集是多语言的，其中相当大一部分数据为英文和中文。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "of types, domains, and tasks.",
+     "target": "涵盖多种类型、领域和任务。",
+     "from": 0,
+     "to": 29,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6689,
+       "x1": 0.3641,
+       "y1": 0.6815
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Our dataset is designed to meet these requirements and includes public web documents, encyclopedia, books, codes, etc. Additionally, our dataset is multilingual, with a significant portion of the data being in English and Chinese.",
+     "target": "我们的数据集旨在满足这些要求，包含公开网络文档、百科、书籍、代码等。此外，我们的数据集是多语言的，其中相当大一部分数据为英文和中文。",
+     "from": 30,
+     "to": 260,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.3706,
+       "y0": 0.6689,
+       "x1": 0.8235,
+       "y1": 0.6815
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.6827,
+       "x1": 0.8235,
+       "y1": 0.6953
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6966,
+       "x1": 0.5671,
+       "y1": 0.7092
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 7,
+   "line_to": 21,
+   "char_start": 595,
+   "char_end": 2084,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.718,
+    "x1": 0.8256,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "To ensure the quality of our pretraining data, we have developed a comprehensive data preprocessing procedure. For public web data, we extract text from HTML and use language identification tools to determine the language. To increase the diversity of our data, we employ deduplication techniques, including exact-match deduplication after normalization and fuzzy deduplication using MinHash and LSH algorithms. To filter out low-quality data, we employ a combination of rule-based and machine-learning-based methods. Specifically, we use multiple models to score the content, including language models, text-quality scoring models, and models for identifying potentially offensive or inappropriate content. We also manually sample texts from various sources and review them to ensure their quality. To further enhance the quality of our data, we selectively up-sample data from certain sources, to ensure that our models are trained on a diverse range of high-quality content. In recent studies (Zeng et al., 2022; Aribandi et al., 2021; Raffel et al., 2020), it has been demonstrated that pretraining language models with multi-task instructions can enhance their zero-shot and few-shot performance. To further enhance the performance of our model, we have incorporated high-quality instruction data into our pretraining process. To safeguard the integrity of our benchmark assessment, we have adopted a similar approach as Brown et al. (2020) and meticulously eliminated any instruction",
+   "target": "为确保预训练数据的质量，我们开发了一套全面的数据预处理流程。\n对于公开网络数据，我们从HTML中提取文本，并使用语言识别工具确定语言。\n为增加数据的多样性，我们采用了去重技术，包括归一化后的精确匹配去重，以及使用MinHash和LSH算法的模糊去重。\n为过滤低质量数据，我们结合使用了基于规则和基于机器学习的方法。\n具体而言，我们使用多个模型对内容进行评分，包括语言模型、文本质量评分模型，以及用于识别潜在冒犯或不适当内容的模型。\n我们还从各种来源手动抽样文本并进行审核，以确保其质量。\n为进一步提升数据质量，我们对某些来源的数据进行选择性上采样，以确保我们的模型在多样化且高质量的内容上训练。\n近期研究（Zeng et al., 2022; Aribandi et al., 2021; Raffel et al., 2020）表明，使用多任务指令对语言模型进行预训练可以增强其零样本和少样本性能。\n为进一步提升模型性能，我们将高质量指令数据纳入了预训练过程。\n为维护基准评估的完整性，我们采用了与Brown et al. (2020)类似的方法，并细致地剔除了任何指令",
+   "sentences": [
+    {
+     "i": 2,
+     "source": "To ensure the quality of our pretraining data, we have developed a comprehensive data preprocessing procedure.",
+     "target": "为确保预训练数据的质量，我们开发了一套全面的数据预处理流程。",
+     "from": 261,
+     "to": 371,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.718,
+       "x1": 0.8235,
+       "y1": 0.7305
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7318,
+       "x1": 0.2425,
+       "y1": 0.7444
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "For public web data, we extract text from HTML and use language identification tools to determine the language.",
+     "target": "对于公开网络数据，我们从HTML中提取文本，并使用语言识别工具确定语言。",
+     "from": 372,
+     "to": 483,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.2491,
+       "y0": 0.7318,
+       "x1": 0.8235,
+       "y1": 0.7444
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7456,
+       "x1": 0.3288,
+       "y1": 0.7582
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "To increase the diversity of our data, we employ deduplication techniques, including exact-match deduplication after normalization and fuzzy deduplication using MinHash and LSH algorithms.",
+     "target": "为增加数据的多样性，我们采用了去重技术，包括归一化后的精确匹配去重，以及使用MinHash和LSH算法的模糊去重。",
+     "from": 484,
+     "to": 672,
+     "line_from": 9,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.3355,
+       "y0": 0.7456,
+       "x1": 0.8256,
+       "y1": 0.7582
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7595,
+       "x1": 0.8235,
+       "y1": 0.7721
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7733,
+       "x1": 0.3087,
+       "y1": 0.7859
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "To filter out low-quality data, we employ a combination of rule-based and machine-learning-based methods.",
+     "target": "为过滤低质量数据，我们结合使用了基于规则和基于机器学习的方法。",
+     "from": 673,
+     "to": 778,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.3156,
+       "y0": 0.7733,
+       "x1": 0.8235,
+       "y1": 0.7859
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7871,
+       "x1": 0.3771,
+       "y1": 0.7997
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Specifically, we use multiple models to score the content, including language models, text-quality scoring models, and models for identifying potentially offensive or inappropriate content.",
+     "target": "具体而言，我们使用多个模型对内容进行评分，包括语言模型、文本质量评分模型，以及用于识别潜在冒犯或不适当内容的模型。",
+     "from": 779,
+     "to": 968,
+     "line_from": 12,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.3835,
+       "y0": 0.7871,
+       "x1": 0.8235,
+       "y1": 0.7997
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.801,
+       "x1": 0.8238,
+       "y1": 0.8136
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8148,
+       "x1": 0.3203,
+       "y1": 0.8274
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "We also manually sample texts from various sources and review them to ensure their quality.",
+     "target": "我们还从各种来源手动抽样文本并进行审核，以确保其质量。",
+     "from": 969,
+     "to": 1060,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.3268,
+       "y0": 0.8148,
+       "x1": 0.8235,
+       "y1": 0.8274
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8287,
+       "x1": 0.2662,
+       "y1": 0.8412
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "To further enhance the quality of our data, we selectively up-sample data from certain sources, to ensure that our models are trained on a diverse range of high-quality content.",
+     "target": "为进一步提升数据质量，我们对某些来源的数据进行选择性上采样，以确保我们的模型在多样化且高质量的内容上训练。",
+     "from": 1061,
+     "to": 1238,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.2726,
+       "y0": 0.8287,
+       "x1": 0.8235,
+       "y1": 0.8412
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8425,
+       "x1": 0.7588,
+       "y1": 0.8551
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "In recent studies (Zeng et al., 2022; Aribandi et al., 2021; Raffel et al., 2020), it has been demonstrated that pretraining language models with multi-task instructions can enhance their zero-shot and few-shot performance.",
+     "target": "近期研究（Zeng et al., 2022; Aribandi et al., 2021; Raffel et al., 2020）表明，使用多任务指令对语言模型进行预训练可以增强其零样本和少样本性能。",
+     "from": 1239,
+     "to": 1462,
+     "line_from": 16,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.7653,
+       "y0": 0.8425,
+       "x1": 0.8235,
+       "y1": 0.8551
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8563,
+       "x1": 0.8235,
+       "y1": 0.8689
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8702,
+       "x1": 0.8235,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.2583,
+       "y1": 0.8966
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "To further enhance the performance of our model, we have incorporated high-quality instruction data into our pretraining process.",
+     "target": "为进一步提升模型性能，我们将高质量指令数据纳入了预训练过程。",
+     "from": 1463,
+     "to": 1592,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.2651,
+       "y0": 0.884,
+       "x1": 0.8241,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.4692,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "To safeguard the integrity of our benchmark assessment, we have adopted a similar approach as Brown et al. (2020) and meticulously eliminated any instruction",
+     "target": "为维护基准评估的完整性，我们采用了与Brown et al. (2020)类似的方法，并细致地剔除了任何指令",
+     "from": 1593,
+     "to": 1750,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.4756,
+       "y0": 0.8978,
+       "x1": 0.8256,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.9117,
+       "x1": 0.8235,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 3,
+  "translated": 3,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 14,
+  "sentences_translated": 14,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

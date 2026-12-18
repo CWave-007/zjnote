@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zjnote v1.53.11 使用说明 · 从零开始</title>
+<style>
+  :root{
+    --ink:#1b1f24; --ink2:#4a5563; --muted:#8892a0; --line:#e4e8ee;
+    --bg:#f7f8fa; --panel:#fff; --accent:#2f6fed; --accent-weak:#e9f1ff;
+    --ok:#1f9d55; --warn:#b7791f; --bad:#c53030; --code:#f4f6fa;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px 90px}
+  header.hero{
+    background:linear-gradient(135deg,#1f3f8f,#2f6fed 55%,#4b8bf5);
+    color:#fff;padding:54px 22px 46px;margin-bottom:0;
+  }
+  header.hero .inner{max-width:980px;margin:0 auto}
+  header.hero h1{margin:0 0 10px;font-size:34px;letter-spacing:.5px}
+  header.hero p{margin:0;opacity:.92;font-size:17px;max-width:720px}
+  .badges{margin-top:18px;display:flex;gap:9px;flex-wrap:wrap}
+  .badges span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+    padding:4px 12px;border-radius:999px;font-size:13.5px}
+  .toc{background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:20px 24px;margin:-26px 0 34px;box-shadow:0 6px 24px rgba(20,40,80,.06)}
+  .toc h2{margin:0 0 10px;font-size:16px;color:var(--ink2)}
+  .toc ol{margin:0;padding-left:22px;columns:2;column-gap:36px}
+  .toc li{margin:5px 0}
+  .toc a{color:var(--accent);text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+  h2.sec{font-size:23px;margin:46px 0 6px;padding-top:14px;border-top:2px solid var(--line)}
+  h2.sec .num{color:var(--accent);font-weight:700;margin-right:8px}
+  h3{font-size:17.5px;margin:26px 0 8px}
+  h4{font-size:15.5px;margin:18px 0 6px;color:var(--ink2)}
+  p{margin:9px 0}
+  ul,ol{margin:9px 0;padding-left:24px}
+  li{margin:5px 0}
+  code{background:var(--code);border-radius:5px;padding:1px 6px;font-size:14px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  pre{background:#1b2434;color:#e6edf7;border-radius:10px;padding:15px 17px;overflow:auto;
+    font-size:14px;line-height:1.6}
+  pre code{background:none;color:inherit;padding:0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:16px 0}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}.toc ol{columns:1}}
+  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);
+    border-radius:10px;overflow:hidden;margin:14px 0;font-size:15px}
+  th,td{padding:10px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{background:#fbfcfe;color:var(--ink2);font-weight:600}
+  tr:last-child td{border-bottom:0}
+  .tip,.warn,.note{border-radius:10px;padding:12px 16px;margin:14px 0;font-size:15px}
+  .tip{background:#eefaf2;border:1px solid #bfe8cf}
+  .warn{background:#fff8e8;border:1px solid #f1dfae}
+  .note{background:var(--accent-weak);border:1px solid #c8dcff}
+  .tip b,.warn b,.note b{display:block;margin-bottom:3px}
+  .kbd{display:inline-block;border:1px solid #cbd3de;border-bottom-width:2px;border-radius:5px;
+    padding:0 6px;font-size:13px;background:#fff;font-family:ui-monospace,Menlo,monospace}
+  .shot{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:16px 0;background:#fff}
+  .shot .bar{background:#f2f5f9;border-bottom:1px solid var(--line);padding:8px 13px;
+    font-size:13px;color:var(--muted);display:flex;gap:10px;align-items:center}
+  .shot .bar i{width:9px;height:9px;border-radius:50%;background:#d6dde7;display:inline-block}
+  .shot .body{padding:14px 16px;font-size:14.5px;color:var(--ink2)}
+  .layout{display:grid;grid-template-columns:200px 1fr;gap:0;min-height:150px}
+  .layout .side{border-right:1px solid var(--line);background:#fafbfd;padding:12px;font-size:13.5px}
+  .layout .main{padding:12px 16px}
+  .tag{display:inline-block;background:var(--accent-weak);color:var(--accent);border-radius:999px;
+    padding:1px 9px;font-size:12.5px;margin-right:6px}
+  .path{color:var(--muted);font-size:13.5px}
+  footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  .steps{counter-reset:st;list-style:none;padding-left:0}
+  .steps>li{counter-increment:st;position:relative;padding-left:44px;margin:16px 0}
+  .steps>li::before{content:counter(st);position:absolute;left:0;top:0;width:30px;height:30px;
+    border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:15px;
+    display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="inner">
+    <h1>zjnote 使用说明</h1>
+    <p>一套装在自己电脑里的科研阅读与问答工作台：文献在你本地，问答带可核验的引用，
+       综述是可回溯的版本，翻译和笔记也留在本地。</p>
+    <div class="badges">
+      <span>不需要懂编程</span><span>数据不出本机</span><span>默认中文</span><span>1405 篇文献已就绪</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <h2>目录</h2>
+  <ol>
+    <li><a href="#what">这是什么，能帮你做什么</a></li>
+    <li><a href="#start">5 分钟上手</a></li>
+    <li><a href="#ui">界面导览（七个页签）</a></li>
+    <li><a href="#tasks">八个常见任务，照着做</a></li>
+    <li><a href="#words">术语小黑板（看不懂时翻这里）</a></li>
+    <li><a href="#faq">出问题怎么办</a></li>
+    <li><a href="#cost">花多少钱 · 数据在哪 · 隐私</a></li>
+    <li><a href="#new">这一版有什么（v1.0）</a></li>
+    <li><a href="#cli">附录：想进阶时的命令行</a></li>
+  </ol>
+</nav>
+
+<!-- ============================================================ -->
+<h2 class="sec" id="what"><span class="num">1</span>这是什么，能帮你做什么</h2>
+
+<p>你做研究时最耗神的往往不是"读不到论文"，而是下面这五件事：</p>
+
+<table>
+  <tr><th style="width:40%">你的烦恼</th><th>zjnote 怎么帮你</th></tr>
+  <tr><td>文献攒了几百上千篇，想不起哪篇说过某个结论</td>
+      <td>全文检索连<strong>笔记和综述</strong>一起搜，命中结果直接告诉你<strong>第几页哪一段</strong></td></tr>
+  <tr><td>用 AI 问论文，它一本正经地编，还给你编个引用</td>
+      <td>每条结论都要过<strong>引用核验</strong>：证据不支持就标"弱"或直接删掉；
+          点引用号码，<strong>会打开原文并把那一段框出来</strong></td></tr>
+  <tr><td>综述写完就过时，重写等于从头再来</td>
+      <td>综述按<strong>版本</strong>保存（保留最近 5 版，可钉住），新文献来了只改受影响的那几节，
+          系统还会提示"该重新梳理了"</td></tr>
+  <tr><td>英文论文读得慢，图里的字更没法翻</td>
+      <td>段落级<strong>左右对照翻译</strong>；图表里的文字也能识别并翻译（悬停看译文）；
+          译文<strong>永久缓存</strong>，第二遍打开是瞬间的</td></tr>
+  <tr><td>各种在线工具都要把库传上去</td>
+      <td>全部在你自己电脑上跑（<code>127.0.0.1</code>），不联网也能看文献、看笔记、看综述</td></tr>
+</table>
+
+<div class="note">
+  <b>一句话定位</b>
+  它不是"又一个文献管理软件"，而是把<strong>读文献 → 记笔记 → 提问 → 写综述</strong>这条链路上的重复劳动
+  一次性做掉；引用能不能核验、综述能不能演进，是它跟别人最不一样的地方。
+</div>
+
+<!-- ============================================================ -->
+<h2 class="sec" id="start"><span class="num">2</span>5 分钟上手</h2>
+
+<ol class="steps">
+  <li>
+    <h4>启动工作台（两种方式，任选）</h4>
+    <p><strong>最省事</strong>：双击目录里的 <code>start.bat</code>（Windows）——它会自动启动并打开浏览器。</p>
+    <p>或者打开一个终端（WSL / Linux），粘贴这一行并回车：</p>
+    <pre><code>cd &lt;你的库根&gt; &amp;&amp; ./start.sh</code></pre>
+    <p class="muted small">启动器会先自检（Python / 依赖 / 端口），
+       自动挑一个空闲端口（8788 被占就用 8789…），
+       <strong>等服务真的起来之后才打开浏览器</strong>，所以不会出现"打不开"的白页。</p>
+    <p>不想用脚本也行：<code>cd &lt;你的库根&gt; &amp;&amp; python3 -m zjnote serve --open</code></p>
+    <p>看到 <code>zjnote 工作台: http://127.0.0.1:8788/</code> 就是成功了（脚本会自动开浏览器）。
+       想停止：在终端按 <span class="kbd">Ctrl</span>+<span class="kbd">C</span>。</p>
+  </li>
+  <li>
+    <h4>用浏览器打开</h4>
+    <p>在 Windows 浏览器地址栏输入 <code>http://127.0.0.1:8788</code>。
+       打开后会看到顶部的 <span class="tag">文献池</span><span class="tag">阅读器</span><span class="tag">问答</span>… 七个页签。</p>
+  </li>
+  <li>
+    <h4>先确认"体检"是绿的</h4>
+    <p>点右下 <span class="tag">设置</span> 页，看第一块"模型来源"：<code>deepseek-official</code> 后面的
+       健康状态应是 ✅。显示 ⛔ 说明 API 密钥没配好——这一步不影响你浏览文献，只影响 AI 功能。</p>
+  </li>
+  <li>
+    <h4>提第一个问题</h4>
+    <p>点 <span class="tag">问答</span>，粘贴一句你最近在想的句子，例如：</p>
+    <pre><code>共封装光学引擎相对可插拔光模块的功耗优势是什么？</code></pre>
+    <p>几秒后你会看到几条"论断卡片"，每条后面跟着 <sup>[1]</sup> 这样的<strong>引用号码</strong>。
+       点它，会跳到阅读器并<strong>把原文那一段用黄框圈出来</strong>。</p>
+  </li>
+</ol>
+
+<div class="warn">
+  <b>第一次用会慢一点</b>
+  如果这是全新安装，第一次检索/问答前需要先建索引（终端里跑 <code>python3 -m zjnote index build --workers 4</code>），
+  上千篇论文大约 20–60 分钟。之后的检索是秒级的。
+</div>
+
+<!-- ============================================================ -->
+<h2 class="sec" id="ui"><span class="num">3</span>界面导览</h2>
+
+<p>界面永远是"顶部导航 + 一个主区域"。左侧通常是筛选/列表，右侧是内容。</p>
+
+<div class="shot">
+  <div class="bar"><i></i><i></i><i></i><span style="margin-left:6px">zjnote · 本地科研工作台</span></div>
+  <div class="body">
+    <strong>顶栏</strong>：左侧是库路径，右侧是统计（文献数 · 片段数 · 今日/本月花费）。<br>
+    下面是七个页签：
+    <span class="tag">文献池</span>
+    <span class="tag">阅读器</span>
+    <span class="tag">问答</span>
+    <span class="tag">综述</span>
+    <span class="tag">笔记</span>
+    <span class="tag">推荐</span>
+    <span class="tag">设置</span>
+  </div>
+</div>
+
+<table>
+  <tr><th style="width:16%">页签</th><th style="width:34%">用来做什么</th><th>怎么用（一句话）</th></tr>
+  <tr><td><strong>文献池</strong></td><td>看库里都有什么：标题、年份、领域、标签，筛选和找一篇</td>
+      <td>左边选领域，顶部长条输入关键词；卡片上四个按钮：详情 / 打开阅读器 / 复制 GB/T 引用 / 就此提问</td></tr>
+  <tr><td><strong>阅读器</strong></td><td>读原文 + 看译文 + 框选引用 + 给段落记笔记</td>
+      <td>顶部选文献 → 翻页 → 点「翻译本页」出右侧译文；点「图内文字」翻译图表里的字</td></tr>
+  <tr><td><strong>问答</strong></td><td>向整个库提问，拿到带引用、可点开核验的答案</td>
+      <td>输入问题回车；答案里点 <sup>[n]</sup> 直接跳到原文并高亮</td></tr>
+  <tr><td><strong>综述</strong></td><td>看某个方向的研究进展综述；生成新版本、对比版本、处理增量提案</td>
+      <td>左边选切片 → 右边读；顶部按钮：生成新版本 / 生成 2 个候选 / 增量提案 / 对比版本</td></tr>
+  <tr><td><strong>笔记</strong></td><td>你所有的摘录与随记，可检索、可跳回原文</td>
+      <td>顶部过滤框搜内容；点文档名跳原文；右上「从 md 回读」把手工改过的 md 同步回来</td></tr>
+  <tr><td><strong>推荐</strong></td><td>每天从 arXiv 筛几篇与你方向相关的，附一句话摘要</td>
+      <td>点「生成今日推荐」；结果里可点开相关文献、下载 PDF</td></tr>
+  <tr><td><strong>设置</strong></td><td>模型来源、缓存、花费、后台任务</td>
+      <td>这里能一键清缓存、看今天花了多少钱、看后台任务进度</td></tr>
+</table>
+
+<!-- ============================================================ -->
+<h2 class="sec" id="tasks"><span class="num">4</span>八个常见任务，照着做</h2>
+
+<h3>任务 1 · 找一篇我记得大概内容的论文</h3>
+<ol>
+  <li>点 <span class="tag">文献池</span>，顶部长条里输入你记得的词（中文英文都行，比如"硅光 调制器"）。</li>
+  <li>或者点 <span class="tag">问答</span> 页的搜索式提问，比纯关键词更能捞到"说法不同但意思一样"的论文。</li>
+</ol>
+
+<h3>任务 2 · 精读一篇（含对照翻译）</h3>
+<ol>
+  <li><span class="tag">文献池</span> 里找到它 → 点卡片上的「打开阅读器」。</li>
+  <li>左边是 PDF 原文，右边空着。<strong>点右上「翻译本页」</strong>，右侧会出现与段落一一对应的译文。</li>
+  <li>页面默认<strong>按窗口宽度显示</strong>；想放大细看用 <code>−</code>/<code>+</code>，点「适应宽度」回到自适应。</li>
+  <li><strong>中间的竖条可以拖动</strong>，按你的屏幕比例分配原文/译文宽度（比例会记住）。</li>
+  <li>顶部「阅读形态」只有两种：<strong>「对照」</strong>（左原文 / 右译文，<strong>一段一张卡</strong>，推荐）
+      和 <strong>「通读」</strong>（只看译文连续排版）。译文按<strong>整段</strong>给（v1.9.0 起取消逐句翻译，
+      上下文更完整、术语更一致）；<strong>点右侧任意一段，左屏会把它滚到屏幕中央</strong>——原文和译文永远同屏。</li>
+  <li>图表不会硬翻成假句子：<strong>题注</strong>照译（小一号灰底卡），
+      <strong>表格</strong>和<strong>代码清单</strong>按等宽原文展示并标「表格·不译 / 代码清单·不译」，
+      一份十几行的清单只占<strong>一张卡</strong>，不会碎成十几张。</li>
+  <li>段落跨页时会标 <strong>「续上页」</strong>：上一页末尾那句和本页开头是同一段，
+      两张卡用虚线连起来看，不会读成两个半句。</li>
+  <li><strong>双栏论文已适配</strong>：系统会先识别页面中间的"栏缝"，按<strong>标题 → 左栏到底 → 右栏</strong>
+      的阅读顺序抽段，不会再出现"左栏结尾粘上右栏开头"的乱句；引用高亮也只框在它所在的那一栏。</li>
+  <li>两类内容会<strong>保留原文不译</strong>并标注原因：作者/机构/邮箱行（译成中文更难读）、
+      以及 PDF 文字层损坏的段落（会提示"建议点仅原文看版面"）。</li>
+  <li>鼠标划过右侧某段，左侧原文对应位置会淡蓝高亮——用来确认"这句译文对应原文哪里"；
+      每段上方的灰色小字就是原文（默认折叠两行，悬停展开）。</li>
+  <li>键盘：<span class="kbd">←</span>/<span class="kbd">→</span> 翻页，页码框输入数字回车可直达。</li>
+  <li>遇到图表：点 <strong>「图内文字」</strong>。设计是<b>原图不动、悬停出中文</b>——静态截图看不到中文是正常的，请把鼠标移到图内标签上。
+  无 Key 时，demo 的 25 个图页会直接显示随包预置译文（悬停即可）；新页/重译需要配置 Key。</li>
+  <li>右下角还会列出"图区 r0/r1…"的文字清单，方便复制。</li>
+</ol>
+<div class="tip">
+  <b>省钱的真相</b>
+  翻译结果会存进本地缓存。<strong>同一页第二次打开是 0 秒、0 花费</strong>。
+  所以不必心疼"多点几次翻译"。
+</div>
+
+<h3>任务 3 · 提问，并核验它有没有胡说</h3>
+<ol>
+  <li><span class="tag">问答</span> 里提问。答案不是一段散文，而是<strong>几条论断卡片</strong>。</li>
+  <li>看卡片左边的颜色条：<strong style="color:#1f9d55">绿</strong>=强锚定（证据明确支持）、
+      <strong style="color:#b7791f">黄</strong>=弱锚定（沾边，建议自己再核）、
+      <strong style="color:#c53030">红</strong>=无支撑（默认已经被剔除了）。</li>
+  <li>点论断后的 <sup>[n]</sup> → 跳到原文那一页，<strong>被引用的那几行会被框出来</strong>。</li>
+  <li><strong>提问在后台跑</strong>：点「提问」后可以切到别的页面，回来答案还在；
+      左侧<strong>「问答历史」</strong>保存每次提问与答案，点一条即可回看，从阅读器提问的还会标
+      "<em>来自《某论文》p7 第 5 段</em>"。</li>
+  <li>如果它说"知识库中未找到直接依据"——这是<strong>正常且正确</strong>的行为：
+      说明你库里确实没有能支撑这个问题的原文，它没有编。</li>
+</ol>
+
+<h3>任务 4 · 边读边记笔记（笔记以后也能被搜到、被引用）</h3>
+<ol>
+  <li>阅读器右侧译文里，某段下面点 <strong>「记笔记」</strong>。</li>
+  <li>写你的想法（留空也可以，会存成摘录）。保存后立刻出现在 <span class="tag">笔记</span> 页。</li>
+  <li>笔记同时写进该论文目录下的 <code>annotations.md</code>——所以你可以用 Obsidian/记事本改它，
+      回来点「从 md 回读」就同步进系统。</li>
+  <li>之后问答时，你的笔记会作为<strong>证据的一种</strong>参与回答，并标注来源是"我的笔记"。</li>
+</ol>
+
+<h3>任务 5 · 让系统给你写一篇方向综述</h3>
+<ol>
+  <li><span class="tag">综述</span> 页，左侧选一个切片（领域总览 / 领域细分 / 跨域主题 / 主题聚类）。</li>
+  <li>点 <strong>「生成新版本」</strong>：约 30–90 秒，生成"引言 + 发展脉络 + 代表研究 + 小结 + 参考文献"。</li>
+  <li>顶部会显示这一版的<strong>指标</strong>：引用条数、未锚定比例、白名单违规（应为 0）、综合分。</li>
+  <li>不满意？再点一次就是新版本（旧版不会丢，保留最近 5 版）。想横向比：
+      点 <strong>「生成 2 个候选」</strong>，会并排给出两组指标，选一个"选用"。</li>
+</ol>
+<div class="note">
+  <b>综述里的引用也是可点的</b>
+  正文里 <sup>[n]</sup> 点击后会打开对应论文。系统只允许引用<strong>本切片内</strong>的论文，
+  模型若写出库外引用，整句会被删掉并记录在问题清单里。
+</div>
+
+<h3>任务 6 · 新文献入库后，只更新受影响的部分</h3>
+<ol>
+  <li>先把新论文放进库（进阶：<code>python3 -m zjnote ingest note</code> 或沿用你原来的入库脚本）。</li>
+  <li><span class="tag">综述</span> 页点 <strong>「增量提案」</strong>：系统会算出"自上一版以来新增了哪些文献"，
+      只对<strong>受影响的章节</strong>生成新文，并给出逐条 diff。</li>
+  <li>逐条点 <strong>接受 / 拒绝</strong>，最后点 <strong>「应用已接受的提案 → 生成新版本」</strong>。</li>
+  <li>页面顶部若出现黄色建议条（"新增 X 篇""OFC 已召开""距上次已 90 天"），点「去综述」直接处理。</li>
+</ol>
+
+<h3>任务 7 · 确认"翻译花了多少钱，怎么清掉"</h3>
+<ol>
+  <li><span class="tag">设置</span> → 中间"长期缓存"：能看到每个任务多少条、多大、命中几次。</li>
+  <li>选任务（比如 translate）→ <strong>「清空所选任务」</strong>。
+      删除后下次翻译会重新计费，页面会先问一次确认。</li>
+  <li>下面"成本"表按任务列出调用次数与花费；顶栏也一直显示今日/本月花费。</li>
+</ol>
+
+<h3>任务 8 · 每天看看有什么新论文值得读</h3>
+<ol>
+  <li><span class="tag">推荐</span> 页点 <strong>「生成今日推荐」</strong>（会去 arXiv 抓最新，约 10–30 秒）。</li>
+  <li>每条含：一句话 TLDR、与<strong>你库内哪几篇相关</strong>、类目、原文链接、PDF 直链。</li>
+  <li>同一天重复点不会重复花钱（结果按天缓存）。</li>
+</ol>
+
+<!-- ============================================================ -->
+<h2 class="sec" id="words"><span class="num">5</span>术语小黑板</h2>
+
+<table>
+  <tr><th style="width:20%">你看到的词</th><th>意思（大白话）</th></tr>
+  <tr><td><strong>切片</strong></td><td>综述的"单元"。一个领域一篇是<em>领域总览</em>；领域里某个标签是<em>领域细分</em>；
+      横跨多个领域的主题是<em>跨域主题</em>；按题名自动聚出来的是<em>主题聚类</em>。</td></tr>
+  <tr><td><strong>版本 / run</strong></td><td>每次点"生成新版本"产生一个不可修改的快照。保留最近 5 个，
+      可"钉住"（📌）防止被淘汰；带 ★ 的是当前在用的那版。</td></tr>
+  <tr><td><strong>强锚定 / 弱锚定</strong></td><td>系统对"这句结论有没有原文撑腰"的自评。
+      强=证据明确；弱=沾边，建议自己再核；无支撑=已经不在正文里了。</td></tr>
+  <tr><td><strong>白名单违规</strong></td><td>综述正文引用了"不在本切片里"的论文。正常应为 <code>0</code>。</td></tr>
+  <tr><td><strong>未锚定比例</strong></td><td>引言/小结里，没有引用标记的句子占比。越低越好。</td></tr>
+  <tr><td><strong>缓存</strong></td><td>把 AI 已经生成的译文/答案存起来复用。命中缓存 = 不花钱、秒回。</td></tr>
+  <tr><td><strong>索引</strong></td><td>为了能秒搜而建的"目录"。可以随时重建，删掉也不会丢文献。</td></tr>
+  <tr><td><strong>版面 / 锚点</strong></td><td>系统记住"这段文字在第几页、页面上什么位置"，所以点引用能框出原文。</td></tr>
+  <tr><td><strong>page_only</strong></td><td>框选失败，只能定位到页（该页没有可解析的文字层，常见于扫描页）。</td></tr>
+</table>
+
+<!-- ============================================================ -->
+<h3>分类依据与标准出处</h3>
+<p>文献的「学科方向/门类」来自 zjnote <strong>自建专家词表 + 加权规则打分</strong>（标题、摘要、TL;DR 命中关键词加权，低置信落"方向待定/未分类"）。
+它不是 TF-IDF、朴素贝叶斯、SVM 等经典算法，也不是按某个标准直接分类；界面里的数字应读作<strong>「规则匹配度（非概率，未校准）」</strong>，不是准确率。</p>
+<p>为方便检索与外部统计，学科树内置<strong>近似映射</strong>（<strong>非官方认定</strong>）：
+GB/T 13745-2009《学科分类与代码》、教育部《研究生教育学科专业目录（2022年）》、arXiv Category Taxonomy、ACM CCS 2012（仅计算机/电子相关）；
+另参考 UNESCO ISCED-F 2013 与 OECD Frascati Manual 2015（仅文档引用，不参与分类）。
+一份文献可近似对应多个标准代码；<code>unclassified</code>/综合门类不映射。详见 <code>docs/2026-12-16-v1.53.8-分类方法学与标准对齐.md</code>（随包 docs/）。
+<strong>请勿把映射表述为"按国家标准分类/官方学科归属"。</strong></p>
+
+<!-- ============================================================ -->
+<h2 class="sec" id="faq"><span class="num">6</span>出问题怎么办</h2>
+
+<table>
+  <tr><th style="width:34%">现象</th><th style="width:30%">多半是</th><th>这样做</th></tr>
+  <tr><td>浏览器打不开 <code>127.0.0.1:8788</code></td><td>服务没启动 / 端口被占</td>
+      <td>回终端看有没有 <code>工作台: http://…</code>；被占就换端口 <code>--port 8790</code></td></tr>
+  <tr><td>问答报"预算限制"</td><td>今天/本月额度用完了</td>
+      <td>设置页看花费；或在配置文件里调高 <code>budget.daily_usd</code></td></tr>
+  <tr><td>问答报"LLM 调用失败"</td><td>API 密钥失效/网络不通</td>
+      <td>设置页点该 provider 的「检测」；🟢 之外的状态按提示处理</td></tr>
+  <tr><td>翻译很慢或部分段落空白</td><td>网关抖动 / 命中率低</td>
+      <td>再点一次「翻译本页」通常就补上了（失败的段落不会写进缓存）</td></tr>
+  <tr><td>点引用只跳到页、没框选</td><td>该页没有文字层（扫描件）</td>
+      <td>正常现象，标为 <code>page_only</code>；换一个有文字层的版本可解</td></tr>
+  <tr><td>检索结果很少</td><td>索引没建 / 只建了一部分</td>
+      <td>终端跑 <code>python3 -m zjnote index build --resume</code>，再点页面「刷新」</td></tr>
+  <tr><td>PDF 打不开（提示"暂无 PDF"）</td><td>该文献的 PDF 文件被截断或缺失</td>
+      <td>终端跑 <code>python3 -m zjnote ingest report</code> 看清单，再 <code>ingest repair</code></td></tr>
+  <tr><td>综述某段像日志（"材料未提供…"）</td><td>该篇的笔记质量不足</td>
+      <td>对这篇重生成笔记：<code>zjnote ingest note --doc &lt;域/编号&gt; --force</code></td></tr>
+</table>
+
+<!-- ============================================================ -->
+<h2 class="sec" id="cost"><span class="num">7</span>花多少钱 · 数据在哪 · 隐私</h2>
+
+<div class="grid2">
+  <div class="card">
+    <h4>花多少钱</h4>
+    <ul>
+      <li>只有"问 AI / 新翻译 / 写综述 / 图译重生成"才可能调模型；浏览、检索、看笔记、demo 已落盘译文与预置图内文字<strong>不花钱</strong>。</li>
+      <li>实测参考价：翻译一页 ≈ <strong>$0.002</strong>；提一个问题 ≈ <strong>$0.001</strong>；
+          写一篇综述 ≈ <strong>$0.003</strong>；译一张图 ≈ <strong>$0.0007</strong>。</li>
+      <li>默认有<strong>每日 / 每月上限</strong>，超了会自动降级（不会失控扣费）。</li>
+      <li>顶栏和设置页随时能看到今天花了多少。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4>数据在哪</h4>
+    <ul>
+      <li>论文、笔记、综述：<code>papers/</code>、<code>notes/</code> 目录，纯文件，随时可备份/搬走。</li>
+      <li>索引与缓存：<code>data/</code> 目录，<strong>可以整个删掉重建</strong>。</li>
+      <li>唯一不能丢的是你的笔记与综述版本——它们同时也存成了文件。</li>
+    </ul>
+  </div>
+</div>
+
+<div class="tip">
+  <b>隐私</b>
+  工作台只监听本机 <code>127.0.0.1</code>，不对外开端口；没有账号、没有云同步、没有遥测。
+  组合分发：离线包/阅读器含 PyMuPDF，按 AGPL-3.0-or-later 分发（不再宣称 MIT-only）；详见包内
+  <code>LICENSE-AGPL-3.0-or-later.txt</code>、<code>NOTICE</code>、<code>SOURCE-OFFER.md</code>。
+  只有"要 AI 出力"的那几步，会把<strong>必要的片段/文本</strong>发给你配置的模型服务商（默认 DeepSeek 官方）。
+  介意的话，可以把 provider 换成任何 OpenAI 兼容的自建端点。
+</div>
+
+<!-- ============================================================ -->
+<h2 class="sec" id="new"><span class="num">8</span>这一版有什么（v1.0）</h2>
+
+<table>
+  <tr><th style="width:26%">能力</th><th>说明</th></tr>
+  <tr><td>引用→原文框选</td><td>点问答/综述里的 <sup>[n]</sup>，直接打开 PDF 并把被引用那几行框出来（框不准时会标 dashed/仅页）</td></tr>
+  <tr><td>引用核验</td><td>每条结论都有强/弱/无支撑判定；无支撑的会被剔除，并在回答里说明"缺什么"</td></tr>
+  <tr><td>综述版本化</td><td>保留最近 5 版、可钉住、可多候选对比、章节级增量提案、到点提醒重构</td></tr>
+  <tr><td>对照翻译 + 图译</td><td>段落级双栏译文；图内文字保持原图、悬停看中文（D70）；25/25 demo 图页；全部长期缓存</td></tr>
+  <tr><td>批量入库</td><td><code>zjnote ingest zip --zip 每日汇总.zip</code>：自动分域、去重、吸收日报要点、只给新文献补索引</td></tr>
+  <tr><td>元数据修复</td><td><code>zjnote ingest fix-meta --dirty --apply</code>：补全缺字段、arXiv → 发表版升级</td></tr>
+  <tr><td>引用导出</td><td><code>zjnote cite --domain optical-interconnect --style bibtex --out x.bib</code></td></tr>
+  <tr><td>库健康</td><td><code>zjnote ingest health / repair-local / report</code>：找出打不开的 PDF，用本地源逐篇验证后替换</td></tr>
+</table>
+
+<h2 class="sec" id="cli"><span class="num">9</span>附录：想进阶时的命令行</h2>
+
+<p>界面能做的，命令行都能做；批量任务用命令行更省事。</p>
+
+<pre><code># 体检：路径、模型、索引、预算是否正常
+python3 -m zjnote doctor
+
+# 建 / 补索引（断点续跑，中断了再跑一次即可）
+python3 -m zjnote index build --resume --workers 4
+python3 -m zjnote index verify
+
+# 检索与问答（终端里直接看）
+python3 -m zjnote search "silicon photonics modulator"
+python3 -m zjnote ask "共封装光学引擎的功耗优势是什么？"
+
+# 综述：切片清单 / 生成 / 历史 / 对比
+python3 -m zjnote survey list
+python3 -m zjnote survey compile --slug dom--optical-interconnect
+python3 -m zjnote survey history --slug dom--optical-interconnect
+python3 -m zjnote survey diff --a &lt;run1&gt; --b &lt;run2&gt;
+
+# 翻译与图译
+python3 -m zjnote reading translate --doc optical-interconnect/m1a.1 --page 1
+python3 -m zjnote reading figures   --doc optical-interconnect/m1a.1 --page 3
+
+# 缓存与花费
+python3 -m zjnote cache stats
+python3 -m zjnote cost report
+
+# 库健康：坏 PDF 体检 / 本地源修复 / 报告
+python3 -m zjnote ingest health
+python3 -m zjnote ingest plan                 # 生成"哪篇用哪个源"的清单 CSV
+python3 -m zjnote ingest repair-local --apply # 逐篇验证后替换（旧件改名隔离）
+python3 -m zjnote ingest report
+
+# 批量入库（复用 v0.1 的四桶流水，只给新文献补索引）
+python3 -m zjnote ingest zip --zip "new/每日文献检索与精读汇总_*.zip" --brief --on-dup enrich
+python3 -m zjnote ingest fix-meta --dirty --apply
+
+# 引用导出
+python3 -m zjnote cite --keys 2401.02669 --style gbt7714
+python3 -m zjnote cite --domain dc-network --style bibtex --out /tmp/dc.bib
+</code></pre>
+
+<div class="note">
+  <b>记住三条就够</b>
+  ① 起服务 <code>zjnote serve</code>；② 不清楚就 <code>zjnote doctor</code>；
+  ③ 卡住了先看 <span class="tag">设置</span> 页的"任务进度"和"成本"。
+</div>
+
+<footer>
+  zjnote v1.0 · 本地优先的科研阅读与问答工作台 ·
+  本说明为离线单文件（无外部依赖，可离线打开/打印）·
+  与软件同版本的详细技术说明见 <code>README.md</code> 与 <code>docs/api-contracts.md</code>
+</footer>
+
+</div>
+</body>
+</html>

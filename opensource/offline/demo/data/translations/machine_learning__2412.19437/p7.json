@@ -1,0 +1,888 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 7,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.743,
+  "gutter_score": 1.452,
+  "signals": {
+   "seg_ratio": 0.743,
+   "scan": 1.452,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.55,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "figure_text",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 4,
+   "char_start": 0,
+   "char_end": 77,
+   "rect": {
+    "x0": 0.1231,
+    "x1": 0.8651,
+    "y0": 0.1017,
+    "y1": 0.2108
+   },
+   "size": 8.9,
+   "source": "DeepSeekMoE … … Routed Expert Transformer Block × Output Hidden Shared Expert",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "DeepSeekMoE … … Routed Expert Transformer Block × Output Hidden Shared Expert",
+     "target": "",
+     "from": 0,
+     "to": 77,
+     "line_from": 0,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.4054,
+       "y0": 0.1017,
+       "x1": 0.4955,
+       "y1": 0.1123
+      },
+      {
+       "x0": 0.5903,
+       "y0": 0.1217,
+       "x1": 0.8651,
+       "y1": 0.1323
+      },
+      {
+       "x0": 0.1231,
+       "y0": 0.1439,
+       "x1": 0.2488,
+       "y1": 0.1554
+      },
+      {
+       "x0": 0.4332,
+       "y0": 0.1391,
+       "x1": 0.5237,
+       "y1": 0.1497
+      },
+      {
+       "x0": 0.7789,
+       "y0": 0.1386,
+       "x1": 0.8637,
+       "y1": 0.1492
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1",
+   "role": "figure_text",
+   "col": -1,
+   "order": 1,
+   "line_from": 5,
+   "line_to": 5,
+   "char_start": 78,
+   "char_end": 84,
+   "rect": {
+    "x0": 0.527,
+    "y0": 0.1537,
+    "x1": 0.5409,
+    "y1": 0.1724
+   },
+   "size": 6.5,
+   "source": "𝐡𝐡′ 𝑡𝑡",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "𝐡𝐡′ 𝑡𝑡",
+     "target": "",
+     "from": 0,
+     "to": 6,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.527,
+       "y0": 0.1537,
+       "x1": 0.5409,
+       "y1": 0.1724
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "line_from": 15,
+   "line_to": 28,
+   "char_start": 105,
+   "char_end": 125,
+   "rect": {
+    "x0": 0.1938,
+    "y0": 0.1947,
+    "x1": 0.869,
+    "y1": 0.3311
+   },
+   "role": "junk",
+   "source": "Feed-Forward Network\nRMSNorm Router\nTop-\n… 1 …\n𝐾𝐾 Input 𝑟𝑟 Hidden Multi-Head Latent Attention (MLA) 𝐮𝐮 𝑡𝑡 Cached During Inference Attention",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b3",
+   "role": "figure_text",
+   "col": -1,
+   "order": 3,
+   "line_from": 17,
+   "line_to": 17,
+   "char_start": 128,
+   "char_end": 133,
+   "rect": {
+    "x0": 0.5158,
+    "y0": 0.2007,
+    "x1": 0.5277,
+    "y1": 0.2108
+   },
+   "size": 5.2,
+   "source": "𝑁𝑁 𝑠𝑠",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "𝑁𝑁 𝑠𝑠",
+     "target": "",
+     "from": 0,
+     "to": 5,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.5158,
+       "y0": 0.2007,
+       "x1": 0.5277,
+       "y1": 0.2108
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b4",
+   "role": "figure_text",
+   "col": -1,
+   "order": 4,
+   "line_from": 18,
+   "line_to": 18,
+   "char_start": 134,
+   "char_end": 139,
+   "rect": {
+    "x0": 0.7708,
+    "y0": 0.2005,
+    "x1": 0.7831,
+    "y1": 0.2105
+   },
+   "size": 5.2,
+   "source": "𝑁𝑁 𝑟𝑟",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "𝑁𝑁 𝑟𝑟",
+     "target": "",
+     "from": 0,
+     "to": 5,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.7708,
+       "y0": 0.2005,
+       "x1": 0.7831,
+       "y1": 0.2105
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b5",
+   "role": "figure_text",
+   "col": -1,
+   "order": 5,
+   "line_from": 19,
+   "line_to": 19,
+   "char_start": 140,
+   "char_end": 145,
+   "rect": {
+    "x0": 0.8188,
+    "y0": 0.2006,
+    "x1": 0.8311,
+    "y1": 0.2106
+   },
+   "size": 5.2,
+   "source": "𝑁𝑁 𝑟𝑟",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "𝑁𝑁 𝑟𝑟",
+     "target": "",
+     "from": 0,
+     "to": 5,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.8188,
+       "y0": 0.2006,
+       "x1": 0.8311,
+       "y1": 0.2106
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b6",
+   "role": "figure_text",
+   "col": -1,
+   "order": 6,
+   "line_from": 30,
+   "line_to": 32,
+   "char_start": 267,
+   "char_end": 311,
+   "rect": {
+    "x0": 0.4527,
+    "y0": 0.3275,
+    "x1": 0.7163,
+    "y1": 0.3658
+   },
+   "size": 8.9,
+   "source": "Output Hidden 𝐮𝐮 𝑡𝑡 Multi-Head Attention",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Output Hidden 𝐮𝐮 𝑡𝑡 Multi-Head Attention",
+     "target": "",
+     "from": 0,
+     "to": 40,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.4527,
+       "y0": 0.3275,
+       "x1": 0.5431,
+       "y1": 0.3381
+      },
+      {
+       "x0": 0.5465,
+       "y0": 0.3482,
+       "x1": 0.7163,
+       "y1": 0.3658
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b7",
+   "line_from": 33,
+   "line_to": 34,
+   "char_start": 312,
+   "char_end": 403,
+   "rect": {
+    "x0": 0.2326,
+    "y0": 0.3738,
+    "x1": 0.7113,
+    "y1": 0.4218
+   },
+   "role": "junk",
+   "source": "RMSNorm {[ 𝐪𝐪 𝐶𝐶 𝑡𝑡, 𝑖𝑖; 𝐪𝐪 concatenate 𝑅𝑅 𝑡𝑡, 𝑖𝑖]} {[ 𝐤𝐤𝐶𝐶 𝑡𝑡, 𝑖𝑖; 𝐤𝐤 concatenate 𝑅𝑅 𝑡𝑡 ]}",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b8",
+   "role": "figure_text",
+   "col": -1,
+   "order": 8,
+   "line_from": 35,
+   "line_to": 35,
+   "char_start": 404,
+   "char_end": 419,
+   "rect": {
+    "x0": 0.4319,
+    "y0": 0.4472,
+    "x1": 0.4646,
+    "y1": 0.4662
+   },
+   "size": 6.5,
+   "source": "{ 𝐪𝐪 𝐶𝐶 𝑡𝑡, 𝑖𝑖}",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "{ 𝐪𝐪 𝐶𝐶 𝑡𝑡, 𝑖𝑖}",
+     "target": "",
+     "from": 0,
+     "to": 15,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.4319,
+       "y0": 0.4472,
+       "x1": 0.4646,
+       "y1": 0.4662
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b9",
+   "line_from": 36,
+   "line_to": 38,
+   "char_start": 420,
+   "char_end": 466,
+   "rect": {
+    "x0": 0.5134,
+    "y0": 0.4469,
+    "x1": 0.6479,
+    "y1": 0.4675
+   },
+   "role": "junk",
+   "source": "{ 𝐪𝐪 𝑅𝑅 𝑡𝑡, 𝑖𝑖}\napply RoPE\n𝐤𝐤 apply RoPE 𝑅𝑅 𝑡𝑡\nLatent\n𝑄𝑄 𝐾𝐾𝐾𝐾\n𝐜𝐜𝑡𝑡 𝐜𝐜𝑡𝑡\nInput Hidden … …\n𝐡𝐡 𝑡𝑡",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b10",
+   "role": "figure_text",
+   "col": -1,
+   "order": 10,
+   "line_from": 39,
+   "line_to": 39,
+   "char_start": 467,
+   "char_end": 481,
+   "rect": {
+    "x0": 0.702,
+    "y0": 0.4461,
+    "x1": 0.7354,
+    "y1": 0.4651
+   },
+   "size": 6.5,
+   "source": "{ 𝐤𝐤𝐶𝐶 𝑡𝑡, 𝑖𝑖}",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "{ 𝐤𝐤𝐶𝐶 𝑡𝑡, 𝑖𝑖}",
+     "target": "",
+     "from": 0,
+     "to": 14,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.702,
+       "y0": 0.4461,
+       "x1": 0.7354,
+       "y1": 0.4651
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b11",
+   "role": "figure_text",
+   "col": -1,
+   "order": 11,
+   "line_from": 40,
+   "line_to": 40,
+   "char_start": 482,
+   "char_end": 498,
+   "rect": {
+    "x0": 0.7893,
+    "y0": 0.4461,
+    "x1": 0.8204,
+    "y1": 0.4651
+   },
+   "size": 6.5,
+   "source": "{ 𝐯𝐯 𝑡𝑡 𝐶𝐶 , 𝑖𝑖}",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "{ 𝐯𝐯 𝑡𝑡 𝐶𝐶 , 𝑖𝑖}",
+     "target": "",
+     "from": 0,
+     "to": 16,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.7893,
+       "y0": 0.4461,
+       "x1": 0.8204,
+       "y1": 0.4651
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b12",
+   "role": "figure_text",
+   "col": -1,
+   "order": 12,
+   "line_from": 42,
+   "line_to": 42,
+   "char_start": 501,
+   "char_end": 507,
+   "rect": {
+    "x0": 0.5402,
+    "y0": 0.4798,
+    "x1": 0.5784,
+    "y1": 0.4903
+   },
+   "size": 8.9,
+   "source": "Latent",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Latent",
+     "target": "",
+     "from": 0,
+     "to": 6,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.5402,
+       "y0": 0.4798,
+       "x1": 0.5784,
+       "y1": 0.4903
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b13",
+   "role": "caption",
+   "col": -1,
+   "order": 13,
+   "line_from": 49,
+   "line_to": 50,
+   "char_start": 558,
+   "char_end": 724,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5421,
+    "x1": 0.881,
+    "y1": 0.5728
+   },
+   "size": 10.9,
+   "source": "Figure 2 | Illustration of the basic architecture of DeepSeek-V3. Following DeepSeek-V2, we adopt MLA and DeepSeekMoE for efficient inference and economical training.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 2 | Illustration of the basic architecture of DeepSeek-V3.",
+     "target": "",
+     "from": 0,
+     "to": 65,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5421,
+       "x1": 0.6633,
+       "y1": 0.5567
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Following DeepSeek-V2, we adopt MLA and DeepSeekMoE for efficient inference and economical training.",
+     "target": "",
+     "from": 66,
+     "to": 166,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.6717,
+       "y0": 0.5421,
+       "x1": 0.881,
+       "y1": 0.5567
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5599,
+       "x1": 0.754,
+       "y1": 0.5728
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 51,
+   "line_to": 53,
+   "char_start": 725,
+   "char_end": 995,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6014,
+    "x1": 0.8832,
+    "y1": 0.6465
+   },
+   "size": 10.9,
+   "source": "strategy (Wang et al., 2024a) for DeepSeekMoE to mitigate the performance degradation induced by the effort to ensure load balance. Figure 2 illustrates the basic architecture of DeepSeek-V3, and we will briefly review the details of MLA and DeepSeekMoE in this section.",
+   "target": "针对 DeepSeekMoE 的策略（Wang et al., 2024a），以缓解为确保负载均衡所做的努力而引发的性能退化。\n图 2 展示了 DeepSeek-V3 的基本架构，本节将简要回顾 MLA 和 DeepSeekMoE 的细节。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "strategy (Wang et al., 2024a) for DeepSeekMoE to mitigate the performance degradation induced by the effort to ensure load balance.",
+     "target": "针对 DeepSeekMoE 的策略（Wang et al., 2024a），以缓解为确保负载均衡所做的努力而引发的性能退化。",
+     "from": 0,
+     "to": 131,
+     "line_from": 51,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6014,
+       "x1": 0.8809,
+       "y1": 0.6144
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6175,
+       "x1": 0.4105,
+       "y1": 0.6304
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Figure 2 illustrates the basic architecture of DeepSeek-V3, and we will briefly review the details of MLA and DeepSeekMoE in this section.",
+     "target": "图 2 展示了 DeepSeek-V3 的基本架构，本节将简要回顾 MLA 和 DeepSeekMoE 的细节。",
+     "from": 132,
+     "to": 270,
+     "line_from": 52,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.4184,
+       "y0": 0.6175,
+       "x1": 0.8832,
+       "y1": 0.6304
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6336,
+       "x1": 0.7678,
+       "y1": 0.6465
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "heading",
+   "col": -1,
+   "order": 15,
+   "line_from": 54,
+   "line_to": 54,
+   "char_start": 996,
+   "char_end": 1030,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6695,
+    "x1": 0.4087,
+    "y1": 0.6825
+   },
+   "size": 10.9,
+   "source": "2.1.1. Multi-Head Latent Attention",
+   "target": "2.1.1.\n多头潜在注意力",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.1.1.",
+     "target": "2.1.1.",
+     "from": 0,
+     "to": 6,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6695,
+       "x1": 0.1701,
+       "y1": 0.6825
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Multi-Head Latent Attention",
+     "target": "多头潜在注意力",
+     "from": 7,
+     "to": 34,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.1786,
+       "y0": 0.6695,
+       "x1": 0.4087,
+       "y1": 0.6825
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "body",
+   "col": -1,
+   "order": 16,
+   "line_from": 55,
+   "line_to": 59,
+   "char_start": 1031,
+   "char_end": 1418,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6938,
+    "x1": 0.884,
+    "y1": 0.7737
+   },
+   "size": 10.9,
+   "source": "For attention, DeepSeek-V3 adopts the MLA architecture. Let 𝑑 denote the embedding dimension, 𝑛ℎ denote the number of attention heads, 𝑑ℎ denote the dimension per head, and h 𝑡 ∈ R𝑑 denote the attention input for the 𝑡 -th token at a given attention layer. The core of MLA is the low-rank joint compression for attention keys and values to reduce Key-Value (KV) cache during inference:",
+   "target": "在注意力方面，DeepSeek-V3 采用 MLA 架构。\n令 𝑑 表示嵌入维度，𝑛ℎ 表示注意力头数，𝑑ℎ 表示每个头的维度，h 𝑡 ∈ R𝑑 表示给定注意力层中第 𝑡 个 token 的注意力输入。\nMLA 的核心是对注意力键和值进行低秩联合压缩，以减少推理过程中的键值（KV）缓存：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "For attention, DeepSeek-V3 adopts the MLA architecture.",
+     "target": "在注意力方面，DeepSeek-V3 采用 MLA 架构。",
+     "from": 0,
+     "to": 55,
+     "line_from": 55,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6938,
+       "x1": 0.5918,
+       "y1": 0.7093
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Let 𝑑 denote the embedding dimension, 𝑛ℎ denote the number of attention heads, 𝑑ℎ denote the dimension per head, and h 𝑡 ∈ R𝑑 denote the attention input for the 𝑡 -th token at a given attention layer.",
+     "target": "令 𝑑 表示嵌入维度，𝑛ℎ 表示注意力头数，𝑑ℎ 表示每个头的维度，h 𝑡 ∈ R𝑑 表示给定注意力层中第 𝑡 个 token 的注意力输入。",
+     "from": 56,
+     "to": 256,
+     "line_from": 55,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.6003,
+       "y0": 0.6938,
+       "x1": 0.884,
+       "y1": 0.7093
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7084,
+       "x1": 0.8795,
+       "y1": 0.7254
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.726,
+       "x1": 0.7002,
+       "y1": 0.7415
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The core of MLA is the low-rank joint compression for attention keys and values to reduce Key-Value (KV) cache during inference:",
+     "target": "MLA 的核心是对注意力键和值进行低秩联合压缩，以减少推理过程中的键值（KV）缓存：",
+     "from": 257,
+     "to": 385,
+     "line_from": 57,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.7081,
+       "y0": 0.726,
+       "x1": 0.8809,
+       "y1": 0.7415
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7447,
+       "x1": 0.8809,
+       "y1": 0.7576
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7608,
+       "x1": 0.1978,
+       "y1": 0.7737
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b18-fg1",
+   "role": "figure",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.344,
+    "y0": 0.7852,
+    "x1": 0.8828,
+    "y1": 0.8986
+   },
+   "size": 10.9,
+   "source": "",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "empty",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  }
+ ],
+ "stats": {
+  "blocks": 18,
+  "translated": 3,
+  "cached": 15,
+  "failed": 0,
+  "override": 0,
+  "skipped": 15,
+  "skipped_zh": 0,
+  "sentences": 19,
+  "sentences_translated": 7,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

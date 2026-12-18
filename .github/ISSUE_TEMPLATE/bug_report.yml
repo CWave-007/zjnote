@@ -1,0 +1,45 @@
+name: Bug report / 缺陷报告
+description: 功能不正常、报错、结果与预期不符
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先跑一次 `bash scripts/release_preflight.sh` 与 `python3 -m zjnote --version`，把结果贴在下面。
+        **不要**贴 API key、论文全文或私人笔记。
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      description: `python3 -m zjnote --version`（或页面顶栏的 vX.Y.Z）
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 期望 vs 实际；如果是界面问题，附上截图
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开 …
+        2. 点击 …
+        3. 看到 …
+  - type: textarea
+    id: env
+    attributes:
+      label: 环境
+      placeholder: |
+        OS: Windows 11 + WSL2 Ubuntu 24.04（或 Linux）
+        Python: 3.14
+        浏览器: Chrome 14x
+        模型来源: deepseek-official（不要贴 key）
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / 报错
+      description: `data/logs/server-YYYYMMDD.log` 的相关片段；已脱敏

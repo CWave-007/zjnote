@@ -1,0 +1,795 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 9,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.662,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.662,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 381,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.1031,
+    "x1": 0.8235,
+    "y1": 0.1573
+   },
+   "size": 10.0,
+   "source": "Table 3: Results of QWEN on long-context inference using various techniques. Our experimental findings reveal that the application of our crucial techniques enables the model to consistently achieve low perplexity as the context length increases. This suggests that these techniques play a significant role in enhancing the model’s ability to comprehend and generate lengthy texts.",
+   "target": "表 3：QWEN 在使用各种技术进行长上下文推理时的结果。\n我们的实验结果表明，应用我们的关键技术使模型能够在上下文长度增加时始终实现较低的困惑度。\n这表明这些技术在增强模型理解和生成长文本的能力方面发挥了重要作用。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 3: Results of QWEN on long-context inference using various techniques.",
+     "target": "表 3：QWEN 在使用各种技术进行长上下文推理时的结果。",
+     "from": 0,
+     "to": 76,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.1031,
+       "x1": 0.7051,
+       "y1": 0.1158
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Our experimental findings reveal that the application of our crucial techniques enables the model to consistently achieve low perplexity as the context length increases.",
+     "target": "我们的实验结果表明，应用我们的关键技术使模型能够在上下文长度增加时始终实现较低的困惑度。",
+     "from": 77,
+     "to": 246,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.7121,
+       "y0": 0.1031,
+       "x1": 0.8235,
+       "y1": 0.1158
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.117,
+       "x1": 0.8235,
+       "y1": 0.1296
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1309,
+       "x1": 0.4746,
+       "y1": 0.1434
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This suggests that these techniques play a significant role in enhancing the model’s ability to comprehend and generate lengthy texts.",
+     "target": "这表明这些技术在增强模型理解和生成长文本的能力方面发挥了重要作用。",
+     "from": 247,
+     "to": 381,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.481,
+       "y0": 0.1309,
+       "x1": 0.8235,
+       "y1": 0.1434
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1447,
+       "x1": 0.6943,
+       "y1": 0.1573
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.2525784361596201,
+    "y0": 0.1633,
+    "x1": 0.7474154802708844,
+    "y1": 0.2938
+   },
+   "size": 10.0,
+   "source": "Model |  |  |  | Sequence Length\n |  | 1024 | 2048 | 4096 | 8192 | 16384\nQWEN-7B |  | 4.23 | 3.78 | 39.35 | 469.81 | 2645.09\n+ dynamic ntk |  | 4.23 | 3.78 | 3.59 | 3.66 | 5.71\n+ dynamic ntk + logn |  | 4.23 | 3.78 | 3.58 | 3.56 | 4.62\n | + dynamic ntk + logn + window attn | 4.23 | 3.78 | 3.58 | 3.49 | 4.32\nQWEN-14B |  | - | 3.46 | 22.79 | 334.65 | 3168.35\n | + dynamic ntk + logn + window attn | - | 3.46 | 3.29 | 3.18 | 3.42",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b32",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 41,
+   "line_to": 66,
+   "char_start": 653,
+   "char_end": 2420,
+   "rect": {
+    "x0": 0.1752,
+    "y0": 0.2825,
+    "x1": 0.8262,
+    "y1": 0.633
+   },
+   "size": 9.0,
+   "source": "+ dynamic ntk + logn + window attn which are MMLU (5-shot) (Hendrycks et al., 2020), C-Eval (5-shot) (Huang et al., 2023), GSM8K (8-shot) (Cobbe et al., 2021), MATH (4-shot) (Hendrycks et al., 2021), HumanEval (0-shot) (Chen et al., 2021), MBPP (0-shot) (Austin et al., 2021), and BBH (Big Bench Hard) (3 shot) (Suzgun et al., 2022). We aim to provide a comprehensive summary of the overall performance of our models across these benchmarks. In this evaluation, we focus on the base language models without alignment and collect the baselines’ best scores from their official results and OpenCompass (OpenCompass Team, 2023). The results are presented in Table 2. Our experimental results demonstrate that the three QWEN models exhibit exceptional performance across all downstream tasks. It is worth noting that even the larger models, such as LLaMA2-70B, are outperformed by QWEN -14B in 3 tasks. QWEN -7B also performs admirably, surpassing LLaMA2- 13B and achieving comparable results to Baichuan2-13B. Notably, despite having a relatively small number of parameters, QWEN -1.8B is capable of competitive performance on certain tasks and even outperforms larger models in some instances. The findings highlight the impressive capabilities of the QWEN models, particularly QWEN -14B, and suggest that smaller models, such as QWEN -1.8B, can still achieve strong performance in certain applications. To evaluate the effectiveness of context length extension, Table 3 presents the test results on arXiv3 in terms of perplexity (PPL). These results demonstrate that by combining NTK-aware interpolation, LogN-Scaling, and layer-wise window assignment, we can effectively maintain the performance of our models in the context of over 8192 tokens.",
+   "target": "+ dynamic ntk + logn + window attn，即 MMLU（5-shot）（Hendrycks et al., 2020）、C-Eval（5-shot）（Huang et al., 2023）、GSM8K（8-shot）（Cobbe et al., 2021）、MATH（4-shot）（Hendrycks et al., 2021）、HumanEval（0-shot）（Chen et al., 2021）、MBPP（0-shot）（Austin et al., 2021）和 BBH（Big Bench Hard）（3 shot）（Suzgun et al., 2022）。\n我们旨在全面总结我们的模型在这些基准上的整体表现。\n在本次评估中，我们聚焦于未经对齐的基础语言模型，并从其官方结果和 OpenCompass（OpenCompass Team, 2023）中收集基线的最佳分数。\n结果见表 2。\n我们的实验结果表明，三个 QWEN 模型在所有下游任务上均表现出卓越的性能。\n值得注意的是，即使是更大的模型，如LLaMA2-70B，在3个任务上也被QWEN-14B超越。\nQWEN-7B同样表现出色，超越了LLaMA2-13B，并取得了与Baichuan2-13B相当的结果。\n值得注意的是，尽管参数量相对较少，QWEN-1.8B在某些任务上仍能展现出有竞争力的性能，甚至在某些情况下超越了更大的模型。\n这些发现凸显了QWEN模型令人印象深刻的能力，尤其是QWEN-14B，并表明较小的模型，如QWEN-1.8B，在某些应用中仍能取得强劲的性能。\n为评估上下文长度扩展的有效性，表3给出了在arXiv3上以困惑度（PPL）衡量的测试结果。\n这些结果表明，通过结合NTK-aware插值、LogN-Scaling和逐层窗口分配，我们能够在超过8192个token的上下文中有效保持模型性能。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "+ dynamic ntk + logn + window attn which are MMLU (5-shot) (Hendrycks et al., 2020), C-Eval (5-shot) (Huang et al., 2023), GSM8K (8-shot) (Cobbe et al., 2021), MATH (4-shot) (Hendrycks et al., 2021), HumanEval (0-shot) (Chen et al., 2021), MBPP (0-shot) (Austin et al., 2021), and BBH (Big Bench Hard) (3 shot) (Suzgun et al., 2022).",
+     "target": "+ dynamic ntk + logn + window attn，即 MMLU（5-shot）（Hendrycks et al., 2020）、C-Eval（5-shot）（Huang et al., 2023）、GSM8K（8-shot）（Cobbe et al., 2021）、MATH（4-shot）（Hendrycks et al., 2021）、HumanEval（0-shot）（Chen et al., 2021）、MBPP（0-shot）（Austin et al., 2021）和 BBH（Big Bench Hard）（3 shot）（Suzgun et al., 2022）。",
+     "from": 0,
+     "to": 333,
+     "line_from": 41,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.2526,
+       "y0": 0.2825,
+       "x1": 0.4703,
+       "y1": 0.2938
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.3349,
+       "x1": 0.8241,
+       "y1": 0.3474
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.3487,
+       "x1": 0.8235,
+       "y1": 0.3613
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3625,
+       "x1": 0.8256,
+       "y1": 0.3751
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3764,
+       "x1": 0.4528,
+       "y1": 0.3889
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We aim to provide a comprehensive summary of the overall performance of our models across these benchmarks.",
+     "target": "我们旨在全面总结我们的模型在这些基准上的整体表现。",
+     "from": 334,
+     "to": 441,
+     "line_from": 50,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.4596,
+       "y0": 0.3764,
+       "x1": 0.8235,
+       "y1": 0.3889
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3902,
+       "x1": 0.2967,
+       "y1": 0.4028
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4116,
+       "x1": 0.3952,
+       "y1": 0.4242
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In this evaluation, we focus on the base language models without alignment and collect the baselines’ best scores from their official results and OpenCompass (OpenCompass Team, 2023).",
+     "target": "在本次评估中，我们聚焦于未经对齐的基础语言模型，并从其官方结果和 OpenCompass（OpenCompass Team, 2023）中收集基线的最佳分数。",
+     "from": 442,
+     "to": 625,
+     "line_from": 52,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.4016,
+       "y0": 0.4116,
+       "x1": 0.8262,
+       "y1": 0.4242
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4254,
+       "x1": 0.8235,
+       "y1": 0.438
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4393,
+       "x1": 0.2924,
+       "y1": 0.4518
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The results are presented in Table 2.",
+     "target": "结果见表 2。",
+     "from": 626,
+     "to": 663,
+     "line_from": 54,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.2988,
+       "y0": 0.4393,
+       "x1": 0.3117,
+       "y1": 0.4518
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4606,
+       "x1": 0.4081,
+       "y1": 0.4732
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Our experimental results demonstrate that the three QWEN models exhibit exceptional performance across all downstream tasks.",
+     "target": "我们的实验结果表明，三个 QWEN 模型在所有下游任务上均表现出卓越的性能。",
+     "from": 664,
+     "to": 788,
+     "line_from": 55,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.4149,
+       "y0": 0.4606,
+       "x1": 0.8235,
+       "y1": 0.4732
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4745,
+       "x1": 0.5841,
+       "y1": 0.4871
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "It is worth noting that even the larger models, such as LLaMA2-70B, are outperformed by QWEN -14B in 3 tasks.",
+     "target": "值得注意的是，即使是更大的模型，如LLaMA2-70B，在3个任务上也被QWEN-14B超越。",
+     "from": 789,
+     "to": 898,
+     "line_from": 56,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.5906,
+       "y0": 0.4745,
+       "x1": 0.8235,
+       "y1": 0.4871
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.488,
+       "x1": 0.6963,
+       "y1": 0.5009
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "QWEN -7B also performs admirably, surpassing LLaMA2- 13B and achieving comparable results to Baichuan2-13B.",
+     "target": "QWEN-7B同样表现出色，超越了LLaMA2-13B，并取得了与Baichuan2-13B相当的结果。",
+     "from": 899,
+     "to": 1006,
+     "line_from": 57,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.7035,
+       "y0": 0.488,
+       "x1": 0.8262,
+       "y1": 0.5009
+      },
+      {
+       "x0": 0.1752,
+       "y0": 0.5022,
+       "x1": 0.77,
+       "y1": 0.5147
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Notably, despite having a relatively small number of parameters, QWEN -1.8B is capable of competitive performance on certain tasks and even outperforms larger models in some instances.",
+     "target": "值得注意的是，尽管参数量相对较少，QWEN-1.8B在某些任务上仍能展现出有竞争力的性能，甚至在某些情况下超越了更大的模型。",
+     "from": 1007,
+     "to": 1191,
+     "line_from": 58,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.7767,
+       "y0": 0.5022,
+       "x1": 0.8235,
+       "y1": 0.5147
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.516,
+       "x1": 0.8235,
+       "y1": 0.5286
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5298,
+       "x1": 0.6981,
+       "y1": 0.5424
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "The findings highlight the impressive capabilities of the QWEN models, particularly QWEN -14B, and suggest that smaller models, such as QWEN -1.8B, can still achieve strong performance in certain applications.",
+     "target": "这些发现凸显了QWEN模型令人印象深刻的能力，尤其是QWEN-14B，并表明较小的模型，如QWEN-1.8B，在某些应用中仍能取得强劲的性能。",
+     "from": 1192,
+     "to": 1401,
+     "line_from": 60,
+     "line_to": 63,
+     "rects": [
+      {
+       "x0": 0.7047,
+       "y0": 0.5298,
+       "x1": 0.8235,
+       "y1": 0.5424
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5437,
+       "x1": 0.8256,
+       "y1": 0.5562
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5575,
+       "x1": 0.5637,
+       "y1": 0.5701
+      },
+      {
+       "x0": 0.176,
+       "y0": 0.5773,
+       "x1": 0.3857,
+       "y1": 0.5915
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "To evaluate the effectiveness of context length extension, Table 3 presents the test results on arXiv3 in terms of perplexity (PPL).",
+     "target": "为评估上下文长度扩展的有效性，表3给出了在arXiv3上以困惑度（PPL）衡量的测试结果。",
+     "from": 1402,
+     "to": 1534,
+     "line_from": 63,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.3918,
+       "y0": 0.5773,
+       "x1": 0.8235,
+       "y1": 0.5915
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5927,
+       "x1": 0.5933,
+       "y1": 0.6053
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "These results demonstrate that by combining NTK-aware interpolation, LogN-Scaling, and layer-wise window assignment, we can effectively maintain the performance of our models in the context of over 8192 tokens.",
+     "target": "这些结果表明，通过结合NTK-aware插值、LogN-Scaling和逐层窗口分配，我们能够在超过8192个token的上下文中有效保持模型性能。",
+     "from": 1535,
+     "to": 1745,
+     "line_from": 64,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.6001,
+       "y0": 0.5927,
+       "x1": 0.8256,
+       "y1": 0.6053
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6066,
+       "x1": 0.8235,
+       "y1": 0.6191
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6201,
+       "x1": 0.479,
+       "y1": 0.633
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b37",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 67,
+   "line_to": 67,
+   "char_start": 2421,
+   "char_end": 2432,
+   "rect": {
+    "x0": 0.177,
+    "y0": 0.6647,
+    "x1": 0.3107,
+    "y1": 0.6798
+   },
+   "size": 12.0,
+   "source": "3 ALIGNMENT",
+   "target": "3 对齐",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3 ALIGNMENT",
+     "target": "3 对齐",
+     "from": 0,
+     "to": 11,
+     "line_from": 67,
+     "line_to": 67,
+     "rects": [
+      {
+       "x0": 0.177,
+       "y0": 0.6647,
+       "x1": 0.3107,
+       "y1": 0.6798
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b38",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 68,
+   "line_to": 73,
+   "char_start": 2433,
+   "char_end": 3011,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7024,
+    "x1": 0.8235,
+    "y1": 0.7841
+   },
+   "size": 10.0,
+   "source": "Pretrained large language models have been found to be not aligned with human behavior, making them unsuitable for serving as AI assistants in most cases. Recent research has shown that the use of alignment techniques, such as supervised finetuning (SFT) and reinforcement learning from human feedback (RLHF), can significantly improve the ability of language models to engage in natural conversation. In this section, we will delve into the details of how QWEN models have been trained using SFT and RLHF, and evaluate their performance in the context of chat-based assistance.",
+   "target": "预训练大语言模型已被发现与人类行为不一致，因此在大多数情况下不适合作为AI助手。\n近期研究表明，使用对齐技术（如监督微调（SFT）和基于人类反馈的强化学习（RLHF））能够显著提升语言模型进行自然对话的能力。\n在本节中，我们将深入探讨QWEN模型如何通过监督微调和基于人类反馈的强化学习进行训练，并评估其在聊天式辅助场景下的表现。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Pretrained large language models have been found to be not aligned with human behavior, making them unsuitable for serving as AI assistants in most cases.",
+     "target": "预训练大语言模型已被发现与人类行为不一致，因此在大多数情况下不适合作为AI助手。",
+     "from": 0,
+     "to": 154,
+     "line_from": 68,
+     "line_to": 69,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7024,
+       "x1": 0.8235,
+       "y1": 0.7149
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7162,
+       "x1": 0.5545,
+       "y1": 0.7288
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Recent research has shown that the use of alignment techniques, such as supervised finetuning (SFT) and reinforcement learning from human feedback (RLHF), can significantly improve the ability of language models to engage in natural conversation.",
+     "target": "近期研究表明，使用对齐技术（如监督微调（SFT）和基于人类反馈的强化学习（RLHF））能够显著提升语言模型进行自然对话的能力。",
+     "from": 155,
+     "to": 401,
+     "line_from": 69,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.5609,
+       "y0": 0.7162,
+       "x1": 0.8235,
+       "y1": 0.7288
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.73,
+       "x1": 0.8235,
+       "y1": 0.7426
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7439,
+       "x1": 0.8235,
+       "y1": 0.7564
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7577,
+       "x1": 0.2623,
+       "y1": 0.7703
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In this section, we will delve into the details of how QWEN models have been trained using SFT and RLHF, and evaluate their performance in the context of chat-based assistance.",
+     "target": "在本节中，我们将深入探讨QWEN模型如何通过监督微调和基于人类反馈的强化学习进行训练，并评估其在聊天式辅助场景下的表现。",
+     "from": 402,
+     "to": 578,
+     "line_from": 72,
+     "line_to": 73,
+     "rects": [
+      {
+       "x0": 0.2689,
+       "y0": 0.7577,
+       "x1": 0.8235,
+       "y1": 0.7703
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7715,
+       "x1": 0.7822,
+       "y1": 0.7841
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b39",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 74,
+   "line_to": 74,
+   "char_start": 3012,
+   "char_end": 3037,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.8129,
+    "x1": 0.3956,
+    "y1": 0.8254
+   },
+   "size": 10.0,
+   "source": "3.1 SUPERVISED FINETUNING",
+   "target": "3.1 监督微调",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.1 SUPERVISED FINETUNING",
+     "target": "3.1 监督微调",
+     "from": 0,
+     "to": 25,
+     "line_from": 74,
+     "line_to": 74,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.8129,
+       "x1": 0.3956,
+       "y1": 0.8254
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b40",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 75,
+   "line_to": 77,
+   "char_start": 3038,
+   "char_end": 3311,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.8427,
+    "x1": 0.8256,
+    "y1": 0.8829
+   },
+   "size": 10.0,
+   "source": "To gain an understanding of human behavior, the initial step is to carry out SFT, which finetunes a pretrained LLM on chat-style data, including both queries and responses. In the following sections, we will delve into the details of data construction and training methods.",
+   "target": "为了理解人类行为，第一步是进行监督微调，即在聊天风格的数据（包含查询和回复）上对预训练大语言模型进行微调。\n在后续章节中，我们将深入探讨数据构建与训练方法的细节。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To gain an understanding of human behavior, the initial step is to carry out SFT, which finetunes a pretrained LLM on chat-style data, including both queries and responses.",
+     "target": "为了理解人类行为，第一步是进行监督微调，即在聊天风格的数据（包含查询和回复）上对预训练大语言模型进行微调。",
+     "from": 0,
+     "to": 172,
+     "line_from": 75,
+     "line_to": 76,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.8427,
+       "x1": 0.8235,
+       "y1": 0.8553
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8565,
+       "x1": 0.6486,
+       "y1": 0.8691
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In the following sections, we will delve into the details of data construction and training methods.",
+     "target": "在后续章节中，我们将深入探讨数据构建与训练方法的细节。",
+     "from": 173,
+     "to": 273,
+     "line_from": 76,
+     "line_to": 77,
+     "rects": [
+      {
+       "x0": 0.6551,
+       "y0": 0.8565,
+       "x1": 0.8256,
+       "y1": 0.8691
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.8703,
+       "x1": 0.6423,
+       "y1": 0.8829
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b41",
+   "role": "contact",
+   "col": -1,
+   "order": 7,
+   "line_from": 78,
+   "line_to": 78,
+   "char_start": 3312,
+   "char_end": 3375,
+   "rect": {
+    "x0": 0.1971,
+    "y0": 0.9108,
+    "x1": 0.6118,
+    "y1": 0.924
+   },
+   "size": 9.0,
+   "source": "3 The dataset contains academic papers from https://arxiv.org .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3 The dataset contains academic papers from https://arxiv.org .",
+     "target": "3 The dataset contains academic papers from https://arxiv.org .",
+     "from": 0,
+     "to": 63,
+     "line_from": 78,
+     "line_to": 78,
+     "rects": [
+      {
+       "x0": 0.1971,
+       "y0": 0.9108,
+       "x1": 0.6118,
+       "y1": 0.924
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  }
+ ],
+ "stats": {
+  "blocks": 8,
+  "translated": 6,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 0,
+  "sentences": 22,
+  "sentences_translated": 22,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,903 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 28,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.815,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.815,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "line_from": 0,
+   "line_to": 15,
+   "char_start": 0,
+   "char_end": 22,
+   "rect": {
+    "x0": 0.4725,
+    "y0": 0.1058,
+    "x1": 0.6475,
+    "y1": 0.2893
+   },
+   "role": "junk",
+   "source": "Aux-Loss-Based Layer 9\nAux-Loss-Free Layer 9\nAux-Loss-Based Layer 18\nAux-Loss-Free Layer 18",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b1",
+   "role": "figure_text",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 3,
+   "char_start": 23,
+   "char_end": 59,
+   "rect": {
+    "x0": 0.1289,
+    "y0": 0.1171,
+    "x1": 0.2431,
+    "y1": 0.1476
+   },
+   "size": 9.1,
+   "source": "Wikipedia (en) Github DM Mathematics",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Wikipedia (en) Github DM Mathematics",
+     "target": "",
+     "from": 0,
+     "to": 36,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1458,
+       "y0": 0.1171,
+       "x1": 0.243,
+       "y1": 0.1278
+      },
+      {
+       "x0": 0.1983,
+       "y0": 0.127,
+       "x1": 0.2431,
+       "y1": 0.1377
+      },
+      {
+       "x0": 0.1289,
+       "y0": 0.1368,
+       "x1": 0.2431,
+       "y1": 0.1476
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "line_from": 4,
+   "line_to": 4,
+   "char_start": 60,
+   "char_end": 188,
+   "rect": {
+    "x0": 0.2518,
+    "y0": 0.1506,
+    "x1": 0.8704,
+    "y1": 0.156
+   },
+   "role": "junk",
+   "source": "1 2 3 4 5 6 7 8 9 10111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b3",
+   "role": "figure_text",
+   "col": -1,
+   "order": 3,
+   "line_from": 6,
+   "line_to": 8,
+   "char_start": 211,
+   "char_end": 247,
+   "rect": {
+    "x0": 0.1289,
+    "y0": 0.1747,
+    "x1": 0.2431,
+    "y1": 0.2052
+   },
+   "size": 9.1,
+   "source": "Wikipedia (en) Github DM Mathematics",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Wikipedia (en) Github DM Mathematics",
+     "target": "",
+     "from": 0,
+     "to": 36,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1458,
+       "y0": 0.1747,
+       "x1": 0.243,
+       "y1": 0.1854
+      },
+      {
+       "x0": 0.1983,
+       "y0": 0.1845,
+       "x1": 0.2431,
+       "y1": 0.1953
+      },
+      {
+       "x0": 0.1289,
+       "y0": 0.1944,
+       "x1": 0.2431,
+       "y1": 0.2052
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b4",
+   "line_from": 9,
+   "line_to": 9,
+   "char_start": 248,
+   "char_end": 376,
+   "rect": {
+    "x0": 0.2518,
+    "y0": 0.2082,
+    "x1": 0.8704,
+    "y1": 0.2136
+   },
+   "role": "junk",
+   "source": "1 2 3 4 5 6 7 8 9 10111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b5",
+   "role": "figure_text",
+   "col": -1,
+   "order": 5,
+   "line_from": 11,
+   "line_to": 13,
+   "char_start": 401,
+   "char_end": 437,
+   "rect": {
+    "x0": 0.1289,
+    "y0": 0.2323,
+    "x1": 0.2431,
+    "y1": 0.2628
+   },
+   "size": 9.1,
+   "source": "Wikipedia (en) Github DM Mathematics",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Wikipedia (en) Github DM Mathematics",
+     "target": "",
+     "from": 0,
+     "to": 36,
+     "line_from": 11,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1458,
+       "y0": 0.2323,
+       "x1": 0.243,
+       "y1": 0.243
+      },
+      {
+       "x0": 0.1983,
+       "y0": 0.2421,
+       "x1": 0.2431,
+       "y1": 0.2529
+      },
+      {
+       "x0": 0.1289,
+       "y0": 0.252,
+       "x1": 0.2431,
+       "y1": 0.2628
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b6",
+   "line_from": 14,
+   "line_to": 14,
+   "char_start": 438,
+   "char_end": 566,
+   "rect": {
+    "x0": 0.2518,
+    "y0": 0.2658,
+    "x1": 0.8704,
+    "y1": 0.2712
+   },
+   "role": "junk",
+   "source": "1 2 3 4 5 6 7 8 9 10111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b7",
+   "role": "figure_text",
+   "col": -1,
+   "order": 7,
+   "line_from": 16,
+   "line_to": 18,
+   "char_start": 590,
+   "char_end": 626,
+   "rect": {
+    "x0": 0.1289,
+    "y0": 0.2898,
+    "x1": 0.2431,
+    "y1": 0.3203
+   },
+   "size": 9.1,
+   "source": "Wikipedia (en) Github DM Mathematics",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Wikipedia (en) Github DM Mathematics",
+     "target": "",
+     "from": 0,
+     "to": 36,
+     "line_from": 16,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1458,
+       "y0": 0.2898,
+       "x1": 0.243,
+       "y1": 0.3006
+      },
+      {
+       "x0": 0.1983,
+       "y0": 0.2997,
+       "x1": 0.2431,
+       "y1": 0.3105
+      },
+      {
+       "x0": 0.1289,
+       "y0": 0.3096,
+       "x1": 0.2431,
+       "y1": 0.3203
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b8",
+   "line_from": 19,
+   "line_to": 19,
+   "char_start": 627,
+   "char_end": 755,
+   "rect": {
+    "x0": 0.2518,
+    "y0": 0.3234,
+    "x1": 0.8704,
+    "y1": 0.3288
+   },
+   "role": "junk",
+   "source": "1 2 3 4 5 6 7 8 9 10111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b9",
+   "role": "figure_text",
+   "col": -1,
+   "order": 9,
+   "line_from": 20,
+   "line_to": 31,
+   "char_start": 756,
+   "char_end": 1272,
+   "rect": {
+    "x0": 0.2749,
+    "y0": 0.338,
+    "x1": 0.4161,
+    "y1": 0.3487
+   },
+   "size": 9.1,
+   "source": "Relative Expert Load",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b10",
+   "role": "caption",
+   "col": -1,
+   "order": 10,
+   "line_from": 20,
+   "line_to": 31,
+   "char_start": 756,
+   "char_end": 1272,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3752,
+    "x1": 0.881,
+    "y1": 0.4542
+   },
+   "size": 9.1,
+   "source": "Figure 9 | Expert load of auxiliary-loss-free and auxiliary-loss-based models on three domains in the Pile test set. The auxiliary-loss-free model shows greater expert specialization patterns than the auxiliary-loss-based one. The relative expert load denotes the ratio between the actual expert load and the theoretically balanced expert load. Due to space constraints, we only present the results of two layers as an example, with the results of all layers provided in Appendix C.",
+   "target": "图9 | 无辅助损失模型与基于辅助损失的模型在Pile测试集三个领域上的专家负载。无辅助损失模型表现出比基于辅助损失的模型更强的专家专业化模式。相对专家负载表示实际专家负载与理论均衡专家负载之间的比值。由于篇幅限制，我们仅以两层的的结果为例展示，所有层的结果见附录C。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 32,
+   "line_to": 36,
+   "char_start": 1273,
+   "char_end": 1722,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4819,
+    "x1": 0.884,
+    "y1": 0.5593
+   },
+   "size": 10.9,
+   "source": "certain sequences or small batches, and (2) domain-shift-induced load imbalance during inference. The first challenge is naturally addressed by our training framework that uses large-scale expert parallelism and data parallelism, which guarantees a large size of each micro-batch. For the second challenge, we also design and implement an efficient inference framework with redundant expert deployment, as described in Section 3.4, to overcome it.",
+   "target": "某些序列或小批次，以及（2）推理过程中领域偏移引发的负载不均衡。\n第一个挑战由我们的训练框架自然解决，该框架采用大规模专家并行和数据并行，保证了每个微批次的大尺寸。\n对于第二个挑战，我们还设计并实现了一个具有冗余专家部署的高效推理框架，如第3.4节所述，以克服它。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "certain sequences or small batches, and (2) domain-shift-induced load imbalance during inference.",
+     "target": "某些序列或小批次，以及（2）推理过程中领域偏移引发的负载不均衡。",
+     "from": 0,
+     "to": 97,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4819,
+       "x1": 0.884,
+       "y1": 0.4949
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.498,
+       "x1": 0.1587,
+       "y1": 0.511
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The first challenge is naturally addressed by our training framework that uses large-scale expert parallelism and data parallelism, which guarantees a large size of each micro-batch.",
+     "target": "第一个挑战由我们的训练框架自然解决，该框架采用大规模专家并行和数据并行，保证了每个微批次的大尺寸。",
+     "from": 98,
+     "to": 280,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1666,
+       "y0": 0.498,
+       "x1": 0.881,
+       "y1": 0.511
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5141,
+       "x1": 0.8492,
+       "y1": 0.5271
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "For the second challenge, we also design and implement an efficient inference framework with redundant expert deployment, as described in Section 3.4, to overcome it.",
+     "target": "对于第二个挑战，我们还设计并实现了一个具有冗余专家部署的高效推理框架，如第3.4节所述，以克服它。",
+     "from": 281,
+     "to": 447,
+     "line_from": 34,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.8572,
+       "y0": 0.5141,
+       "x1": 0.8813,
+       "y1": 0.5271
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5302,
+       "x1": 0.881,
+       "y1": 0.5432
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5463,
+       "x1": 0.7129,
+       "y1": 0.5593
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "heading",
+   "col": -1,
+   "order": 12,
+   "line_from": 37,
+   "line_to": 37,
+   "char_start": 1723,
+   "char_end": 1739,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5866,
+    "x1": 0.2804,
+    "y1": 0.6019
+   },
+   "size": 13.0,
+   "source": "5. Post-Training",
+   "target": "5.\n后训练",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.",
+     "target": "5.",
+     "from": 0,
+     "to": 2,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5866,
+       "x1": 0.1392,
+       "y1": 0.6019
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Post-Training",
+     "target": "后训练",
+     "from": 3,
+     "to": 16,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1493,
+       "y0": 0.5866,
+       "x1": 0.2804,
+       "y1": 0.6019
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "heading",
+   "col": -1,
+   "order": 13,
+   "line_from": 38,
+   "line_to": 38,
+   "char_start": 1740,
+   "char_end": 1767,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6197,
+    "x1": 0.3575,
+    "y1": 0.6327
+   },
+   "size": 10.9,
+   "source": "5.1. Supervised Fine-Tuning",
+   "target": "5.1.\n监督微调",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.1.",
+     "target": "5.1.",
+     "from": 0,
+     "to": 4,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6197,
+       "x1": 0.1543,
+       "y1": 0.6327
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Supervised Fine-Tuning",
+     "target": "监督微调",
+     "from": 5,
+     "to": 27,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1632,
+       "y0": 0.6197,
+       "x1": 0.3575,
+       "y1": 0.6327
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 39,
+   "line_to": 40,
+   "char_start": 1768,
+   "char_end": 1959,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.6464,
+    "x1": 0.8842,
+    "y1": 0.6755
+   },
+   "size": 10.9,
+   "source": "We curate our instruction-tuning datasets to include 1.5M instances spanning multiple domains, with each domain employing distinct data creation methods tailored to its specific requirements.",
+   "target": "我们精心构建了指令微调数据集，包含横跨多个领域的1.5M个实例，每个领域采用针对其特定需求定制的不同数据创建方法。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We curate our instruction-tuning datasets to include 1.5M instances spanning multiple domains, with each domain employing distinct data creation methods tailored to its specific requirements.",
+     "target": "我们精心构建了指令微调数据集，包含横跨多个领域的1.5M个实例，每个领域采用针对其特定需求定制的不同数据创建方法。",
+     "from": 0,
+     "to": 191,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.1181,
+       "y0": 0.6464,
+       "x1": 0.8832,
+       "y1": 0.6594
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.6625,
+       "x1": 0.8842,
+       "y1": 0.6755
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 15,
+   "line_from": 41,
+   "line_to": 46,
+   "char_start": 1960,
+   "char_end": 2463,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7044,
+    "x1": 0.8832,
+    "y1": 0.798
+   },
+   "size": 10.9,
+   "source": "Reasoning Data. For reasoning-related datasets, including those focused on mathematics, code competition problems, and logic puzzles, we generate the data by leveraging an internal DeepSeek-R1 model. Specifically, while the R1-generated data demonstrates strong accuracy, it suffers from issues such as overthinking, poor formatting, and excessive length. Our objective is to balance the high accuracy of R1-generated reasoning data and the clarity and conciseness of regularly formatted reasoning data.",
+   "target": "推理数据。\n对于推理相关数据集，包括专注于数学、代码竞赛问题和逻辑谜题的数据集，我们利用内部的DeepSeek-R1模型生成数据。\n具体而言，虽然R1生成的数据展现出很强的准确性，但它存在过度思考、格式不佳和长度过长等问题。\n我们的目标是平衡R1生成的推理数据的高准确性与常规格式推理数据的清晰简洁性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Reasoning Data.",
+     "target": "推理数据。",
+     "from": 0,
+     "to": 15,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7044,
+       "x1": 0.2508,
+       "y1": 0.7176
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "For reasoning-related datasets, including those focused on mathematics, code competition problems, and logic puzzles, we generate the data by leveraging an internal DeepSeek-R1 model.",
+     "target": "对于推理相关数据集，包括专注于数学、代码竞赛问题和逻辑谜题的数据集，我们利用内部的DeepSeek-R1模型生成数据。",
+     "from": 16,
+     "to": 199,
+     "line_from": 41,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.2595,
+       "y0": 0.7044,
+       "x1": 0.8832,
+       "y1": 0.7176
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7207,
+       "x1": 0.881,
+       "y1": 0.7337
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7368,
+       "x1": 0.2665,
+       "y1": 0.7498
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Specifically, while the R1-generated data demonstrates strong accuracy, it suffers from issues such as overthinking, poor formatting, and excessive length.",
+     "target": "具体而言，虽然R1生成的数据展现出很强的准确性，但它存在过度思考、格式不佳和长度过长等问题。",
+     "from": 200,
+     "to": 355,
+     "line_from": 43,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.2747,
+       "y0": 0.7368,
+       "x1": 0.881,
+       "y1": 0.7498
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7529,
+       "x1": 0.7474,
+       "y1": 0.7658
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Our objective is to balance the high accuracy of R1-generated reasoning data and the clarity and conciseness of regularly formatted reasoning data.",
+     "target": "我们的目标是平衡R1生成的推理数据的高准确性与常规格式推理数据的清晰简洁性。",
+     "from": 356,
+     "to": 503,
+     "line_from": 44,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.7552,
+       "y0": 0.7529,
+       "x1": 0.8809,
+       "y1": 0.7658
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.769,
+       "x1": 0.8809,
+       "y1": 0.7819
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7851,
+       "x1": 0.4072,
+       "y1": 0.798
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "body",
+   "col": -1,
+   "order": 16,
+   "line_from": 47,
+   "line_to": 52,
+   "char_start": 2464,
+   "char_end": 3020,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.8092,
+    "x1": 0.884,
+    "y1": 0.9026
+   },
+   "size": 10.9,
+   "source": "To establish our methodology, we begin by developing an expert model tailored to a specific domain, such as code, mathematics, or general reasoning, using a combined Supervised Fine- Tuning (SFT) and Reinforcement Learning (RL) training pipeline. This expert model serves as a data generator for the final model. The training process involves generating two distinct types of SFT samples for each instance: the first couples the problem with its original response in the format of <problem, original response>, while the second incorporates a system prompt",
+   "target": "为确立我们的方法，我们首先使用监督微调（SFT）与强化学习（RL）相结合的训练流程，开发针对特定领域（如代码、数学或通用推理）的专家模型。\n该专家模型作为最终模型的数据生成器。\n训练过程涉及为每个实例生成两种不同类型的SFT样本：第一种以<problem, original response>的格式将问题与其原始回答配对，第二种则加入系统提示",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To establish our methodology, we begin by developing an expert model tailored to a specific domain, such as code, mathematics, or general reasoning, using a combined Supervised Fine- Tuning (SFT) and Reinforcement Learning (RL) training pipeline.",
+     "target": "为确立我们的方法，我们首先使用监督微调（SFT）与强化学习（RL）相结合的训练流程，开发针对特定领域（如代码、数学或通用推理）的专家模型。",
+     "from": 0,
+     "to": 246,
+     "line_from": 47,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.8092,
+       "x1": 0.881,
+       "y1": 0.8222
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8253,
+       "x1": 0.884,
+       "y1": 0.8383
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.8414,
+       "x1": 0.635,
+       "y1": 0.8544
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This expert model serves as a data generator for the final model.",
+     "target": "该专家模型作为最终模型的数据生成器。",
+     "from": 247,
+     "to": 312,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.6432,
+       "y0": 0.8414,
+       "x1": 0.881,
+       "y1": 0.8544
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8575,
+       "x1": 0.3997,
+       "y1": 0.8705
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The training process involves generating two distinct types of SFT samples for each instance: the first couples the problem with its original response in the format of <problem, original response>, while the second incorporates a system prompt",
+     "target": "训练过程涉及为每个实例生成两种不同类型的SFT样本：第一种以<problem, original response>的格式将问题与其原始回答配对，第二种则加入系统提示",
+     "from": 313,
+     "to": 556,
+     "line_from": 50,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.4078,
+       "y0": 0.8575,
+       "x1": 0.881,
+       "y1": 0.8705
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8736,
+       "x1": 0.881,
+       "y1": 0.8865
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8897,
+       "x1": 0.881,
+       "y1": 0.9026
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 17,
+  "translated": 7,
+  "cached": 11,
+  "failed": 0,
+  "override": 0,
+  "skipped": 10,
+  "skipped_zh": 0,
+  "sentences": 19,
+  "sentences_translated": 15,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

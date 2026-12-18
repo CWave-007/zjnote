@@ -1,0 +1,685 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 11,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.224,
+  "gutter_score": 0.461,
+  "signals": {
+   "seg_ratio": 1.224,
+   "scan": 0.461,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.45,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 17,
+   "char_start": 0,
+   "char_end": 1370,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.1047,
+    "x1": 0.8842,
+    "y1": 0.4512
+   },
+   "size": 10.9,
+   "source": "with the linear projection: h′ 𝑖 𝑘 = 𝑀𝑘 [ RMSNorm ( h𝑘 𝑖 − 1); RMSNorm ( Emb (𝑡𝑖 + 𝑘))], (21) where [·; ·] denotes concatenation. Especially, when 𝑘 = 1, h𝑘 𝑖 − 1 refers to the representation given by the main model. Note that for each MTP module, its embedding layer is shared with the main model. The combined h′ 𝑖 𝑘 serves as the input of the Transformer block at the 𝑘 -th depth to produce the output representation at the current depth h𝑘 𝑖 : h 1: 𝑘 𝑇 − 𝑘 = TRM𝑘 ( h1: ′ 𝑘 𝑇 − 𝑘), (22) where 𝑇 represents the input sequence length and 𝑖: 𝑗 denotes the slicing operation (inclusive of both the left and right boundaries). Finally, taking h𝑘 𝑖 as the input, the shared output head will compute the probability distribution for the 𝑘 -th additional prediction token 𝑃𝑖 𝑘 + + 𝑘 ∈ R 𝑉, where 𝑉 is the vocabulary size: 1 𝑃𝑖 𝑘 + 𝑘 + 1 = OutHead ( h𝑘 𝑖 ). (23) The output head OutHead (·) linearly maps the representation to logits and subsequently applies the Softmax (·) function to compute the prediction probabilities of the 𝑘 -th additional token. Also, for each MTP module, its output head is shared with the main model. Our principle of maintaining the causal chain of predictions is similar to that of EAGLE (Li et al., 2024b), but its primary objective is speculative decoding (Leviathan et al., 2023; Xia et al., 2023), whereas we utilize MTP to improve training.",
+   "target": "通过线性投影：h′ 𝑖 𝑘 = 𝑀𝑘 [ RMSNorm ( h𝑘 𝑖 − 1); RMSNorm ( Emb (𝑡𝑖 + 𝑘))]，(21) 其中 [·; ·] 表示拼接。\n特别地，当 𝑘 = 1 时，h𝑘 𝑖 − 1 指主模型给出的表示。\n注意，对于每个 MTP 模块，其嵌入层与主模型共享。\n组合后的 h′ 𝑖 𝑘 作为第 𝑘 层深度的 Transformer 块的输入，以产生当前深度 h𝑘 𝑖 的输出表示：h 1: 𝑘 𝑇 − 𝑘 = TRM𝑘 ( h1: ′ 𝑘 𝑇 − 𝑘)，(22) 其中 𝑇 表示输入序列长度，𝑖: 𝑗 表示切片操作（包含左右边界）。\n最后，以 h𝑘 𝑖 为输入，共享输出头将计算第 𝑘 个额外预测词元的概率分布 𝑃𝑖 𝑘 + + 𝑘 ∈ R 𝑉，其中 𝑉 是词表大小：1 𝑃𝑖 𝑘 + 𝑘 + 1 = OutHead ( h𝑘 𝑖 )。\n(23) 输出头 OutHead (·) 将表示线性映射为 logits，随后应用 Softmax (·) 函数计算第 𝑘 个额外词元的预测概率。\n此外，对于每个 MTP 模块，其输出头与主模型共享。\n我们保持预测因果链的原则与 EAGLE (Li et al., 2024b) 类似，但其主要目标是推测解码（speculative decoding）(Leviathan et al., 2023; Xia et al., 2023)，而我们利用 MTP 来改进训练。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "with the linear projection: h′ 𝑖 𝑘 = 𝑀𝑘 [ RMSNorm ( h𝑘 𝑖 − 1); RMSNorm ( Emb (𝑡𝑖 + 𝑘))], (21) where [·; ·] denotes concatenation.",
+     "target": "通过线性投影：h′ 𝑖 𝑘 = 𝑀𝑘 [ RMSNorm ( h𝑘 𝑖 − 1); RMSNorm ( Emb (𝑡𝑖 + 𝑘))]，(21) 其中 [·; ·] 表示拼接。",
+     "from": 0,
+     "to": 129,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1183,
+       "y0": 0.1047,
+       "x1": 0.3269,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.2942,
+       "y0": 0.1289,
+       "x1": 0.8828,
+       "y1": 0.1467
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.1584,
+       "x1": 0.3774,
+       "y1": 0.1762
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Especially, when 𝑘 = 1, h𝑘 𝑖 − 1 refers to the representation given by the main model.",
+     "target": "特别地，当 𝑘 = 1 时，h𝑘 𝑖 − 1 指主模型给出的表示。",
+     "from": 130,
+     "to": 216,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3848,
+       "y0": 0.1584,
+       "x1": 0.8809,
+       "y1": 0.1762
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1785,
+       "x1": 0.2749,
+       "y1": 0.1915
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Note that for each MTP module, its embedding layer is shared with the main model.",
+     "target": "注意，对于每个 MTP 模块，其嵌入层与主模型共享。",
+     "from": 217,
+     "to": 298,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.2835,
+       "y0": 0.1785,
+       "x1": 0.881,
+       "y1": 0.1915
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1905,
+       "x1": 0.2045,
+       "y1": 0.2084
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The combined h′ 𝑖 𝑘 serves as the input of the Transformer block at the 𝑘 -th depth to produce the output representation at the current depth h𝑘 𝑖 : h 1: 𝑘 𝑇 − 𝑘 = TRM𝑘 ( h1: ′ 𝑘 𝑇 − 𝑘), (22) where 𝑇 represents the input sequence length and 𝑖: 𝑗 denotes the slicing operation (inclusive of both the left and right boundaries).",
+     "target": "组合后的 h′ 𝑖 𝑘 作为第 𝑘 层深度的 Transformer 块的输入，以产生当前深度 h𝑘 𝑖 的输出表示：h 1: 𝑘 𝑇 − 𝑘 = TRM𝑘 ( h1: ′ 𝑘 𝑇 − 𝑘)，(22) 其中 𝑇 表示输入序列长度，𝑖: 𝑗 表示切片操作（包含左右边界）。",
+     "from": 299,
+     "to": 625,
+     "line_from": 4,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.2123,
+       "y0": 0.1905,
+       "x1": 0.881,
+       "y1": 0.2084
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.2066,
+       "x1": 0.5897,
+       "y1": 0.2245
+      },
+      {
+       "x0": 0.4092,
+       "y0": 0.2362,
+       "x1": 0.8828,
+       "y1": 0.2571
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.2672,
+       "x1": 0.8809,
+       "y1": 0.2836
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2818,
+       "x1": 0.3961,
+       "y1": 0.2996
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Finally, taking h𝑘 𝑖 as the input, the shared output head will compute the probability distribution for the 𝑘 -th additional prediction token 𝑃𝑖 𝑘 + + 𝑘 ∈ R 𝑉, where 𝑉 is the vocabulary size: 1 𝑃𝑖 𝑘 + 𝑘 + 1 = OutHead ( h𝑘 𝑖 ).",
+     "target": "最后，以 h𝑘 𝑖 为输入，共享输出头将计算第 𝑘 个额外预测词元的概率分布 𝑃𝑖 𝑘 + + 𝑘 ∈ R 𝑉，其中 𝑉 是词表大小：1 𝑃𝑖 𝑘 + 𝑘 + 1 = OutHead ( h𝑘 𝑖 )。",
+     "from": 626,
+     "to": 852,
+     "line_from": 8,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.4038,
+       "y0": 0.2818,
+       "x1": 0.8809,
+       "y1": 0.2996
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2979,
+       "x1": 0.881,
+       "y1": 0.3175
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3093,
+       "x1": 0.7625,
+       "y1": 0.331
+      },
+      {
+       "x0": 0.4115,
+       "y0": 0.3294,
+       "x1": 0.8191,
+       "y1": 0.3503
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "(23) The output head OutHead (·) linearly maps the representation to logits and subsequently applies the Softmax (·) function to compute the prediction probabilities of the 𝑘 -th additional token.",
+     "target": "(23) 输出头 OutHead (·) 将表示线性映射为 logits，随后应用 Softmax (·) 函数计算第 𝑘 个额外词元的预测概率。",
+     "from": 853,
+     "to": 1049,
+     "line_from": 11,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.8318,
+       "y0": 0.3294,
+       "x1": 0.8828,
+       "y1": 0.3503
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3561,
+       "x1": 0.8809,
+       "y1": 0.3707
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3713,
+       "x1": 0.8842,
+       "y1": 0.3868
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Also, for each MTP module, its output head is shared with the main model.",
+     "target": "此外，对于每个 MTP 模块，其输出头与主模型共享。",
+     "from": 1050,
+     "to": 1123,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.1183,
+       "y0": 0.3899,
+       "x1": 0.7369,
+       "y1": 0.4029
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Our principle of maintaining the causal chain of predictions is similar to that of EAGLE (Li et al., 2024b), but its primary objective is speculative decoding (Leviathan et al., 2023; Xia et al., 2023), whereas we utilize MTP to improve training.",
+     "target": "我们保持预测因果链的原则与 EAGLE (Li et al., 2024b) 类似，但其主要目标是推测解码（speculative decoding）(Leviathan et al., 2023; Xia et al., 2023)，而我们利用 MTP 来改进训练。",
+     "from": 1124,
+     "to": 1370,
+     "line_from": 14,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.7454,
+       "y0": 0.3899,
+       "x1": 0.881,
+       "y1": 0.4029
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.406,
+       "x1": 0.881,
+       "y1": 0.419
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.4221,
+       "x1": 0.881,
+       "y1": 0.4351
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4382,
+       "x1": 0.3817,
+       "y1": 0.4512
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 18,
+   "line_to": 18,
+   "char_start": 1371,
+   "char_end": 1394,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4802,
+    "x1": 0.3272,
+    "y1": 0.4932
+   },
+   "size": 10.9,
+   "source": "MTP Training Objective.",
+   "target": "MTP 训练目标。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "MTP Training Objective.",
+     "target": "MTP 训练目标。",
+     "from": 0,
+     "to": 23,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4802,
+       "x1": 0.3272,
+       "y1": 0.4932
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2-fg0",
+   "role": "formula",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.4764,
+    "x1": 0.8842,
+    "y1": 0.6734
+   },
+   "size": 10.9,
+   "source": "For each prediction depth, we compute a cross-entropy loss L𝑘\n1 ∑︁ 𝑇 + 1\nLMTP 𝑘 = CrossEntropy (𝑃2 𝑘 + 𝑘: 𝑇 + 1, 𝑡2 + 𝑘: 𝑇 + 1) = −𝑇 log 𝑃𝑖 𝑘 [𝑡𝑖], where 𝑇 denotes the input sequence length, 𝑡𝑖 denotes the ground-truth token at the 𝑖 -th position, and 𝑃𝑖 𝑘 [𝑡𝑖] denotes the corresponding prediction probability of 𝑡𝑖, given by the 𝑘 -th MTP module. Finally, we compute the average of the MTP losses across all depths and multiply it by a weighting factor 𝜆 to obtain the overall MTP loss LMTP, which serves as an additional training objective for DeepSeek-V3:\n(24)\n𝑖 = 2 + 𝑘\n(25)\n𝑘 = 1\n𝜆 ∑︁ 𝐷\nLMTP 𝑘\nLMTP = 𝐷",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "formula",
+   "skipped": true
+  },
+  {
+   "block_id": "b3",
+   "line_from": 21,
+   "line_to": 21,
+   "char_start": 1459,
+   "char_end": 1462,
+   "rect": {
+    "x0": 0.8464,
+    "y0": 0.4878,
+    "x1": 0.8753,
+    "y1": 0.4973
+   },
+   "role": "junk",
+   "source": "MTP",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 39,
+   "line_to": 42,
+   "char_start": 2012,
+   "char_end": 2347,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7084,
+    "x1": 0.8809,
+    "y1": 0.7699
+   },
+   "size": 10.9,
+   "source": "MTP in Inference. Our MTP strategy mainly aims to improve the performance of the main model, so during inference, we can directly discard the MTP modules and the main model can function independently and normally. Additionally, we can also repurpose these MTP modules for speculative decoding to further improve the generation latency.",
+   "target": "推理中的 MTP。\n我们的 MTP 策略主要旨在提升主模型的性能，因此在推理时，我们可以直接丢弃 MTP 模块，主模型能够独立且正常地运行。\n此外，我们还可以将这些 MTP 模块重新用于推测解码，以进一步改善生成延迟。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "MTP in Inference.",
+     "target": "推理中的 MTP。",
+     "from": 0,
+     "to": 17,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7084,
+       "x1": 0.2714,
+       "y1": 0.7216
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Our MTP strategy mainly aims to improve the performance of the main model, so during inference, we can directly discard the MTP modules and the main model can function independently and normally.",
+     "target": "我们的 MTP 策略主要旨在提升主模型的性能，因此在推理时，我们可以直接丢弃 MTP 模块，主模型能够独立且正常地运行。",
+     "from": 18,
+     "to": 213,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.2803,
+       "y0": 0.7084,
+       "x1": 0.8809,
+       "y1": 0.7216
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7247,
+       "x1": 0.8809,
+       "y1": 0.7377
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7408,
+       "x1": 0.4238,
+       "y1": 0.7538
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Additionally, we can also repurpose these MTP modules for speculative decoding to further improve the generation latency.",
+     "target": "此外，我们还可以将这些 MTP 模块重新用于推测解码，以进一步改善生成延迟。",
+     "from": 214,
+     "to": 335,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.4322,
+       "y0": 0.7408,
+       "x1": 0.8809,
+       "y1": 0.7538
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7569,
+       "x1": 0.6608,
+       "y1": 0.7699
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "heading",
+   "col": -1,
+   "order": 11,
+   "line_from": 43,
+   "line_to": 43,
+   "char_start": 2348,
+   "char_end": 2366,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7976,
+    "x1": 0.2937,
+    "y1": 0.813
+   },
+   "size": 13.0,
+   "source": "3. Infrastructures",
+   "target": "3.\n基础设施",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.",
+     "target": "3.",
+     "from": 0,
+     "to": 2,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7976,
+       "x1": 0.1384,
+       "y1": 0.813
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Infrastructures",
+     "target": "基础设施",
+     "from": 3,
+     "to": 18,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1481,
+       "y0": 0.7976,
+       "x1": 0.2937,
+       "y1": 0.813
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "heading",
+   "col": -1,
+   "order": 12,
+   "line_from": 44,
+   "line_to": 44,
+   "char_start": 2367,
+   "char_end": 2388,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8308,
+    "x1": 0.3069,
+    "y1": 0.8437
+   },
+   "size": 10.9,
+   "source": "3.1. Compute Clusters",
+   "target": "3.1.\n计算集群",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.1.",
+     "target": "3.1.",
+     "from": 0,
+     "to": 4,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8308,
+       "x1": 0.1548,
+       "y1": 0.8437
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Compute Clusters",
+     "target": "计算集群",
+     "from": 5,
+     "to": 21,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.1637,
+       "y0": 0.8308,
+       "x1": 0.3069,
+       "y1": 0.8437
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 45,
+   "line_to": 47,
+   "char_start": 2389,
+   "char_end": 2651,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8575,
+    "x1": 0.881,
+    "y1": 0.9026
+   },
+   "size": 10.9,
+   "source": "DeepSeek-V3 is trained on a cluster equipped with 2048 NVIDIA H800 GPUs. Each node in the H800 cluster contains 8 GPUs connected by NVLink and NVSwitch within nodes. Across different nodes, InfiniBand (IB) interconnects are utilized to facilitate communications.",
+   "target": "DeepSeek-V3 在配备 2048 块 NVIDIA H800 GPU 的集群上进行训练。\nH800 集群中的每个节点包含 8 块 GPU，节点内通过 NVLink 和 NVSwitch 连接。\n不同节点之间则利用 InfiniBand（IB）互连来促进通信。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "DeepSeek-V3 is trained on a cluster equipped with 2048 NVIDIA H800 GPUs.",
+     "target": "DeepSeek-V3 在配备 2048 块 NVIDIA H800 GPU 的集群上进行训练。",
+     "from": 0,
+     "to": 72,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8575,
+       "x1": 0.7645,
+       "y1": 0.8705
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Each node in the H800 cluster contains 8 GPUs connected by NVLink and NVSwitch within nodes.",
+     "target": "H800 集群中的每个节点包含 8 块 GPU，节点内通过 NVLink 和 NVSwitch 连接。",
+     "from": 73,
+     "to": 165,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.7734,
+       "y0": 0.8575,
+       "x1": 0.881,
+       "y1": 0.8705
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8736,
+       "x1": 0.819,
+       "y1": 0.8865
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Across different nodes, InfiniBand (IB) interconnects are utilized to facilitate communications.",
+     "target": "不同节点之间则利用 InfiniBand（IB）互连来促进通信。",
+     "from": 166,
+     "to": 262,
+     "line_from": 46,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.8278,
+       "y0": 0.8736,
+       "x1": 0.881,
+       "y1": 0.8865
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8897,
+       "x1": 0.8178,
+       "y1": 0.9026
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 8,
+  "translated": 6,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 0,
+  "sentences": 19,
+  "sentences_translated": 19,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

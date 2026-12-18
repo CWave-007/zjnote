@@ -1,0 +1,605 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 8,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.244,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.244,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": 376.38,
+  "body_gutter_band": [
+   0.16,
+   0.535
+  ],
+  "split_gutter": 0.615
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 2,
+   "char_start": 0,
+   "char_end": 196,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.1031,
+    "x1": 0.8264,
+    "y1": 0.1434
+   },
+   "size": 10.0,
+   "source": "Table 2: Overall performance on widely-used benchmarks compared to open-source base models . Our largest QWEN model with 14 billion parameters outperforms previous 13B SoTA models on all datasets.",
+   "target": "表2：与开源基座模型在广泛使用的基准上的整体性能对比。\n我们最大的 QWEN 模型拥有 140 亿参数，在所有数据集上均优于此前 13B 的 SoTA 模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 2: Overall performance on widely-used benchmarks compared to open-source base models .",
+     "target": "表2：与开源基座模型在广泛使用的基准上的整体性能对比。",
+     "from": 0,
+     "to": 92,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.1031,
+       "x1": 0.8264,
+       "y1": 0.1158
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Our largest QWEN model with 14 billion parameters outperforms previous 13B SoTA models on all datasets.",
+     "target": "我们最大的 QWEN 模型拥有 140 亿参数，在所有数据集上均优于此前 13B 的 SoTA 模型。",
+     "from": 93,
+     "to": 196,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.117,
+       "x1": 0.8235,
+       "y1": 0.1296
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1309,
+       "x1": 0.2321,
+       "y1": 0.1434
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1794509763032003,
+    "y0": 0.1494,
+    "x1": 0.8108,
+    "y1": 0.5068
+   },
+   "size": 10.0,
+   "source": "Model | Params | MMLU 5-shot | C-Eval 5-shot | GSM8K 8-shot | MATH 4-shot | HumanEval 0-shot | MBPP 3-shot | BBH 3-shot\n | 7B | 30.8 | 23.5 | 9.1 | 3.0 | 18.3 | 22.8 | 35.6\nMPT\n | 30B | 47.9 | - | 15.2 | 3.1 | 25.0 | 32.8 | 38.0\n | 7B | 27.8 | - | 6.8 | 2.3 | - | 11.2 | 28.0\nFalcon\n | 40B | 57.0 | - | 19.6 | 5.5 | - | 29.8 | 37.1\nChatGLM2 | 6B | 47.9 | 51.7 | 32.4 | 6.5 | - | - | 33.7\n | 7B | 51.0 | 53.4 | 31.2 | 6.3 | 10.4 | 14.0 | 37.0\nInternLM\n | 20B | 62.1 | 58.8 | 52.6 | 7.9 | 25.6 | 35.6 | 52.5\n | 7B | 54.7 | 56.3 | 24.6 | 5.6 | 18.3 | 24.2 | 41.6\nBaichuan2\n | 13B | 59.5 | 59.0 | 52.8 | 10.1 | 17.1 | 30.2 | 49.0\n | 7B | 35.6 | 27.3 | 11.0 | 2.9 | 12.8 | 17.7 | 33.5\n | 13B | 47.7 | 31.8 | 20.3 | 4.2 | 15.8 | 22.0 | 37.9\nLLaMA\n | 33B | 58.7 | 37.5 | 42.3 | 7.1 | 21.7 | 30.2 | 50.0\n | 65B | 63.7 | 40.4 | 54.4 | 10.6 | 23.7 | 37.7 | 58.4\n | 7B | 46.8 | 32.5 | 16.7 | 3.3 | 12.8 | 20.8 | 38.2\n | 13B | 55.0 | 41.4 | 29.6 | 5.0 | 18.9 | 30.3 | 45.6\nLLAMA 2\n | 34B | 62.6 | - | 42.2 | 6.2 | 22.6 | 33.0 | 44.1\n | 70B | 69.8 | 50.1 | 63.3 | 13.5 | 29.9 | 45.0 | 64.9\nStableBeluga2 | 70B | 68.6 | 51.4 | 69.6 | 14.6 | 28.0 | 11.4 | 69.3\n | 1.8B | 44.6 | 54.7 | 21.2 | 5.6 | 17.1 | 14.8 | 28.2\nQWEN | 7B | 58.2 | 63.5 | 51.7 | 11.6 | 29.9 | 31.6 | 45.0\n | 14B | 66.3 | 72.1 | 61.3 | 24.8 | 32.3 | 40.8 | 53.4",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 49,
+   "line_to": 55,
+   "char_start": 1144,
+   "char_end": 1785,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.5428,
+    "x1": 0.8264,
+    "y1": 0.6384
+   },
+   "size": 10.0,
+   "source": "Unlike position interpolation (PI) (Chen et al., 2023a) which scales each dimension of RoPE equally, NTK-aware interpolation adjusts the base of RoPE to prevent the loss of high-frequency information in a training-free manner. To further improve performance, we have also implemented a trivial extension called dynamic NTK-aware interpolation, which is later formally discussed in (Peng et al., 2023a). It dynamically changes the scale by chunks, avoiding severe performance degradation. These techniques allow us to effectively extend the context length of Transformer models without compromising their computational efficiency or accuracy.",
+   "target": "位置插值（PI）（Chen et al., 2023a）对 RoPE 的每个维度等比例缩放，而 NTK-aware 插值则调整 RoPE 的基数，以无需训练的方式防止高频信息丢失。\n为进一步提升性能，我们还实现了一种简单的扩展方法，称为动态 NTK-aware 插值，该方法随后在（Peng et al., 2023a）中得到了正式讨论。\n它按块动态改变缩放比例，避免了严重的性能下降。\n这些技术使我们能够有效扩展 Transformer 模型的上下文长度，同时不损害其计算效率或准确性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Unlike position interpolation (PI) (Chen et al., 2023a) which scales each dimension of RoPE equally, NTK-aware interpolation adjusts the base of RoPE to prevent the loss of high-frequency information in a training-free manner.",
+     "target": "位置插值（PI）（Chen et al., 2023a）对 RoPE 的每个维度等比例缩放，而 NTK-aware 插值则调整 RoPE 的基数，以无需训练的方式防止高频信息丢失。",
+     "from": 0,
+     "to": 226,
+     "line_from": 49,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5428,
+       "x1": 0.8256,
+       "y1": 0.5554
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5566,
+       "x1": 0.8235,
+       "y1": 0.5692
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5705,
+       "x1": 0.3574,
+       "y1": 0.5831
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To further improve performance, we have also implemented a trivial extension called dynamic NTK-aware interpolation, which is later formally discussed in (Peng et al., 2023a).",
+     "target": "为进一步提升性能，我们还实现了一种简单的扩展方法，称为动态 NTK-aware 插值，该方法随后在（Peng et al., 2023a）中得到了正式讨论。",
+     "from": 227,
+     "to": 402,
+     "line_from": 51,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.3643,
+       "y0": 0.5705,
+       "x1": 0.8235,
+       "y1": 0.5831
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5843,
+       "x1": 0.8256,
+       "y1": 0.5969
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5982,
+       "x1": 0.2259,
+       "y1": 0.6107
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "It dynamically changes the scale by chunks, avoiding severe performance degradation.",
+     "target": "它按块动态改变缩放比例，避免了严重的性能下降。",
+     "from": 403,
+     "to": 487,
+     "line_from": 53,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.233,
+       "y0": 0.5982,
+       "x1": 0.8264,
+       "y1": 0.6107
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "These techniques allow us to effectively extend the context length of Transformer models without compromising their computational efficiency or accuracy.",
+     "target": "这些技术使我们能够有效扩展 Transformer 模型的上下文长度，同时不损害其计算效率或准确性。",
+     "from": 488,
+     "to": 641,
+     "line_from": 54,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.612,
+       "x1": 0.8235,
+       "y1": 0.6246
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6258,
+       "x1": 0.5516,
+       "y1": 0.6384
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 56,
+   "line_to": 61,
+   "char_start": 1786,
+   "char_end": 2312,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6472,
+    "x1": 0.8256,
+    "y1": 0.729
+   },
+   "size": 10.0,
+   "source": "QWEN additionally incorporates two attention mechanisms: LogN-Scaling (Chiang & Cholak, 2022; Su, 2023a) and window attention (Beltagy et al., 2020). LogN-Scaling rescales the dot product of the query and value by a factor that depends on the ratio of the context length to the training length, ensuring that the entropy of the attention value remains stable as the context length grows. Window attention restricts the attention to a limited context window, preventing the model from attending to tokens that are too far away.",
+   "target": "QWEN 还额外引入了两种注意力机制：LogN-Scaling（Chiang & Cholak, 2022; Su, 2023a）和窗口注意力（Beltagy et al., 2020）。\nLogN-Scaling 用一个取决于上下文长度与训练长度之比的因子重新缩放 query 与 value 的点积，确保注意力值的熵随上下文长度增长而保持稳定。\n窗口注意力将注意力限制在有限的上下文窗口内，防止模型关注距离过远的 token。",
+   "sentences": [
+    {
+     "i": 4,
+     "source": "QWEN additionally incorporates two attention mechanisms: LogN-Scaling (Chiang & Cholak, 2022; Su, 2023a) and window attention (Beltagy et al., 2020).",
+     "target": "QWEN 还额外引入了两种注意力机制：LogN-Scaling（Chiang & Cholak, 2022; Su, 2023a）和窗口注意力（Beltagy et al., 2020）。",
+     "from": 642,
+     "to": 791,
+     "line_from": 56,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.6472,
+       "x1": 0.8249,
+       "y1": 0.6598
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6611,
+       "x1": 0.5472,
+       "y1": 0.6736
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "LogN-Scaling rescales the dot product of the query and value by a factor that depends on the ratio of the context length to the training length, ensuring that the entropy of the attention value remains stable as the context length grows.",
+     "target": "LogN-Scaling 用一个取决于上下文长度与训练长度之比的因子重新缩放 query 与 value 的点积，确保注意力值的熵随上下文长度增长而保持稳定。",
+     "from": 792,
+     "to": 1029,
+     "line_from": 57,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.5539,
+       "y0": 0.6611,
+       "x1": 0.8235,
+       "y1": 0.6736
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6749,
+       "x1": 0.8256,
+       "y1": 0.6875
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6887,
+       "x1": 0.7783,
+       "y1": 0.7013
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Window attention restricts the attention to a limited context window, preventing the model from attending to tokens that are too far away.",
+     "target": "窗口注意力将注意力限制在有限的上下文窗口内，防止模型关注距离过远的 token。",
+     "from": 1030,
+     "to": 1168,
+     "line_from": 59,
+     "line_to": 61,
+     "rects": [
+      {
+       "x0": 0.7849,
+       "y0": 0.6887,
+       "x1": 0.8241,
+       "y1": 0.7013
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7026,
+       "x1": 0.8235,
+       "y1": 0.7151
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7164,
+       "x1": 0.3591,
+       "y1": 0.729
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 62,
+   "line_to": 65,
+   "char_start": 2313,
+   "char_end": 2656,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.7378,
+    "x1": 0.8238,
+    "y1": 0.7919
+   },
+   "size": 10.0,
+   "source": "We also observed that the long-context modeling ability of our model varies across layers, with lower layers being more sensitive in context length extension compared to the higher layers. To leverage this observation, we assign different window sizes to each layer, using shorter windows for lower layers and longer windows for higher layers.",
+   "target": "我们还观察到，我们模型的长上下文建模能力因层而异，与较高层相比，较低层在上下文长度扩展方面更为敏感。\n为利用这一观察，我们为每一层分配不同的窗口大小，较低层使用较短的窗口，较高层使用较长的窗口。",
+   "sentences": [
+    {
+     "i": 7,
+     "source": "We also observed that the long-context modeling ability of our model varies across layers, with lower layers being more sensitive in context length extension compared to the higher layers.",
+     "target": "我们还观察到，我们模型的长上下文建模能力因层而异，与较高层相比，较低层在上下文长度扩展方面更为敏感。",
+     "from": 1169,
+     "to": 1357,
+     "line_from": 62,
+     "line_to": 63,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.7378,
+       "x1": 0.8238,
+       "y1": 0.7504
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7516,
+       "x1": 0.7443,
+       "y1": 0.7642
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "To leverage this observation, we assign different window sizes to each layer, using shorter windows for lower layers and longer windows for higher layers.",
+     "target": "为利用这一观察，我们为每一层分配不同的窗口大小，较低层使用较短的窗口，较高层使用较长的窗口。",
+     "from": 1358,
+     "to": 1512,
+     "line_from": 63,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.7509,
+       "y0": 0.7516,
+       "x1": 0.8235,
+       "y1": 0.7642
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7655,
+       "x1": 0.8238,
+       "y1": 0.778
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7793,
+       "x1": 0.4668,
+       "y1": 0.7919
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 66,
+   "line_to": 66,
+   "char_start": 2657,
+   "char_end": 2681,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.815,
+    "x1": 0.3925,
+    "y1": 0.8275
+   },
+   "size": 10.0,
+   "source": "2.6 EXPERIMENTAL RESULTS",
+   "target": "2.6 实验结果",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.6 EXPERIMENTAL RESULTS",
+     "target": "2.6 实验结果",
+     "from": 0,
+     "to": 24,
+     "line_from": 66,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.815,
+       "x1": 0.3925,
+       "y1": 0.8275
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 67,
+   "line_to": 72,
+   "char_start": 2682,
+   "char_end": 3235,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.8425,
+    "x1": 0.8262,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "To evaluate the zero-shot and few-shot learning capabilities of our models, we conduct a thorough benchmark assessment using a series of datasets. We compare QWEN with the most recent open-source base models, including LLaMA (Touvron et al., 2023a), LLAMA 2 (Touvron et al., 2023b), MPT (Mosaic ML, 2023), Falcon (Almazrouei et al., 2023), Baichuan2 (Yang et al., 2023), ChatGLM2 (ChatGLM2 Team, 2023), InternLM (InternLM Team, 2023), XVERSE (Inc., 2023b), and StableBeluga2 (Stability AI, 2023). Our evaluation covers a total of 7 popular benchmarks,",
+   "target": "为评估我们模型的零样本和少样本学习能力，我们使用一系列数据集进行了全面的基准评估。\n我们将 QWEN 与最新的开源基座模型进行比较，包括 LLaMA（Touvron et al., 2023a）、LLAMA 2（Touvron et al., 2023b）、MPT（Mosaic ML, 2023）、Falcon（Almazrouei et al., 2023）、Baichuan2（Yang et al., 2023）、ChatGLM2（ChatGLM2 Team, 2023）、InternLM（InternLM Team, 2023）、XVERSE（Inc.\n, 2023b）和 StableBeluga2（Stability AI, 2023）。\n我们的评估共涵盖 7 个流行的基准，",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To evaluate the zero-shot and few-shot learning capabilities of our models, we conduct a thorough benchmark assessment using a series of datasets.",
+     "target": "为评估我们模型的零样本和少样本学习能力，我们使用一系列数据集进行了全面的基准评估。",
+     "from": 0,
+     "to": 146,
+     "line_from": 67,
+     "line_to": 68,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.8425,
+       "x1": 0.8262,
+       "y1": 0.8551
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8563,
+       "x1": 0.5575,
+       "y1": 0.8689
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We compare QWEN with the most recent open-source base models, including LLaMA (Touvron et al., 2023a), LLAMA 2 (Touvron et al., 2023b), MPT (Mosaic ML, 2023), Falcon (Almazrouei et al., 2023), Baichuan2 (Yang et al., 2023), ChatGLM2 (ChatGLM2 Team, 2023), InternLM (InternLM Team, 2023), XVERSE (Inc.",
+     "target": "我们将 QWEN 与最新的开源基座模型进行比较，包括 LLaMA（Touvron et al., 2023a）、LLAMA 2（Touvron et al., 2023b）、MPT（Mosaic ML, 2023）、Falcon（Almazrouei et al., 2023）、Baichuan2（Yang et al., 2023）、ChatGLM2（ChatGLM2 Team, 2023）、InternLM（InternLM Team, 2023）、XVERSE（Inc.",
+     "from": 147,
+     "to": 447,
+     "line_from": 68,
+     "line_to": 71,
+     "rects": [
+      {
+       "x0": 0.5647,
+       "y0": 0.8563,
+       "x1": 0.8235,
+       "y1": 0.8689
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8702,
+       "x1": 0.8256,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.8256,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.7569,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": ", 2023b), and StableBeluga2 (Stability AI, 2023).",
+     "target": ", 2023b）和 StableBeluga2（Stability AI, 2023）。",
+     "from": 447,
+     "to": 496,
+     "line_from": 71,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.7569,
+       "y0": 0.8978,
+       "x1": 0.8256,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9117,
+       "x1": 0.4458,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Our evaluation covers a total of 7 popular benchmarks,",
+     "target": "我们的评估共涵盖 7 个流行的基准，",
+     "from": 497,
+     "to": 551,
+     "line_from": 72,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.4527,
+       "y0": 0.9117,
+       "x1": 0.8256,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 6,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 16,
+  "sentences_translated": 16,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

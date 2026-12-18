@@ -1,0 +1,1357 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 37,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.841,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.841,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 2,
+   "char_start": 0,
+   "char_end": 270,
+   "rect": {
+    "x0": 0.1364,
+    "y0": 0.1047,
+    "x1": 0.8842,
+    "y1": 0.1499
+   },
+   "size": 10.9,
+   "source": "A. N. Carr, J. Leike, J. Achiam, V. Misra, E. Morikawa, A. Radford, M. Knight, M. Brundage, M. Murati, K. Mayer, P. Welinder, B. McGrew, D. Amodei, S. McCandlish, I. Sutskever, and W. Zaremba. Evaluating large language models trained on code. CoRR, abs/2107.03374, 2021.",
+   "target": "A. N. Carr、J. Leike、J. Achiam、V. Misra、E. Morikawa、A. Radford、M. Knight、M. Brundage、M. Murati、K. Mayer、P. Welinder、B. McGrew、D. Amodei、S. McCandlish、I. Sutskever 和 W. Zaremba。\n评估在代码上训练的大语言模型（LLM）。\nCoRR, abs/2107.03374, 2021.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "A. N. Carr, J. Leike, J. Achiam, V. Misra, E. Morikawa, A. Radford, M. Knight, M. Brundage, M. Murati, K. Mayer, P. Welinder, B. McGrew, D. Amodei, S. McCandlish, I. Sutskever, and W. Zaremba.",
+     "target": "A. N. Carr、J. Leike、J. Achiam、V. Misra、E. Morikawa、A. Radford、M. Knight、M. Brundage、M. Murati、K. Mayer、P. Welinder、B. McGrew、D. Amodei、S. McCandlish、I. Sutskever 和 W. Zaremba。",
+     "from": 0,
+     "to": 192,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1366,
+       "y0": 0.1047,
+       "x1": 0.8832,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1208,
+       "x1": 0.881,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1364,
+       "y0": 0.1369,
+       "x1": 0.2288,
+       "y1": 0.1499
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Evaluating large language models trained on code.",
+     "target": "评估在代码上训练的大语言模型（LLM）。",
+     "from": 193,
+     "to": 242,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.2372,
+       "y0": 0.1369,
+       "x1": 0.6489,
+       "y1": 0.1499
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2107.03374, 2021.",
+     "target": "CoRR, abs/2107.03374, 2021.",
+     "from": 243,
+     "to": 270,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.6573,
+       "y0": 0.1369,
+       "x1": 0.8842,
+       "y1": 0.1499
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "reference",
+   "col": -1,
+   "order": 1,
+   "line_from": 3,
+   "line_to": 9,
+   "char_start": 271,
+   "char_end": 745,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1512,
+    "x1": 0.8832,
+    "y1": 0.2823
+   },
+   "size": 10.9,
+   "source": "URL https://arxiv.org/abs/2107.03374 . P. Clark, I. Cowhey, O. Etzioni, T. Khot, A. Sabharwal, C. Schoenick, and O. Tafjord. Think you have solved question answering? try arc, the AI2 reasoning challenge. CoRR, abs/1803.05457, 2018. URL http://arxiv.org/abs/1803.05457 . K. Cobbe, V. Kosaraju, M. Bavarian, M. Chen, H. Jun, L. Kaiser, M. Plappert, J. Tworek, J. Hilton, R. Nakano, et al. Training verifiers to solve math word problems. arXiv preprint arXiv:2110.14168, 2021.",
+   "target": "URL https://arxiv.org/abs/2107.03374 。\nP. Clark、I. Cowhey、O. Etzioni、T. Khot、A. Sabharwal、C. Schoenick 和 O. Tafjord。\n你以为你已经解决了问答问题吗？\n试试 arc，即 AI2 推理挑战赛。\nCoRR, abs/1803.05457, 2018.\nURL http://arxiv.org/abs/1803.05457 。\nK. Cobbe、V. Kosaraju、M. Bavarian、M. Chen、H. Jun、L. Kaiser、M. Plappert、J. Tworek、J. Hilton、R. Nakano 等。训练验证器以求解数学应用题。\narXiv preprint arXiv:2110.14168, 2021.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://arxiv.org/abs/2107.03374 .",
+     "target": "URL https://arxiv.org/abs/2107.03374 。",
+     "from": 0,
+     "to": 38,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.1512,
+       "x1": 0.5228,
+       "y1": 0.166
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "P. Clark, I. Cowhey, O. Etzioni, T. Khot, A. Sabharwal, C. Schoenick, and O. Tafjord.",
+     "target": "P. Clark、I. Cowhey、O. Etzioni、T. Khot、A. Sabharwal、C. Schoenick 和 O. Tafjord。",
+     "from": 39,
+     "to": 124,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.179,
+       "x1": 0.8007,
+       "y1": 0.192
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Think you have solved question answering?",
+     "target": "你以为你已经解决了问答问题吗？",
+     "from": 125,
+     "to": 166,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.8087,
+       "y0": 0.179,
+       "x1": 0.8809,
+       "y1": 0.192
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1951,
+       "x1": 0.3914,
+       "y1": 0.2081
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "try arc, the AI2 reasoning challenge.",
+     "target": "试试 arc，即 AI2 推理挑战赛。",
+     "from": 167,
+     "to": 204,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.3996,
+       "y0": 0.1951,
+       "x1": 0.7029,
+       "y1": 0.2081
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "CoRR, abs/1803.05457, 2018.",
+     "target": "CoRR, abs/1803.05457, 2018.",
+     "from": 205,
+     "to": 232,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.7111,
+       "y0": 0.1951,
+       "x1": 0.8832,
+       "y1": 0.2081
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2094,
+       "x1": 0.1865,
+       "y1": 0.2242
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL http://arxiv.org/abs/1803.05457 .",
+     "target": "URL http://arxiv.org/abs/1803.05457 。",
+     "from": 233,
+     "to": 270,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.1963,
+       "y0": 0.2094,
+       "x1": 0.56,
+       "y1": 0.2242
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "K. Cobbe, V. Kosaraju, M. Bavarian, M. Chen, H. Jun, L. Kaiser, M. Plappert, J. Tworek, J. Hilton, R. Nakano, et al. Training verifiers to solve math word problems.",
+     "target": "K. Cobbe、V. Kosaraju、M. Bavarian、M. Chen、H. Jun、L. Kaiser、M. Plappert、J. Tworek、J. Hilton、R. Nakano 等。训练验证器以求解数学应用题。",
+     "from": 271,
+     "to": 435,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2372,
+       "x1": 0.8832,
+       "y1": 0.2502
+      },
+      {
+       "x0": 0.137,
+       "y0": 0.2533,
+       "x1": 0.7584,
+       "y1": 0.2663
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "arXiv preprint arXiv:2110.14168, 2021.",
+     "target": "arXiv preprint arXiv:2110.14168, 2021.",
+     "from": 436,
+     "to": 474,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.7665,
+       "y0": 0.2533,
+       "x1": 0.881,
+       "y1": 0.2663
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2694,
+       "x1": 0.3236,
+       "y1": 0.2823
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 10,
+   "line_to": 17,
+   "char_start": 746,
+   "char_end": 1366,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2954,
+    "x1": 0.8842,
+    "y1": 0.4309
+   },
+   "size": 10.9,
+   "source": "Y. Cui, T. Liu, W. Che, L. Xiao, Z. Chen, W. Ma, S. Wang, and G. Hu. A span-extraction dataset for Chinese machine reading comprehension. In K. Inui, J. Jiang, V. Ng, and X. Wan, editors, Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5883–5889, Hong Kong, China, Nov. 2019. Association for Computational Linguistics. doi: 10.18653/v1/D19-1600. URL https://aclanthology.org/D19-1 600 . D. Dai, C. Deng, C. Zhao, R. X. Xu, H. Gao, D. Chen, J. Li, W. Zeng, X. Yu, Y. Wu, Z. Xie, Y. K.",
+   "target": "Y. Cui、T. Liu、W. Che、L. Xiao、Z. Chen、W. Ma、S. Wang 和 G. Hu。\n一个面向中文机器阅读理解的片段抽取数据集。\n载于 K. Inui、J. Jiang、V. Ng 和 X. Wan 编，2019年自然语言处理实证方法会议暨第9届国际自然语言处理联合会议（EMNLP-IJCNLP）论文集，第 5883–5889 页，中国香港，11月。\n2019.\n计算语言学协会。\ndoi: 10.18653/v1/D19-1600。\nURL https://aclanthology.org/D19-1 600 。\nD. Dai, C. Deng, C. Zhao, R. X. Xu, H. Gao, D. Chen, J. Li, W. Zeng, X. Yu, Y. Wu, Z. Xie, Y. K.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y. Cui, T. Liu, W. Che, L. Xiao, Z. Chen, W. Ma, S. Wang, and G. Hu.",
+     "target": "Y. Cui、T. Liu、W. Che、L. Xiao、Z. Chen、W. Ma、S. Wang 和 G. Hu。",
+     "from": 0,
+     "to": 68,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2954,
+       "x1": 0.7215,
+       "y1": 0.3084
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "A span-extraction dataset for Chinese machine reading comprehension.",
+     "target": "一个面向中文机器阅读理解的片段抽取数据集。",
+     "from": 69,
+     "to": 137,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.7304,
+       "y0": 0.2954,
+       "x1": 0.881,
+       "y1": 0.3084
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3115,
+       "x1": 0.5472,
+       "y1": 0.3244
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In K. Inui, J. Jiang, V. Ng, and X. Wan, editors, Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 5883–5889, Hong Kong, China, Nov.",
+     "target": "载于 K. Inui、J. Jiang、V. Ng 和 X. Wan 编，2019年自然语言处理实证方法会议暨第9届国际自然语言处理联合会议（EMNLP-IJCNLP）论文集，第 5883–5889 页，中国香港，11月。",
+     "from": 138,
+     "to": 404,
+     "line_from": 11,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.5554,
+       "y0": 0.3115,
+       "x1": 0.8833,
+       "y1": 0.3244
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3276,
+       "x1": 0.881,
+       "y1": 0.3405
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3437,
+       "x1": 0.881,
+       "y1": 0.3566
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3598,
+       "x1": 0.6148,
+       "y1": 0.3727
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "2019.",
+     "target": "2019.",
+     "from": 405,
+     "to": 410,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.6235,
+       "y0": 0.3598,
+       "x1": 0.6669,
+       "y1": 0.3727
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Association for Computational Linguistics.",
+     "target": "计算语言学协会。",
+     "from": 411,
+     "to": 453,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.6756,
+       "y0": 0.3598,
+       "x1": 0.884,
+       "y1": 0.3727
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3741,
+       "x1": 0.3119,
+       "y1": 0.3888
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "doi: 10.18653/v1/D19-1600.",
+     "target": "doi: 10.18653/v1/D19-1600。",
+     "from": 454,
+     "to": 480,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.3211,
+       "y0": 0.3741,
+       "x1": 0.5599,
+       "y1": 0.3888
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "URL https://aclanthology.org/D19-1 600 .",
+     "target": "URL https://aclanthology.org/D19-1 600 。",
+     "from": 481,
+     "to": 521,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.5691,
+       "y0": 0.3741,
+       "x1": 0.8815,
+       "y1": 0.3888
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3902,
+       "x1": 0.1736,
+       "y1": 0.4049
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "D. Dai, C. Deng, C. Zhao, R. X. Xu, H. Gao, D. Chen, J. Li, W. Zeng, X. Yu, Y. Wu, Z. Xie, Y. K.",
+     "target": "D. Dai, C. Deng, C. Zhao, R. X. Xu, H. Gao, D. Chen, J. Li, W. Zeng, X. Yu, Y. Wu, Z. Xie, Y. K.",
+     "from": 522,
+     "to": 618,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.418,
+       "x1": 0.8842,
+       "y1": 0.4309
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 18,
+   "line_to": 23,
+   "char_start": 1367,
+   "char_end": 1763,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4341,
+    "x1": 0.884,
+    "y1": 0.5374
+   },
+   "size": 10.9,
+   "source": "Li, P. Huang, F. Luo, C. Ruan, Z. Sui, and W. Liang. Deepseekmoe: Towards ultimate expert specialization in mixture-of-experts language models. CoRR, abs/2401.06066, 2024. URL https://doi.org/10.48550/arXiv. 2401.06066 . DeepSeek-AI. Deepseek-coder-v2: Breaking the barrier of closed-source models in code intelligence. CoRR, abs/2406.11931, 2024a. URL https://doi.org/10.48550/arXiv. 2406.11 931 .",
+   "target": "Li, P. Huang, F. Luo, C. Ruan, Z. Sui, and W. Liang.\nDeepseekmoe：迈向混合专家语言模型中的终极专家专业化。\nCoRR, abs/2401.06066, 2024。\nURL https://doi.org/10.48550/arXiv。\n2401.06066 。\nDeepSeek-AI。\nDeepseek-coder-v2：打破闭源模型在代码智能领域的壁垒。\nCoRR, abs/2406.11931, 2024a。\nURL https://doi.org/10.48550/arXiv。\n2406.11 931 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Li, P. Huang, F. Luo, C. Ruan, Z. Sui, and W. Liang.",
+     "target": "Li, P. Huang, F. Luo, C. Ruan, Z. Sui, and W. Liang.",
+     "from": 0,
+     "to": 52,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.4341,
+       "x1": 0.5718,
+       "y1": 0.447
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Deepseekmoe: Towards ultimate expert specialization in mixture-of-experts language models.",
+     "target": "Deepseekmoe：迈向混合专家语言模型中的终极专家专业化。",
+     "from": 53,
+     "to": 143,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.5801,
+       "y0": 0.4341,
+       "x1": 0.8809,
+       "y1": 0.447
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.4502,
+       "x1": 0.6013,
+       "y1": 0.4631
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2401.06066, 2024.",
+     "target": "CoRR, abs/2401.06066, 2024。",
+     "from": 144,
+     "to": 171,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.6101,
+       "y0": 0.4502,
+       "x1": 0.8465,
+       "y1": 0.4631
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv。",
+     "from": 172,
+     "to": 207,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.8552,
+       "y0": 0.4502,
+       "x1": 0.8815,
+       "y1": 0.4631
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.4645,
+       "x1": 0.4534,
+       "y1": 0.4792
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "2401.06066 .",
+     "target": "2401.06066 。",
+     "from": 207,
+     "to": 219,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.4534,
+       "y0": 0.4645,
+       "x1": 0.5758,
+       "y1": 0.4792
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "DeepSeek-AI.",
+     "target": "DeepSeek-AI。",
+     "from": 220,
+     "to": 232,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4922,
+       "x1": 0.2177,
+       "y1": 0.5052
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Deepseek-coder-v2: Breaking the barrier of closed-source models in code intelligence.",
+     "target": "Deepseek-coder-v2：打破闭源模型在代码智能领域的壁垒。",
+     "from": 233,
+     "to": 318,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.2259,
+       "y0": 0.4922,
+       "x1": 0.884,
+       "y1": 0.5052
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5066,
+       "x1": 0.1945,
+       "y1": 0.5213
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "CoRR, abs/2406.11931, 2024a.",
+     "target": "CoRR, abs/2406.11931, 2024a。",
+     "from": 319,
+     "to": 347,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.2041,
+       "y0": 0.5066,
+       "x1": 0.4712,
+       "y1": 0.5213
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv。",
+     "from": 348,
+     "to": 383,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.4808,
+       "y0": 0.5066,
+       "x1": 0.8147,
+       "y1": 0.5213
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "2406.11 931 .",
+     "target": "2406.11 931 。",
+     "from": 383,
+     "to": 396,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.8147,
+       "y0": 0.5066,
+       "x1": 0.8815,
+       "y1": 0.5213
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5227,
+       "x1": 0.1736,
+       "y1": 0.5374
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 24,
+   "line_to": 27,
+   "char_start": 1764,
+   "char_end": 2088,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5504,
+    "x1": 0.8884,
+    "y1": 0.6216
+   },
+   "size": 10.9,
+   "source": "DeepSeek-AI. Deepseek LLM: scaling open-source language models with longtermism. CoRR, abs/2401.02954, 2024b. URL https://doi.org/10.48550/arXiv. 2401.02954 . DeepSeek-AI. Deepseek-v2: A strong, economical, and efficient mixture-of-experts language model. CoRR, abs/2405.04434, 2024c. URL https://doi.org/10.48550/arXiv. 2405.",
+   "target": "DeepSeek-AI。\nDeepseek LLM：以长期主义扩展开源语言模型。\nCoRR, abs/2401.02954, 2024b。\nURL https://doi.org/10.48550/arXiv.\n2401.02954 .\nDeepSeek-AI。\nDeepseek-v2：一个强大、经济且高效的混合专家语言模型。\nCoRR, abs/2405.04434, 2024c。\nURL https://doi.org/10.48550/arXiv.\n2405.",
+   "sentences": [
+    {
+     "i": 10,
+     "source": "DeepSeek-AI.",
+     "target": "DeepSeek-AI。",
+     "from": 397,
+     "to": 409,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5504,
+       "x1": 0.2256,
+       "y1": 0.5634
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "Deepseek LLM: scaling open-source language models with longtermism.",
+     "target": "Deepseek LLM：以长期主义扩展开源语言模型。",
+     "from": 410,
+     "to": 477,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.2345,
+       "y0": 0.5504,
+       "x1": 0.8299,
+       "y1": 0.5634
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "source": "CoRR, abs/2401.02954, 2024b.",
+     "target": "CoRR, abs/2401.02954, 2024b。",
+     "from": 478,
+     "to": 506,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.8388,
+       "y0": 0.5504,
+       "x1": 0.8832,
+       "y1": 0.5634
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5647,
+       "x1": 0.3488,
+       "y1": 0.5795
+      }
+     ]
+    },
+    {
+     "i": 13,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv.",
+     "from": 507,
+     "to": 542,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.3585,
+       "y0": 0.5647,
+       "x1": 0.695,
+       "y1": 0.5795
+      }
+     ]
+    },
+    {
+     "i": 14,
+     "source": "2401.02954 .",
+     "target": "2401.02954 .",
+     "from": 542,
+     "to": 554,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.695,
+       "y0": 0.5647,
+       "x1": 0.8104,
+       "y1": 0.5795
+      }
+     ]
+    },
+    {
+     "i": 15,
+     "source": "DeepSeek-AI.",
+     "target": "DeepSeek-AI。",
+     "from": 555,
+     "to": 567,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5925,
+       "x1": 0.2217,
+       "y1": 0.6055
+      }
+     ]
+    },
+    {
+     "i": 16,
+     "source": "Deepseek-v2: A strong, economical, and efficient mixture-of-experts language model.",
+     "target": "Deepseek-v2：一个强大、经济且高效的混合专家语言模型。",
+     "from": 568,
+     "to": 651,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.2303,
+       "y0": 0.5925,
+       "x1": 0.881,
+       "y1": 0.6055
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6068,
+       "x1": 0.1966,
+       "y1": 0.6216
+      }
+     ]
+    },
+    {
+     "i": 17,
+     "source": "CoRR, abs/2405.04434, 2024c.",
+     "target": "CoRR, abs/2405.04434, 2024c。",
+     "from": 652,
+     "to": 680,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.2065,
+       "y0": 0.6068,
+       "x1": 0.4832,
+       "y1": 0.6216
+      }
+     ]
+    },
+    {
+     "i": 18,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv.",
+     "from": 681,
+     "to": 716,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.4931,
+       "y0": 0.6068,
+       "x1": 0.839,
+       "y1": 0.6216
+      }
+     ]
+    },
+    {
+     "i": 19,
+     "source": "2405.",
+     "target": "2405.",
+     "from": 716,
+     "to": 721,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.839,
+       "y0": 0.6068,
+       "x1": 0.8884,
+       "y1": 0.6216
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 28,
+   "line_to": 31,
+   "char_start": 2091,
+   "char_end": 2297,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6229,
+    "x1": 0.8837,
+    "y1": 0.6959
+   },
+   "size": 10.9,
+   "source": "04434 . T. Dettmers, M. Lewis, Y. Belkada, and L. Zettlemoyer. Gpt3. int8 (): 8-bit matrix multiplication for transformers at scale. Advances in Neural Information Processing Systems, 35:30318– 30332, 2022.",
+   "target": "04434 .\nT. Dettmers、M. Lewis、Y. Belkada 和 L. Zettlemoyer。\nGpt3.\nint8 ()：面向大规模 Transformer 的 8 位矩阵乘法。\nAdvances in Neural Information Processing Systems, 35:30318– 30332, 2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "04434 .",
+     "target": "04434 .",
+     "from": 0,
+     "to": 7,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.6229,
+       "x1": 0.1948,
+       "y1": 0.6377
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "T. Dettmers, M. Lewis, Y. Belkada, and L. Zettlemoyer.",
+     "target": "T. Dettmers、M. Lewis、Y. Belkada 和 L. Zettlemoyer。",
+     "from": 8,
+     "to": 62,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6507,
+       "x1": 0.5432,
+       "y1": 0.6637
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Gpt3.",
+     "target": "Gpt3.",
+     "from": 63,
+     "to": 68,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.5511,
+       "y0": 0.6507,
+       "x1": 0.5903,
+       "y1": 0.6637
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "int8 (): 8-bit matrix multiplication for transformers at scale.",
+     "target": "int8 ()：面向大规模 Transformer 的 8 位矩阵乘法。",
+     "from": 69,
+     "to": 132,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.5982,
+       "y0": 0.6507,
+       "x1": 0.881,
+       "y1": 0.6637
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6668,
+       "x1": 0.3604,
+       "y1": 0.6798
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Advances in Neural Information Processing Systems, 35:30318– 30332, 2022.",
+     "target": "Advances in Neural Information Processing Systems, 35:30318– 30332, 2022。",
+     "from": 133,
+     "to": 206,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.3689,
+       "y0": 0.6668,
+       "x1": 0.8837,
+       "y1": 0.6798
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6829,
+       "x1": 0.2335,
+       "y1": 0.6959
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "reference",
+   "col": -1,
+   "order": 6,
+   "line_from": 32,
+   "line_to": 33,
+   "char_start": 2298,
+   "char_end": 2456,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7089,
+    "x1": 0.881,
+    "y1": 0.738
+   },
+   "size": 10.9,
+   "source": "H. Ding, Z. Wang, G. Paolini, V. Kumar, A. Deoras, D. Roth, and S. Soatto. Fewer truncations improve language modeling. arXiv preprint arXiv:2404.10830, 2024.",
+   "target": "H. Ding、Z. Wang、G. Paolini、V. Kumar、A. Deoras、D. Roth 和 S. Soatto。\n更少的截断可改进语言建模。\narXiv preprint arXiv:2404.10830, 2024。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "H. Ding, Z. Wang, G. Paolini, V. Kumar, A. Deoras, D. Roth, and S. Soatto.",
+     "target": "H. Ding、Z. Wang、G. Paolini、V. Kumar、A. Deoras、D. Roth 和 S. Soatto。",
+     "from": 0,
+     "to": 74,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7089,
+       "x1": 0.7319,
+       "y1": 0.7219
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Fewer truncations improve language modeling.",
+     "target": "更少的截断可改进语言建模。",
+     "from": 75,
+     "to": 119,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.7402,
+       "y0": 0.7089,
+       "x1": 0.881,
+       "y1": 0.7219
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.725,
+       "x1": 0.3564,
+       "y1": 0.738
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2404.10830, 2024.",
+     "target": "arXiv preprint arXiv:2404.10830, 2024。",
+     "from": 120,
+     "to": 158,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.3648,
+       "y0": 0.725,
+       "x1": 0.6851,
+       "y1": 0.738
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "reference",
+   "col": -1,
+   "order": 7,
+   "line_from": 34,
+   "line_to": 42,
+   "char_start": 2457,
+   "char_end": 3201,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.751,
+    "x1": 0.884,
+    "y1": 0.9026
+   },
+   "size": 10.9,
+   "source": "D. Dua, Y. Wang, P. Dasigi, G. Stanovsky, S. Singh, and M. Gardner. DROP: A reading comprehension benchmark requiring discrete reasoning over paragraphs. In J. Burstein, C. Doran, and T. Solorio, editors, Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA, June 2-7, 2019, Volume 1 (Long and Short Papers), pages 2368– 2378. Association for Computational Linguistics, 2019. doi: 10.18653/V1/N19-1246. URL https://doi.org/10.18653/v1/n19-1246. Y. Dubois, B. Galambosi, P. Liang, and T. B. Hashimoto. Length-controlled alpacaeval: A simple way to debias automatic evaluators. arXiv preprint arXiv:2404.04475, 2024.",
+   "target": "D. Dua、Y. Wang、P. Dasigi、G. Stanovsky、S. Singh 和 M. Gardner。\nDROP：一个需要对段落进行离散推理的阅读理解基准测试。\nIn J. Burstein, C. Doran, and T. Solorio, editors, Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA, June 2-7, 2019, Volume 1 (Long and Short Papers), pages 2368– 2378.\nAssociation for Computational Linguistics, 2019.\ndoi: 10.18653/V1/N19-1246.\nURL https://doi.org/10.18653/v1/n19-1246.\nY. Dubois, B. Galambosi, P. Liang, and T. B. Hashimoto.\n长度控制的 alpacaeval：一种消除自动评估器偏差的简单方法。\narXiv preprint arXiv:2404.04475, 2024.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "D. Dua, Y. Wang, P. Dasigi, G. Stanovsky, S. Singh, and M. Gardner.",
+     "target": "D. Dua、Y. Wang、P. Dasigi、G. Stanovsky、S. Singh 和 M. Gardner。",
+     "from": 0,
+     "to": 67,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.751,
+       "x1": 0.6822,
+       "y1": 0.764
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "DROP: A reading comprehension benchmark requiring discrete reasoning over paragraphs.",
+     "target": "DROP：一个需要对段落进行离散推理的阅读理解基准测试。",
+     "from": 68,
+     "to": 153,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.6906,
+       "y0": 0.751,
+       "x1": 0.884,
+       "y1": 0.764
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7671,
+       "x1": 0.6411,
+       "y1": 0.7801
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In J. Burstein, C. Doran, and T. Solorio, editors, Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA, June 2-7, 2019, Volume 1 (Long and Short Papers), pages 2368– 2378.",
+     "target": "In J. Burstein, C. Doran, and T. Solorio, editors, Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA, June 2-7, 2019, Volume 1 (Long and Short Papers), pages 2368– 2378.",
+     "from": 154,
+     "to": 454,
+     "line_from": 35,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.6491,
+       "y0": 0.7671,
+       "x1": 0.881,
+       "y1": 0.7801
+      },
+      {
+       "x0": 0.1367,
+       "y0": 0.7832,
+       "x1": 0.881,
+       "y1": 0.7962
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7993,
+       "x1": 0.8815,
+       "y1": 0.8123
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8154,
+       "x1": 0.8837,
+       "y1": 0.8284
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8315,
+       "x1": 0.1811,
+       "y1": 0.8445
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Association for Computational Linguistics, 2019.",
+     "target": "Association for Computational Linguistics, 2019.",
+     "from": 455,
+     "to": 503,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1898,
+       "y0": 0.8315,
+       "x1": 0.6101,
+       "y1": 0.8445
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "doi: 10.18653/V1/N19-1246.",
+     "target": "doi: 10.18653/V1/N19-1246.",
+     "from": 504,
+     "to": 530,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.6188,
+       "y0": 0.8315,
+       "x1": 0.8465,
+       "y1": 0.8445
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://doi.org/10.18653/v1/n19-1246.",
+     "target": "URL https://doi.org/10.18653/v1/n19-1246.",
+     "from": 531,
+     "to": 572,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.8552,
+       "y0": 0.8315,
+       "x1": 0.8815,
+       "y1": 0.8445
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8458,
+       "x1": 0.5237,
+       "y1": 0.8605
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Y. Dubois, B. Galambosi, P. Liang, and T. B. Hashimoto.",
+     "target": "Y. Dubois, B. Galambosi, P. Liang, and T. B. Hashimoto.",
+     "from": 573,
+     "to": 628,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8736,
+       "x1": 0.5649,
+       "y1": 0.8865
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Length-controlled alpacaeval: A simple way to debias automatic evaluators.",
+     "target": "长度控制的 alpacaeval：一种消除自动评估器偏差的简单方法。",
+     "from": 629,
+     "to": 703,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.573,
+       "y0": 0.8736,
+       "x1": 0.881,
+       "y1": 0.8865
+      },
+      {
+       "x0": 0.1365,
+       "y0": 0.8897,
+       "x1": 0.4226,
+       "y1": 0.9026
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "arXiv preprint arXiv:2404.04475, 2024.",
+     "target": "arXiv preprint arXiv:2404.04475, 2024.",
+     "from": 704,
+     "to": 742,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.4308,
+       "y0": 0.8897,
+       "x1": 0.7415,
+       "y1": 0.9026
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 8,
+  "translated": 8,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 56,
+  "sentences_translated": 56,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

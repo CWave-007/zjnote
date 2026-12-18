@@ -1,0 +1,39 @@
+zjnote — third-party notices
+============================
+
+v1.53.0（L1-B）许可说明 / License posture
+==========================================
+- zjnote 原创代码：MIT（见 LICENSE；Copyright (c) 2026 Bowen Chen）。
+- zjnote 阅读器（zjnote/reading、labs-reading）与组合分发（离线包/zip，含 PyMuPDF）：**AGPL-3.0-or-later**
+  （见 LICENSE-AGPL-3.0-or-later.txt）。MIT 代码允许与 AGPL 组合；组合物按 AGPL 履行义务：
+  随附 AGPL 文本与源码/源码提供；AGPL §13 网络交互源码提供；不得附加额外限制。
+- 不再宣称 MIT-only：`pip install zjnote` / 离线 zip / 含 labs-reading 的模块组合均为 AGPL 组合分发。
+- 其他独立 `labs-*` 模块（core/llm/rag/ingest/...）可保持 MIT；与 labs-reading/离线包组合时按 AGPL 组合使用。
+- 商业/闭源分发：如需保留非 AGPL 条款，请向 Artifex 获取 PyMuPDF 商业许可（本仓不代售）。
+本文件不是法律意见；公开发布前请做合规复核。
+
+This project bundles no third-party source code; it depends on the following packages at runtime.
+License names are the ones declared by each project (see their repositories for the authoritative text).
+
+Python runtime dependencies (installed by the user, not vendored):
+- fastapi            MIT
+- uvicorn            BSD-3-Clause
+- pdfplumber         MIT        (layout / character boxes)
+- pypdfium2          Apache-2.0 OR BSD-3-Clause  (page & figure rendering)
+- pypdf              BSD-3-Clause (plain-text fallback)
+
+Optional / development:
+- pytest             MIT
+- ruff               MIT
+- pywebview          BSD-3-Clause (desktop shell, optional extra)
+
+v1.53.0（L1-B）随包/随发行依赖：
+- PyMuPDF (import name `fitz`)  **AGPL-3.0-or-later**（或 Artifex 商业许可）— 图区真值层/高保真读取；
+  离线包随 `wheels/pymupdf-*.whl`、`licenses/` 与 `LICENSE-AGPL-3.0-or-later.txt`；源码见
+  https://github.com/pymupdf/PyMuPDF 与离线包内源码。
+  **v1.53.0 L1-B**: PyMuPDF 不再是可选依赖；它是 `labs-reading` 与离线包的核心依赖，
+  随包分发；组合分发按 AGPL-3.0-or-later。`zjnote/reading/pdfsrc.py` 仍是唯一直接 import 点
+  （集中边界便于审计；缺失时仍保留降级路径用于开发/容错）。
+
+Data: the repository ships **no** PDFs, no paper corpus and no user notes.
+`papers/`, `data/`, `new/`, `index/`, `bib/` are runtime/user data and are git-ignored.

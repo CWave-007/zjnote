@@ -1,0 +1,161 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "terms": {
+  "Transformer": {
+   "zh": "Transformer",
+   "note": "完全基于注意力机制的新型网络架构"
+  },
+  "sequence transduction": {
+   "zh": "序列转换",
+   "note": "将输入序列映射为输出序列的任务"
+  },
+  "recurrent neural network": {
+   "zh": "循环神经网络",
+   "note": "按序列顺序处理数据的神经网络"
+  },
+  "convolutional neural network": {
+   "zh": "卷积神经网络",
+   "note": "用卷积核提取局部特征的神经网络"
+  },
+  "encoder": {
+   "zh": "编码器",
+   "note": "将输入序列编码为表示的网络部分"
+  },
+  "decoder": {
+   "zh": "解码器",
+   "note": "根据编码表示生成输出序列的网络部分"
+  },
+  "attention mechanism": {
+   "zh": "注意力机制",
+   "note": "对序列不同位置分配权重的建模方法"
+  },
+  "BLEU": {
+   "zh": "BLEU",
+   "note": "机器翻译质量的常用自动评价指标"
+  },
+  "WMT 2014": {
+   "zh": "WMT 2014",
+   "note": "2014年机器翻译研讨会评测数据集"
+  },
+  "ensemble": {
+   "zh": "集成模型",
+   "note": "组合多个模型输出以提升效果的方法"
+  },
+  "state-of-the-art": {
+   "zh": "当前最优",
+   "note": "该任务上已报道的最好性能"
+  },
+  "constituency parsing": {
+   "zh": "成分句法分析",
+   "note": "分析句子成分层次结构的任务"
+  },
+  "self-attention": {
+   "zh": "自注意力",
+   "note": "同一序列内部各位置间的注意力机制"
+  },
+  "scaled dot-product attention": {
+   "zh": "缩放点积注意力",
+   "note": "用点积计算相似度并缩放的注意力"
+  },
+  "multi-head attention": {
+   "zh": "多头注意力",
+   "note": "并行执行多组注意力的机制"
+  },
+  "position representation": {
+   "zh": "位置表示",
+   "note": "编码序列位置信息的表示方式"
+  },
+  "tensor2tensor": {
+   "zh": "tensor2tensor",
+   "note": "Google开发的序列建模代码库"
+  },
+  "long short-term memory": {
+   "zh": "长短期记忆",
+   "note": "带门控机制的循环神经网络单元"
+  },
+  "gated recurrent neural network": {
+   "zh": "门控循环神经网络",
+   "note": "用门控控制信息流动的循环网络"
+  },
+  "sequence modeling": {
+   "zh": "序列建模",
+   "note": "对序列数据分布进行建模的任务"
+  },
+  "language modeling": {
+   "zh": "语言建模",
+   "note": "预测序列中下一个词的概率建模"
+  },
+  "machine translation": {
+   "zh": "机器翻译",
+   "note": "自动将一种语言翻译为另一种语言"
+  },
+  "encoder-decoder architecture": {
+   "zh": "编码器-解码器架构",
+   "note": "先编码输入再解码输出的整体结构"
+  },
+  "hidden state": {
+   "zh": "隐藏状态",
+   "note": "网络内部维护的序列表示向量"
+  },
+  "parallelization": {
+   "zh": "并行化",
+   "note": "同时计算多个运算以加速训练"
+  },
+  "factorization tricks": {
+   "zh": "因子分解技巧",
+   "note": "分解计算以提升效率的方法"
+  },
+  "conditional computation": {
+   "zh": "条件计算",
+   "note": "按输入动态决定计算路径的方法"
+  },
+  "Extended Neural GPU": {
+   "zh": "扩展神经GPU",
+   "note": "用卷积并行计算表示的模型"
+  },
+  "ByteNet": {
+   "zh": "ByteNet",
+   "note": "基于卷积的字节级序列转换模型"
+  },
+  "ConvS2S": {
+   "zh": "ConvS2S",
+   "note": "基于卷积的序列到序列模型"
+  },
+  "intra-attention": {
+   "zh": "内部注意力",
+   "note": "自注意力的另一种称呼"
+  },
+  "reading comprehension": {
+   "zh": "阅读理解",
+   "note": "根据文本回答问题的任务"
+  },
+  "abstractive summarization": {
+   "zh": "生成式摘要",
+   "note": "用新语句概括原文的摘要任务"
+  },
+  "textual entailment": {
+   "zh": "文本蕴含",
+   "note": "判断两文本间推理关系的任务"
+  },
+  "end-to-end memory network": {
+   "zh": "端到端记忆网络",
+   "note": "带可读写记忆模块的神经网络"
+  },
+  "question answering": {
+   "zh": "问答",
+   "note": "根据给定材料回答问题的任务"
+  },
+  "effective resolution": {
+   "zh": "有效分辨率",
+   "note": "注意力加权平均导致的位置精度"
+  },
+  "P100 GPU": {
+   "zh": "P100 GPU",
+   "note": "NVIDIA推出的高性能计算显卡"
+  }
+ },
+ "model": "deepseek-flash",
+ "at": "2026-11-23T16:09:23",
+ "prompt_version": "docterms.v1",
+ "updated_at": "2026-11-23T16:09:23"
+}

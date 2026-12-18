@@ -1,0 +1,252 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 19,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.186,
+  "gutter_score": 3.231,
+  "signals": {
+   "seg_ratio": 0.186,
+   "scan": 3.231,
+   "gutter_word": 0.405,
+   "gutter_body": null,
+   "gutter_scan": 0.39,
+   "source": "page"
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 168,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.118,
+    "x1": 0.8262,
+    "y1": 0.1445
+   },
+   "size": 10.0,
+   "source": "Table 11: Zero-shot pass@1 (%) performance on the HUMAN EVAL P ACK (synthesize) benchmark. The baseline results are partly from OCTO P ACK (Muennighoff et al., 2023).",
+   "target": "表 11：在 HUMAN EVAL P ACK（synthesize）基准上的零样本 pass@1（%）性能。\n基线结果部分来自 OCTO P ACK（Muennighoff et al., 2023）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 11: Zero-shot pass@1 (%) performance on the HUMAN EVAL P ACK (synthesize) benchmark.",
+     "target": "表 11：在 HUMAN EVAL P ACK（synthesize）基准上的零样本 pass@1（%）性能。",
+     "from": 0,
+     "to": 90,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.118,
+       "x1": 0.8262,
+       "y1": 0.1306
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1318,
+       "x1": 0.2099,
+       "y1": 0.1445
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The baseline results are partly from OCTO P ACK (Muennighoff et al., 2023).",
+     "target": "基线结果部分来自 OCTO P ACK（Muennighoff et al., 2023）。",
+     "from": 91,
+     "to": 166,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.2166,
+       "y0": 0.1318,
+       "x1": 0.7182,
+       "y1": 0.1445
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.21075429480060254,
+    "y0": 0.1505,
+    "x1": 0.7894,
+    "y1": 0.4857
+   },
+   "size": 10.0,
+   "source": "Model Params Programming Language\nPython JavaScript Java Go C++ Rust\nProprietary models\nGPT-4 - 86.6 82.9 81.7 72.6 78.7 67.1 78.3\nOpen-source models\nInstructCodeT5+ 16B 37.0 18.9 17.4 9.5 19.8 0.3 17.1\nStarChat-β 15B 33.5 31.4 26.7 25.5 26.6 14.0 26.3\nStarCoder 15B 33.6 30.8 30.2 17.6 31.6 21.8 27.6\nCodeGeeX2 6B 35.9 32.2 30.8 22.5 29.3 18.1 28.1\nOCTOGEEX 6B 44.7 33.8 36.9 21.9 32.3 15.7 30.9\nOCTOCODER 15B 46.2 39.2 38.2 30.4 35.6 23.4 35.5\nWizardCoder 15B 59.8 49.5 36.1 36.4 40.9 20.2 40.5\nQWEN-CHAT 14B 7B 43.9 37.2 38.4 23.2 42.7 32.9 34.1 20.7 24.4 22.0 18.9 9.1 33.7 24.2\nCODE-QWEN 14B 7B 45.1 40.2 51.8 40.4 57.3 40.2 39.6 26.2 18.2 20.7 20.7 15.8 38.8 30.6\nCODE-QWEN-CHAT 14B 7B 43.3 66.4 41.5 58.5 49.4 56.1 29.3 47.6 32.9 54.2 20.1 28.7 36.1 51.9",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b79",
+   "role": "caption",
+   "col": -1,
+   "order": 2,
+   "line_from": 142,
+   "line_to": 144,
+   "char_start": 948,
+   "char_end": 1169,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.5299,
+    "x1": 0.8235,
+    "y1": 0.5702
+   },
+   "size": 10.0,
+   "source": "Table 12: Results of models on mathematical reasoning . We report the accuracy of QWEN for all benchmarks using greedy decoding. For MATH, we are reporting QWEN ’s performances on the test set from Lightman et al. (2023).",
+   "target": "表 12：各模型在数学推理上的结果。\n我们报告 QWEN 在所有基准上使用贪心解码的准确率。\n对于 MATH，我们报告 QWEN 在 Lightman et al. (2023) 测试集上的表现。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 12: Results of models on mathematical reasoning .",
+     "target": "表 12：各模型在数学推理上的结果。",
+     "from": 0,
+     "to": 55,
+     "line_from": 142,
+     "line_to": 142,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.5299,
+       "x1": 0.5549,
+       "y1": 0.5426
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We report the accuracy of QWEN for all benchmarks using greedy decoding.",
+     "target": "我们报告 QWEN 在所有基准上使用贪心解码的准确率。",
+     "from": 56,
+     "to": 128,
+     "line_from": 142,
+     "line_to": 143,
+     "rects": [
+      {
+       "x0": 0.5617,
+       "y0": 0.5299,
+       "x1": 0.8235,
+       "y1": 0.5426
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5438,
+       "x1": 0.4061,
+       "y1": 0.5564
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "For MATH, we are reporting QWEN ’s performances on the test set from Lightman et al. (2023).",
+     "target": "对于 MATH，我们报告 QWEN 在 Lightman et al. (2023) 测试集上的表现。",
+     "from": 129,
+     "to": 221,
+     "line_from": 143,
+     "line_to": 144,
+     "rects": [
+      {
+       "x0": 0.413,
+       "y0": 0.5438,
+       "x1": 0.8235,
+       "y1": 0.5564
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5576,
+       "x1": 0.3849,
+       "y1": 0.5702
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t1",
+   "role": "table",
+   "col": -1,
+   "order": 3,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.2581,
+    "y0": 0.5762,
+    "x1": 0.7419,
+    "y1": 0.9022
+   },
+   "size": 10.0,
+   "source": "Model | Params | GSM8K Proprietary models | MATH | Math401 | Math23K\nGPT-4 | - | 92.0 | 42.5 | 83.5 | 74.0\nGPT-3.5 | - | 80.8 | 34.1 | 75.1 | 60.0\n | 8B | 16.2 | 14.1 | - | -\nMinerva | 62B | 52.4 | 27.6 | - | -\n | 540B | 58.8 | 33.6 | - | -\n |  | Open-source models\n | 7B | 46.5 | 5.2 | - | -\nLLaMA-1 RFT\n | 13B | 52.1 | 5.1 | - | -\n | 7B | 54.9 | 10.7 | - | -\nWizardMath | 13B | 63.9 | 14.0 | - | -\n | 70B | 81.6 | 22.7 | - | -\n | 7B | 59.7 | 13.0 | - | -\nGAIRMath-Abel | 13B | 66.4 | 17.3 | - | -\n | 70B | 83.6 | 28.3 | - | -\n | 7B | 50.3 | 6.8 | 57.4 | 51.2\nQWEN-CHAT\n | 14B | 60.1 | 18.4 | 70.1 | 67.0\n | 7B | 62.5 | 17.2 | 80.8 | 75.4\nMATH-QWEN-CHAT\n | 14B | 69.8 | 24.2 | 85.0 | 78.4",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  }
+ ],
+ "stats": {
+  "blocks": 4,
+  "translated": 2,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 0,
+  "sentences": 5,
+  "sentences_translated": 5,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

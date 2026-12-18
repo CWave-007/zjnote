@@ -1,0 +1,56 @@
+{
+ "determinism": "连跑两次九类 digest 全部一致（第四十七轮批 0 实测）",
+ "how": "python3 scripts/round47_snapshot.py --take（子集模式：S1 24 页 / S5 6 个切片 / 其余全量）",
+ "note": "S1 24 页 / S5 6 切片 / 其余全量；version 字段与字符串里的版本号都不参与比对（快照与发版解耦，改版本号不需要重取基线）。S7a/S7b 于 R48-P0-2 重取基线：新增动态状态量归一化（today_*/llm_calls/llm_cache/survey_runs/jobs/is_new/day 等 → 固定占位），旧 digest s7_api=4796bf9f43e84a17974cbe116c0144ea、s7_cli=866725d9abe1bc766dfcffccb510d170。S7c 于 R48-P1-2a 重取基线：登记 cite._CACHE / figbind._TITLE_CACHE 两个有界缓存（count 20→22），旧 digest 7273b1ba1729572d80fb687825320bfa. S7a/S7b 于 R48-P1 收口后**受控重取**（2026-12-07，lead 逐条归类后决定）：① S7a 差异仅 `/` 与 `/api/v1/health`（前端 web/js 改动→build id 变化）与 `/api/openapi.json`（P1-6 给 POST /survey/runs/cleanup 增加 dry_run/confirm/archive 参数）；② S7b 差异来自快照器新增的表格留白归一化（`_normalize_table_padding`：路径长度决定列宽，沙箱换盘后必然不同——属排版不是行为）；③ 快照器同时加固：S7a 请求超时 30→90s + 重试一次（避免把慢误判成 ERR）、沙箱改工作区盘 + pristine 校验/并发锁。旧 digest：s7_api=980889f1a5509e3b1fa1833e2a6ae531、s7_cli=75f4a6c04f745dcb392742819ea6d00d、s7_meminfo=753f2f86736a2605958d7eea4e12b02a（未变）。S7a/S7b/S7c 于 R48-P2 冻结时**受控重取**（2026-12-08）：① S7a 新增路由 `/api/v1/doc/terms/status`（47 项）与前端 build id 变化（首屏翻译/图内文字预取）；② S7b digest 未变；③ S7c meminfo 登记表 22→24（新增 figures._LLM_GATE 并发闸门、docterms._ASYNC_JOBS 有界任务表）。版本升到 1.46.0（快照内版本号已归一化）。旧 digest：s7_api=1b6d5417765ef5750045381ba0c70ab2、s7_cli=975bd95049b93e3083442db0354f1df9、s7_meminfo=753f2f86736a2605958d7eea4e12b02a。发布提交后 source_commit 会更新为冻结提交（仅 MANIFEST 变化的收尾提交；发布审计 E-05 已相应放宽为'祖先 + 仅清单变更'）。R48 最终复验（2026-12-08 06:5x）：① S3 受控重取——P1-10 已按 PDF 首页/Crossref 三源自证回填 3 篇真实作者（原为「[作者缺失]」），属数据修正；② S7a 受控重取——P6 审查修复（图内文字预览不落盘、全局 LLM 并发闸门 ≤4、persist=False 跨线程只读）与前端 build id 变化；③ S7b/S7c 未变。旧 digest：s3_cite=4368d18e70c93adccb2008c843e05eaa、s7_api=2135822b5551767c503dd77ce4477ecc。发布收口：source_commit 记录为**产品代码冻结提交** `53e65c2bab`（v1.46.0 代码定格；其后的提交只含子仓生成物/冻结清单/审计脚本/文档等非产品内容——发布审计 E-04/E-05/T-01 按'源提交为 tag 祖先且差异仅非产品文件'口径校验，见 scripts/r48_release_audit.py）。 B1-14 检索预算回归修复后**受控复核**（2026-12-09）：`round47_snapshot.py --take --only s4` 重取后 S4 digest = 90f79b4a3bd394e68912b2aca52dc734，与既有基线**完全相同**（24 项）⇒ 3 条 query（all-to-all collective communication / mixture of experts routing / paged attention kv cache）已从\"超预算返回空\"恢复为原结果；`--check --only s4` → 全部一致（CHECK_RC=0）。基线文件未改动（重取只差 `sec` 计时字段，已回滚）。口径说明：检索预算降级语义 = 超预算时**回退完整旧查询**（结果与 legacy 逐条一致，仅标 degraded）+ 冷/热分档（首查 30 s / 热 5 s，env `ZJNOTE_SEARCH_BUDGET_FIRST_S`/`ZJNOTE_SEARCH_BUDGET_S` 可调）+ 可选启动预热（`ZJNOTE_SEARCH_WARM=0` 关）。证据：`.work/r50/analysis/b1-14-budget-regression.md`、`.work/r50/evidence/b1-14-s4-snapshot.log`。 ｜ R50-v1.47.0 受控重取（2026-12-09 02:0x，沙箱用当前真库重建 pristine，逐类人工归类后决定）：① S1 30 页 digest 16a3a4b4…→ec5c3008…：库内容变化（用户重导入/删除导致文档集变化）+ 两篇 <98% 页覆盖文档重抽（CNKI 28→88 页、DeepSeek 报告 0→53 页），非代码回归；② S3 1466 篇 digest 9faff3e4…→62db2185…：B2-05 引用按类型（thesis/book/report 分支 + 禁 arXiv 兜底串；paper 类 98.12% 逐字节一致，33 篇变化全是被禁串）；③ S5 6 切片 digest 34292c0e…→808ec203…：引用/切片数据随上述变化（人工抽检无正文结构退化）；④ S7a 47 项 digest 2fb908e4…→533eec35…：新增 API 字段/端点（doc_type/meta_status/publisher/degree/advisor/isbn、PATCH /api/v1/paper/meta、health.migrations、search/ask.degraded、figures.terms_sig）；⑤ S7b 34 项 digest 975bd950…→64693ae8…：新增 CLI 子命令（meta backfill / translate all|stale）；⑥ S7c 24 项 digest 753f2f86…→ade538fc…：登记新增有界缓存/闸门（retrieve 共享只读连接与 FTS 预算、docterms 建模锁等）。S4 未变（90f79b4a…，B1-14 修复后与回归前基线一致）。旧文件可用 git 恢复；重取脚本 `scripts/round47_snapshot.py --take --only <类>`。 ｜ S4 于 2026-12-09 04:35 受控重取（90f79b4a…→e61174f1…）：真库重抽 2 篇 + 页覆盖普查后 chunks 变化导致检索命中/文本摘要变化；B1-14 已证检索结果与 legacy 路径逐条一致（超预算不丢结果），非回归。 ｜ S7b 于 2026-12-09 09:39 受控重取（64693ae8…→ab9da0f2…）：gold 门真实化后 `qa gold --help` 增加 --build/--reason 参数与说明；同次 S7a/S7c 复算 digest 未变（3a063674…/ade538fc…），确认只有 CLI 帮助文本变化。 ｜ S7a 于 2026-12-10 14:41 受控重取（3a063674…→cf3c0ac6…）：v1.48.0 版本号四处一致（1.47.0→1.48.0）使 `/` 页面内嵌版本串字节变化（同为 27833 bytes，hash 不同）+ 前端 papers/api/app 与 css 的预期改动；S7b/S7c 同批复算未变（ab9da0f2…/ade538fc…），S4/S6 亦未变。 ｜ v1.49.0 前端改版受控重取（2026-12-12，lead 逐条归类）：① S7a：`/` HTML 字节变化（新增健康点/页面标题/状态区，27833→29044 bytes）+ build hash 已归一化（`build`→`<build>`）；其余 7 项差异全部是库内文档增长（1466→1524，`/api/v1/papers`、cache/doctor/health 数据面）非 API 形状变化；② S4：真库文档数 1466→1524 导致 BM25 IDF 全局位移（24 条 query 命中文档相同、仅 score 变化），检索代码零改动；③ S7b：CLI 输出随文档数/构建号变化；④ 旧 digest s4=e61174f1…、s7_api=cf3c0ac6…、s7_cli=ab9da0f2…；证据 `.work/r53/evidence/P8-01/{s7-check.log,equiv.log}`。 ｜ v1.49.0 版本号 1.48→1.49 后 S7a `/` 页面内嵌版本串/hash 变化 + 库内 cache/papers 内容变化，受控重取（2026-12-12，lead 批准）。 ｜ 最终视觉/数据收口后 S4 再取一次（qa 门禁写库导致 BM25 语料变化，2026-12-12）。",
+ "sections": {
+  "s1_layout": {
+   "count": 30,
+   "digest": "b8282cd198518aa129b2a351451579f5",
+   "kind": "S1"
+  },
+  "s2_classify": {
+   "count": 1524,
+   "digest": "d4ea2ec6973cc1a82c4b09983a16d15e",
+   "kind": "S2"
+  },
+  "s3_cite": {
+   "count": 1524,
+   "digest": "d9e8c3a6e87a9f23aefaf4d3c71f28db",
+   "kind": "S3"
+  },
+  "s4_retrieve": {
+   "count": 24,
+   "digest": "0bd03b3f2d2a56c84165f7bfb384ba94",
+   "kind": "S4"
+  },
+  "s5_survey": {
+   "count": 6,
+   "digest": "a1960d61b111dd38c8f3a915f7714c6e",
+   "kind": "S5"
+  },
+  "s6_recommend": {
+   "count": 25,
+   "digest": "4d7c3f8f7e5e0dedc4c4399d16ca322b",
+   "kind": "S6"
+  },
+  "s7_api": {
+   "count": 49,
+   "digest": "c89379b9fe094bf236c5db5ae37df1a1",
+   "kind": "S7a"
+  },
+  "s7_cli": {
+   "count": 34,
+   "digest": "b405a293d04e6cdcaa9a7ab25a997d02",
+   "kind": "S7b"
+  },
+  "s7_meminfo": {
+   "count": 24,
+   "digest": "ade538fc1b705ac67433095bf1ca9dc8",
+   "kind": "S7c"
+  }
+ },
+ "source_commit": "cb3f58c632c23a692b95e013ba4154bb2b15375c",
+ "taken_at": "2026-12-18T09:11:59",
+ "version": "1.54.0",
+ "updated_at": "2026-12-18T10:41:28"
+}

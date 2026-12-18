@@ -1,0 +1,24 @@
+name: Feature request / 需求
+description: 想要的新能力或交互改进
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你现在的痛点
+      description: 先说"卡在哪一步、为什么要手动兜底"，再说想要什么
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你期望的做法（可多选）
+      placeholder: |
+        A. 界面上加点什么（在哪个页面、哪个位置）
+        B. 命令行加个子命令
+        C. 数据/接口层面的改动
+  - type: textarea
+    id: cost
+    attributes:
+      label: 是否涉及调用模型 / 花钱
+      description: 例如"每次点击会调用 1 次模型（约 5k token）"——这决定我们要不要加开关与预算提示

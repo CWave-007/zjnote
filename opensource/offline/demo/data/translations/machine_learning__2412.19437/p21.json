@@ -1,0 +1,911 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 21,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.093,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.093,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 5,
+   "char_start": 0,
+   "char_end": 515,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1047,
+    "x1": 0.8842,
+    "y1": 0.1981
+   },
+   "size": 10.9,
+   "source": "and truncates bits exceeding this range. The accumulation of addition results into registers also employs 14-bit precision. Our implementation partially mitigates the limitation by accumulating the addition results of 128 FP8 × FP8 multiplications into registers with FP32 precision in the CUDA core. Although helpful in achieving successful FP8 training, it is merely a compromise due to the Hopper architecture’s hardware deficiency in FP8 GEMM accumulation precision. Future chips need to adopt higher precision.",
+   "target": "并截断超出此范围的比特。\n加法结果累加到寄存器同样采用14位精度。\n我们的实现通过在CUDA核心中以FP32精度将128次FP8×FP8乘法的加法结果累加到寄存器，部分缓解了这一限制。\n尽管这有助于实现成功的FP8训练，但由于Hopper架构在FP8 GEMM累加精度上的硬件缺陷，这仅仅是一种折中方案。\n未来的芯片需要采用更高的精度。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "and truncates bits exceeding this range.",
+     "target": "并截断超出此范围的比特。",
+     "from": 0,
+     "to": 40,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.4332,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The accumulation of addition results into registers also employs 14-bit precision.",
+     "target": "加法结果累加到寄存器同样采用14位精度。",
+     "from": 41,
+     "to": 123,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.441,
+       "y0": 0.1047,
+       "x1": 0.8809,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1208,
+       "x1": 0.3195,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Our implementation partially mitigates the limitation by accumulating the addition results of 128 FP8 × FP8 multiplications into registers with FP32 precision in the CUDA core.",
+     "target": "我们的实现通过在CUDA核心中以FP32精度将128次FP8×FP8乘法的加法结果累加到寄存器，部分缓解了这一限制。",
+     "from": 124,
+     "to": 300,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3275,
+       "y0": 0.1208,
+       "x1": 0.8809,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1352,
+       "x1": 0.8809,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.2027,
+       "y1": 0.166
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Although helpful in achieving successful FP8 training, it is merely a compromise due to the Hopper architecture’s hardware deficiency in FP8 GEMM accumulation precision.",
+     "target": "尽管这有助于实现成功的FP8训练，但由于Hopper架构在FP8 GEMM累加精度上的硬件缺陷，这仅仅是一种折中方案。",
+     "from": 301,
+     "to": 470,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.2111,
+       "y0": 0.153,
+       "x1": 0.881,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1691,
+       "x1": 0.8842,
+       "y1": 0.1821
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Future chips need to adopt higher precision.",
+     "target": "未来的芯片需要采用更高的精度。",
+     "from": 471,
+     "to": 515,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1852,
+       "x1": 0.4776,
+       "y1": 0.1981
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 6,
+   "line_to": 16,
+   "char_start": 516,
+   "char_end": 1497,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.2263,
+    "x1": 0.884,
+    "y1": 0.4004
+   },
+   "size": 10.9,
+   "source": "Support for Tile- and Block-Wise Quantization. Current GPUs only support per-tensor quantization, lacking the native support for fine-grained quantization like our tile- and blockwise quantization. In the current implementation, when the 𝑁 𝐶 interval is reached, the partial results will be copied from Tensor Cores to CUDA cores, multiplied by the scaling factors, and added to FP32 registers on CUDA cores. Although the dequantization overhead is significantly mitigated combined with our precise FP32 accumulation strategy, the frequent data movements between Tensor Cores and CUDA cores still limit the computational efficiency. Therefore, we recommend future chips to support fine-grained quantization by enabling Tensor Cores to receive scaling factors and implement MMA with group scaling. In this way, the whole partial sum accumulation and dequantization can be completed directly inside Tensor Cores until the final result is produced, avoiding frequent data movements.",
+   "target": "对Tile级和Block级量化的支持。\n当前GPU仅支持逐张量量化，缺乏对细粒度量化（如我们的Tile级和Block级量化）的原生支持。\n在当前实现中，当达到𝑁 𝐶间隔时，部分结果将从Tensor Core复制到CUDA核心，乘以缩放因子，并累加到CUDA核心上的FP32寄存器中。\n尽管结合我们精确的FP32累加策略，反量化开销得到了显著缓解，但Tensor Core与CUDA核心之间频繁的数据移动仍然限制了计算效率。\n因此，我们建议未来的芯片通过使Tensor Core能够接收缩放因子并实现分组缩放的MMA来支持细粒度量化。\n这样，整个部分和累加与反量化可以直接在Tensor Core内部完成，直到产生最终结果，从而避免频繁的数据移动。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Support for Tile- and Block-Wise Quantization.",
+     "target": "对Tile级和Block级量化的支持。",
+     "from": 0,
+     "to": 46,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2263,
+       "x1": 0.5415,
+       "y1": 0.2395
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Current GPUs only support per-tensor quantization, lacking the native support for fine-grained quantization like our tile- and blockwise quantization.",
+     "target": "当前GPU仅支持逐张量量化，缺乏对细粒度量化（如我们的Tile级和Block级量化）的原生支持。",
+     "from": 47,
+     "to": 197,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.5507,
+       "y0": 0.2263,
+       "x1": 0.8813,
+       "y1": 0.2395
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.2426,
+       "x1": 0.884,
+       "y1": 0.2556
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.2562,
+       "x1": 0.2628,
+       "y1": 0.2717
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In the current implementation, when the 𝑁 𝐶 interval is reached, the partial results will be copied from Tensor Cores to CUDA cores, multiplied by the scaling factors, and added to FP32 registers on CUDA cores.",
+     "target": "在当前实现中，当达到𝑁 𝐶间隔时，部分结果将从Tensor Core复制到CUDA核心，乘以缩放因子，并累加到CUDA核心上的FP32寄存器中。",
+     "from": 198,
+     "to": 408,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.2708,
+       "y0": 0.2562,
+       "x1": 0.8809,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2748,
+       "x1": 0.8809,
+       "y1": 0.2878
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2909,
+       "x1": 0.434,
+       "y1": 0.3038
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Although the dequantization overhead is significantly mitigated combined with our precise FP32 accumulation strategy, the frequent data movements between Tensor Cores and CUDA cores still limit the computational efficiency.",
+     "target": "尽管结合我们精确的FP32累加策略，反量化开销得到了显著缓解，但Tensor Core与CUDA核心之间频繁的数据移动仍然限制了计算效率。",
+     "from": 409,
+     "to": 632,
+     "line_from": 10,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.4423,
+       "y0": 0.2909,
+       "x1": 0.8817,
+       "y1": 0.3038
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.307,
+       "x1": 0.881,
+       "y1": 0.3199
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3231,
+       "x1": 0.7638,
+       "y1": 0.336
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Therefore, we recommend future chips to support fine-grained quantization by enabling Tensor Cores to receive scaling factors and implement MMA with group scaling.",
+     "target": "因此，我们建议未来的芯片通过使Tensor Core能够接收缩放因子并实现分组缩放的MMA来支持细粒度量化。",
+     "from": 633,
+     "to": 796,
+     "line_from": 12,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.7721,
+       "y0": 0.3231,
+       "x1": 0.881,
+       "y1": 0.336
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3392,
+       "x1": 0.881,
+       "y1": 0.3521
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3553,
+       "x1": 0.6242,
+       "y1": 0.3682
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "In this way, the whole partial sum accumulation and dequantization can be completed directly inside Tensor Cores until the final result is produced, avoiding frequent data movements.",
+     "target": "这样，整个部分和累加与反量化可以直接在Tensor Core内部完成，直到产生最终结果，从而避免频繁的数据移动。",
+     "from": 797,
+     "to": 979,
+     "line_from": 14,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.6325,
+       "y0": 0.3553,
+       "x1": 0.8809,
+       "y1": 0.3682
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3714,
+       "x1": 0.8809,
+       "y1": 0.3843
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3875,
+       "x1": 0.6047,
+       "y1": 0.4004
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 17,
+   "line_to": 29,
+   "char_start": 1498,
+   "char_end": 2624,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.4286,
+    "x1": 0.8828,
+    "y1": 0.6349
+   },
+   "size": 10.9,
+   "source": "Support for Online Quantization. The current implementations struggle to effectively support online quantization, despite its effectiveness demonstrated in our research. In the existing process, we need to read 128 BF16 activation values (the output of the previous computation) from HBM (High Bandwidth Memory) for quantization, and the quantized FP8 values are then written back to HBM, only to be read again for MMA. To address this inefficiency, we recommend that future chips integrate FP8 cast and TMA (Tensor Memory Accelerator) access into a single fused operation, so quantization can be completed during the transfer of activations from global memory to shared memory, avoiding frequent memory reads and writes. We also recommend supporting a warp-level cast instruction for speedup, which further facilitates the better fusion of layer normalization and FP8 cast. Alternatively, a near-memory computing approach can be adopted, where compute logic is placed near the HBM. In this case, BF16 elements can be cast to FP8 directly as they are read from HBM into the GPU, reducing off-chip memory access by roughly 50%.",
+   "target": "对在线量化的支持。\n当前实现难以有效支持在线量化，尽管我们的研究已证明其有效性。\n在现有流程中，我们需要从HBM（高带宽内存）读取128个BF16激活值（前一次计算的输出）进行量化，然后将量化后的FP8值写回HBM，之后再次读取以进行MMA。\n为解决这一低效问题，我们建议未来的芯片将FP8转换和TMA（张量内存加速器）访问集成到单个融合操作中，从而可以在激活值从全局内存传输到共享内存的过程中完成量化，避免频繁的内存读写。\n我们还建议支持warp级转换指令以加速，这进一步有助于更好地融合层归一化和FP8转换。\n或者，可以采用近存计算（把计算逻辑放在内存附近以缩短数据搬运距离）方案，将计算逻辑放置在 HBM 附近。\n在这种情况下，BF16 元素在从 HBM 读入 GPU 时可直接转换为 FP8，从而将片外内存访问量减少约 50%。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Support for Online Quantization.",
+     "target": "对在线量化的支持。",
+     "from": 0,
+     "to": 32,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4286,
+       "x1": 0.384,
+       "y1": 0.4417
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The current implementations struggle to effectively support online quantization, despite its effectiveness demonstrated in our research.",
+     "target": "当前实现难以有效支持在线量化，尽管我们的研究已证明其有效性。",
+     "from": 33,
+     "to": 169,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.3923,
+       "y0": 0.4286,
+       "x1": 0.881,
+       "y1": 0.4417
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4449,
+       "x1": 0.7485,
+       "y1": 0.4578
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In the existing process, we need to read 128 BF16 activation values (the output of the previous computation) from HBM (High Bandwidth Memory) for quantization, and the quantized FP8 values are then written back to HBM, only to be read again for MMA.",
+     "target": "在现有流程中，我们需要从HBM（高带宽内存）读取128个BF16激活值（前一次计算的输出）进行量化，然后将量化后的FP8值写回HBM，之后再次读取以进行MMA。",
+     "from": 170,
+     "to": 419,
+     "line_from": 18,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.7568,
+       "y0": 0.4449,
+       "x1": 0.881,
+       "y1": 0.4578
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.461,
+       "x1": 0.8828,
+       "y1": 0.4739
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4771,
+       "x1": 0.881,
+       "y1": 0.49
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4931,
+       "x1": 0.5985,
+       "y1": 0.5061
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "To address this inefficiency, we recommend that future chips integrate FP8 cast and TMA (Tensor Memory Accelerator) access into a single fused operation, so quantization can be completed during the transfer of activations from global memory to shared memory, avoiding frequent memory reads and writes.",
+     "target": "为解决这一低效问题，我们建议未来的芯片将FP8转换和TMA（张量内存加速器）访问集成到单个融合操作中，从而可以在激活值从全局内存传输到共享内存的过程中完成量化，避免频繁的内存读写。",
+     "from": 420,
+     "to": 721,
+     "line_from": 21,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.607,
+       "y0": 0.4931,
+       "x1": 0.881,
+       "y1": 0.5061
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5092,
+       "x1": 0.8809,
+       "y1": 0.5222
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5253,
+       "x1": 0.8809,
+       "y1": 0.5383
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5414,
+       "x1": 0.8109,
+       "y1": 0.5544
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "We also recommend supporting a warp-level cast instruction for speedup, which further facilitates the better fusion of layer normalization and FP8 cast.",
+     "target": "我们还建议支持warp级转换指令以加速，这进一步有助于更好地融合层归一化和FP8转换。",
+     "from": 722,
+     "to": 874,
+     "line_from": 24,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.8197,
+       "y0": 0.5414,
+       "x1": 0.881,
+       "y1": 0.5544
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5575,
+       "x1": 0.881,
+       "y1": 0.5705
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5736,
+       "x1": 0.5471,
+       "y1": 0.5866
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Alternatively, a near-memory computing approach can be adopted, where compute logic is placed near the HBM.",
+     "target": "或者，可以采用近存计算（把计算逻辑放在内存附近以缩短数据搬运距离）方案，将计算逻辑放置在 HBM 附近。",
+     "from": 875,
+     "to": 982,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.5557,
+       "y0": 0.5736,
+       "x1": 0.881,
+       "y1": 0.5866
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5897,
+       "x1": 0.7146,
+       "y1": 0.6027
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "In this case, BF16 elements can be cast to FP8 directly as they are read from HBM into the GPU, reducing off-chip memory access by roughly 50%.",
+     "target": "在这种情况下，BF16 元素在从 HBM 读入 GPU 时可直接转换为 FP8，从而将片外内存访问量减少约 50%。",
+     "from": 983,
+     "to": 1126,
+     "line_from": 27,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.7233,
+       "y0": 0.5897,
+       "x1": 0.881,
+       "y1": 0.6027
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6058,
+       "x1": 0.8815,
+       "y1": 0.6188
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6219,
+       "x1": 0.3787,
+       "y1": 0.6349
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 30,
+   "line_to": 37,
+   "char_start": 2625,
+   "char_end": 3338,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.663,
+    "x1": 0.8817,
+    "y1": 0.7888
+   },
+   "size": 10.9,
+   "source": "Support for Transposed GEMM Operations. The current architecture makes it cumbersome to fuse matrix transposition with GEMM operations. In our workflow, activations during the forward pass are quantized into 1x128 FP8 tiles and stored. During the backward pass, the matrix needs to be read out, dequantized, transposed, re-quantized into 128x1 tiles, and stored in HBM. To reduce memory operations, we recommend future chips to enable direct transposed reads of matrices from shared memory before MMA operation, for those precisions required in both training and inference. Combined with the fusion of FP8 format conversion and TMA access, this enhancement will significantly streamline the quantization workflow.",
+   "target": "支持转置 GEMM 运算。\n当前架构难以将矩阵转置与 GEMM 运算融合。\n在我们的工作流程中，前向传播期间的激活值被量化为 1x128 FP8 瓦片并存储。\n在反向传播期间，需要读出该矩阵，反量化，转置，重新量化为 128x1 瓦片，并存储到 HBM 中。\n为减少内存操作，我们建议未来芯片在 MMA 运算之前支持从共享内存直接转置读取矩阵，以适用于训练和推理中都需要的那些精度。\n结合 FP8 格式转换与 TMA 访问的融合，这一增强将显著简化量化工作流程。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Support for Transposed GEMM Operations.",
+     "target": "支持转置 GEMM 运算。",
+     "from": 0,
+     "to": 39,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.663,
+       "x1": 0.4728,
+       "y1": 0.6762
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The current architecture makes it cumbersome to fuse matrix transposition with GEMM operations.",
+     "target": "当前架构难以将矩阵转置与 GEMM 运算融合。",
+     "from": 40,
+     "to": 135,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.4819,
+       "y0": 0.663,
+       "x1": 0.881,
+       "y1": 0.6762
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6793,
+       "x1": 0.5423,
+       "y1": 0.6923
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In our workflow, activations during the forward pass are quantized into 1x128 FP8 tiles and stored.",
+     "target": "在我们的工作流程中，前向传播期间的激活值被量化为 1x128 FP8 瓦片并存储。",
+     "from": 136,
+     "to": 235,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.5508,
+       "y0": 0.6793,
+       "x1": 0.881,
+       "y1": 0.6923
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6936,
+       "x1": 0.6241,
+       "y1": 0.7084
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "During the backward pass, the matrix needs to be read out, dequantized, transposed, re-quantized into 128x1 tiles, and stored in HBM.",
+     "target": "在反向传播期间，需要读出该矩阵，反量化，转置，重新量化为 128x1 瓦片，并存储到 HBM 中。",
+     "from": 236,
+     "to": 369,
+     "line_from": 32,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.6327,
+       "y0": 0.6936,
+       "x1": 0.881,
+       "y1": 0.7084
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7097,
+       "x1": 0.881,
+       "y1": 0.7245
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7276,
+       "x1": 0.1783,
+       "y1": 0.7405
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "To reduce memory operations, we recommend future chips to enable direct transposed reads of matrices from shared memory before MMA operation, for those precisions required in both training and inference.",
+     "target": "为减少内存操作，我们建议未来芯片在 MMA 运算之前支持从共享内存直接转置读取矩阵，以适用于训练和推理中都需要的那些精度。",
+     "from": 370,
+     "to": 573,
+     "line_from": 34,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.1867,
+       "y0": 0.7276,
+       "x1": 0.881,
+       "y1": 0.7405
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7437,
+       "x1": 0.881,
+       "y1": 0.7566
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7598,
+       "x1": 0.3847,
+       "y1": 0.7727
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Combined with the fusion of FP8 format conversion and TMA access, this enhancement will significantly streamline the quantization workflow.",
+     "target": "结合 FP8 格式转换与 TMA 访问的融合，这一增强将显著简化量化工作流程。",
+     "from": 574,
+     "to": 713,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.3932,
+       "y0": 0.7598,
+       "x1": 0.8817,
+       "y1": 0.7727
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7759,
+       "x1": 0.7745,
+       "y1": 0.7888
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "heading",
+   "col": -1,
+   "order": 4,
+   "line_from": 38,
+   "line_to": 38,
+   "char_start": 3339,
+   "char_end": 3354,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8137,
+    "x1": 0.2707,
+    "y1": 0.8291
+   },
+   "size": 13.0,
+   "source": "4. Pre-Training",
+   "target": "4.\n预训练",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.",
+     "target": "4.",
+     "from": 0,
+     "to": 2,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8137,
+       "x1": 0.1392,
+       "y1": 0.8291
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Pre-Training",
+     "target": "预训练",
+     "from": 3,
+     "to": 15,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1493,
+       "y0": 0.8137,
+       "x1": 0.2707,
+       "y1": 0.8291
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 39,
+   "line_to": 39,
+   "char_start": 3355,
+   "char_end": 3377,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8469,
+    "x1": 0.3089,
+    "y1": 0.8598
+   },
+   "size": 10.9,
+   "source": "4.1. Data Construction",
+   "target": "4.1.\n数据构建",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.1.",
+     "target": "4.1.",
+     "from": 0,
+     "to": 4,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8469,
+       "x1": 0.1535,
+       "y1": 0.8598
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Data Construction",
+     "target": "数据构建",
+     "from": 5,
+     "to": 22,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1622,
+       "y0": 0.8469,
+       "x1": 0.3089,
+       "y1": 0.8598
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 40,
+   "line_to": 41,
+   "char_start": 3378,
+   "char_end": 3549,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8736,
+    "x1": 0.881,
+    "y1": 0.9026
+   },
+   "size": 10.9,
+   "source": "Compared with DeepSeek-V2, we optimize the pre-training corpus by enhancing the ratio of mathematical and programming samples, while expanding multilingual coverage beyond",
+   "target": "与 DeepSeek-V2 相比，我们通过提高数学和编程样本的比例来优化预训练语料，同时将多语言覆盖范围扩展到",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Compared with DeepSeek-V2, we optimize the pre-training corpus by enhancing the ratio of mathematical and programming samples, while expanding multilingual coverage beyond",
+     "target": "与 DeepSeek-V2 相比，我们通过提高数学和编程样本的比例来优化预训练语料，同时将多语言覆盖范围扩展到",
+     "from": 0,
+     "to": 171,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8736,
+       "x1": 0.881,
+       "y1": 0.8865
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8897,
+       "x1": 0.881,
+       "y1": 0.9026
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 7,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 29,
+  "sentences_translated": 29,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

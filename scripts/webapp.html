@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library · 本地科研知识库</title>
+<style>
+  :root{
+    --accent:#2563eb; --accent-soft:#e8effe;
+    --bg:#f4f5f7; --panel:#fff; --line:#e3e6ea;
+    --ink:#1c2430; --ink2:#5b6572; --ink3:#8a94a3;
+    --ok:#0a8a3f; --warn:#b45309;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:-apple-system,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+       font-size:14px;line-height:1.6}
+  header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+  .top{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .logo{font-size:17px;font-weight:700}
+  .logo small{font-weight:400;color:var(--ink3);margin-left:8px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+  .chip{background:var(--accent-soft);color:var(--accent);border-radius:12px;padding:1px 10px;font-size:12px;white-space:nowrap}
+  .chip.gray{background:#eef1f4;color:var(--ink2)}
+  .tabs{display:flex;gap:2px;max-width:1240px;margin:0 auto;padding:0 20px}
+  .tab{padding:8px 16px;cursor:pointer;border:1px solid transparent;border-bottom:none;
+       border-radius:8px 8px 0 0;color:var(--ink2);font-size:14px;position:relative;top:1px;background:transparent}
+  .tab.active{background:var(--bg);border-color:var(--line);color:var(--accent);font-weight:600}
+  main{max-width:1240px;margin:0 auto;padding:16px 20px 60px;display:flex;gap:18px;align-items:flex-start}
+  aside{width:230px;flex:0 0 230px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+  aside h4{margin:10px 0 6px;font-size:12px;color:var(--ink3);letter-spacing:.5px;text-transform:uppercase}
+  aside label{display:flex;align-items:center;gap:6px;padding:3px 0;cursor:pointer;color:var(--ink)}
+  aside .cnt{color:var(--ink3);margin-left:auto;font-size:12px}
+  .content{flex:1;min-width:0}
+  .toolbar{display:flex;gap:10px;margin-bottom:12px;align-items:center}
+  .searchbox{flex:1;display:flex;gap:8px}
+  input[type=text],input[type=search]{width:100%;padding:9px 12px;border:1px solid var(--line);
+      border-radius:8px;font-size:14px;background:#fff;color:var(--ink);outline:none}
+  input:focus{border-color:var(--accent)}
+  button{cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink);
+         border-radius:8px;padding:8px 14px;font-size:13px}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  button:disabled{opacity:.5;cursor:default}
+  button:hover:not(:disabled){filter:brightness(.96)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+        padding:13px 16px;margin-bottom:10px}
+  .card h3{margin:0 0 4px;font-size:15px;line-height:1.45}
+  .card h3 a{color:var(--ink);text-decoration:none;cursor:pointer}
+  .card h3 a:hover{color:var(--accent)}
+  .meta-line{color:var(--ink2);font-size:12.5px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .badge{border-radius:4px;padding:0 6px;font-size:12px;line-height:18px;
+         background:#eef1f4;color:var(--ink2)}
+  .badge.dom{background:var(--accent-soft);color:var(--accent)}
+  .badge.read{background:#e6f4ea;color:var(--ok)}
+  .badge.reading{background:#fdf3e3;color:var(--warn)}
+  .path{color:var(--ink3);font-size:12px;font-family:ui-monospace,Consolas,monospace;word-break:break-all}
+  .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .acts button{padding:3px 10px;font-size:12px;border-radius:6px}
+  .pager{display:flex;gap:10px;align-items:center;justify-content:center;margin:14px 0}
+  .empty{color:var(--ink3);text-align:center;padding:60px 0}
+  .hint{color:var(--ink3);font-size:12.5px;margin:4px 0 12px}
+  .snippet{color:var(--ink2);margin-top:6px;font-size:13px}
+  mark{background:#ffee9e;padding:0 1px;border-radius:2px}
+  /* drawer */
+  .mask{position:fixed;inset:0;background:rgba(20,26,34,.42);z-index:30;display:none}
+  .mask.on{display:block}
+  .drawer{position:fixed;top:0;right:0;height:100%;width:min(680px,94vw);background:#fff;z-index:31;
+          transform:translateX(100%);transition:transform .18s ease;overflow-y:auto;
+          box-shadow:-6px 0 24px rgba(0,0,0,.12);padding:20px 26px 80px}
+  .drawer.on{transform:none}
+  .drawer h2{font-size:18px;margin:4px 0 8px;line-height:1.5}
+  .kv{display:grid;grid-template-columns:88px 1fr;gap:4px 12px;font-size:13px;margin:10px 0}
+  .kv dt{color:var(--ink3)} .kv dd{margin:0;word-break:break-all}
+  .kv a{color:var(--accent);text-decoration:none}
+  .cite-block{position:relative;background:#f7f8fa;border:1px solid var(--line);border-radius:8px;
+              padding:10px 42px 10px 12px;font-family:ui-monospace,Consolas,monospace;
+              font-size:12px;white-space:pre-wrap;word-break:break-all;margin:6px 0}
+  .cite-block .cp{position:absolute;top:6px;right:6px;padding:2px 8px;font-size:11px}
+  .drawer .note h1,.drawer .note h2,.drawer .note h3{font-size:15px;margin:14px 0 6px}
+  .drawer .note p{margin:6px 0}
+  .drawer .note code{background:#eef1f4;padding:0 4px;border-radius:4px;font-size:12.5px}
+  .drawer .note ul{padding-left:20px}
+  hr.sep{border:none;border-top:1px solid var(--line);margin:14px 0}
+  #toast{position:fixed;left:50%;bottom:34px;transform:translateX(-50%);background:#222b36;color:#fff;
+         padding:8px 18px;border-radius:8px;font-size:13px;opacity:0;transition:opacity .25s;z-index:50;pointer-events:none}
+  .spinner{display:inline-block;width:14px;height:14px;border:2px solid #cbd3dc;border-top-color:var(--accent);
+           border-radius:50%;animation:spin .7s linear infinite;vertical-align:-2px;margin-right:6px}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .err{background:#fdecea;color:#a33;border:1px solid #f3c2c2;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:13px}
+  /* 综述切片导航 + 引用徽标 + 悬浮卡片 */
+  .sv-item{display:flex;flex-direction:column;padding:7px 9px;border-radius:8px;cursor:pointer;margin-bottom:2px;border:1px solid transparent}
+  .sv-item:hover{background:var(--accent-soft)}
+  .sv-item.on{background:var(--accent-soft);border-color:var(--accent)}
+  .sv-item a{color:var(--ink);font-size:13.5px;line-height:1.4;cursor:pointer}
+  .sv-item .cnt{color:var(--ink3);font-size:11.5px;margin-top:2px}
+  .cit{color:var(--accent);cursor:pointer;text-decoration:none;font-size:.86em;vertical-align:2px;padding:0 1px}
+  .cit:hover{text-decoration:underline}
+  #citcard{position:fixed;z-index:60;display:none;background:#fff;border:1px solid var(--line);
+           border-radius:10px;padding:12px 14px;box-shadow:0 10px 34px rgba(20,26,34,.16);
+           font-size:13px;line-height:1.55;max-height:230px;overflow:auto}
+  #citcard b{display:block;font-size:13.5px;margin-bottom:4px;line-height:1.4}
+  #citcard .meta-line{margin:2px 0 6px}
+  .survey-body h3{font-size:17px;margin:20px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px}
+  .survey-body h4{font-size:14.5px;margin:16px 0 6px}
+  .survey-body p{margin:8px 0}
+  .survey-body ul{padding-left:22px;margin:8px 0}
+  .survey-body li{margin:3px 0}
+  .survey-body blockquote{margin:6px 0;padding-left:10px;border-left:3px solid #d5dbe3;color:#5b6572}
+  .refs-wrap{margin-top:22px;border-top:1px dashed var(--line);padding-top:10px}
+  .refs-wrap button{background:#f2f4f7;color:var(--ink2)}
+  .refs-body{margin-top:6px}
+  @media(max-width:900px){ main{flex-direction:column} aside{width:100%;flex:none} }
+  /* A1 修复：author 级 main{display:flex} 会覆盖 UA 的 [hidden]{display:none}，
+     必须显式声明 hidden 隐藏，否则标签页切换失效（三块 main 全部常驻显示） */
+  [hidden]{display:none !important}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <div class="logo">Library<small>本地科研知识库</small></div>
+    <div class="chips" id="stats"></div>
+  </div>
+  <nav class="tabs">
+    <div class="tab active" data-tab="papers">📚 论文浏览</div>
+    <div class="tab" data-tab="surveys">📖 领域综述</div>
+    <div class="tab" data-tab="search">🔍 全文检索</div>
+    <div class="tab" data-tab="ask">🤖 AI 问答</div>
+  </nav>
+</header>
+
+<!-- ============ tab: 论文浏览 ============ -->
+<main id="tab-papers">
+  <aside>
+    <h4>搜索标题 / 关键词</h4>
+    <input type="search" id="f-q" placeholder="（/ 快捷聚焦）">
+    <h4>领域</h4><div id="f-domains"></div>
+    <h4>阅读状态</h4><div id="f-status"></div>
+    <h4>附件</h4>
+    <label><input type="checkbox" id="f-pdf"> 有 PDF <span class="cnt" id="c-pdf"></span></label>
+    <label><input type="checkbox" id="f-note"> 有笔记 <span class="cnt" id="c-note"></span></label>
+    <h4>排序</h4>
+    <select id="f-sort" style="width:100%;padding:6px;border:1px solid var(--line);border-radius:6px">
+      <option value="added-desc">入库日期（新→旧）</option>
+      <option value="added-asc">入库日期（旧→新）</option>
+      <option value="year-desc">年份（新→旧）</option>
+      <option value="title">标题 A→Z</option>
+      <option value="score">检索相关度</option>
+    </select>
+    <div style="margin-top:14px">
+      <button id="f-reset" style="width:100%">重置筛选</button>
+    </div>
+  </aside>
+  <section class="content">
+    <div class="toolbar">
+      <div id="count" class="hint" style="margin:0"></div>
+      <div style="flex:1"></div>
+      <button id="reload" title="重新扫描 papers/ / 重建统计">↻ 刷新数据</button>
+    </div>
+    <div id="list"></div>
+    <div class="pager">
+      <button id="pg-prev">‹ 上一页</button>
+      <span id="pg-info" class="hint"></span>
+      <button id="pg-next">下一页 ›</button>
+    </div>
+  </section>
+</main>
+
+<!-- ============ tab: 领域综述 ============ -->
+<main id="tab-surveys" hidden>
+  <aside>
+    <h4>综述切片导航</h4>
+    <div id="sv-list"></div>
+    <div style="margin-top:14px">
+      <button id="sv-refresh" style="width:100%">↻ 重扫综述清单</button>
+    </div>
+  </aside>
+  <section class="content">
+    <div class="toolbar">
+      <div id="sv-count" class="hint" style="margin:0"></div>
+    </div>
+    <div id="sv-body" class="card" style="padding:18px 24px"></div>
+  </section>
+</main>
+
+<!-- ============ tab: 全文检索 ============ -->
+<main id="tab-search" hidden>
+  <section class="content" style="width:100%">
+    <div class="toolbar">
+      <div class="searchbox">
+        <input type="search" id="s-q" placeholder="输入任意关键词，回车检索全文（含 PDF 页级定位）…">
+        <button class="primary" id="s-go">检索</button>
+      </div>
+    </div>
+    <div class="hint">召回算法：中/英 n-gram 重叠打分（≈BM25 子集）；source 末尾为 页码/字符区间 出处。</div>
+    <div id="s-results"></div>
+  </section>
+</main>
+
+<!-- ============ tab: AI 问答 ============ -->
+<main id="tab-ask" hidden>
+  <section class="content" style="width:100%">
+    <div class="toolbar">
+      <div class="searchbox">
+        <input type="search" id="a-q" placeholder="向整个知识库提问（RAG 带出处），如：硅光调制器有哪些进展？">
+        <button class="primary" id="a-go">提问</button>
+      </div>
+    </div>
+    <div class="hint">回答只基于本库检索片段并标注出处；网关不可用时此功能暂不可用（其余功能不受影响）。</div>
+    <div id="a-results"></div>
+  </section>
+</main>
+
+<!-- 详情抽屉 -->
+<div class="mask" id="mask"></div>
+<div class="drawer" id="drawer"></div>
+<div id="citcard"></div>
+<div id="toast"></div>
+
+<script>
+"use strict";
+/* ---------------- 状态 ---------------- */
+let PAPERS=[], META={}, LAST_SEARCH=new Map();  // score map: domain/id -> score
+let PAGE=1, PER=30;
+const $ = s => document.querySelector(s);
+const esc = s => String(s??"").replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const keyOf = p => p.domain+"/"+p.id;
+
+/* ---------------- md-lite ---------------- */
+function mdLite(src){
+  let t = esc(src||"");
+  const codes=[]; t=t.replace(/`([^`\n]+)`/g,(m,c)=>{codes.push(c);return "\u0001"+(codes.length-1)+"\u0001";});
+  t=t.replace(/^###### (.*)$/gm,"<h6>$1</h6>").replace(/^##### (.*)$/gm,"<h5>$1</h5>")
+     .replace(/^#### (.*)$/gm,"<h4>$1</h4>").replace(/^### (.*)$/gm,"<h4>$1</h4>")
+     .replace(/^## (.*)$/gm,"<h3>$1</h3>").replace(/^# (.*)$/gm,"<h3>$1</h3>");
+  t=t.replace(/^\s*&gt; ?(.*)$/gm,"<blockquote style='margin:4px 0;padding-left:10px;border-left:3px solid #d5dbe3;color:#5b6572'>$1</blockquote>");
+  t=t.replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>").replace(/(?<!\w)\*([^*\n]+)\*(?!\w)/g,"<em>$1</em>");
+  t=t.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,"<a href='$2' target='_blank' rel='noopener' style='color:var(--accent)'>$1</a>");
+  // 列表
+  t=t.replace(/((?:^|\n)(?:- .*(?:\n|$))+)/g, m=>{
+    const items=m.trim().split(/\n/).map(l=>l.replace(/^- /,"").trim()).map(l=>"<li>"+l+"</li>").join("");
+    return "\n<ul>"+items+"</ul>\n";
+  });
+  // 段落
+  t=t.split(/\n{2,}/).map(b=>/^\s*<(h\d|ul|blockquote)/.test(b.trim())?b.trim():(b.trim()?"<p>"+b.trim().replace(/\n/g,"<br>")+"</p>":"")).join("\n");
+  t=t.replace(/\u0001(\d+)\u0001/g,(m,i)=>"<code>"+codes[+i]+"</code>");
+  return t;
+}
+
+/* ---------------- toast / copy ---------------- */
+let toastTimer=null;
+function toast(msg, ok=true){
+  const el=$("#toast"); el.textContent=msg; el.style.opacity=1;
+  el.style.background= ok ? "#222b36" : "#a33";
+  clearTimeout(toastTimer); toastTimer=setTimeout(()=>el.style.opacity=0,1600);
+}
+function copyText(txt, label){
+  const done=()=>toast((label||"内容")+"已复制");
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(done).catch(()=>fallback());
+  }else fallback();
+  function fallback(){
+    const ta=document.createElement("textarea"); ta.value=txt; ta.style.position="fixed"; ta.style.opacity=0;
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand("copy");done();}catch(e){toast("复制失败，请手动选择",false);}
+    document.body.removeChild(ta);
+  }
+}
+
+/* ---------------- 数据加载 ---------------- */
+async function loadAll(reload=false){
+  $("#list").innerHTML='<div class="empty"><span class="spinner"></span>加载论文列表…</div>';
+  if(reload){ try{ await fetch("/api/reload"); }catch(e){} }
+  const [meta, papers] = await Promise.all([
+    fetch("/api/meta").then(r=>r.json()),
+    fetch("/api/papers").then(r=>r.json()),
+  ]);
+  META=meta; PAPERS=papers.papers||[];
+  $("#stats").innerHTML =
+    `<span class="chip">${META.papers} 篇</span>
+     <span class="chip gray">${META.with_pdf} 有 PDF</span>
+     <span class="chip gray">${META.with_note} 有笔记</span>`+
+    (META.chunks!=null?`<span class="chip gray">${META.chunks.toLocaleString()} 检索块</span>`:"");
+  buildFilters(); PAGE=1; renderList();
+  $("#count").textContent=`共 ${PAPERS.length} 篇 · 数据加载于 ${papers.loaded_at||meta.generated||""}`;
+}
+
+/* ---------------- 过滤器 ---------------- */
+function buildFilters(){
+  const dc={}, sc={};
+  for(const p of PAPERS){dc[p.domain]=(dc[p.domain]||0)+1; sc[p.status]=(sc[p.status]||0)+1;}
+  $("#f-domains").innerHTML=Object.entries(dc).sort((a,b)=>b[1]-a[1]).map(([d,n])=>
+    `<label><input type="checkbox" class="f-dom" value="${esc(d)}" checked> ${esc(d)} <span class="cnt">${n}</span></label>`).join("");
+  $("#f-status").innerHTML=Object.entries(sc).sort((a,b)=>b[1]-a[1]).map(([s,n])=>
+    `<label><input type="checkbox" class="f-st" value="${esc(s)}" checked> ${esc(s)} <span class="cnt">${n}</span></label>`).join("");
+  $("#c-pdf").textContent=PAPERS.filter(p=>p.has_pdf).length;
+  $("#c-note").textContent=PAPERS.filter(p=>p.has_note).length;
+  document.querySelectorAll(".f-dom,.f-st,#f-pdf,#f-note").forEach(el=>el.onchange=()=>{PAGE=1;renderList();});
+}
+function filtered(){
+  const q=$("#f-q").value.trim().toLowerCase();
+  const doms=new Set([...document.querySelectorAll(".f-dom:checked")].map(e=>e.value));
+  const sts=new Set([...document.querySelectorAll(".f-st:checked")].map(e=>e.value));
+  const needPdf=$("#f-pdf").checked, needNote=$("#f-note").checked;
+  let r=PAPERS.filter(p=>doms.has(p.domain)&&sts.has(p.status)
+    &&(!needPdf||p.has_pdf)&&(!needNote||p.has_note)
+    &&(!q||p.title.toLowerCase().includes(q)||p.id.toLowerCase().includes(q)
+        ||(p.bibkey||"").toLowerCase().includes(q)||(p.tags||[]).some(t=>t.toLowerCase().includes(q))));
+  const sort=$("#f-sort").value;
+  if(sort==="added-desc") r.sort((a,b)=>(b.added||"").localeCompare(a.added||""));
+  else if(sort==="added-asc") r.sort((a,b)=>(a.added||"").localeCompare(b.added||""));
+  else if(sort==="year-desc") r.sort((a,b)=>String(b.year).localeCompare(String(a.year)));
+  else if(sort==="title") r.sort((a,b)=>a.title.localeCompare(b.title));
+  else if(sort==="score") r.sort((a,b)=>(LAST_SEARCH.get(keyOf(b))||0)-(LAST_SEARCH.get(keyOf(a))||0));
+  return r;
+}
+
+/* ---------------- 列表渲染 ---------------- */
+function statusBadge(s){return `<span class="badge ${s==='read'?'read':(s==='reading'?'reading':'')}">${esc(s)}</span>`}
+function renderList(){
+  const r=filtered();
+  const pages=Math.max(1,Math.ceil(r.length/PER)); PAGE=Math.min(PAGE,pages);
+  const slice=r.slice((PAGE-1)*PER,PAGE*PER);
+  $("#count").textContent=`筛选命中 ${r.length} / 共 ${PAPERS.length} 篇`;
+  $("#pg-info").textContent=`第 ${PAGE} / ${pages} 页（每页 ${PER} 篇）`;
+  $("#pg-prev").disabled=PAGE<=1; $("#pg-next").disabled=PAGE>=pages;
+  if(!slice.length){ $("#list").innerHTML='<div class="empty">没有符合条件的论文。<br>试试放宽筛选或清空搜索词。</div>'; return; }
+  $("#list").innerHTML=slice.map(p=>{
+    const sc=LAST_SEARCH.has(keyOf(p))?` <span class="badge" title="全文检索相关度">score ${LAST_SEARCH.get(keyOf(p)).toFixed(2)}</span>`:"";
+    return `<div class="card">
+      <h3><a onclick="openDetail('${esc(p.domain)}','${esc(encodeURIComponent(p.id))}')">${esc(p.title||p.id)}</a></h3>
+      <div class="meta-line">
+        <span class="badge dom">${esc(p.domain)}</span>${statusBadge(p.status)}
+        <span>${esc(p.year||"")}</span><span>${esc(p.venue||"")}</span>${sc}
+        ${p.has_pdf?'<span class="badge">PDF</span>':''}${p.has_note?'<span class="badge">笔记</span>':''}
+        ${(p.tags||[]).map(t=>`<span class="badge" style="background:#f2ecfd;color:#6f42c1">${esc(t)}</span>`).join("")}
+      </div>
+      <div class="acts">
+        <button onclick="openDetail('${esc(p.domain)}','${esc(encodeURIComponent(p.id))}')">详情</button>
+        ${p.has_pdf?`<button onclick="window.open('/pdf/${esc(p.domain)}/${encodeURIComponent(p.id)}','_blank')">📄 PDF(新标签)</button>`:""}
+        <button onclick="quickCite('${esc(p.domain)}','${esc(encodeURIComponent(p.id))}','bibkey')">复制 key</button>
+        <button onclick="quickCite('${esc(p.domain)}','${esc(encodeURIComponent(p.id))}','gbt7714')">GB/T 7714</button>
+        <button onclick="quickCite('${esc(p.domain)}','${esc(encodeURIComponent(p.id))}','bibtex')">BibTeX</button>
+        <button onclick="event.stopPropagation();copyText('${esc(p.rel_path).replace(/'/g,"\\'")}','路径')">路径</button>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+const detailCache={};
+async function fetchDetail(domain, idEnc){
+  if(detailCache[domain+"/"+idEnc]) return detailCache[domain+"/"+idEnc];
+  const r=await fetch(`/api/paper/${domain}/${idEnc}`);
+  if(!r.ok) throw new Error((await r.json()).error||r.status);
+  const d=await r.json(); detailCache[domain+"/"+idEnc]=d; return d;
+}
+async function quickCite(domain,idEnc,kind){
+  toast("正在生成引用…");
+  try{
+    const d=await fetchDetail(domain,idEnc);
+    if(kind==="bibkey") copyText(d.meta.bibkey||d.id,"bibkey");
+    else if(kind==="bibtex") copyText(d.bibtex,"BibTeX");
+    else copyText(d.gbt7714,"GB/T 7714 引用");
+  }catch(e){toast("引用生成失败: "+e.message,false);}
+}
+
+/* ---------------- 详情抽屉 ---------------- */
+async function openDetail(domain,idEnc){
+  const dr=$("#drawer"); dr.classList.add("on"); $("#mask").classList.add("on");
+  dr.innerHTML='<div class="empty"><span class="spinner"></span>加载详情…</div>';
+  try{
+    const d=await fetchDetail(domain,idEnc), m=d.meta;
+    const arr=v=>Array.isArray(v)?v:[];
+    const link=(u,txt)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(txt||u)}</a>`:"—";
+    dr.innerHTML=`
+      <button id="dr-close" style="float:right">✕ 关闭</button>
+      <h2>${esc(m.title||d.id)}</h2>
+      <div class="meta-line">
+        <span class="badge dom">${esc(d.domain)}</span>${statusBadge(m.status||"unread")}
+        ${arr(m.tags).map(t=>`<span class="badge" style="background:#f2ecfd;color:#6f42c1">${esc(t)}</span>`).join("")}
+        <span class="badge">bibkey: ${esc(m.bibkey||"—")}</span>
+      </div>
+      <dl class="kv">
+        <dt>编号</dt><dd>${esc(d.id)}</dd>
+        <dt>作者</dt><dd>${esc(arr(m.authors).join("; ")||"—")}</dd>
+        <dt>年份/venue</dt><dd>${esc(String(m.year||""))}&nbsp;${esc(m.venue||"")}</dd>
+        <dt>DOI</dt><dd>${m.doi?link("https://doi.org/"+m.doi,m.doi):"—"}</dd>
+        <dt>arXiv</dt><dd>${m.arxiv?link("https://arxiv.org/abs/"+String(m.arxiv).replace(/^.*arXiv\\./i,""),m.arxiv):"—"}</dd>
+        <dt>链接</dt><dd>${m.url?link(m.url,m.url):"—"}</dd>
+        <dt>入库/来源</dt><dd>${esc(m.added||"—")} · ${esc(m.source||"—")}</dd>
+        <dt>目录</dt><dd class="path">${esc(d.rel_path)}</dd>
+      </dl>
+      <div class="acts">
+        ${d.has_pdf?`<button class="primary" onclick="window.open('/pdf/${esc(d.domain)}/${encodeURIComponent(d.id)}','_blank')">📄 打开 PDF</button>`:'<button disabled>无 PDF</button>'}
+        <button onclick="copyText(document.getElementById('cg-loc').textContent,'路径')">复制目录路径</button>
+        <span id="cg-loc" hidden>${esc(d.rel_path)}</span>
+      </div>
+      <hr class="sep"><h3 style="font-size:15px">引用（点击复制）</h3>
+      <div class="cite-block">${esc(d.gbt7714)}<button class="cp" onclick="copyText(this.parentNode.firstChild.textContent,'GB/T 7714')">复制</button></div>
+      <div class="cite-block">${esc(d.ieee)}<button class="cp" onclick="copyText(this.parentNode.firstChild.textContent,'IEEE')">复制</button></div>
+      <div class="cite-block">${esc(d.bibtex)}<button class="cp" onclick="copyText(this.parentNode.firstChild.textContent,'BibTeX')">复制</button></div>
+      <hr class="sep"><h3 style="font-size:15px">AI 阅读笔记（note.md）</h3>
+      <div class="note">${d.note_md?mdLite(d.note_md):'<span class="hint">暂无笔记——可运行 <code>python3 scripts/generate_note.py --id '+esc(d.id)+' --force</code> 生成</span>'}</div>`;
+    $("#dr-close").onclick=closeDrawer;
+  }catch(e){
+    dr.innerHTML=`<button onclick="closeDrawer()" style="float:right">✕</button><div class="err">详情加载失败：${esc(e.message)}</div>`;
+  }
+}
+function closeDrawer(){ $("#drawer").classList.remove("on"); $("#mask").classList.remove("on"); }
+
+/* ---------------- 全文检索 tab ---------------- */
+async function doSearch(){
+  const q=$("#s-q").value.trim(); if(!q){toast("请输入关键词",false);return;}
+  $("#s-results").innerHTML='<div class="empty"><span class="spinner"></span>检索中（约几千段文本，秒级）…</div>';
+  try{
+    const r=await fetch("/api/search?q="+encodeURIComponent(q)+"&limit=25").then(r=>r.json());
+    if(r.error){$("#s-results").innerHTML=`<div class="err">${esc(r.error)}</div>`;return;}
+    LAST_SEARCH=new Map();
+    if(!r.results.length){LAST_SEARCH.clear();
+      $("#s-results").innerHTML='<div class="empty">全文检索无命中。</div>';renderList();return;}
+    $("#s-results").innerHTML=r.results.map((h,i)=>{
+      const isPaper=!!h.paper_id;
+      const dom=(h.source_path||"").split("/")[1]||"";
+      if(isPaper) LAST_SEARCH.set(dom+"/"+h.paper_id, h.score);
+      const pos=h.page?`p${h.page} · 字符 ${h.char_start}-${h.char_end}`:`字符 ${h.char_start}-${h.char_end}`;
+      return `<div class="card">
+        <h3>${isPaper?`<a onclick="openDetail('${esc(dom)}','${esc(encodeURIComponent(h.paper_id))}')">${esc(h.title||h.paper_id)}</a>`:esc(h.title||h.source_path)}</h3>
+        <div class="meta-line"><span class="badge">${esc(h.kind)}</span><span class="path">${esc(h.source_path)} (#${esc(pos)})</span><span class="badge">score ${h.score}</span></div>
+        <div class="snippet">${esc(h.text)}</div>
+      </div>`;
+    }).join("");
+    toast(`全文命中 ${r.results.length} 段；命中论文已在📚论文浏览按相关度置顶`);
+    $("#f-sort").value="score"; PAGE=1; renderList();
+  }catch(e){$("#s-results").innerHTML=`<div class="err">检索失败：${esc(e.message)}</div>`;}
+}
+
+/* ---------------- 领域综述 tab ---------------- */
+let SURVEYS=null, CUR_SURVEY=null;
+const surveyCache={};
+async function loadSurveys(force=false){
+  if(SURVEYS&&!force){renderSurveyNav();return;}
+  $("#sv-list").innerHTML='<div class="empty"><span class="spinner"></span>加载综述清单…</div>';
+  try{
+    const d=await fetch("/api/surveys").then(r=>r.json());
+    if(d.error){$("#sv-list").innerHTML=`<div class="err">${esc(d.error)}</div>`;return;}
+    SURVEYS=d.surveys||[];
+    if(!SURVEYS.length){
+      $("#sv-list").innerHTML=`<div class="empty">尚未生成综述。<br>运行
+        <code style="user-select:all">python3 scripts/survey_build.py --all</code><br>
+        后点左下角"重扫综述清单"。${d.hint?"<br>"+esc(d.hint):""}</div>`;
+      $("#sv-body").innerHTML="";
+      return;
+    }
+    renderSurveyNav();
+    if(!CUR_SURVEY||!SURVEYS.some(s=>s.slug===CUR_SURVEY)) CUR_SURVEY=SURVEYS[0].slug;
+    if(CUR_SURVEY) openSurvey(CUR_SURVEY);
+  }catch(e){$("#sv-list").innerHTML=`<div class="err">${esc(e.message)}</div>`;}
+}
+function renderSurveyNav(){
+  const groups=[["dom","📚 领域总览"],["sub","🌿 领域细分"],["theme","🔗 跨域主题"],["topic","🧩 主题聚类"]];
+  $("#sv-list").innerHTML=groups.map(([k,label])=>{
+    const items=(SURVEYS||[]).filter(s=>s.kind===k);
+    if(!items.length)return "";
+    return `<h4>${label}</h4>`+items.map(s=>
+      `<div class="sv-item${s.slug===CUR_SURVEY?" on":""}" data-slug="${esc(s.slug)}">
+        <a>${esc(s.title)}</a>
+        <span class="cnt">${s.papers}篇 · 引${s.refs}条${s.llm?" · ✦LLM":""}</span>
+      </div>`).join("");
+  }).join("");
+  document.querySelectorAll(".sv-item").forEach(el=>el.onclick=()=>openSurvey(el.dataset.slug));
+}
+const keyToPaper={};
+function buildKeyIndex(){
+  if(keyToPaper.__built)return; keyToPaper.__built=1;
+  for(const p of PAPERS){
+    const v={domain:p.domain,id:p.id,title:p.title,year:p.year,venue:p.venue};
+    keyToPaper[p.domain+"/"+p.id]=v;
+    if(p.bibkey)keyToPaper[p.bibkey]=v;
+  }
+}
+async function openSurvey(slug){
+  CUR_SURVEY=slug;
+  const meta=(SURVEYS||[]).find(s=>s.slug===slug);
+  $("#sv-count").textContent=meta?`${meta.title} — ${meta.papers}篇 · 代表${meta.rep}篇 · 引用${meta.refs}条${meta.llm?" · 含LLM串联段":" · 纯骨架"}（生成于 ${meta.generated}）`:"";
+  $("#sv-body").innerHTML='<div class="empty"><span class="spinner"></span>加载综述…</div>';
+  renderSurveyNav();
+  try{
+    if(!surveyCache[slug]){
+      const r=await fetch(`/survey/${encodeURIComponent(slug)}.md`);
+      if(!r.ok){const d=await r.json().catch(()=>({}));throw new Error(d.error||("HTTP "+r.status));}
+      surveyCache[slug]=await r.text();
+    }
+    const md=surveyCache[slug].replace(/^---[\s\S]*?---\s*/,"");  // 去 frontmatter
+    // 参考文献区独立折叠（补交：参考文献显示/折叠开关）
+    const rm=/^##\s*参考文献\s*$/m.exec(md);
+    let bodyMd=md, refsMd="";
+    if(rm){bodyMd=md.slice(0,rm.index);refsMd=md.slice(rm.index+rm[0].length);}
+    let html=mdLite(bodyMd);
+    let refsHtml=mdLite(refsMd);
+    const order=[];
+    const repCit=(m,k)=>{
+      let n=order.indexOf(k)+1;
+      if(!n){order.push(k);n=order.length;}
+      return `<a class="cit" data-k="${esc(k)}" href="#">[${n}]</a>`;
+    };
+    html=html.replace(/\[\[@([A-Za-z0-9._/-]+)\]\]/g,repCit);
+    refsHtml=refsHtml.replace(/\[\[@([A-Za-z0-9._/-]+)\]\]/g,repCit);
+    const nRefs=(refsHtml.match(/class="cit"/g)||[]).length;
+    const refsBlock=refsMd?`
+      <div class="refs-wrap">
+        <button id="refs-toggle" type="button">📚 参考文献（${nRefs} 条）· 点击展开</button>
+        <div id="sv-refs" class="refs-body" hidden>
+          <h3 style="font-size:15px;margin:12px 0 6px">参考文献</h3>
+          ${refsHtml}
+        </div>
+      </div>`:"";
+    $("#sv-body").innerHTML=`<div class="survey-body">${html}${refsBlock}</div>`;
+    const rt=document.getElementById("refs-toggle");
+    if(rt) rt.onclick=()=>{
+      const d=document.getElementById("sv-refs");
+      d.hidden=!d.hidden;
+      rt.textContent=`📚 参考文献（${nRefs} 条）· 点击${d.hidden?"展开":"折叠"}`;
+    };
+    document.querySelectorAll("#sv-body .cit").forEach(a=>{
+      a.onmouseenter=()=>showCitCard(a);
+      a.onmouseleave=()=>hideCitCard();
+      a.onclick=e=>{e.preventDefault();openCit(a.dataset.k);};
+    });
+  }catch(e){$("#sv-body").innerHTML=`<div class="err">综述加载失败：${esc(e.message)}</div>`;}
+}
+/* 悬浮卡片：先即显元数据，TL;DR 异步补 */
+let citTimer=null;
+function showCitCard(a){
+  buildKeyIndex();
+  const k=a.dataset.k, p=keyToPaper[k];
+  clearTimeout(citTimer);
+  citTimer=setTimeout(()=>{
+    const card=$("#citcard");
+    card.innerHTML = p
+      ? `<b>${esc(p.title)}</b>
+         <div class="meta-line"><span class="badge dom">${esc(p.domain)}</span>
+           <span>${esc(p.year||"")}</span><span>${esc(p.venue||"")}</span></div>
+         <div class="hint" id="citcard-tldr">笔记要点加载中…</div>
+         <div class="hint" style="margin-top:4px">key: ${esc(k)} · 点击进论文详情</div>`
+      : `<b>${esc(k)}</b><div class="hint">该引用 key 未在论文列表中匹配到（可能未入库）。</div>`;
+    card.style.display="block";
+    const r=a.getBoundingClientRect();
+    const w=Math.min(430,innerWidth-24); card.style.width=w+"px";
+    let x=Math.min(r.left,innerWidth-w-14), y=r.bottom+9;
+    if(y+180>innerHeight)y=Math.max(10,r.top-190);
+    card.style.left=Math.max(8,x)+"px";
+    card.style.top=y+"px";
+    if(!p)return;
+    fetchDetail(p.domain,encodeURIComponent(p.id)).then(d=>{
+      const m=/(?:^|\n)##\s*TL;DR\s*\n([\s\S]*?)(?=\n##|$)/i.exec(d.note_md||"");
+      let t=(m?m[1]:"").replace(/\s+/g," ").trim();
+      const el=$("#citcard-tldr");
+      if(el)el.textContent=t?("TL;DR："+t.slice(0,190)+(t.length>190?"…":"")):"（暂无笔记摘要）";
+    }).catch(()=>{const el=$("#citcard-tldr");if(el)el.textContent="（笔记读取失败）";});
+  },160);
+}
+function hideCitCard(){clearTimeout(citTimer);$("#citcard").style.display="none";}
+function openCit(k){
+  buildKeyIndex();
+  const p=keyToPaper[k];
+  if(!p){toast("未找到该引用对应论文",false);return;}
+  hideCitCard();
+  openDetail(p.domain,encodeURIComponent(p.id));
+}
+
+/* ---------------- AI 问答 tab ---------------- */
+async function doAsk(){
+  const q=$("#a-q").value.trim(); if(!q){toast("请输入问题",false);return;}
+  $("#a-results").innerHTML='<div class="empty"><span class="spinner"></span>检索 + LLM 生成中（约 3-10 秒）…</div>';
+  try{
+    const r=await fetch("/api/ask?q="+encodeURIComponent(q)).then(async r=>{
+      const d=await r.json(); if(!r.ok) throw new Error(d.error||r.status); return d;});
+    const chunks=r.chunks||[];
+    $("#a-results").innerHTML=`
+      <div class="card"><h3>回答</h3>
+        <div class="note">${mdLite(r.answer||"")}</div>
+        ${r.refused?'<div class="hint">（本次为“知识库无足够依据”的拒答）</div>':""}
+      </div>
+      ${chunks.length?'<div class="card"><h3>引用片段（点击标题开论文详情）</h3></div>':""}
+      ${chunks.map((c,i)=>{
+        const dom=(c.source_path||"").split("/")[1]||"";
+        const pos=c.page?`p${c.page}`:`offset ${c.char_start}`;
+        const open=c.paper_id?`<a onclick="openDetail('${esc(dom)}','${esc(encodeURIComponent(c.paper_id))}')">${esc(c.title||c.paper_id)}</a>`:esc(c.source_path);
+        return `<div class="card"><div class="meta-line"><span class="chip">[${i+1}]</span>${open}
+                <span class="path">${esc(c.source_path)} (${esc(pos)})</span></div>
+                <div class="snippet">${esc(c.text)}</div></div>`;
+      }).join("")}`;
+  }catch(e){$("#a-results").innerHTML=`<div class="err">${esc(e.message)}</div>`;}
+}
+
+/* ---------------- 事件绑定 ---------------- */
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===t));
+  ["papers","surveys","search","ask"].forEach(k=>$("#tab-"+k).hidden=(k!==t.dataset.tab));
+  if(t.dataset.tab==="surveys") loadSurveys();
+});
+$("#f-q").addEventListener("input",()=>{PAGE=1;renderList();});
+$("#f-sort").onchange=()=>{PAGE=1;renderList();};
+$("#f-reset").onclick=()=>{
+  $("#f-q").value=""; $("#f-pdf").checked=false; $("#f-note").checked=false;
+  document.querySelectorAll(".f-dom,.f-st").forEach(e=>e.checked=true);
+  LAST_SEARCH.clear(); $("#f-sort").value="added-desc"; PAGE=1; renderList();
+};
+$("#pg-prev").onclick=()=>{PAGE--;renderList();};
+$("#pg-next").onclick=()=>{PAGE++;renderList();};
+$("#reload").onclick=async()=>{LAST_SEARCH.clear(); Object.keys(detailCache).forEach(k=>delete detailCache[k]); await loadAll(true); toast("已重新扫描");};
+$("#s-go").onclick=doSearch; $("#s-q").addEventListener("keydown",e=>{if(e.key==="Enter")doSearch();});
+$("#a-go").onclick=doAsk; $("#a-q").addEventListener("keydown",e=>{if(e.key==="Enter")doAsk();});
+$("#sv-refresh").onclick=()=>{SURVEYS=null;Object.keys(surveyCache).forEach(k=>delete surveyCache[k]);CUR_SURVEY=null;loadSurveys(true);toast("综述清单已重扫");};
+$("#mask").onclick=closeDrawer;
+document.addEventListener("keydown",e=>{
+  if(e.key==="/"&&!/^(input|textarea|select)$/i.test(document.activeElement.tagName)){
+    e.preventDefault(); const t=[...document.querySelectorAll(".tab")].find(x=>x.classList.contains("active"));
+    const inp=(t.dataset.tab==="papers"?$("#f-q"):$("#tab-"+t.dataset.tab).querySelector("input"));
+    if(inp)inp.focus();
+  }else if(e.key==="Escape"){closeDrawer();hideCitCard();}
+});
+
+loadAll().catch(e=>{document.body.insertAdjacentHTML("beforeend",
+ `<div class="err" style="position:fixed;bottom:10px;left:10px;z-index:99">初始化失败：${esc(e.message)}<br>请确认服务由 kb.py serve 启动。</div>`);});
+</script>
+</body>
+</html>

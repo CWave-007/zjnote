@@ -1,0 +1,1860 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 1,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.381,
+  "gutter_score": 0.233,
+  "signals": {
+   "seg_ratio": 0.381,
+   "scan": 0.233,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.49,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "title",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 28,
+   "rect": {
+    "x0": 0.3096,
+    "y0": 0.1382,
+    "x1": 0.6904,
+    "y1": 0.1571
+   },
+   "size": 15.9,
+   "source": "DeepSeek-V3 Technical Report",
+   "target": "DeepSeek-V3（本报告发布的大规模MoE语言模型）技术报告",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "DeepSeek-V3 Technical Report",
+     "target": "DeepSeek-V3（本报告发布的大规模MoE语言模型）技术报告",
+     "from": 0,
+     "to": 28,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.3096,
+       "y0": 0.1382,
+       "x1": 0.6904,
+       "y1": 0.1571
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "DeepSeek-V3",
+     "zh": "DeepSeek-V3"
+    }
+   ]
+  },
+  {
+   "block_id": "b1",
+   "role": "affiliation",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 3,
+   "char_start": 29,
+   "char_end": 62,
+   "rect": {
+    "x0": 0.3985,
+    "y0": 0.1922,
+    "x1": 0.6015,
+    "y1": 0.293
+   },
+   "size": 11.0,
+   "source": "DeepSeek-AI research@deepseek.com",
+   "target": "DeepSeek-AI research@deepseek.com",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "DeepSeek-AI research@deepseek.com",
+     "target": "DeepSeek-AI research@deepseek.com",
+     "from": 0,
+     "to": 33,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3985,
+       "y0": 0.1922,
+       "x1": 0.6015,
+       "y1": 0.293
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "heading",
+   "col": -1,
+   "order": 2,
+   "line_from": 1,
+   "line_to": 3,
+   "char_start": 29,
+   "char_end": 62,
+   "rect": {
+    "x0": 0.3985,
+    "x1": 0.6015,
+    "y0": 0.1922,
+    "y1": 0.2222
+   },
+   "size": 11.0,
+   "source": "Abstract",
+   "target": "摘要",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Abstract",
+     "target": "摘要",
+     "from": 0,
+     "to": 8,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3985,
+       "y0": 0.1922,
+       "x1": 0.6015,
+       "y1": 0.2222
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 4,
+   "line_to": 16,
+   "char_start": 72,
+   "char_end": 1263,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.3201,
+    "x1": 0.8842,
+    "y1": 0.5376
+   },
+   "size": 11.0,
+   "source": "We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance. We pre-train DeepSeek-V3 on 14.8 trillion diverse and high-quality tokens, followed by Supervised Fine-Tuning and Reinforcement Learning stages to fully harness its capabilities. Comprehensive evaluations reveal that DeepSeek-V3 outperforms other open-source models and achieves performance comparable to leading closed-source models. Despite its excellent performance, DeepSeek-V3 requires only 2.788M H800 GPU hours for its full training. In addition, its training process is remarkably stable. Throughout the entire training process, we did not experience any irrecoverable loss spikes or perform any rollbacks. The model checkpoints are available at https://github.com/deepseek-ai/DeepSeek-V3 .",
+   "target": "我们提出 DeepSeek-V3，一个强大的混合专家（按token稀疏激活部分参数的网络结构）（MoE（混合专家架构的英文缩写））语言模型，总参数为 671B，每个token激活 37B。\n为实现高效推理和高性价比训练，DeepSeek-V3 采用多头潜在注意力（以低秩潜在向量压缩KV的注意力机制）（MLA（多头潜在注意力的英文缩写））和 DeepSeekMoE（DeepSeek系列采用的细粒度专家架构）架构，这些架构已在 DeepSeek-V2 中得到充分验证。\n此外，DeepSeek-V3 首创无辅助损失（不依赖辅助损失实现负载均衡的策略）的负载均衡（使各专家接收token数均衡的机制）策略，并设定多token预测（每个位置同时预测多个后续token的目标）训练目标以获得更强性能。\n我们在 14.8 万亿个多样且高质量的token上对 DeepSeek-V3 进行预训练，随后经过监督微调（用标注数据对齐模型能力的训练阶段）和强化学习（基于奖励信号进一步优化模型的阶段）阶段以充分发挥其能力。\n综合评估表明，DeepSeek-V3 优于其他开源模型（权重公开可获取的模型），并达到与领先闭源模型（仅通过接口访问的商用模型）相当的性能。\n尽管性能优异，DeepSeek-V3 的完整训练仅需 2.788M H800（训练所用NVIDIA GPU型号）GPU小时（衡量训练算力消耗的计量单位）。\n此外，其训练过程非常稳定。\n在整个训练过程中，我们没有经历任何不可恢复的损失尖峰（训练中损失突然异常升高的现象），也没有执行任何回滚（退回先前检查点重新训练的操作）。\n模型检查点（训练中保存的模型参数快照）可在 https://github.com/deepseek-ai/DeepSeek-V3 获取。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token.",
+     "target": "我们提出 DeepSeek-V3，一个强大的混合专家（按token稀疏激活部分参数的网络结构）（MoE（混合专家架构的英文缩写））语言模型，总参数为 671B，每个token激活 37B。",
+     "from": 0,
+     "to": 134,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1181,
+       "y0": 0.3201,
+       "x1": 0.8809,
+       "y1": 0.3332
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3372,
+       "x1": 0.4797,
+       "y1": 0.3502
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2.",
+     "target": "为实现高效推理和高性价比训练，DeepSeek-V3 采用多头潜在注意力（以低秩潜在向量压缩KV的注意力机制）（MLA（多头潜在注意力的英文缩写））和 DeepSeekMoE（DeepSeek系列采用的细粒度专家架构）架构，这些架构已在 DeepSeek-V2 中得到充分验证。",
+     "from": 135,
+     "to": 326,
+     "line_from": 5,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.4877,
+       "y0": 0.3372,
+       "x1": 0.881,
+       "y1": 0.3502
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3542,
+       "x1": 0.884,
+       "y1": 0.3672
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3713,
+       "x1": 0.5866,
+       "y1": 0.3843
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance.",
+     "target": "此外，DeepSeek-V3 首创无辅助损失（不依赖辅助损失实现负载均衡的策略）的负载均衡（使各专家接收token数均衡的机制）策略，并设定多token预测（每个位置同时预测多个后续token的目标）训练目标以获得更强性能。",
+     "from": 327,
+     "to": 490,
+     "line_from": 7,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.5953,
+       "y0": 0.3713,
+       "x1": 0.881,
+       "y1": 0.3843
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3883,
+       "x1": 0.8809,
+       "y1": 0.4013
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4053,
+       "x1": 0.4186,
+       "y1": 0.4184
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "We pre-train DeepSeek-V3 on 14.8 trillion diverse and high-quality tokens, followed by Supervised Fine-Tuning and Reinforcement Learning stages to fully harness its capabilities.",
+     "target": "我们在 14.8 万亿个多样且高质量的token上对 DeepSeek-V3 进行预训练，随后经过监督微调（用标注数据对齐模型能力的训练阶段）和强化学习（基于奖励信号进一步优化模型的阶段）阶段以充分发挥其能力。",
+     "from": 491,
+     "to": 669,
+     "line_from": 9,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.4272,
+       "y0": 0.4053,
+       "x1": 0.8809,
+       "y1": 0.4184
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4224,
+       "x1": 0.8809,
+       "y1": 0.4354
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4394,
+       "x1": 0.373,
+       "y1": 0.4524
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Comprehensive evaluations reveal that DeepSeek-V3 outperforms other open-source models and achieves performance comparable to leading closed-source models.",
+     "target": "综合评估表明，DeepSeek-V3 优于其他开源模型（权重公开可获取的模型），并达到与领先闭源模型（仅通过接口访问的商用模型）相当的性能。",
+     "from": 670,
+     "to": 825,
+     "line_from": 11,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.3812,
+       "y0": 0.4394,
+       "x1": 0.881,
+       "y1": 0.4524
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4565,
+       "x1": 0.8809,
+       "y1": 0.4695
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4735,
+       "x1": 0.1783,
+       "y1": 0.4865
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Despite its excellent performance, DeepSeek-V3 requires only 2.788M H800 GPU hours for its full training.",
+     "target": "尽管性能优异，DeepSeek-V3 的完整训练仅需 2.788M H800（训练所用NVIDIA GPU型号）GPU小时（衡量训练算力消耗的计量单位）。",
+     "from": 826,
+     "to": 931,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.1867,
+       "y0": 0.4735,
+       "x1": 0.8809,
+       "y1": 0.4865
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4905,
+       "x1": 0.2866,
+       "y1": 0.5036
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "In addition, its training process is remarkably stable.",
+     "target": "此外，其训练过程非常稳定。",
+     "from": 932,
+     "to": 987,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.2943,
+       "y0": 0.4905,
+       "x1": 0.7134,
+       "y1": 0.5036
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Throughout the entire training process, we did not experience any irrecoverable loss spikes or perform any rollbacks.",
+     "target": "在整个训练过程中，我们没有经历任何不可恢复的损失尖峰（训练中损失突然异常升高的现象），也没有执行任何回滚（退回先前检查点重新训练的操作）。",
+     "from": 988,
+     "to": 1105,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.721,
+       "y0": 0.4905,
+       "x1": 0.881,
+       "y1": 0.5036
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5076,
+       "x1": 0.8842,
+       "y1": 0.5206
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "The model checkpoints are available at https://github.com/deepseek-ai/DeepSeek-V3 .",
+     "target": "模型检查点（训练中保存的模型参数快照）可在 https://github.com/deepseek-ai/DeepSeek-V3 获取。",
+     "from": 1106,
+     "to": 1189,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.5228,
+       "x1": 0.883,
+       "y1": 0.5376
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "Mixture-of-Experts",
+     "zh": "混合专家"
+    },
+    {
+     "term": "MoE",
+     "zh": "MoE"
+    },
+    {
+     "term": "Multi-head Latent Attention",
+     "zh": "多头潜在注意力"
+    },
+    {
+     "term": "MLA",
+     "zh": "MLA"
+    },
+    {
+     "term": "DeepSeekMoE",
+     "zh": "DeepSeekMoE"
+    },
+    {
+     "term": "auxiliary-loss-free",
+     "zh": "无辅助损失"
+    },
+    {
+     "term": "load balancing",
+     "zh": "负载均衡"
+    },
+    {
+     "term": "multi-token prediction",
+     "zh": "多token预测"
+    },
+    {
+     "term": "Supervised Fine-Tuning",
+     "zh": "监督微调"
+    },
+    {
+     "term": "Reinforcement Learning",
+     "zh": "强化学习"
+    },
+    {
+     "term": "open-source models",
+     "zh": "开源模型"
+    },
+    {
+     "term": "closed-source models",
+     "zh": "闭源模型"
+    },
+    {
+     "term": "GPU hours",
+     "zh": "GPU小时"
+    },
+    {
+     "term": "H800",
+     "zh": "H800"
+    },
+    {
+     "term": "loss spikes",
+     "zh": "损失尖峰"
+    },
+    {
+     "term": "rollbacks",
+     "zh": "回滚"
+    },
+    {
+     "term": "checkpoints",
+     "zh": "检查点"
+    }
+   ]
+  },
+  {
+   "block_id": "b4",
+   "line_from": 17,
+   "line_to": 22,
+   "char_start": 1264,
+   "char_end": 1361,
+   "rect": {
+    "x0": 0.1559,
+    "y0": 0.5584,
+    "x1": 0.8726,
+    "y1": 0.5645
+   },
+   "role": "junk",
+   "source": "DeepSeek-V3 DeepSeek-V2.5 Qwen2.5-72B-Inst Llama-3.1-405B-Inst GPT-4o-0513 Claude-3.5-Sonnet-1022",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b5",
+   "role": "figure_text",
+   "col": -1,
+   "order": 5,
+   "line_from": 24,
+   "line_to": 24,
+   "char_start": 1366,
+   "char_end": 1370,
+   "rect": {
+    "x0": 0.4011,
+    "y0": 0.5943,
+    "x1": 0.4256,
+    "y1": 0.6014
+   },
+   "size": 6.0,
+   "source": "90.2",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "90.2",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.4011,
+       "y0": 0.5943,
+       "x1": 0.4256,
+       "y1": 0.6014
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b6",
+   "role": "figure_text",
+   "col": -1,
+   "order": 6,
+   "line_from": 25,
+   "line_to": 25,
+   "char_start": 1371,
+   "char_end": 1378,
+   "rect": {
+    "x0": 0.1424,
+    "y0": 0.627,
+    "x1": 0.1865,
+    "y1": 0.6396
+   },
+   "size": 5.6,
+   "source": "80 75.9",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "80 75.9",
+     "target": "",
+     "from": 0,
+     "to": 7,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1424,
+       "y0": 0.627,
+       "x1": 0.1865,
+       "y1": 0.6396
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b7",
+   "role": "figure_text",
+   "col": -1,
+   "order": 7,
+   "line_from": 26,
+   "line_to": 26,
+   "char_start": 1379,
+   "char_end": 1383,
+   "rect": {
+    "x0": 0.2516,
+    "y0": 0.6297,
+    "x1": 0.2681,
+    "y1": 0.6349
+   },
+   "size": 4.4,
+   "source": "78.0",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "78.0",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2516,
+       "y0": 0.6297,
+       "x1": 0.2681,
+       "y1": 0.6349
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b8",
+   "role": "figure_text",
+   "col": -1,
+   "order": 8,
+   "line_from": 27,
+   "line_to": 27,
+   "char_start": 1384,
+   "char_end": 1388,
+   "rect": {
+    "x0": 0.4394,
+    "y0": 0.6243,
+    "x1": 0.4558,
+    "y1": 0.6295
+   },
+   "size": 4.4,
+   "source": "80.0",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "80.0",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.4394,
+       "y0": 0.6243,
+       "x1": 0.4558,
+       "y1": 0.6295
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b9",
+   "role": "figure_text",
+   "col": -1,
+   "order": 9,
+   "line_from": 28,
+   "line_to": 28,
+   "char_start": 1389,
+   "char_end": 1393,
+   "rect": {
+    "x0": 0.4907,
+    "y0": 0.6289,
+    "x1": 0.5072,
+    "y1": 0.6341
+   },
+   "size": 4.4,
+   "source": "78.3",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "78.3",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.4907,
+       "y0": 0.6289,
+       "x1": 0.5072,
+       "y1": 0.6341
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b10",
+   "role": "figure_text",
+   "col": -1,
+   "order": 10,
+   "line_from": 29,
+   "line_to": 29,
+   "char_start": 1394,
+   "char_end": 1408,
+   "rect": {
+    "x0": 0.2003,
+    "y0": 0.6422,
+    "x1": 0.251,
+    "y1": 0.652
+   },
+   "size": 4.4,
+   "source": "71.6 73.3 72.6",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "71.6 73.3 72.6",
+     "target": "",
+     "from": 0,
+     "to": 14,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.2003,
+       "y0": 0.6422,
+       "x1": 0.251,
+       "y1": 0.652
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b11",
+   "role": "figure_text",
+   "col": -1,
+   "order": 11,
+   "line_from": 30,
+   "line_to": 30,
+   "char_start": 1409,
+   "char_end": 1413,
+   "rect": {
+    "x0": 0.4223,
+    "y0": 0.6385,
+    "x1": 0.4387,
+    "y1": 0.6437
+   },
+   "size": 4.4,
+   "source": "74.7",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "74.7",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.4223,
+       "y0": 0.6385,
+       "x1": 0.4387,
+       "y1": 0.6437
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b12",
+   "role": "figure_text",
+   "col": -1,
+   "order": 12,
+   "line_from": 31,
+   "line_to": 31,
+   "char_start": 1414,
+   "char_end": 1423,
+   "rect": {
+    "x0": 0.4565,
+    "y0": 0.6387,
+    "x1": 0.4901,
+    "y1": 0.6461
+   },
+   "size": 4.4,
+   "source": "73.8 74.6",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "73.8 74.6",
+     "target": "",
+     "from": 0,
+     "to": 9,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.4565,
+       "y0": 0.6387,
+       "x1": 0.4901,
+       "y1": 0.6461
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b13",
+   "role": "figure_text",
+   "col": -1,
+   "order": 13,
+   "line_from": 32,
+   "line_to": 33,
+   "char_start": 1424,
+   "char_end": 1441,
+   "rect": {
+    "x0": 0.1424,
+    "y0": 0.6612,
+    "x1": 0.3876,
+    "y1": 0.6871
+   },
+   "size": 5.6,
+   "source": "66.2 65.0\n60 59.1\n20 20.3\n16.7 16.0",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "66.2 65.0 60 59.1",
+     "target": "",
+     "from": 0,
+     "to": 17,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.1832,
+       "y0": 0.6612,
+       "x1": 0.3876,
+       "y1": 0.6696
+      },
+      {
+       "x0": 0.1424,
+       "y0": 0.6774,
+       "x1": 0.3061,
+       "y1": 0.6871
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b14",
+   "role": "figure_text",
+   "col": -1,
+   "order": 14,
+   "line_from": 34,
+   "line_to": 34,
+   "char_start": 1442,
+   "char_end": 1456,
+   "rect": {
+    "x0": 0.3198,
+    "y0": 0.7016,
+    "x1": 0.3705,
+    "y1": 0.7124
+   },
+   "size": 4.4,
+   "source": "49.0 51.1 49.9",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "49.0 51.1 49.9",
+     "target": "",
+     "from": 0,
+     "to": 14,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.3198,
+       "y0": 0.7016,
+       "x1": 0.3705,
+       "y1": 0.7124
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b15",
+   "role": "figure_text",
+   "col": -1,
+   "order": 15,
+   "line_from": 35,
+   "line_to": 35,
+   "char_start": 1457,
+   "char_end": 1461,
+   "rect": {
+    "x0": 0.6402,
+    "y0": 0.6975,
+    "x1": 0.6647,
+    "y1": 0.7046
+   },
+   "size": 6.0,
+   "source": "51.6",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "51.6",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.6402,
+       "y0": 0.6975,
+       "x1": 0.6647,
+       "y1": 0.7046
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b16",
+   "role": "figure_text",
+   "col": -1,
+   "order": 16,
+   "line_from": 36,
+   "line_to": 36,
+   "char_start": 1462,
+   "char_end": 1466,
+   "rect": {
+    "x0": 0.8494,
+    "y0": 0.7024,
+    "x1": 0.8658,
+    "y1": 0.7076
+   },
+   "size": 4.4,
+   "source": "50.8",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "50.8",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.8494,
+       "y0": 0.7024,
+       "x1": 0.8658,
+       "y1": 0.7076
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b17",
+   "role": "figure_text",
+   "col": -1,
+   "order": 17,
+   "line_from": 38,
+   "line_to": 38,
+   "char_start": 1470,
+   "char_end": 1474,
+   "rect": {
+    "x0": 0.3027,
+    "y0": 0.7278,
+    "x1": 0.3191,
+    "y1": 0.733
+   },
+   "size": 4.4,
+   "source": "41.3",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "41.3",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.3027,
+       "y0": 0.7278,
+       "x1": 0.3191,
+       "y1": 0.733
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b18",
+   "role": "figure_text",
+   "col": -1,
+   "order": 18,
+   "line_from": 39,
+   "line_to": 39,
+   "char_start": 1475,
+   "char_end": 1479,
+   "rect": {
+    "x0": 0.5206,
+    "y0": 0.7306,
+    "x1": 0.5452,
+    "y1": 0.7378
+   },
+   "size": 6.0,
+   "source": "39.2",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "39.2",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.5206,
+       "y0": 0.7306,
+       "x1": 0.5452,
+       "y1": 0.7378
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b19",
+   "role": "figure_text",
+   "col": -1,
+   "order": 19,
+   "line_from": 40,
+   "line_to": 40,
+   "char_start": 1480,
+   "char_end": 1484,
+   "rect": {
+    "x0": 0.7597,
+    "y0": 0.7232,
+    "x1": 0.7843,
+    "y1": 0.7303
+   },
+   "size": 6.0,
+   "source": "42.0",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "42.0",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.7597,
+       "y0": 0.7232,
+       "x1": 0.7843,
+       "y1": 0.7303
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b20",
+   "role": "figure_text",
+   "col": -1,
+   "order": 20,
+   "line_from": 41,
+   "line_to": 41,
+   "char_start": 1485,
+   "char_end": 1489,
+   "rect": {
+    "x0": 0.8323,
+    "y0": 0.7345,
+    "x1": 0.8487,
+    "y1": 0.7397
+   },
+   "size": 4.4,
+   "source": "38.8",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "38.8",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.8323,
+       "y0": 0.7345,
+       "x1": 0.8487,
+       "y1": 0.7397
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b21",
+   "role": "figure_text",
+   "col": -1,
+   "order": 21,
+   "line_from": 42,
+   "line_to": 42,
+   "char_start": 1490,
+   "char_end": 1494,
+   "rect": {
+    "x0": 0.6614,
+    "y0": 0.743,
+    "x1": 0.6778,
+    "y1": 0.7482
+   },
+   "size": 4.4,
+   "source": "35.6",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "35.6",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.6614,
+       "y0": 0.743,
+       "x1": 0.6778,
+       "y1": 0.7482
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b22",
+   "role": "figure_text",
+   "col": -1,
+   "order": 22,
+   "line_from": 43,
+   "line_to": 43,
+   "char_start": 1495,
+   "char_end": 1504,
+   "rect": {
+    "x0": 0.5589,
+    "y0": 0.7759,
+    "x1": 0.5925,
+    "y1": 0.7811
+   },
+   "size": 4.4,
+   "source": "23.3 23.3",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "23.3 23.3",
+     "target": "",
+     "from": 0,
+     "to": 9,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.5589,
+       "y0": 0.7759,
+       "x1": 0.5925,
+       "y1": 0.7811
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b23",
+   "role": "figure_text",
+   "col": -1,
+   "order": 23,
+   "line_from": 44,
+   "line_to": 44,
+   "char_start": 1505,
+   "char_end": 1519,
+   "rect": {
+    "x0": 0.6785,
+    "y0": 0.7706,
+    "x1": 0.7292,
+    "y1": 0.7803
+   },
+   "size": 4.4,
+   "source": "24.8 25.3 23.6",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "24.8 25.3 23.6",
+     "target": "",
+     "from": 0,
+     "to": 14,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.6785,
+       "y0": 0.7706,
+       "x1": 0.7292,
+       "y1": 0.7803
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b24",
+   "role": "figure_text",
+   "col": -1,
+   "order": 24,
+   "line_from": 45,
+   "line_to": 45,
+   "char_start": 1520,
+   "char_end": 1534,
+   "rect": {
+    "x0": 0.7809,
+    "y0": 0.7727,
+    "x1": 0.8316,
+    "y1": 0.783
+   },
+   "size": 4.4,
+   "source": "22.6 23.8 24.5",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "22.6 23.8 24.5",
+     "target": "",
+     "from": 0,
+     "to": 14,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.7809,
+       "y0": 0.7727,
+       "x1": 0.8316,
+       "y1": 0.783
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b25",
+   "role": "figure_text",
+   "col": -1,
+   "order": 25,
+   "line_from": 50,
+   "line_to": 50,
+   "char_start": 1559,
+   "char_end": 1567,
+   "rect": {
+    "x0": 0.1865,
+    "y0": 0.8483,
+    "x1": 0.2477,
+    "y1": 0.8554
+   },
+   "size": 6.0,
+   "source": "MMLU-Pro",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "MMLU-Pro",
+     "target": "",
+     "from": 0,
+     "to": 8,
+     "line_from": 50,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.1865,
+       "y0": 0.8483,
+       "x1": 0.2477,
+       "y1": 0.8554
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b26",
+   "role": "figure_text",
+   "col": -1,
+   "order": 26,
+   "line_from": 51,
+   "line_to": 51,
+   "char_start": 1568,
+   "char_end": 1580,
+   "rect": {
+    "x0": 0.2927,
+    "y0": 0.8483,
+    "x1": 0.3805,
+    "y1": 0.8554
+   },
+   "size": 6.0,
+   "source": "GPQA-Diamond",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "GPQA-Diamond",
+     "target": "",
+     "from": 0,
+     "to": 12,
+     "line_from": 51,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.2927,
+       "y0": 0.8483,
+       "x1": 0.3805,
+       "y1": 0.8554
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b27",
+   "role": "figure_text",
+   "col": -1,
+   "order": 27,
+   "line_from": 52,
+   "line_to": 52,
+   "char_start": 1581,
+   "char_end": 1589,
+   "rect": {
+    "x0": 0.4262,
+    "y0": 0.8483,
+    "x1": 0.4862,
+    "y1": 0.8554
+   },
+   "size": 6.0,
+   "source": "MATH 500",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "MATH 500",
+     "target": "",
+     "from": 0,
+     "to": 8,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.4262,
+       "y0": 0.8483,
+       "x1": 0.4862,
+       "y1": 0.8554
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b28",
+   "role": "figure_text",
+   "col": -1,
+   "order": 28,
+   "line_from": 53,
+   "line_to": 53,
+   "char_start": 1590,
+   "char_end": 1599,
+   "rect": {
+    "x0": 0.5443,
+    "y0": 0.8483,
+    "x1": 0.6072,
+    "y1": 0.8554
+   },
+   "size": 6.0,
+   "source": "AIME 2024",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "AIME 2024",
+     "target": "",
+     "from": 0,
+     "to": 9,
+     "line_from": 53,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.5443,
+       "y0": 0.8483,
+       "x1": 0.6072,
+       "y1": 0.8554
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b29",
+   "role": "figure_text",
+   "col": -1,
+   "order": 29,
+   "line_from": 54,
+   "line_to": 54,
+   "char_start": 1600,
+   "char_end": 1610,
+   "rect": {
+    "x0": 0.6639,
+    "y0": 0.8483,
+    "x1": 0.7266,
+    "y1": 0.8554
+   },
+   "size": 6.0,
+   "source": "Codeforces",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Codeforces",
+     "target": "",
+     "from": 0,
+     "to": 10,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.6639,
+       "y0": 0.8483,
+       "x1": 0.7266,
+       "y1": 0.8554
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b30",
+   "role": "figure_text",
+   "col": -1,
+   "order": 30,
+   "line_from": 55,
+   "line_to": 55,
+   "char_start": 1611,
+   "char_end": 1629,
+   "rect": {
+    "x0": 0.7586,
+    "y0": 0.8483,
+    "x1": 0.871,
+    "y1": 0.8554
+   },
+   "size": 6.0,
+   "source": "SWE-bench Verified",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "SWE-bench Verified",
+     "target": "",
+     "from": 0,
+     "to": 18,
+     "line_from": 55,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.7586,
+       "y0": 0.8483,
+       "x1": 0.871,
+       "y1": 0.8554
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b31",
+   "role": "figure_text",
+   "col": -1,
+   "order": 31,
+   "line_from": 56,
+   "line_to": 56,
+   "char_start": 1630,
+   "char_end": 1636,
+   "rect": {
+    "x0": 0.2088,
+    "y0": 0.8583,
+    "x1": 0.2248,
+    "y1": 0.8638
+   },
+   "size": 4.2,
+   "source": "( EM )",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "( EM )",
+     "target": "",
+     "from": 0,
+     "to": 6,
+     "line_from": 56,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.2088,
+       "y0": 0.8583,
+       "x1": 0.2248,
+       "y1": 0.8638
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b32",
+   "role": "figure_text",
+   "col": -1,
+   "order": 32,
+   "line_from": 57,
+   "line_to": 57,
+   "char_start": 1637,
+   "char_end": 1647,
+   "rect": {
+    "x0": 0.3199,
+    "y0": 0.8583,
+    "x1": 0.3529,
+    "y1": 0.8638
+   },
+   "size": 4.2,
+   "source": "( Pass @1)",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "( Pass @1)",
+     "target": "",
+     "from": 0,
+     "to": 10,
+     "line_from": 57,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.3199,
+       "y0": 0.8583,
+       "x1": 0.3529,
+       "y1": 0.8638
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b33",
+   "role": "figure_text",
+   "col": -1,
+   "order": 33,
+   "line_from": 58,
+   "line_to": 58,
+   "char_start": 1648,
+   "char_end": 1654,
+   "rect": {
+    "x0": 0.4479,
+    "y0": 0.8583,
+    "x1": 0.4639,
+    "y1": 0.8638
+   },
+   "size": 4.2,
+   "source": "( EM )",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "( EM )",
+     "target": "",
+     "from": 0,
+     "to": 6,
+     "line_from": 58,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.4479,
+       "y0": 0.8583,
+       "x1": 0.4639,
+       "y1": 0.8638
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b34",
+   "role": "figure_text",
+   "col": -1,
+   "order": 34,
+   "line_from": 59,
+   "line_to": 59,
+   "char_start": 1655,
+   "char_end": 1665,
+   "rect": {
+    "x0": 0.559,
+    "y0": 0.8583,
+    "x1": 0.592,
+    "y1": 0.8638
+   },
+   "size": 4.2,
+   "source": "( Pass @1)",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "( Pass @1)",
+     "target": "",
+     "from": 0,
+     "to": 10,
+     "line_from": 59,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.559,
+       "y0": 0.8583,
+       "x1": 0.592,
+       "y1": 0.8638
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b35",
+   "role": "figure_text",
+   "col": -1,
+   "order": 35,
+   "line_from": 60,
+   "line_to": 62,
+   "char_start": 1666,
+   "char_end": 1762,
+   "rect": {
+    "x0": 0.6745,
+    "y0": 0.8583,
+    "x1": 0.8334,
+    "y1": 0.8638
+   },
+   "size": 4.2,
+   "source": "( Percentile) ( Resolved )",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b36",
+   "role": "caption",
+   "col": -1,
+   "order": 36,
+   "line_from": 60,
+   "line_to": 62,
+   "char_start": 1666,
+   "char_end": 1762,
+   "rect": {
+    "x0": 0.207,
+    "y0": 0.8785,
+    "x1": 0.793,
+    "y1": 0.8931
+   },
+   "size": 4.2,
+   "source": "Figure 1 | Benchmark performance of DeepSeek-V3 and its counterparts.",
+   "target": "图1 | DeepSeek-V3及其同类模型的基准测试（用于衡量模型能力的标准化评测）表现。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block",
+   "explain": [
+    {
+     "term": "benchmark",
+     "zh": "基准测试"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "blocks": 37,
+  "translated": 5,
+  "cached": 33,
+  "failed": 0,
+  "override": 0,
+  "skipped": 32,
+  "skipped_zh": 0,
+  "sentences": 42,
+  "sentences_translated": 12,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

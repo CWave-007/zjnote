@@ -1,0 +1,44 @@
+{
+  "_说明": "G-TAIL 允许清单（默认空）。每条 {metric, key, reason(>=12字), approved_at}；key 口径：authors_missing=doc_id；lv_stale_pages=doc_id；fig_sidecar_stale=<doc>__/pN.zh.json 相对路径或 doc；translation_pages_untranslated=doc#page；terms_missing_pages=doc#page。只有经批准的非缺陷才能进这里，P1-10 之前保持为空。",
+  "_说明_w35_regions": "W35 图区级允许清单（P1-10b）。粒度必须是 (doc, page, region_id) **精确匹配**（改一个字段就不再命中）；每条必须带 reason(>=12字) / evidence(存在的证据文件，相对仓库根) / approved_at(ISO 日期)。缺任何一项**不生效**（门禁宁可红，也不让空条目把缺陷静默掉）。命中时 qa tasks 的 W35 行会打印 regions_allowlisted + allowed_regions。阈值与判据不变。",
+  "items": [
+    {
+      "metric": "authors_missing",
+      "key": "unclassified/1",
+      "reason": "非论文实体：8.3MB/12 页演示幻灯片，PDF 页 1 无文本层，本地无任何作者来源；round44 NON_PAPER 已登记",
+      "approved_at": "2026-12-07",
+      "evidence": ".work/r48/evidence/p1-10b-gtail-nonpaper.json"
+    },
+    {
+      "metric": "authors_missing",
+      "key": "unclassified/genos-gigascience-2025",
+      "reason": "非论文实体：paper.pdf 为 0 字节空文件（占位），无任何可抽作者来源；round44 NON_PAPER 已登记",
+      "approved_at": "2026-12-07",
+      "evidence": ".work/r48/evidence/p1-10b-gtail-nonpaper.json"
+    },
+    {
+      "metric": "authors_missing",
+      "key": "unclassified/habitat",
+      "reason": "非论文实体：paper.pdf 损坏（PdfminerException Unexpected EOF，无法解析），本地无作者来源；round44 NON_PAPER 已登记",
+      "approved_at": "2026-12-07",
+      "evidence": ".work/r48/evidence/p1-10b-gtail-nonpaper.json"
+    },
+    {
+      "metric": "authors_missing",
+      "key": "unclassified/icc2027-cfp",
+      "reason": "非论文实体：会议征稿通知（CFP）占位文件，非合法 PDF（No /Root object）；round44 NON_PAPER 已登记",
+      "approved_at": "2026-12-07",
+      "evidence": ".work/r48/evidence/p1-10b-gtail-nonpaper.json"
+    }
+  ],
+  "w35_regions": [
+    {
+      "doc": "ee.drives/fea-based-mathematical-modeling-and-simulation-for-ipmsm-dri-d725c5",
+      "page": 2,
+      "region_id": "r2",
+      "reason": "矢量电路/向量图（crop 墨迹 4.4% 全为细线）：该矩形内词层 0 词，侧车 words=5 来自相邻题注行底边越界 1e-4 被 0.01 pad 吸入；17 条文字中 11 条为 VLM 估算框（数学符号 OCR 也不认），精确率结构性 6/17、框内墨迹 0.05，非吸附缺陷",
+      "evidence": ".work/r48/evidence/p1-10b-w35-r2-region.json",
+      "approved_at": "2026-12-07"
+    }
+  ]
+}

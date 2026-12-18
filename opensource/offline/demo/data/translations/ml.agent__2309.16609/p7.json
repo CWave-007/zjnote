@@ -1,0 +1,1147 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 7,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.811,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.811,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 71,
+   "rect": {
+    "x0": 0.252,
+    "y0": 0.1031,
+    "x1": 0.7475,
+    "y1": 0.1158
+   },
+   "size": 10.0,
+   "source": "Table 1: Model sizes, architectures, and optimization hyper-parameters.",
+   "target": "表 1：模型规模、模型架构与优化超参数。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 1: Model sizes, architectures, and optimization hyper-parameters.",
+     "target": "表 1：模型规模、模型架构与优化超参数。",
+     "from": 0,
+     "to": 71,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.252,
+       "y0": 0.1031,
+       "x1": 0.7475,
+       "y1": 0.1158
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.21806046230341095,
+    "y0": 0.1218,
+    "x1": 0.7819473166870915,
+    "y1": 0.1922
+   },
+   "size": 10.0,
+   "source": "# of Params | Hidden size | Heads | Layers | Learning rate | Batch size | Training tokens\n1.8B | 2048 | 16 | 24 | 3.0 × 10−4 | 4M | 2.2T\n7B | 4096 | 32 | 32 | 3.0 × 10−4 | 4M | 2.4T\n14B | 5120 | 40 | 40 | 3.0 × 10−4 | 4M | 3.0T",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 29,
+   "line_to": 32,
+   "char_start": 261,
+   "char_end": 553,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.2253,
+    "x1": 0.8235,
+    "y1": 0.2795
+   },
+   "size": 10.0,
+   "source": "• Embedding and output projection . Based on preliminary experimental findings, we have opted for the untied embedding approach instead of tying the weights of input embedding and output projection. This decision was made in order to achieve better performance with the price of memory costs.",
+   "target": "• 嵌入与输出投影。\n基于初步的实验结果，我们选择了非绑定嵌入（untied embedding）方案，而非将输入嵌入与输出投影的权重绑定。\n做出这一决定是为了以内存开销为代价获得更好的性能。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Embedding and output projection .",
+     "target": "• 嵌入与输出投影。",
+     "from": 0,
+     "to": 35,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.2253,
+       "x1": 0.4635,
+       "y1": 0.238
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Based on preliminary experimental findings, we have opted for the untied embedding approach instead of tying the weights of input embedding and output projection.",
+     "target": "基于初步的实验结果，我们选择了非绑定嵌入（untied embedding）方案，而非将输入嵌入与输出投影的权重绑定。",
+     "from": 36,
+     "to": 198,
+     "line_from": 29,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.4704,
+       "y0": 0.2253,
+       "x1": 0.8235,
+       "y1": 0.238
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.2393,
+       "x1": 0.8235,
+       "y1": 0.2518
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.2531,
+       "x1": 0.3805,
+       "y1": 0.2657
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This decision was made in order to achieve better performance with the price of memory costs.",
+     "target": "做出这一决定是为了以内存开销为代价获得更好的性能。",
+     "from": 199,
+     "to": 292,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.3872,
+       "y0": 0.2531,
+       "x1": 0.8235,
+       "y1": 0.2657
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.2669,
+       "x1": 0.4082,
+       "y1": 0.2795
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 33,
+   "line_to": 39,
+   "char_start": 554,
+   "char_end": 1098,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.2866,
+    "x1": 0.8256,
+    "y1": 0.3823
+   },
+   "size": 10.0,
+   "source": "• Positional embedding. We have chosen RoPE (Rotary Positional Embedding) (Su et al., 2021) as our preferred option for incorporating positional information into our model. RoPE has been widely adopted and has demonstrated success in contemporary large language models, notably PaLM (Chowdhery et al., 2022; Anil et al., 2023) and LLaMA (Touvron et al., 2023a;b). In particular, we have opted to use FP32 precision for the inverse frequency matrix, rather than BF16 or FP16, in order to prioritize model performance and achieve higher accuracy.",
+   "target": "• 位置嵌入。\n我们选择 RoPE（旋转位置嵌入，Rotary Positional Embedding）（Su et al., 2021）作为向模型中引入位置信息的首选方案。\nRoPE 已被广泛采用，并在当代大语言模型中取得了成功，尤其是 PaLM（Chowdhery et al., 2022; Anil et al., 2023）和 LLaMA（Touvron et al., 2023a;b）。\n特别地，我们对逆频率矩阵采用 FP32 精度，而非 BF16 或 FP16，以优先保证模型性能并获得更高的精度。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Positional embedding.",
+     "target": "• 位置嵌入。",
+     "from": 0,
+     "to": 23,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.2866,
+       "x1": 0.3847,
+       "y1": 0.2992
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We have chosen RoPE (Rotary Positional Embedding) (Su et al., 2021) as our preferred option for incorporating positional information into our model.",
+     "target": "我们选择 RoPE（旋转位置嵌入，Rotary Positional Embedding）（Su et al., 2021）作为向模型中引入位置信息的首选方案。",
+     "from": 24,
+     "to": 172,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.3919,
+       "y0": 0.2866,
+       "x1": 0.8256,
+       "y1": 0.2992
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3005,
+       "x1": 0.7912,
+       "y1": 0.3131
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "RoPE has been widely adopted and has demonstrated success in contemporary large language models, notably PaLM (Chowdhery et al., 2022; Anil et al., 2023) and LLaMA (Touvron et al., 2023a;b).",
+     "target": "RoPE 已被广泛采用，并在当代大语言模型中取得了成功，尤其是 PaLM（Chowdhery et al., 2022; Anil et al., 2023）和 LLaMA（Touvron et al., 2023a;b）。",
+     "from": 173,
+     "to": 363,
+     "line_from": 34,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.7976,
+       "y0": 0.3005,
+       "x1": 0.8235,
+       "y1": 0.3131
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3143,
+       "x1": 0.8235,
+       "y1": 0.3269
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3282,
+       "x1": 0.8235,
+       "y1": 0.3407
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.342,
+       "x1": 0.3416,
+       "y1": 0.3546
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In particular, we have opted to use FP32 precision for the inverse frequency matrix, rather than BF16 or FP16, in order to prioritize model performance and achieve higher accuracy.",
+     "target": "特别地，我们对逆频率矩阵采用 FP32 精度，而非 BF16 或 FP16，以优先保证模型性能并获得更高的精度。",
+     "from": 364,
+     "to": 544,
+     "line_from": 37,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.3479,
+       "y0": 0.342,
+       "x1": 0.8241,
+       "y1": 0.3546
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3558,
+       "x1": 0.8235,
+       "y1": 0.3684
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3697,
+       "x1": 0.3413,
+       "y1": 0.3823
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 40,
+   "line_to": 42,
+   "char_start": 1099,
+   "char_end": 1286,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.3893,
+    "x1": 0.8256,
+    "y1": 0.4296
+   },
+   "size": 10.0,
+   "source": "• Bias. For most layers, we remove biases following Chowdhery et al. (2022), but we add biases in the QKV layer of attention to enhance the extrapolation ability of the model (Su, 2023b).",
+   "target": "• 偏置。\n对于大多数层，我们按照 Chowdhery et al. (2022) 的做法移除偏置，但在注意力的 QKV 层中加入偏置，以增强模型的外推能力（Su, 2023b）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Bias.",
+     "target": "• 偏置。",
+     "from": 0,
+     "to": 7,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.3893,
+       "x1": 0.2697,
+       "y1": 0.402
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "For most layers, we remove biases following Chowdhery et al. (2022), but we add biases in the QKV layer of attention to enhance the extrapolation ability of the model (Su, 2023b).",
+     "target": "对于大多数层，我们按照 Chowdhery et al. (2022) 的做法移除偏置，但在注意力的 QKV 层中加入偏置，以增强模型的外推能力（Su, 2023b）。",
+     "from": 8,
+     "to": 187,
+     "line_from": 40,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.2766,
+       "y0": 0.3893,
+       "x1": 0.8235,
+       "y1": 0.402
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4032,
+       "x1": 0.8256,
+       "y1": 0.4158
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4171,
+       "x1": 0.2853,
+       "y1": 0.4296
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 43,
+   "line_to": 49,
+   "char_start": 1287,
+   "char_end": 1840,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.4367,
+    "x1": 0.8235,
+    "y1": 0.5324
+   },
+   "size": 10.0,
+   "source": "• Pre-Norm & RMSNorm . In modern Transformer models, pre-normalization is the most widely used approach, which has been shown to improve training stability compared to post-normalization. Recent research has suggested alternative methods for better training stability, which we plan to explore in future versions of our model. Additionally, we have replaced the traditional layer normalization technique described in (Ba et al., 2016) with RMSNorm (Jiang et al., 2023). This change has resulted in equivalent performance while also improving efficiency.",
+   "target": "• 前置归一化与 RMSNorm。\n在现代 Transformer 模型中，前置归一化是使用最广泛的方法，与后置归一化相比，它已被证明能提升训练稳定性。\n近期研究提出了其他可提升训练稳定性的替代方法，我们计划在模型的未来版本中加以探索。\n此外，我们用 RMSNorm（Jiang et al., 2023）替换了 (Ba et al., 2016) 中描述的传统层归一化技术。\n这一改动在带来同等性能的同时也提升了效率。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Pre-Norm & RMSNorm .",
+     "target": "• 前置归一化与 RMSNorm。",
+     "from": 0,
+     "to": 22,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.4367,
+       "x1": 0.3828,
+       "y1": 0.4494
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In modern Transformer models, pre-normalization is the most widely used approach, which has been shown to improve training stability compared to post-normalization.",
+     "target": "在现代 Transformer 模型中，前置归一化是使用最广泛的方法，与后置归一化相比，它已被证明能提升训练稳定性。",
+     "from": 23,
+     "to": 187,
+     "line_from": 43,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.3901,
+       "y0": 0.4367,
+       "x1": 0.8235,
+       "y1": 0.4494
+      },
+      {
+       "x0": 0.2345,
+       "y0": 0.4506,
+       "x1": 0.8235,
+       "y1": 0.4632
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4645,
+       "x1": 0.3607,
+       "y1": 0.477
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Recent research has suggested alternative methods for better training stability, which we plan to explore in future versions of our model.",
+     "target": "近期研究提出了其他可提升训练稳定性的替代方法，我们计划在模型的未来版本中加以探索。",
+     "from": 188,
+     "to": 326,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.3673,
+       "y0": 0.4645,
+       "x1": 0.8235,
+       "y1": 0.477
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4783,
+       "x1": 0.6797,
+       "y1": 0.4909
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Additionally, we have replaced the traditional layer normalization technique described in (Ba et al., 2016) with RMSNorm (Jiang et al., 2023).",
+     "target": "此外，我们用 RMSNorm（Jiang et al., 2023）替换了 (Ba et al., 2016) 中描述的传统层归一化技术。",
+     "from": 327,
+     "to": 469,
+     "line_from": 46,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.6862,
+       "y0": 0.4783,
+       "x1": 0.8235,
+       "y1": 0.4909
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4921,
+       "x1": 0.8235,
+       "y1": 0.5047
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.506,
+       "x1": 0.4335,
+       "y1": 0.5185
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "This change has resulted in equivalent performance while also improving efficiency.",
+     "target": "这一改动在带来同等性能的同时也提升了效率。",
+     "from": 470,
+     "to": 553,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.4404,
+       "y0": 0.506,
+       "x1": 0.8235,
+       "y1": 0.5185
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5198,
+       "x1": 0.4036,
+       "y1": 0.5324
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 50,
+   "line_to": 55,
+   "char_start": 1841,
+   "char_end": 2353,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.5394,
+    "x1": 0.8256,
+    "y1": 0.6246
+   },
+   "size": 10.0,
+   "source": "• Activation function . We have selected SwiGLU (Shazeer, 2020) as our activation function, a combination of Swish (Ramachandran et al., 2017) and Gated Linear Unit (Dauphin et al., 2017). Our initial experiments have shown that activation functions based on GLU generally outperform other baseline options, such as GeLU (Hendrycks & Gimpel, 2016). As is common practice in previous research, we have reduced the dimension of the feed-forward network (FFN) from 4 times the hidden size to 8 3 of the hidden size.",
+   "target": "• 激活函数。\n我们选择 SwiGLU（Shazeer, 2020）作为激活函数，它是 Swish（Ramachandran et al., 2017）与门控线性单元（Gated Linear Unit，Dauphin et al., 2017）的组合。\n我们的初步实验表明，基于 GLU 的激活函数通常优于其他基线选项，例如 GeLU（Hendrycks & Gimpel, 2016）。\n按照以往研究的常见做法，我们将前馈网络（FFN）的维度从隐藏大小的 4 倍缩减至隐藏大小的 8 3。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Activation function .",
+     "target": "• 激活函数。",
+     "from": 0,
+     "to": 23,
+     "line_from": 50,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.5394,
+       "x1": 0.374,
+       "y1": 0.5521
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We have selected SwiGLU (Shazeer, 2020) as our activation function, a combination of Swish (Ramachandran et al., 2017) and Gated Linear Unit (Dauphin et al., 2017).",
+     "target": "我们选择 SwiGLU（Shazeer, 2020）作为激活函数，它是 Swish（Ramachandran et al., 2017）与门控线性单元（Gated Linear Unit，Dauphin et al., 2017）的组合。",
+     "from": 24,
+     "to": 188,
+     "line_from": 50,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.3806,
+       "y0": 0.5394,
+       "x1": 0.8256,
+       "y1": 0.5521
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5534,
+       "x1": 0.8256,
+       "y1": 0.5659
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5672,
+       "x1": 0.2744,
+       "y1": 0.5798
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Our initial experiments have shown that activation functions based on GLU generally outperform other baseline options, such as GeLU (Hendrycks & Gimpel, 2016).",
+     "target": "我们的初步实验表明，基于 GLU 的激活函数通常优于其他基线选项，例如 GeLU（Hendrycks & Gimpel, 2016）。",
+     "from": 189,
+     "to": 348,
+     "line_from": 52,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.2809,
+       "y0": 0.5672,
+       "x1": 0.8241,
+       "y1": 0.5798
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.581,
+       "x1": 0.7799,
+       "y1": 0.5936
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "As is common practice in previous research, we have reduced the dimension of the feed-forward network (FFN) from 4 times the hidden size to 8 3 of the hidden size.",
+     "target": "按照以往研究的常见做法，我们将前馈网络（FFN）的维度从隐藏大小的 4 倍缩减至隐藏大小的 8 3。",
+     "from": 349,
+     "to": 512,
+     "line_from": 53,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.7872,
+       "y0": 0.581,
+       "x1": 0.8235,
+       "y1": 0.5936
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5949,
+       "x1": 0.8235,
+       "y1": 0.6074
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.6065,
+       "x1": 0.6766,
+       "y1": 0.6246
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "heading",
+   "col": -1,
+   "order": 7,
+   "line_from": 56,
+   "line_to": 56,
+   "char_start": 2354,
+   "char_end": 2366,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.6467,
+    "x1": 0.2865,
+    "y1": 0.6593
+   },
+   "size": 10.0,
+   "source": "2.4 TRAINING",
+   "target": "2.4 训练",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.4 TRAINING",
+     "target": "2.4 训练",
+     "from": 0,
+     "to": 12,
+     "line_from": 56,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.6467,
+       "x1": 0.2865,
+       "y1": 0.6593
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 57,
+   "line_to": 66,
+   "char_start": 2367,
+   "char_end": 3353,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.673,
+    "x1": 0.8256,
+    "y1": 0.8101
+   },
+   "size": 10.0,
+   "source": "To train QWEN, we follow the standard approach of autoregressive language modeling, as described in Radford et al. (2018). This involves training the model to predict the next token based on the context provided by the previous tokens. We train models with context lengths of 2048 . To create batches of data, we shuffle and merge the documents, and then truncate them to the specified context lengths. To improve computational efficiency and reduce memory usage, we employ Flash Attention in the attention modules (Dao et al., 2022). We adopt the standard optimizer AdamW (Kingma & Ba, 2014; Loshchilov & Hutter, 2017) for pretraining optimization. We set the hyperparameters β1 = 0 . 9 , β2 = 0 . 95 , and ϵ = 10 − 8. We use a cosine learning rate schedule with a specified peak learning rate for each model size. The learning rate is decayed to a minimum learning rate of 10% of the peak learning rate. All the models are trained with BFloat16 mixed precision for training stability.",
+   "target": "为训练 QWEN，我们遵循 Radford et al. (2018) 所述的自回归语言建模标准方法。\n这涉及训练模型根据前序 token 提供的上下文预测下一个 token。\n我们训练模型的上下文长度为 2048。\n为构建数据批次，我们对文档进行打乱与合并，然后将其截断至指定的上下文长度。\n为提高计算效率并降低内存占用，我们在注意力模块中采用 Flash Attention（Dao et al., 2022）。\n我们采用标准优化器 AdamW（Kingma & Ba, 2014; Loshchilov & Hutter, 2017）进行预训练优化。\n我们将超参数设为 β1 = 0 。\n9 ，β2 = 0 。\n95 ，以及 ϵ = 10 − 8。\n我们使用余弦学习率调度，并为每种模型规模指定相应的峰值学习率。\n学习率衰减至峰值学习率 10% 的最小学习率。\n所有模型均采用 BFloat16 混合精度训练以保证训练稳定性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To train QWEN, we follow the standard approach of autoregressive language modeling, as described in Radford et al. (2018).",
+     "target": "为训练 QWEN，我们遵循 Radford et al. (2018) 所述的自回归语言建模标准方法。",
+     "from": 0,
+     "to": 122,
+     "line_from": 57,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.673,
+       "x1": 0.8235,
+       "y1": 0.6856
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6868,
+       "x1": 0.3433,
+       "y1": 0.6994
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This involves training the model to predict the next token based on the context provided by the previous tokens.",
+     "target": "这涉及训练模型根据前序 token 提供的上下文预测下一个 token。",
+     "from": 123,
+     "to": 235,
+     "line_from": 58,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.3499,
+       "y0": 0.6868,
+       "x1": 0.8235,
+       "y1": 0.6994
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7004,
+       "x1": 0.4433,
+       "y1": 0.7132
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We train models with context lengths of 2048 .",
+     "target": "我们训练模型的上下文长度为 2048。",
+     "from": 236,
+     "to": 282,
+     "line_from": 59,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.45,
+       "y0": 0.7004,
+       "x1": 0.7568,
+       "y1": 0.7132
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "To create batches of data, we shuffle and merge the documents, and then truncate them to the specified context lengths.",
+     "target": "为构建数据批次，我们对文档进行打乱与合并，然后将其截断至指定的上下文长度。",
+     "from": 283,
+     "to": 402,
+     "line_from": 59,
+     "line_to": 61,
+     "rects": [
+      {
+       "x0": 0.7635,
+       "y0": 0.7004,
+       "x1": 0.8235,
+       "y1": 0.7132
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7145,
+       "x1": 0.8235,
+       "y1": 0.7271
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7283,
+       "x1": 0.231,
+       "y1": 0.7409
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "To improve computational efficiency and reduce memory usage, we employ Flash Attention in the attention modules (Dao et al., 2022).",
+     "target": "为提高计算效率并降低内存占用，我们在注意力模块中采用 Flash Attention（Dao et al., 2022）。",
+     "from": 403,
+     "to": 534,
+     "line_from": 61,
+     "line_to": 62,
+     "rects": [
+      {
+       "x0": 0.2378,
+       "y0": 0.7283,
+       "x1": 0.8235,
+       "y1": 0.7409
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7422,
+       "x1": 0.474,
+       "y1": 0.7547
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "We adopt the standard optimizer AdamW (Kingma & Ba, 2014; Loshchilov & Hutter, 2017) for pretraining optimization.",
+     "target": "我们采用标准优化器 AdamW（Kingma & Ba, 2014; Loshchilov & Hutter, 2017）进行预训练优化。",
+     "from": 535,
+     "to": 649,
+     "line_from": 62,
+     "line_to": 63,
+     "rects": [
+      {
+       "x0": 0.4808,
+       "y0": 0.7422,
+       "x1": 0.8256,
+       "y1": 0.7547
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7557,
+       "x1": 0.5711,
+       "y1": 0.7695
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "We set the hyperparameters β1 = 0 .",
+     "target": "我们将超参数设为 β1 = 0 。",
+     "from": 650,
+     "to": 685,
+     "line_from": 63,
+     "line_to": 63,
+     "rects": [
+      {
+       "x0": 0.5774,
+       "y0": 0.7557,
+       "x1": 0.8001,
+       "y1": 0.7695
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "9 , β2 = 0 .",
+     "target": "9 ，β2 = 0 。",
+     "from": 686,
+     "to": 698,
+     "line_from": 63,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.8065,
+       "y0": 0.7557,
+       "x1": 0.8256,
+       "y1": 0.7695
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.768,
+       "x1": 0.2263,
+       "y1": 0.7833
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "95 , and ϵ = 10 − 8.",
+     "target": "95 ，以及 ϵ = 10 − 8。",
+     "from": 699,
+     "to": 719,
+     "line_from": 64,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.2325,
+       "y0": 0.768,
+       "x1": 0.3569,
+       "y1": 0.7833
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "We use a cosine learning rate schedule with a specified peak learning rate for each model size.",
+     "target": "我们使用余弦学习率调度，并为每种模型规模指定相应的峰值学习率。",
+     "from": 720,
+     "to": 815,
+     "line_from": 64,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.3631,
+       "y0": 0.768,
+       "x1": 0.8235,
+       "y1": 0.7833
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7834,
+       "x1": 0.3128,
+       "y1": 0.7963
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "The learning rate is decayed to a minimum learning rate of 10% of the peak learning rate.",
+     "target": "学习率衰减至峰值学习率 10% 的最小学习率。",
+     "from": 816,
+     "to": 905,
+     "line_from": 65,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.3196,
+       "y0": 0.7834,
+       "x1": 0.8239,
+       "y1": 0.7963
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7975,
+       "x1": 0.2654,
+       "y1": 0.8101
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "All the models are trained with BFloat16 mixed precision for training stability.",
+     "target": "所有模型均采用 BFloat16 混合精度训练以保证训练稳定性。",
+     "from": 906,
+     "to": 986,
+     "line_from": 66,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.2718,
+       "y0": 0.7975,
+       "x1": 0.7798,
+       "y1": 0.8101
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "heading",
+   "col": -1,
+   "order": 9,
+   "line_from": 67,
+   "line_to": 67,
+   "char_start": 3354,
+   "char_end": 3382,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.83,
+    "x1": 0.433,
+    "y1": 0.8426
+   },
+   "size": 10.0,
+   "source": "2.5 CONTEXT LENGTH EXTENSION",
+   "target": "2.5 上下文长度扩展",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.5 CONTEXT LENGTH EXTENSION",
+     "target": "2.5 上下文长度扩展",
+     "from": 0,
+     "to": 28,
+     "line_from": 67,
+     "line_to": 67,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.83,
+       "x1": 0.433,
+       "y1": 0.8426
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b17",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 68,
+   "line_to": 72,
+   "char_start": 3383,
+   "char_end": 3861,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.8563,
+    "x1": 0.8264,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "Transformer models have a significant limitation in terms of the context length for their attention mechanism. As the context length increases, the quadratic-complexity computation leads to a drastic increase in both computation and memory costs. In this work, we have implemented simple training-free techniques that are solely applied during inference to extend the context length of the model. One of the key techniques we have used is NTK-aware interpolation (bloc97, 2023).",
+   "target": "Transformer 模型在注意力机制的上下文长度方面存在显著局限。\n随着上下文长度增加，二次复杂度的计算导致计算和内存成本急剧上升。\n在本工作中，我们实现了仅在推理阶段应用的简单免训练技术，以扩展模型的上下文长度。\n我们使用的关键技术之一是 NTK 感知插值（NTK-aware interpolation）（bloc97, 2023）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Transformer models have a significant limitation in terms of the context length for their attention mechanism.",
+     "target": "Transformer 模型在注意力机制的上下文长度方面存在显著局限。",
+     "from": 0,
+     "to": 110,
+     "line_from": 68,
+     "line_to": 69,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.8563,
+       "x1": 0.8235,
+       "y1": 0.8689
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8702,
+       "x1": 0.2476,
+       "y1": 0.8827
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "As the context length increases, the quadratic-complexity computation leads to a drastic increase in both computation and memory costs.",
+     "target": "随着上下文长度增加，二次复杂度的计算导致计算和内存成本急剧上升。",
+     "from": 111,
+     "to": 246,
+     "line_from": 69,
+     "line_to": 70,
+     "rects": [
+      {
+       "x0": 0.2547,
+       "y0": 0.8702,
+       "x1": 0.8235,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.5443,
+       "y1": 0.8966
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In this work, we have implemented simple training-free techniques that are solely applied during inference to extend the context length of the model.",
+     "target": "在本工作中，我们实现了仅在推理阶段应用的简单免训练技术，以扩展模型的上下文长度。",
+     "from": 247,
+     "to": 396,
+     "line_from": 70,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.5511,
+       "y0": 0.884,
+       "x1": 0.8235,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9117,
+       "x1": 0.2471,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "One of the key techniques we have used is NTK-aware interpolation (bloc97, 2023).",
+     "target": "我们使用的关键技术之一是 NTK 感知插值（NTK-aware interpolation）（bloc97, 2023）。",
+     "from": 397,
+     "to": 478,
+     "line_from": 72,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.2542,
+       "y0": 0.9117,
+       "x1": 0.8264,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 11,
+  "translated": 10,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 37,
+  "sentences_translated": 37,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

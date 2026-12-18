@@ -1,0 +1,299 @@
+{
+ "note": "由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。",
+ "schema_version": 2,
+ "sha_semantics": "dst_sha256 = 子仓产物哈希（唯一权威，消费方按它复算）；src_sha256 = 主仓源文件当次内容哈希（仅 source/data/vendored）；sha256 为 dst_sha256 的兼容别名（旧消费方仍可读）。",
+ "repo": "labs-core",
+ "package": "labs_core",
+ "version": "1.54.0",
+ "source_commit": "2b3920da0fd44634bb9dce5f1daf0609834e90c1",
+ "source_dirty": false,
+ "deps": [],
+ "actual_deps": [],
+ "allow_upward": [],
+ "patches": [
+  {
+   "file": "config.py",
+   "find": "# 默认：包所在目录的父目录（库根含 zjnote/ 与 papers/）\n    return Path(__file__).resolve().parent.parent\n",
+   "replace": "# 独立安装（pip install labs-core）时包不在库根内，默认回落到当前工作目录；\n# 需要固定库根时设 ZJNOTE_HOME。主仓仍由 zjnote/ 的父目录确定，行为不变。\n    return Path.cwd().resolve()\n",
+   "why": "独立安装后 __file__ 在 site-packages 内，包父目录不再是库根"
+  }
+ ],
+ "files": [
+  {
+   "dst": "src/labs_core/__init__.py",
+   "kind": "generated",
+   "dst_sha256": "711159c6314100c22ecbd2625b2e733f5cb4bc1a862e3e3a70ebfacc297e01b7",
+   "sha256": "711159c6314100c22ecbd2625b2e733f5cb4bc1a862e3e3a70ebfacc297e01b7"
+  },
+  {
+   "dst": "src/labs_core/__main__.py",
+   "kind": "generated",
+   "dst_sha256": "c173cac493925f22f1de5d3ebe3c1b3d5e940eace357c8edadaceb4cccdfdeab",
+   "sha256": "c173cac493925f22f1de5d3ebe3c1b3d5e940eace357c8edadaceb4cccdfdeab"
+  },
+  {
+   "dst": "src/labs_core/cite.py",
+   "kind": "source",
+   "src": "zjnote/core/cite.py",
+   "src_sha256": "42ad06c451d1a8f257b7343969832d7888232e1dcbf6bfa8c233999375b8b2a3",
+   "dst_sha256": "defc63a0ad1233a8c688a721275acbfa1fa53c344cdf7ec59cf21eccd2a6acad",
+   "sha256": "defc63a0ad1233a8c688a721275acbfa1fa53c344cdf7ec59cf21eccd2a6acad",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_core/config.py",
+   "kind": "source",
+   "src": "zjnote/config.py",
+   "src_sha256": "d1fe6ba55f8fc93e7e588d7db99e35e50f4d65a0573cb602eaffec67ad9ec2b6",
+   "dst_sha256": "d06a03f976f6cb5b93aa7f2a06b0f1222ae874a42aef08f637c257f1d29ad6b0",
+   "sha256": "d06a03f976f6cb5b93aa7f2a06b0f1222ae874a42aef08f637c257f1d29ad6b0",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_core/files.py",
+   "kind": "source",
+   "src": "zjnote/core/files.py",
+   "src_sha256": "912003c32487a2218500477a726dde3e169078b72f70c3e404c9c658590c3730",
+   "dst_sha256": "18e481c6fb64328622f170d99576d16f3791d883ecfb24fe716c2fe30096fa9e",
+   "sha256": "18e481c6fb64328622f170d99576d16f3791d883ecfb24fe716c2fe30096fa9e",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_core/identity.py",
+   "kind": "source",
+   "src": "zjnote/core/identity.py",
+   "src_sha256": "79f2d3bdc4330f211da2162cfd6c83adc45617d72666b1bddfa1dadfcee2f9a2",
+   "dst_sha256": "ce91e857df604484cec94981226ff95310e601f50115ab49a79c83fbec67f5a9",
+   "sha256": "ce91e857df604484cec94981226ff95310e601f50115ab49a79c83fbec67f5a9",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_core/job_context.py",
+   "kind": "source",
+   "src": "zjnote/core/job_context.py",
+   "src_sha256": "aaf0511800f0e728faca5c94cb94e0cb35322b2956b29286e20dd13dc7054793",
+   "dst_sha256": "aaf0511800f0e728faca5c94cb94e0cb35322b2956b29286e20dd13dc7054793",
+   "sha256": "aaf0511800f0e728faca5c94cb94e0cb35322b2956b29286e20dd13dc7054793"
+  },
+  {
+   "dst": "src/labs_core/libfp.py",
+   "kind": "source",
+   "src": "zjnote/core/libfp.py",
+   "src_sha256": "c236b32bcdbddb57b8163d832dab40ec8439d2e8321cd1aa0096db41c863f05d",
+   "dst_sha256": "64a17870082c6684d52226d48c569f8e81cf9f7d673bec01b5b8eb55c4c3f91a",
+   "sha256": "64a17870082c6684d52226d48c569f8e81cf9f7d673bec01b5b8eb55c4c3f91a",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_core/memo.py",
+   "kind": "source",
+   "src": "zjnote/core/memo.py",
+   "src_sha256": "e1c113d253842a38b55f7ae71efde36024c7dc103f37da5076fbdf42282c7b17",
+   "dst_sha256": "e1c113d253842a38b55f7ae71efde36024c7dc103f37da5076fbdf42282c7b17",
+   "sha256": "e1c113d253842a38b55f7ae71efde36024c7dc103f37da5076fbdf42282c7b17"
+  },
+  {
+   "dst": "src/labs_core/migrations/0001_init.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0001_init.sql",
+   "src_sha256": "aab5d0d0518464d0252c4f81fd6b47d858dbc59f2982275ec44c15610733111a",
+   "dst_sha256": "aab5d0d0518464d0252c4f81fd6b47d858dbc59f2982275ec44c15610733111a",
+   "sha256": "aab5d0d0518464d0252c4f81fd6b47d858dbc59f2982275ec44c15610733111a"
+  },
+  {
+   "dst": "src/labs_core/migrations/0002_fts_triggers.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0002_fts_triggers.sql",
+   "src_sha256": "a4264bf121d1ab2d4cbbe281d27788daf0bc7bc3a6f08ee3dce022075e3ddff0",
+   "dst_sha256": "a4264bf121d1ab2d4cbbe281d27788daf0bc7bc3a6f08ee3dce022075e3ddff0",
+   "sha256": "a4264bf121d1ab2d4cbbe281d27788daf0bc7bc3a6f08ee3dce022075e3ddff0"
+  },
+  {
+   "dst": "src/labs_core/migrations/0003_layout_version.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0003_layout_version.sql",
+   "src_sha256": "7d0b36593d5e8cb099c45dacc4763cf8b283116f2c1604f79a2c4b17e26dfebd",
+   "dst_sha256": "7d0b36593d5e8cb099c45dacc4763cf8b283116f2c1604f79a2c4b17e26dfebd",
+   "sha256": "7d0b36593d5e8cb099c45dacc4763cf8b283116f2c1604f79a2c4b17e26dfebd"
+  },
+  {
+   "dst": "src/labs_core/migrations/0004_layout_cols.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0004_layout_cols.sql",
+   "src_sha256": "fa8be61378979fedb3e8480b896da0ea47aa555587e176235231fc4ee4ae0aad",
+   "dst_sha256": "fa8be61378979fedb3e8480b896da0ea47aa555587e176235231fc4ee4ae0aad",
+   "sha256": "fa8be61378979fedb3e8480b896da0ea47aa555587e176235231fc4ee4ae0aad"
+  },
+  {
+   "dst": "src/labs_core/migrations/0005_jobs_ask.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0005_jobs_ask.sql",
+   "src_sha256": "fc88b3b274850747041f2e37186419123e0bf0bf009c85f66cb1834753500d9c",
+   "dst_sha256": "fc88b3b274850747041f2e37186419123e0bf0bf009c85f66cb1834753500d9c",
+   "sha256": "fc88b3b274850747041f2e37186419123e0bf0bf009c85f66cb1834753500d9c"
+  },
+  {
+   "dst": "src/labs_core/migrations/0006_page_tables.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0006_page_tables.sql",
+   "src_sha256": "916b097d3eeba457dde43b347cd8b993f6dacca38c9aa0870cab9b27a2db36af",
+   "dst_sha256": "916b097d3eeba457dde43b347cd8b993f6dacca38c9aa0870cab9b27a2db36af",
+   "sha256": "916b097d3eeba457dde43b347cd8b993f6dacca38c9aa0870cab9b27a2db36af"
+  },
+  {
+   "dst": "src/labs_core/migrations/0007_recommend_runs.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0007_recommend_runs.sql",
+   "src_sha256": "99a410532dcb5d8fb5da250ff8b4042645c845b3cf037e210d7c2203a57c319a",
+   "dst_sha256": "99a410532dcb5d8fb5da250ff8b4042645c845b3cf037e210d7c2203a57c319a",
+   "sha256": "99a410532dcb5d8fb5da250ff8b4042645c845b3cf037e210d7c2203a57c319a"
+  },
+  {
+   "dst": "src/labs_core/migrations/0008_recommend_seen.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0008_recommend_seen.sql",
+   "src_sha256": "24bcefa55fb43dee4556a9cf7cf47d71621fa94fdea262ca607e0c5ac27232b6",
+   "dst_sha256": "24bcefa55fb43dee4556a9cf7cf47d71621fa94fdea262ca607e0c5ac27232b6",
+   "sha256": "24bcefa55fb43dee4556a9cf7cf47d71621fa94fdea262ca607e0c5ac27232b6"
+  },
+  {
+   "dst": "src/labs_core/migrations/0009_collections.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0009_collections.sql",
+   "src_sha256": "d94f05f38220019aeda371abe0c9ab91b380eed281e4674a526b66dc09af67ce",
+   "dst_sha256": "d94f05f38220019aeda371abe0c9ab91b380eed281e4674a526b66dc09af67ce",
+   "sha256": "d94f05f38220019aeda371abe0c9ab91b380eed281e4674a526b66dc09af67ce"
+  },
+  {
+   "dst": "src/labs_core/migrations/0010_survey_outlines.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0010_survey_outlines.sql",
+   "src_sha256": "0a42f84e05fed9e5306d3195b9d7d1d3c30320cf9abb955d5db3cb96bc73a521",
+   "dst_sha256": "0a42f84e05fed9e5306d3195b9d7d1d3c30320cf9abb955d5db3cb96bc73a521",
+   "sha256": "0a42f84e05fed9e5306d3195b9d7d1d3c30320cf9abb955d5db3cb96bc73a521"
+  },
+  {
+   "dst": "src/labs_core/migrations/0011_slice_churn.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0011_slice_churn.sql",
+   "src_sha256": "3019378a6159821c139f4e80368e5af43ee5d719fffbd2a7494659f6e656f5a7",
+   "dst_sha256": "3019378a6159821c139f4e80368e5af43ee5d719fffbd2a7494659f6e656f5a7",
+   "sha256": "3019378a6159821c139f4e80368e5af43ee5d719fffbd2a7494659f6e656f5a7"
+  },
+  {
+   "dst": "src/labs_core/migrations/0012_job_progress_counts.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0012_job_progress_counts.sql",
+   "src_sha256": "1291c4dc82280a4a0a7eceb5f9e5b1fb49efaa12540a10a76f3565dbd8264277",
+   "dst_sha256": "1291c4dc82280a4a0a7eceb5f9e5b1fb49efaa12540a10a76f3565dbd8264277",
+   "sha256": "1291c4dc82280a4a0a7eceb5f9e5b1fb49efaa12540a10a76f3565dbd8264277"
+  },
+  {
+   "dst": "src/labs_core/migrations/0013_job_key_cancel.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0013_job_key_cancel.sql",
+   "src_sha256": "c38e4c879ad9dbae7cc602f2461ff8260a369a377126276486c0cde6e294ae9d",
+   "dst_sha256": "c38e4c879ad9dbae7cc602f2461ff8260a369a377126276486c0cde6e294ae9d",
+   "sha256": "c38e4c879ad9dbae7cc602f2461ff8260a369a377126276486c0cde6e294ae9d"
+  },
+  {
+   "dst": "src/labs_core/migrations/0014_slice_churn_new.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0014_slice_churn_new.sql",
+   "src_sha256": "82c1a9e11b5e3bd2b43dfe5de9cec860222672092834339626da9a256a0ab76c",
+   "dst_sha256": "82c1a9e11b5e3bd2b43dfe5de9cec860222672092834339626da9a256a0ab76c",
+   "sha256": "82c1a9e11b5e3bd2b43dfe5de9cec860222672092834339626da9a256a0ab76c"
+  },
+  {
+   "dst": "src/labs_core/migrations/0015_progress_unit.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0015_progress_unit.sql",
+   "src_sha256": "f7e6275910c76da9a8c69a51fcb188adc259c75700a2bf46de539210d77c11dc",
+   "dst_sha256": "f7e6275910c76da9a8c69a51fcb188adc259c75700a2bf46de539210d77c11dc",
+   "sha256": "f7e6275910c76da9a8c69a51fcb188adc259c75700a2bf46de539210d77c11dc"
+  },
+  {
+   "dst": "src/labs_core/migrations/0016_documents_list_index.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0016_documents_list_index.sql",
+   "src_sha256": "66fb7e4ea43efd2474c38e9cbb55b7d2909d7fb077daf019882d3a2643294e19",
+   "dst_sha256": "66fb7e4ea43efd2474c38e9cbb55b7d2909d7fb077daf019882d3a2643294e19",
+   "sha256": "66fb7e4ea43efd2474c38e9cbb55b7d2909d7fb077daf019882d3a2643294e19"
+  },
+  {
+   "dst": "src/labs_core/migrations/0017_page_layout_lv_scan.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0017_page_layout_lv_scan.sql",
+   "src_sha256": "4dbbb1d19888bf8fb0c426c624508c665349bae5269b9383b549873ab6ab228a",
+   "dst_sha256": "4dbbb1d19888bf8fb0c426c624508c665349bae5269b9383b549873ab6ab228a",
+   "sha256": "4dbbb1d19888bf8fb0c426c624508c665349bae5269b9383b549873ab6ab228a"
+  },
+  {
+   "dst": "src/labs_core/migrations/0018_doc_type.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0018_doc_type.sql",
+   "src_sha256": "bbb0393c181fd4928fedf7314d5ab45eac12c6c7705e4ea088583f33b353832e",
+   "dst_sha256": "bbb0393c181fd4928fedf7314d5ab45eac12c6c7705e4ea088583f33b353832e",
+   "sha256": "bbb0393c181fd4928fedf7314d5ab45eac12c6c7705e4ea088583f33b353832e"
+  },
+  {
+   "dst": "src/labs_core/migrations/0019_jobs_updated_at.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0019_jobs_updated_at.sql",
+   "src_sha256": "151cecec035b36edbea036d9d6f5ae229ba249314ef6bac962a05337738e9654",
+   "dst_sha256": "151cecec035b36edbea036d9d6f5ae229ba249314ef6bac962a05337738e9654",
+   "sha256": "151cecec035b36edbea036d9d6f5ae229ba249314ef6bac962a05337738e9654"
+  },
+  {
+   "dst": "src/labs_core/migrations/0020_jobs_control.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0020_jobs_control.sql",
+   "src_sha256": "a9fee17a3898ba299e05cb4cecd949966ea2d11f9b4034a2b04c27f6a5b1bd99",
+   "dst_sha256": "a9fee17a3898ba299e05cb4cecd949966ea2d11f9b4034a2b04c27f6a5b1bd99",
+   "sha256": "a9fee17a3898ba299e05cb4cecd949966ea2d11f9b4034a2b04c27f6a5b1bd99"
+  },
+  {
+   "dst": "src/labs_core/migrations/0021_job_retry_fields.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0021_job_retry_fields.sql",
+   "src_sha256": "8f58a6aa77d0274c0307cd882f664299b6c01ead41f8fa64a59773ecd5c019c3",
+   "dst_sha256": "8f58a6aa77d0274c0307cd882f664299b6c01ead41f8fa64a59773ecd5c019c3",
+   "sha256": "8f58a6aa77d0274c0307cd882f664299b6c01ead41f8fa64a59773ecd5c019c3"
+  },
+  {
+   "dst": "src/labs_core/migrations/0022_slice_set_fingerprint.sql",
+   "kind": "data",
+   "src": "zjnote/core/migrations/0022_slice_set_fingerprint.sql",
+   "src_sha256": "00a0b9376bbd122b184231639013b7dcac92c70a912ef0ebf2803edd56c9fdcb",
+   "dst_sha256": "00a0b9376bbd122b184231639013b7dcac92c70a912ef0ebf2803edd56c9fdcb",
+   "sha256": "00a0b9376bbd122b184231639013b7dcac92c70a912ef0ebf2803edd56c9fdcb"
+  },
+  {
+   "dst": "src/labs_core/seed_collections.py",
+   "kind": "source",
+   "src": "zjnote/core/seed_collections.py",
+   "src_sha256": "bb85475331ae5d81a8b2958b9afa82fcaf3d5efa354e2d846e8098ca1062dec9",
+   "dst_sha256": "cdf79afbaae88b2a40d1d9dcde2488129968294eaeeabbb1e2647b10cd9b0b79",
+   "sha256": "cdf79afbaae88b2a40d1d9dcde2488129968294eaeeabbb1e2647b10cd9b0b79",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_core/settings_store.py",
+   "kind": "source",
+   "src": "zjnote/settings_store.py",
+   "src_sha256": "5d4bdcd709402751aef834d05a677ba9c9f06017af498e1beee4c1cdbc6d05ee",
+   "dst_sha256": "73b4aefbdaa3a40d7dc035e1df5f25677e971a8979e44ba0494ec9a47be30c77",
+   "sha256": "73b4aefbdaa3a40d7dc035e1df5f25677e971a8979e44ba0494ec9a47be30c77",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_core/store.py",
+   "kind": "source",
+   "src": "zjnote/core/store.py",
+   "src_sha256": "94ef4a50ea0099d45d5581b12a7a614f046e9000de7c77cac6d3ac50be52a81f",
+   "dst_sha256": "645919d1aed96b3de6746e0d2efa617fe2563ac3ddf3b6c44fe6629cce6e5b34",
+   "sha256": "645919d1aed96b3de6746e0d2efa617fe2563ac3ddf3b6c44fe6629cce6e5b34",
+   "rewritten": true
+  }
+ ]
+}

@@ -1,0 +1,781 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 5,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.782,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.782,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 0,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1587,
+    "y0": 0.1074,
+    "x1": 0.8413,
+    "y1": 0.1593
+   },
+   "size": 10.0,
+   "source": "Training Costs Pre-Training Context Extension Post-Training Total\nin H800 GPU Hours 2664K 119K 5K 2788K\nin USD $5.328M $0.238M $0.01M $5.576M",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b9",
+   "role": "caption",
+   "col": -1,
+   "order": 1,
+   "line_from": 15,
+   "line_to": 15,
+   "char_start": 142,
+   "char_end": 236,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.1758,
+    "x1": 0.8804,
+    "y1": 0.1905
+   },
+   "size": 10.9,
+   "source": "Table 1 | Training costs of DeepSeek-V3, assuming the rental price of H800 is $2 per GPU hour.",
+   "target": "表 1 | DeepSeek-V3 的训练成本，假设 H800 的租赁价格为每 GPU小时 2 美元。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 1 | Training costs of DeepSeek-V3, assuming the rental price of H800 is $2 per GPU hour.",
+     "target": "表 1 | DeepSeek-V3 的训练成本，假设 H800 的租赁价格为每 GPU小时 2 美元。",
+     "from": 0,
+     "to": 94,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.1758,
+       "x1": 0.8804,
+       "y1": 0.1905
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 16,
+   "line_to": 22,
+   "char_start": 237,
+   "char_end": 738,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.219,
+    "x1": 0.881,
+    "y1": 0.3366
+   },
+   "size": 10.9,
+   "source": "and generation length. We evaluate DeepSeek-V3 on a comprehensive array of benchmarks. Despite its economical training costs, comprehensive evaluations reveal that DeepSeek-V3-Base has emerged as the strongest open-source base model currently available, especially in code and math. Its chat version also outperforms other open-source models and achieves performance comparable to leading closed-source models, including GPT-4o and Claude-3.5-Sonnet, on a series of standard and open-ended benchmarks.",
+   "target": "以及生成长度。\n我们在全面的基准测试集上评估 DeepSeek-V3。\n尽管训练成本经济，综合评估显示 DeepSeek-V3-Base 已成为当前可用的最强开源基础模型，尤其在代码和数学方面。\n其对话版本也优于其他开源模型，并在一系列标准与开放式基准测试上达到与领先闭源模型（包括 GPT-4o 和 Claude-3.5-Sonnet）相当的性能。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "and generation length.",
+     "target": "以及生成长度。",
+     "from": 0,
+     "to": 22,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.219,
+       "x1": 0.3022,
+       "y1": 0.232
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We evaluate DeepSeek-V3 on a comprehensive array of benchmarks.",
+     "target": "我们在全面的基准测试集上评估 DeepSeek-V3。",
+     "from": 23,
+     "to": 86,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.2432,
+       "x1": 0.6848,
+       "y1": 0.2561
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Despite its economical training costs, comprehensive evaluations reveal that DeepSeek-V3-Base has emerged as the strongest open-source base model currently available, especially in code and math.",
+     "target": "尽管训练成本经济，综合评估显示 DeepSeek-V3-Base 已成为当前可用的最强开源基础模型，尤其在代码和数学方面。",
+     "from": 87,
+     "to": 282,
+     "line_from": 17,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.6933,
+       "y0": 0.2432,
+       "x1": 0.8809,
+       "y1": 0.2561
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2593,
+       "x1": 0.881,
+       "y1": 0.2722
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2753,
+       "x1": 0.8056,
+       "y1": 0.2883
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Its chat version also outperforms other open-source models and achieves performance comparable to leading closed-source models, including GPT-4o and Claude-3.5-Sonnet, on a series of standard and open-ended benchmarks.",
+     "target": "其对话版本也优于其他开源模型，并在一系列标准与开放式基准测试上达到与领先闭源模型（包括 GPT-4o 和 Claude-3.5-Sonnet）相当的性能。",
+     "from": 283,
+     "to": 501,
+     "line_from": 19,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.814,
+       "y0": 0.2753,
+       "x1": 0.881,
+       "y1": 0.2883
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.2914,
+       "x1": 0.881,
+       "y1": 0.3044
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3075,
+       "x1": 0.881,
+       "y1": 0.3205
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3236,
+       "x1": 0.3599,
+       "y1": 0.3366
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 23,
+   "line_to": 32,
+   "char_start": 739,
+   "char_end": 1653,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.3478,
+    "x1": 0.8842,
+    "y1": 0.5056
+   },
+   "size": 10.9,
+   "source": "Lastly, we emphasize again the economical training costs of DeepSeek-V3, summarized in Table 1, achieved through our optimized co-design of algorithms, frameworks, and hardware. During the pre-training stage, training DeepSeek-V3 on each trillion tokens requires only 180K H800 GPU hours, i.e., 3.7 days on our cluster with 2048 H800 GPUs. Consequently, our pretraining stage is completed in less than two months and costs 2664K GPU hours. Combined with 119K GPU hours for the context length extension and 5K GPU hours for post-training, DeepSeek-V3 costs only 2.788M GPU hours for its full training. Assuming the rental price of the H800 GPU is $2 per GPU hour, our total training costs amount to only $5.576M. Note that the aforementioned costs include only the official training of DeepSeek-V3, excluding the costs associated with prior research and ablation experiments on architectures, algorithms, or data.",
+   "target": "最后，我们再次强调 DeepSeek-V3 经济的训练成本（汇总于表 1），这得益于我们对算法、框架和硬件的优化协同设计。\n在预训练阶段，每万亿 token 上训练 DeepSeek-V3 仅需 180K H800 GPU小时，即在我们配备 2048 块 H800 GPU 的集群上耗时 3.7 天。\n因此，我们的预训练阶段在不到两个月内完成，花费 2664K GPU小时。\n加上上下文长度扩展的 119K GPU小时和后训练的 5K GPU小时，DeepSeek-V3 完整训练仅花费 2.788M GPU小时。\n假设 H800 GPU 的租赁价格为每 GPU小时 2 美元，我们的总训练成本仅为 5.576M 美元。\n注意，上述成本仅包括 DeepSeek-V3 的正式训练，不包括此前在架构、算法或数据上的研究与消融实验相关成本。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Lastly, we emphasize again the economical training costs of DeepSeek-V3, summarized in Table 1, achieved through our optimized co-design of algorithms, frameworks, and hardware.",
+     "target": "最后，我们再次强调 DeepSeek-V3 经济的训练成本（汇总于表 1），这得益于我们对算法、框架和硬件的优化协同设计。",
+     "from": 0,
+     "to": 177,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.3478,
+       "x1": 0.881,
+       "y1": 0.3607
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3639,
+       "x1": 0.8842,
+       "y1": 0.3768
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "During the pre-training stage, training DeepSeek-V3 on each trillion tokens requires only 180K H800 GPU hours, i.e., 3.7 days on our cluster with 2048 H800 GPUs.",
+     "target": "在预训练阶段，每万亿 token 上训练 DeepSeek-V3 仅需 180K H800 GPU小时，即在我们配备 2048 块 H800 GPU 的集群上耗时 3.7 天。",
+     "from": 178,
+     "to": 339,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.38,
+       "x1": 0.8816,
+       "y1": 0.3929
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.396,
+       "x1": 0.6863,
+       "y1": 0.409
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Consequently, our pretraining stage is completed in less than two months and costs 2664K GPU hours.",
+     "target": "因此，我们的预训练阶段在不到两个月内完成，花费 2664K GPU小时。",
+     "from": 340,
+     "to": 439,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.6949,
+       "y0": 0.396,
+       "x1": 0.884,
+       "y1": 0.409
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4121,
+       "x1": 0.8022,
+       "y1": 0.4251
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Combined with 119K GPU hours for the context length extension and 5K GPU hours for post-training, DeepSeek-V3 costs only 2.788M GPU hours for its full training.",
+     "target": "加上上下文长度扩展的 119K GPU小时和后训练的 5K GPU小时，DeepSeek-V3 完整训练仅花费 2.788M GPU小时。",
+     "from": 440,
+     "to": 600,
+     "line_from": 27,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.8109,
+       "y0": 0.4121,
+       "x1": 0.881,
+       "y1": 0.4251
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.4282,
+       "x1": 0.8832,
+       "y1": 0.4412
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4443,
+       "x1": 0.6382,
+       "y1": 0.4573
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Assuming the rental price of the H800 GPU is $2 per GPU hour, our total training costs amount to only $5.576M.",
+     "target": "假设 H800 GPU 的租赁价格为每 GPU小时 2 美元，我们的总训练成本仅为 5.576M 美元。",
+     "from": 601,
+     "to": 711,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.6465,
+       "y0": 0.4443,
+       "x1": 0.881,
+       "y1": 0.4573
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4604,
+       "x1": 0.7973,
+       "y1": 0.4734
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Note that the aforementioned costs include only the official training of DeepSeek-V3, excluding the costs associated with prior research and ablation experiments on architectures, algorithms, or data.",
+     "target": "注意，上述成本仅包括 DeepSeek-V3 的正式训练，不包括此前在架构、算法或数据上的研究与消融实验相关成本。",
+     "from": 712,
+     "to": 912,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.8056,
+       "y0": 0.4604,
+       "x1": 0.881,
+       "y1": 0.4734
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4765,
+       "x1": 0.881,
+       "y1": 0.4895
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4926,
+       "x1": 0.8733,
+       "y1": 0.5056
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 33,
+   "line_to": 37,
+   "char_start": 1654,
+   "char_end": 1964,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.5168,
+    "x1": 0.881,
+    "y1": 0.6102
+   },
+   "size": 10.9,
+   "source": "Our main contribution includes: Architecture: Innovative Load Balancing Strategy and Training Objective • On top of the efficient architecture of DeepSeek-V2, we pioneer an auxiliary-loss-free strategy for load balancing, which minimizes the performance degradation that arises from encouraging load balancing.",
+   "target": "我们的主要贡献包括：架构：创新的负载均衡策略与训练目标 • 在 DeepSeek-V2 的高效架构之上，我们首创了一种无辅助损失的负载均衡策略，最大限度减少了因鼓励负载均衡而导致的性能下降。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Our main contribution includes: Architecture: Innovative Load Balancing Strategy and Training Objective • On top of the efficient architecture of DeepSeek-V2, we pioneer an auxiliary-loss-free strategy for load balancing, which minimizes the performance degradation that arises from encouraging load balancing.",
+     "target": "我们的主要贡献包括：架构：创新的负载均衡策略与训练目标 • 在 DeepSeek-V2 的高效架构之上，我们首创了一种无辅助损失的负载均衡策略，最大限度减少了因鼓励负载均衡而导致的性能下降。",
+     "from": 0,
+     "to": 310,
+     "line_from": 33,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.5168,
+       "x1": 0.4086,
+       "y1": 0.5297
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.5407,
+       "x1": 0.7292,
+       "y1": 0.5536
+      },
+      {
+       "x0": 0.1446,
+       "y0": 0.565,
+       "x1": 0.881,
+       "y1": 0.578
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.5811,
+       "x1": 0.881,
+       "y1": 0.5941
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.5972,
+       "x1": 0.4383,
+       "y1": 0.6102
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 38,
+   "line_to": 42,
+   "char_start": 1965,
+   "char_end": 2365,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6133,
+    "x1": 0.881,
+    "y1": 0.7067
+   },
+   "size": 10.9,
+   "source": "• We investigate a Multi-Token Prediction (MTP) objective and prove it beneficial to model performance. It can also be used for speculative decoding for inference acceleration. Pre-Training: Towards Ultimate Training Efficiency • We design an FP8 mixed precision training framework and, for the first time, validate the feasibility and effectiveness of FP8 training on an extremely large-scale model.",
+   "target": "• 我们研究了多token预测（MTP）目标，并证明其对模型性能有益。\n它还可用于推测解码以加速推理。\n预训练：迈向极致训练效率 • 我们设计了 FP8 混合精度训练框架，并首次在超大规模模型上验证了 FP8训练 的可行性与有效性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• We investigate a Multi-Token Prediction (MTP) objective and prove it beneficial to model performance.",
+     "target": "• 我们研究了多token预测（MTP）目标，并证明其对模型性能有益。",
+     "from": 0,
+     "to": 103,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.6133,
+       "x1": 0.881,
+       "y1": 0.6263
+      },
+      {
+       "x0": 0.1643,
+       "y0": 0.6294,
+       "x1": 0.2601,
+       "y1": 0.6424
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "It can also be used for speculative decoding for inference acceleration.",
+     "target": "它还可用于推测解码以加速推理。",
+     "from": 104,
+     "to": 176,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.2681,
+       "y0": 0.6294,
+       "x1": 0.8431,
+       "y1": 0.6424
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Pre-Training: Towards Ultimate Training Efficiency • We design an FP8 mixed precision training framework and, for the first time, validate the feasibility and effectiveness of FP8 training on an extremely large-scale model.",
+     "target": "预训练：迈向极致训练效率 • 我们设计了 FP8 混合精度训练框架，并首次在超大规模模型上验证了 FP8训练 的可行性与有效性。",
+     "from": 177,
+     "to": 400,
+     "line_from": 40,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6533,
+       "x1": 0.5459,
+       "y1": 0.6663
+      },
+      {
+       "x0": 0.1446,
+       "y0": 0.6777,
+       "x1": 0.881,
+       "y1": 0.6906
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.6938,
+       "x1": 0.7978,
+       "y1": 0.7067
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 43,
+   "line_to": 46,
+   "char_start": 2366,
+   "char_end": 2715,
+   "rect": {
+    "x0": 0.1446,
+    "y0": 0.7099,
+    "x1": 0.884,
+    "y1": 0.7711
+   },
+   "size": 10.9,
+   "source": "• Through the co-design of algorithms, frameworks, and hardware, we overcome the communication bottleneck in cross-node MoE training, achieving near-full computationcommunication overlap. This significantly enhances our training efficiency and reduces the training costs, enabling us to further scale up the model size without additional overhead.",
+   "target": "• 通过算法、框架和硬件的协同设计，我们克服了跨节点 MoE 训练中的通信瓶颈，实现了近乎完全的计算-通信重叠。\n这显著提升了我们的训练效率并降低了训练成本，使我们能够进一步扩大模型规模而无需额外开销。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Through the co-design of algorithms, frameworks, and hardware, we overcome the communication bottleneck in cross-node MoE training, achieving near-full computationcommunication overlap.",
+     "target": "• 通过算法、框架和硬件的协同设计，我们克服了跨节点 MoE 训练中的通信瓶颈，实现了近乎完全的计算-通信重叠。",
+     "from": 0,
+     "to": 187,
+     "line_from": 43,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.7099,
+       "x1": 0.881,
+       "y1": 0.7228
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.726,
+       "x1": 0.884,
+       "y1": 0.7389
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.7421,
+       "x1": 0.3399,
+       "y1": 0.755
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This significantly enhances our training efficiency and reduces the training costs, enabling us to further scale up the model size without additional overhead.",
+     "target": "这显著提升了我们的训练效率并降低了训练成本，使我们能够进一步扩大模型规模而无需额外开销。",
+     "from": 188,
+     "to": 347,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.3479,
+       "y0": 0.7421,
+       "x1": 0.8809,
+       "y1": 0.755
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.7582,
+       "x1": 0.8839,
+       "y1": 0.7711
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 47,
+   "line_to": 48,
+   "char_start": 2716,
+   "char_end": 2889,
+   "rect": {
+    "x0": 0.1446,
+    "y0": 0.7743,
+    "x1": 0.8842,
+    "y1": 0.8033
+   },
+   "size": 10.9,
+   "source": "• At an economical cost of only 2.664M H800 GPU hours, we complete the pre-training of DeepSeek-V3 on 14.8T tokens, producing the currently strongest open-source base model.",
+   "target": "• 仅以2.664M H800 GPU小时的经济成本，我们在14.8T tokens上完成了DeepSeek-V3的预训练，产出了当前最强的开源基础模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• At an economical cost of only 2.664M H800 GPU hours, we complete the pre-training of DeepSeek-V3 on 14.8T tokens, producing the currently strongest open-source base model.",
+     "target": "• 仅以2.664M H800 GPU小时的经济成本，我们在14.8T tokens上完成了DeepSeek-V3的预训练，产出了当前最强的开源基础模型。",
+     "from": 0,
+     "to": 173,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.7743,
+       "x1": 0.881,
+       "y1": 0.7872
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.7903,
+       "x1": 0.8842,
+       "y1": 0.8033
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 49,
+   "line_to": 53,
+   "char_start": 2890,
+   "char_end": 3285,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8064,
+    "x1": 0.884,
+    "y1": 0.8999
+   },
+   "size": 10.9,
+   "source": "The subsequent training stages after pre-training require only 0.1M GPU hours. Post-Training: Knowledge Distillation from DeepSeek-R1 • We introduce an innovative methodology to distill reasoning capabilities from the long- Chain-of-Thought (CoT) model, specifically from one of the DeepSeek R1 series models, into standard LLMs, particularly DeepSeek-V3. Our pipeline elegantly incorporates the",
+   "target": "预训练之后的后续训练阶段仅需0.1M GPU小时。\n后训练：从DeepSeek-R1进行知识蒸馏 • 我们引入了一种创新方法，将长思维链（CoT）模型的推理能力蒸馏到标准大语言模型（LLM）中，具体而言是从DeepSeek R1系列模型之一蒸馏到DeepSeek-V3。\n我们的流程优雅地融入了",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The subsequent training stages after pre-training require only 0.1M GPU hours.",
+     "target": "预训练之后的后续训练阶段仅需0.1M GPU小时。",
+     "from": 0,
+     "to": 78,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.1643,
+       "y0": 0.8064,
+       "x1": 0.8069,
+       "y1": 0.8194
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Post-Training: Knowledge Distillation from DeepSeek-R1 • We introduce an innovative methodology to distill reasoning capabilities from the long- Chain-of-Thought (CoT) model, specifically from one of the DeepSeek R1 series models, into standard LLMs, particularly DeepSeek-V3.",
+     "target": "后训练：从DeepSeek-R1进行知识蒸馏 • 我们引入了一种创新方法，将长思维链（CoT）模型的推理能力蒸馏到标准大语言模型（LLM）中，具体而言是从DeepSeek R1系列模型之一蒸馏到DeepSeek-V3。",
+     "from": 79,
+     "to": 355,
+     "line_from": 50,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8304,
+       "x1": 0.6042,
+       "y1": 0.8433
+      },
+      {
+       "x0": 0.1446,
+       "y0": 0.8547,
+       "x1": 0.884,
+       "y1": 0.8677
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.8708,
+       "x1": 0.8832,
+       "y1": 0.8838
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.8869,
+       "x1": 0.544,
+       "y1": 0.8999
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Our pipeline elegantly incorporates the",
+     "target": "我们的流程优雅地融入了",
+     "from": 356,
+     "to": 395,
+     "line_from": 53,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.5524,
+       "y0": 0.8869,
+       "x1": 0.8809,
+       "y1": 0.8999
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 9,
+  "translated": 8,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 21,
+  "sentences_translated": 21,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

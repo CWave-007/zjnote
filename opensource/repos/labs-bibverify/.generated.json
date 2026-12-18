@@ -1,0 +1,78 @@
+{
+ "note": "由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。",
+ "schema_version": 2,
+ "sha_semantics": "dst_sha256 = 子仓产物哈希（唯一权威，消费方按它复算）；src_sha256 = 主仓源文件当次内容哈希（仅 source/data/vendored）；sha256 为 dst_sha256 的兼容别名（旧消费方仍可读）。",
+ "repo": "labs-bibverify",
+ "package": "labs_bibverify",
+ "version": "1.54.0",
+ "source_commit": "2b3920da0fd44634bb9dce5f1daf0609834e90c1",
+ "source_dirty": false,
+ "deps": [
+  "core"
+ ],
+ "actual_deps": [
+  "core",
+  "reading"
+ ],
+ "allow_upward": [
+  {
+   "from": "zjnote.ingest.authors",
+   "to": "zjnote.reading.pdfsrc",
+   "why": "PDF 词级兜底抽作者；try/except 包裹，未装 labs-reading 时退回 pdfplumber 文本层"
+  },
+  {
+   "from": "zjnote.ingest.authors",
+   "to": "zjnote.ingest.authors_llm",
+   "why": "可选 VLM 复核（authors_llm 本就不在主仓内，缺了就是跳过）"
+  }
+ ],
+ "patches": [],
+ "files": [
+  {
+   "dst": "src/labs_bibverify/__init__.py",
+   "kind": "generated",
+   "dst_sha256": "c313531d3b6c29c073cf3268ae21a567b235722ab6c0ef9ffa3596eb25023a6a",
+   "sha256": "c313531d3b6c29c073cf3268ae21a567b235722ab6c0ef9ffa3596eb25023a6a"
+  },
+  {
+   "dst": "src/labs_bibverify/__main__.py",
+   "kind": "generated",
+   "dst_sha256": "31de588b8119df1f35f04fc3d665f7e7d9aafb9f4255dbed50603332ea1b4112",
+   "sha256": "31de588b8119df1f35f04fc3d665f7e7d9aafb9f4255dbed50603332ea1b4112"
+  },
+  {
+   "dst": "src/labs_bibverify/arxivmeta.py",
+   "kind": "source",
+   "src": "zjnote/ingest/arxivmeta.py",
+   "src_sha256": "a588c570276fc8b3d9e927339a828c054b765fc5bdc4db9a6daf602fef5ff8d1",
+   "dst_sha256": "a588c570276fc8b3d9e927339a828c054b765fc5bdc4db9a6daf602fef5ff8d1",
+   "sha256": "a588c570276fc8b3d9e927339a828c054b765fc5bdc4db9a6daf602fef5ff8d1"
+  },
+  {
+   "dst": "src/labs_bibverify/authors.py",
+   "kind": "source",
+   "src": "zjnote/ingest/authors.py",
+   "src_sha256": "f2555d55205ea8a0b40d154476a55b920027bfcf3d367234f556be8f406d3654",
+   "dst_sha256": "a9d2fef51421fb21dfd6eeac16e2fb6355251f9f0732fc89af1d280c8e26fb80",
+   "sha256": "a9d2fef51421fb21dfd6eeac16e2fb6355251f9f0732fc89af1d280c8e26fb80",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_bibverify/bibverify.py",
+   "kind": "source",
+   "src": "zjnote/ingest/bibverify.py",
+   "src_sha256": "79b69478e85472d437721bc735a6724d676a2334ce13bc6623e4394a0228fd8c",
+   "dst_sha256": "973c4d2384c9ae4214dfe57a740288eafa961cb8100301e07e3da5b3c156cedc",
+   "sha256": "973c4d2384c9ae4214dfe57a740288eafa961cb8100301e07e3da5b3c156cedc",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_bibverify/titlefix.py",
+   "kind": "source",
+   "src": "zjnote/ingest/titlefix.py",
+   "src_sha256": "8ff3af28253510a01bdf09598a3885e4396cfe1aed62162bdc05e010e3776ca7",
+   "dst_sha256": "8ff3af28253510a01bdf09598a3885e4396cfe1aed62162bdc05e010e3776ca7",
+   "sha256": "8ff3af28253510a01bdf09598a3885e4396cfe1aed62162bdc05e010e3776ca7"
+  }
+ ]
+}

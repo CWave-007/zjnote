@@ -1,0 +1,765 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 46,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.159,
+  "gutter_score": 95.0,
+  "signals": {
+   "seg_ratio": 1.159,
+   "scan": 95.0,
+   "gutter_word": 0.395,
+   "gutter_body": null,
+   "gutter_scan": 0.3,
+   "source": "page"
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 13,
+   "char_start": 0,
+   "char_end": 268,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.1047,
+    "x1": 0.6263,
+    "y1": 0.3269
+   },
+   "size": 10.9,
+   "source": "Xin Xie Zhigang Yan\nXingchao Liu Zhihong Shao\nXingkai Yu Zhiyu Wu\nXinyu Yang Zhuoshu Li\nXinyuan Li Zihui Gu\nXuecheng Su Zijia Zhu\nXuheng Lin Zijun Liu*\nY.K. Li Zilin Li\nY.Q. Wang Ziwei Xie\nY.X. Wei Ziyang Song\nYang Zhang Ziyi Gao\nYanhong Xu Zizheng Pan\nYao Li\nYao Zhao\nData Annotation\nYaofeng Sun\nBei Feng\nYaohui Wang\nHui Li\nYichao Zhang\nJiaqi Ni\nYifan Shi\nLei Xu\nYiliang Xiong\nMeng Li\nYing He\nNing Tian\nYishi Piao\nYixuan Tan\nRuyi Chen\nYiyang Ma*\nYiyuan Liu\nShuang Zhou\nYongqiang Guo\nTianyu Sun\nYuan Ou\nXiangyue Jin\nYuduan Wang\nXiaojin Shen\nYue Gong\nXiaosha Chen\nYuheng Zou\nXiaowen Sun\nYujia He\nXiaoxiang Wang\nYunfan Xiong\nXinnan Song\nYuxiang Luo\nXinyi Zhou\nYuxiang You\nYuxuan Liu\nYanhong Xu\nYuyang Zhou\nYanping Huang\nYi Zheng\nZehui Ren\nYuchen Zhu\nZhangli Sha\nYunxian Ma\nZhe Fu\nZhen Huang\nZhean Xu\nZhipeng Xu\nZhenda Xie\nZhongyu Zhang\nZhengyan Zhang\nZhewen Hao\nZhibin Gou Business & Compliance\nZhicheng Ma Dongjie Ji",
+   "target": "谢欣 闫志刚 刘兴超 邵志宏 于兴凯 吴志宇 杨欣宇 李卓书 李欣源 顾子慧 苏学成 朱子佳 林旭恒 刘子俊* Y.K.\n李 李子林 Y.Q.\n王 谢子薇 Y.X.\n魏子阳 宋洋 张子怡 高彦宏 徐子政 潘耀 李耀 赵耀",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Xin Xie Zhigang Yan Xingchao Liu Zhihong Shao Xingkai Yu Zhiyu Wu Xinyu Yang Zhuoshu Li Xinyuan Li Zihui Gu Xuecheng Su Zijia Zhu Xuheng Lin Zijun Liu* Y.K.",
+     "target": "谢欣 闫志刚 刘兴超 邵志宏 于兴凯 吴志宇 杨欣宇 李卓书 李欣源 顾子慧 苏学成 朱子佳 林旭恒 刘子俊* Y.K.",
+     "from": 0,
+     "to": 156,
+     "line_from": 0,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1184,
+       "y0": 0.1047,
+       "x1": 0.6159,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.1208,
+       "x1": 0.6263,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.1369,
+       "x1": 0.5951,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.153,
+       "x1": 0.6071,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.1691,
+       "x1": 0.5868,
+       "y1": 0.1821
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.1852,
+       "x1": 0.5874,
+       "y1": 0.1981
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.2013,
+       "x1": 0.5954,
+       "y1": 0.2142
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.2174,
+       "x1": 0.2319,
+       "y1": 0.2303
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Li Zilin Li Y.Q.",
+     "target": "李 李子林 Y.Q.",
+     "from": 157,
+     "to": 173,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.2603,
+       "y0": 0.2174,
+       "x1": 0.5726,
+       "y1": 0.2303
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.2335,
+       "x1": 0.2178,
+       "y1": 0.2464
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Wang Ziwei Xie Y.X.",
+     "target": "王 谢子薇 Y.X.",
+     "from": 174,
+     "to": 193,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.2426,
+       "y0": 0.2335,
+       "x1": 0.5904,
+       "y1": 0.2464
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.2496,
+       "x1": 0.2178,
+       "y1": 0.2625
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Wei Ziyang Song Yang Zhang Ziyi Gao Yanhong Xu Zizheng Pan Yao Li Yao Zhao",
+     "target": "魏子阳 宋洋 张子怡 高彦宏 徐子政 潘耀 李耀 赵耀",
+     "from": 194,
+     "to": 268,
+     "line_from": 9,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.2426,
+       "y0": 0.2496,
+       "x1": 0.6154,
+       "y1": 0.2625
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.2657,
+       "x1": 0.5834,
+       "y1": 0.2786
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.2818,
+       "x1": 0.6151,
+       "y1": 0.2947
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.2978,
+       "x1": 0.1693,
+       "y1": 0.3108
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.3139,
+       "x1": 0.1948,
+       "y1": 0.3269
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "line_from": 19,
+   "line_to": 19,
+   "char_start": 325,
+   "char_end": 330,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.3622,
+    "x1": 0.1612,
+    "y1": 0.3752
+   },
+   "role": "junk",
+   "source": "Yi Yu",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b2",
+   "role": "heading",
+   "col": -1,
+   "order": 2,
+   "line_from": 20,
+   "line_to": 20,
+   "char_start": 331,
+   "char_end": 339,
+   "rect": {
+    "x0": 0.5122,
+    "y0": 0.3703,
+    "x1": 0.5708,
+    "y1": 0.3832
+   },
+   "size": 10.9,
+   "source": "J.L. Cai",
+   "target": "J.L.\n蔡",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "J.L.",
+     "target": "J.L.",
+     "from": 0,
+     "to": 4,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.5122,
+       "y0": 0.3703,
+       "x1": 0.5415,
+       "y1": 0.3832
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Cai",
+     "target": "蔡",
+     "from": 5,
+     "to": 8,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.5488,
+       "y0": 0.3703,
+       "x1": 0.5708,
+       "y1": 0.3832
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 30,
+   "line_to": 30,
+   "char_start": 430,
+   "char_end": 439,
+   "rect": {
+    "x0": 0.5126,
+    "y0": 0.4507,
+    "x1": 0.5877,
+    "y1": 0.4637
+   },
+   "size": 10.9,
+   "source": "R.J. Chen",
+   "target": "R.J.\n陈",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "R.J.",
+     "target": "R.J.",
+     "from": 0,
+     "to": 4,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.5126,
+       "y0": 0.4507,
+       "x1": 0.546,
+       "y1": 0.4637
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Chen",
+     "target": "陈",
+     "from": 5,
+     "to": 9,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.5543,
+       "y0": 0.4507,
+       "x1": 0.5877,
+       "y1": 0.4637
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 31,
+   "line_to": 31,
+   "char_start": 440,
+   "char_end": 451,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.4588,
+    "x1": 0.2249,
+    "y1": 0.4717
+   },
+   "size": 10.9,
+   "source": "Yisong Wang",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yisong Wang",
+     "target": "Yisong Wang",
+     "from": 0,
+     "to": 11,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.1184,
+       "y0": 0.4588,
+       "x1": 0.2249,
+       "y1": 0.4717
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b5",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 32,
+   "line_to": 32,
+   "char_start": 452,
+   "char_end": 460,
+   "rect": {
+    "x0": 0.5126,
+    "y0": 0.4668,
+    "x1": 0.5718,
+    "y1": 0.4798
+   },
+   "size": 10.9,
+   "source": "R.L. Jin",
+   "target": "R.L.\n金",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "R.L.",
+     "target": "R.L.",
+     "from": 0,
+     "to": 4,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.5126,
+       "y0": 0.4668,
+       "x1": 0.5422,
+       "y1": 0.4798
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Jin",
+     "target": "金",
+     "from": 5,
+     "to": 8,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.5496,
+       "y0": 0.4668,
+       "x1": 0.5718,
+       "y1": 0.4798
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "line_from": 36,
+   "line_to": 36,
+   "char_start": 493,
+   "char_end": 500,
+   "rect": {
+    "x0": 0.5126,
+    "y0": 0.499,
+    "x1": 0.5621,
+    "y1": 0.512
+   },
+   "role": "junk",
+   "source": "S.S. Li",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b7",
+   "line_from": 41,
+   "line_to": 41,
+   "char_start": 549,
+   "char_end": 554,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.5393,
+    "x1": 0.1731,
+    "y1": 0.5522
+   },
+   "role": "junk",
+   "source": "Yu Wu",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b8",
+   "role": "heading",
+   "col": -1,
+   "order": 8,
+   "line_from": 42,
+   "line_to": 42,
+   "char_start": 555,
+   "char_end": 562,
+   "rect": {
+    "x0": 0.5119,
+    "y0": 0.5473,
+    "x1": 0.5689,
+    "y1": 0.5603
+   },
+   "size": 10.9,
+   "source": "X.Q. Li",
+   "target": "X.Q.\n李",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "X.Q.",
+     "target": "X.Q.",
+     "from": 0,
+     "to": 4,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.5119,
+       "y0": 0.5473,
+       "x1": 0.5445,
+       "y1": 0.5603
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Li",
+     "target": "李",
+     "from": 5,
+     "to": 7,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.5526,
+       "y0": 0.5473,
+       "x1": 0.5689,
+       "y1": 0.5603
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "heading",
+   "col": -1,
+   "order": 9,
+   "line_from": 58,
+   "line_to": 58,
+   "char_start": 738,
+   "char_end": 746,
+   "rect": {
+    "x0": 0.5119,
+    "y0": 0.6761,
+    "x1": 0.582,
+    "y1": 0.689
+   },
+   "size": 10.9,
+   "source": "Y.X. Zhu",
+   "target": "Y.X.\n朱",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y.X.",
+     "target": "Y.X.",
+     "from": 0,
+     "to": 4,
+     "line_from": 58,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.5119,
+       "y0": 0.6761,
+       "x1": 0.547,
+       "y1": 0.689
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Zhu",
+     "target": "朱",
+     "from": 5,
+     "to": 8,
+     "line_from": 58,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.5557,
+       "y0": 0.6761,
+       "x1": 0.582,
+       "y1": 0.689
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "heading",
+   "col": -1,
+   "order": 10,
+   "line_from": 63,
+   "line_to": 63,
+   "char_start": 795,
+   "char_end": 802,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7163,
+    "x1": 0.182,
+    "y1": 0.7292
+   },
+   "size": 10.9,
+   "source": "Z.F. Wu",
+   "target": "Z.F.\n吴",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Z.F.",
+     "target": "Z.F.",
+     "from": 0,
+     "to": 4,
+     "line_from": 63,
+     "line_to": 63,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7163,
+       "x1": 0.155,
+       "y1": 0.7292
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Wu",
+     "target": "吴",
+     "from": 5,
+     "to": 7,
+     "line_from": 63,
+     "line_to": 63,
+     "rects": [
+      {
+       "x0": 0.164,
+       "y0": 0.7163,
+       "x1": 0.182,
+       "y1": 0.7292
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 64,
+   "line_to": 64,
+   "char_start": 803,
+   "char_end": 812,
+   "rect": {
+    "x0": 0.5119,
+    "y0": 0.7243,
+    "x1": 0.5898,
+    "y1": 0.7373
+   },
+   "size": 10.9,
+   "source": "Yaohui Li",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yaohui Li",
+     "target": "Yaohui Li",
+     "from": 0,
+     "to": 9,
+     "line_from": 64,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.5119,
+       "y0": 0.7243,
+       "x1": 0.5898,
+       "y1": 0.7373
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b12",
+   "role": "heading",
+   "col": -1,
+   "order": 12,
+   "line_from": 65,
+   "line_to": 65,
+   "char_start": 813,
+   "char_end": 821,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7324,
+    "x1": 0.1889,
+    "y1": 0.7453
+   },
+   "size": 10.9,
+   "source": "Z.Z. Ren",
+   "target": "Z.Z.\nRen",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Z.Z.",
+     "target": "Z.Z.",
+     "from": 0,
+     "to": 4,
+     "line_from": 65,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7324,
+       "x1": 0.154,
+       "y1": 0.7453
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Ren",
+     "target": "Ren",
+     "from": 5,
+     "to": 8,
+     "line_from": 65,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.1627,
+       "y0": 0.7324,
+       "x1": 0.1889,
+       "y1": 0.7453
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 13,
+  "translated": 8,
+  "cached": 5,
+  "failed": 0,
+  "override": 0,
+  "skipped": 5,
+  "skipped_zh": 0,
+  "sentences": 20,
+  "sentences_translated": 20,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

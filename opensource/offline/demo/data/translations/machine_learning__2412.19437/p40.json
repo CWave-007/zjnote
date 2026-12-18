@@ -1,0 +1,1461 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 40,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.711,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.711,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "reference",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 4,
+   "char_start": 0,
+   "char_end": 345,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1047,
+    "x1": 0.8832,
+    "y1": 0.1821
+   },
+   "size": 10.9,
+   "source": "Y. Leviathan, M. Kalman, and Y. Matias. Fast inference from transformers via speculative decoding. In International Conference on Machine Learning, ICML 2023, 23-29 July 2023, Honolulu, Hawaii, USA, volume 202 of Proceedings of Machine Learning Research, pages 19274–19286. PMLR, 2023. URL https://proceedings.mlr.press/v202/leviathan23 a.html .",
+   "target": "Y. Leviathan、M. Kalman 和 Y. Matias。\n通过推测解码（用小型模型先草拟、再由大模型并行校验的加速生成方法）实现 Transformer 的快速推理。\n载于 International Conference on Machine Learning, ICML 2023, 23-29 July 2023, Honolulu, Hawaii, USA，Proceedings of Machine Learning Research 第 202 卷，第 19274–19286 页。\nPMLR，2023。\nURL https://proceedings.mlr.press/v202/leviathan23 a.html 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y. Leviathan, M. Kalman, and Y. Matias.",
+     "target": "Y. Leviathan、M. Kalman 和 Y. Matias。",
+     "from": 0,
+     "to": 39,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.4567,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Fast inference from transformers via speculative decoding.",
+     "target": "通过推测解码（用小型模型先草拟、再由大模型并行校验的加速生成方法）实现 Transformer 的快速推理。",
+     "from": 40,
+     "to": 98,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.4654,
+       "y0": 0.1047,
+       "x1": 0.881,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1208,
+       "x1": 0.2154,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In International Conference on Machine Learning, ICML 2023, 23-29 July 2023, Honolulu, Hawaii, USA, volume 202 of Proceedings of Machine Learning Research, pages 19274–19286.",
+     "target": "载于 International Conference on Machine Learning, ICML 2023, 23-29 July 2023, Honolulu, Hawaii, USA，Proceedings of Machine Learning Research 第 202 卷，第 19274–19286 页。",
+     "from": 99,
+     "to": 273,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.224,
+       "y0": 0.1208,
+       "x1": 0.8832,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1369,
+       "x1": 0.881,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.1364,
+       "y0": 0.1512,
+       "x1": 0.2555,
+       "y1": 0.166
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "PMLR, 2023.",
+     "target": "PMLR，2023。",
+     "from": 274,
+     "to": 285,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.2655,
+       "y0": 0.1512,
+       "x1": 0.3747,
+       "y1": 0.166
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "URL https://proceedings.mlr.press/v202/leviathan23 a.html .",
+     "target": "URL https://proceedings.mlr.press/v202/leviathan23 a.html 。",
+     "from": 286,
+     "to": 345,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.3846,
+       "y0": 0.1512,
+       "x1": 0.881,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1673,
+       "x1": 0.2054,
+       "y1": 0.1821
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "reference",
+   "col": -1,
+   "order": 1,
+   "line_from": 5,
+   "line_to": 7,
+   "char_start": 346,
+   "char_end": 534,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1958,
+    "x1": 0.884,
+    "y1": 0.241
+   },
+   "size": 10.9,
+   "source": "H. Li, Y. Zhang, F. Koto, Y. Yang, H. Zhao, Y. Gong, N. Duan, and T. Baldwin. CMMLU: Measuring massive multitask language understanding in Chinese. arXiv preprint arXiv:2306.09212, 2023.",
+   "target": "H. Li、Y. Zhang、F. Koto、Y. Yang、H. Zhao、Y. Gong、N. Duan 和 T. Baldwin。\nCMMLU：衡量中文大规模多任务语言理解能力。\narXiv preprint arXiv:2306.09212，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "H. Li, Y. Zhang, F. Koto, Y. Yang, H. Zhao, Y. Gong, N. Duan, and T. Baldwin.",
+     "target": "H. Li、Y. Zhang、F. Koto、Y. Yang、H. Zhao、Y. Gong、N. Duan 和 T. Baldwin。",
+     "from": 0,
+     "to": 77,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1958,
+       "x1": 0.7593,
+       "y1": 0.2088
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "CMMLU: Measuring massive multitask language understanding in Chinese.",
+     "target": "CMMLU：衡量中文大规模多任务语言理解能力。",
+     "from": 78,
+     "to": 147,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.7676,
+       "y0": 0.1958,
+       "x1": 0.884,
+       "y1": 0.2088
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2119,
+       "x1": 0.6066,
+       "y1": 0.2249
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2306.09212, 2023.",
+     "target": "arXiv preprint arXiv:2306.09212，2023。",
+     "from": 148,
+     "to": 186,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.615,
+       "y0": 0.2119,
+       "x1": 0.8832,
+       "y1": 0.2249
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.228,
+       "x1": 0.1785,
+       "y1": 0.241
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 8,
+   "line_to": 11,
+   "char_start": 535,
+   "char_end": 871,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2548,
+    "x1": 0.8832,
+    "y1": 0.316
+   },
+   "size": 10.9,
+   "source": "S. Li and T. Hoefler. Chimera: efficiently training large-scale neural networks with bidirectional pipelines. In Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis, SC ’21, page 1–14. ACM, Nov. 2021. doi: 10.1145/345881 7.3476145. URL http://dx.doi.org/10.1145/3458817.3476145 .",
+   "target": "S. Li 和 T. Hoefler。\nChimera：利用双向流水线高效训练大规模神经网络。\n载于 Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis, SC ’21，第 1–14 页。\nACM，Nov.\n2021。\ndoi: 10.1145/345881 7.3476145。\nURL http://dx.doi.org/10.1145/3458817.3476145 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "S. Li and T. Hoefler.",
+     "target": "S. Li 和 T. Hoefler。",
+     "from": 0,
+     "to": 21,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2548,
+       "x1": 0.2823,
+       "y1": 0.2677
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Chimera: efficiently training large-scale neural networks with bidirectional pipelines.",
+     "target": "Chimera：利用双向流水线高效训练大规模神经网络。",
+     "from": 22,
+     "to": 109,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.2901,
+       "y0": 0.2548,
+       "x1": 0.881,
+       "y1": 0.2677
+      },
+      {
+       "x0": 0.1367,
+       "y0": 0.2709,
+       "x1": 0.2206,
+       "y1": 0.2838
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis, SC ’21, page 1–14.",
+     "target": "载于 Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis, SC ’21，第 1–14 页。",
+     "from": 110,
+     "to": 241,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.229,
+       "y0": 0.2709,
+       "x1": 0.8832,
+       "y1": 0.2838
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.287,
+       "x1": 0.5773,
+       "y1": 0.2999
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "ACM, Nov.",
+     "target": "ACM，Nov.",
+     "from": 242,
+     "to": 251,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.5858,
+       "y0": 0.287,
+       "x1": 0.6619,
+       "y1": 0.2999
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "2021.",
+     "target": "2021。",
+     "from": 252,
+     "to": 257,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.6704,
+       "y0": 0.287,
+       "x1": 0.7127,
+       "y1": 0.2999
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "doi: 10.1145/345881 7.3476145.",
+     "target": "doi: 10.1145/345881 7.3476145。",
+     "from": 258,
+     "to": 288,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.7211,
+       "y0": 0.287,
+       "x1": 0.8819,
+       "y1": 0.2999
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3013,
+       "x1": 0.2355,
+       "y1": 0.316
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "URL http://dx.doi.org/10.1145/3458817.3476145 .",
+     "target": "URL http://dx.doi.org/10.1145/3458817.3476145 。",
+     "from": 289,
+     "to": 336,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.2454,
+       "y0": 0.3013,
+       "x1": 0.7071,
+       "y1": 0.316
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 12,
+   "line_to": 14,
+   "char_start": 872,
+   "char_end": 1088,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3298,
+    "x1": 0.8815,
+    "y1": 0.3749
+   },
+   "size": 10.9,
+   "source": "T. Li, W.-L. Chiang, E. Frick, L. Dunlap, T. Wu, B. Zhu, J. E. Gonzalez, and I. Stoica. From crowdsourced data to high-quality benchmarks: Arena-hard and benchbuilder pipeline. arXiv preprint arXiv:2406.11939, 2024a.",
+   "target": "T. Li、W.-L.\nChiang, E. Frick, L. Dunlap, T. Wu, B. Zhu, J. E. Gonzalez, 和 I. Stoica。\n从众包数据到高质量基准测试：Arena-hard 与 benchbuilder 流水线。\narXiv 预印本 arXiv:2406.11939, 2024a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "T. Li, W.-L.",
+     "target": "T. Li、W.-L.",
+     "from": 0,
+     "to": 12,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3298,
+       "x1": 0.2184,
+       "y1": 0.3428
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Chiang, E. Frick, L. Dunlap, T. Wu, B. Zhu, J. E. Gonzalez, and I. Stoica.",
+     "target": "Chiang, E. Frick, L. Dunlap, T. Wu, B. Zhu, J. E. Gonzalez, 和 I. Stoica。",
+     "from": 13,
+     "to": 87,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.2267,
+       "y0": 0.3298,
+       "x1": 0.8396,
+       "y1": 0.3428
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "From crowdsourced data to high-quality benchmarks: Arena-hard and benchbuilder pipeline.",
+     "target": "从众包数据到高质量基准测试：Arena-hard 与 benchbuilder 流水线。",
+     "from": 88,
+     "to": 176,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.8479,
+       "y0": 0.3298,
+       "x1": 0.881,
+       "y1": 0.3428
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3459,
+       "x1": 0.8313,
+       "y1": 0.3589
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "arXiv preprint arXiv:2406.11939, 2024a.",
+     "target": "arXiv 预印本 arXiv:2406.11939, 2024a。",
+     "from": 177,
+     "to": 216,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.8397,
+       "y0": 0.3459,
+       "x1": 0.8815,
+       "y1": 0.3589
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.362,
+       "x1": 0.4043,
+       "y1": 0.3749
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 15,
+   "line_to": 16,
+   "char_start": 1089,
+   "char_end": 1188,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3887,
+    "x1": 0.8832,
+    "y1": 0.4178
+   },
+   "size": 10.9,
+   "source": "W. Li, F. Qi, M. Sun, X. Yi, and J. Zhang. Ccpm: A chinese classical poetry matching dataset, 2021.",
+   "target": "W. Li, F. Qi, M. Sun, X. Yi, 和 J. Zhang。\nCcpm：一个中国古典诗词匹配数据集，2021。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "W. Li, F. Qi, M. Sun, X. Yi, and J. Zhang.",
+     "target": "W. Li, F. Qi, M. Sun, X. Yi, 和 J. Zhang。",
+     "from": 0,
+     "to": 42,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3887,
+       "x1": 0.4641,
+       "y1": 0.4017
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Ccpm: A chinese classical poetry matching dataset, 2021.",
+     "target": "Ccpm：一个中国古典诗词匹配数据集，2021。",
+     "from": 43,
+     "to": 99,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.4723,
+       "y0": 0.3887,
+       "x1": 0.8832,
+       "y1": 0.4017
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.4048,
+       "x1": 0.1785,
+       "y1": 0.4178
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "reference",
+   "col": -1,
+   "order": 5,
+   "line_from": 17,
+   "line_to": 20,
+   "char_start": 1189,
+   "char_end": 1476,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4316,
+    "x1": 0.8832,
+    "y1": 0.4928
+   },
+   "size": 10.9,
+   "source": "Y. Li, F. Wei, C. Zhang, and H. Zhang. EAGLE: speculative sampling requires rethinking feature uncertainty. In Forty-first International Conference on Machine Learning, ICML 2024, Vienna, Austria, July 21-27, 2024. OpenReview.net, 2024b. URL https://openreview.net /forum?id=1NdN7eXyb4 .",
+   "target": "Y. Li, F. Wei, C. Zhang, 和 H. Zhang。\nEAGLE：推测采样需要重新审视特征不确定性。\n载于第四十一届国际机器学习大会，ICML 2024，奥地利维也纳，2024年7月21-27日。\nOpenReview.net，2024b。\nURL https://openreview.net /forum?id=1NdN7eXyb4 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y. Li, F. Wei, C. Zhang, and H. Zhang.",
+     "target": "Y. Li, F. Wei, C. Zhang, 和 H. Zhang。",
+     "from": 0,
+     "to": 38,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4316,
+       "x1": 0.4557,
+       "y1": 0.4445
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "EAGLE: speculative sampling requires rethinking feature uncertainty.",
+     "target": "EAGLE：推测采样需要重新审视特征不确定性。",
+     "from": 39,
+     "to": 107,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.4646,
+       "y0": 0.4316,
+       "x1": 0.881,
+       "y1": 0.4445
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.4477,
+       "x1": 0.2995,
+       "y1": 0.4606
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Forty-first International Conference on Machine Learning, ICML 2024, Vienna, Austria, July 21-27, 2024.",
+     "target": "载于第四十一届国际机器学习大会，ICML 2024，奥地利维也纳，2024年7月21-27日。",
+     "from": 108,
+     "to": 214,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.3076,
+       "y0": 0.4477,
+       "x1": 0.8832,
+       "y1": 0.4606
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.462,
+       "x1": 0.4383,
+       "y1": 0.4767
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "OpenReview.net, 2024b.",
+     "target": "OpenReview.net，2024b。",
+     "from": 215,
+     "to": 237,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.4471,
+       "y0": 0.462,
+       "x1": 0.6419,
+       "y1": 0.4767
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "URL https://openreview.net /forum?id=1NdN7eXyb4 .",
+     "target": "URL https://openreview.net /forum?id=1NdN7eXyb4 。",
+     "from": 238,
+     "to": 287,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.6507,
+       "y0": 0.462,
+       "x1": 0.8809,
+       "y1": 0.4767
+      },
+      {
+       "x0": 0.1362,
+       "y0": 0.4781,
+       "x1": 0.3525,
+       "y1": 0.4928
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 21,
+   "line_to": 22,
+   "char_start": 1477,
+   "char_end": 1603,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5066,
+    "x1": 0.8815,
+    "y1": 0.5356
+   },
+   "size": 10.9,
+   "source": "B. Y. Lin. ZeroEval: A Unified Framework for Evaluating Language Models, July 2024. URL https://github.com/WildEval/ZeroEval .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "B. Y. Lin.",
+     "target": "B. Y. Lin.",
+     "from": 0,
+     "to": 10,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5066,
+       "x1": 0.2066,
+       "y1": 0.5196
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "ZeroEval: A Unified Framework for Evaluating Language Models, July 2024.",
+     "target": "ZeroEval: A Unified Framework for Evaluating Language Models, July 2024.",
+     "from": 11,
+     "to": 83,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.2154,
+       "y0": 0.5066,
+       "x1": 0.8464,
+       "y1": 0.5196
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://github.com/WildEval/ZeroEval .",
+     "target": "URL https://github.com/WildEval/ZeroEval .",
+     "from": 84,
+     "to": 126,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.8552,
+       "y0": 0.5066,
+       "x1": 0.8815,
+       "y1": 0.5196
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5209,
+       "x1": 0.5229,
+       "y1": 0.5356
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 23,
+   "line_to": 23,
+   "char_start": 1604,
+   "char_end": 1632,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5494,
+    "x1": 0.3649,
+    "y1": 0.5624
+   },
+   "size": 10.9,
+   "source": "I. Loshchilov and F. Hutter.",
+   "target": "I. Loshchilov 和 F. Hutter。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "I. Loshchilov and F. Hutter.",
+     "target": "I. Loshchilov 和 F. Hutter。",
+     "from": 0,
+     "to": 28,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5494,
+       "x1": 0.3649,
+       "y1": 0.5624
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 24,
+   "line_to": 24,
+   "char_start": 1633,
+   "char_end": 1671,
+   "rect": {
+    "x0": 0.3887,
+    "y0": 0.5494,
+    "x1": 0.7359,
+    "y1": 0.5624
+   },
+   "size": 10.9,
+   "source": "Decoupled weight decay regularization.",
+   "target": "解耦权重衰减正则化。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Decoupled weight decay regularization.",
+     "target": "解耦权重衰减正则化。",
+     "from": 0,
+     "to": 38,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.3887,
+       "y0": 0.5494,
+       "x1": 0.7359,
+       "y1": 0.5624
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 25,
+   "line_to": 26,
+   "char_start": 1672,
+   "char_end": 1710,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.5494,
+    "x1": 0.881,
+    "y1": 0.5785
+   },
+   "size": 10.9,
+   "source": "arXiv preprint arXiv:1711.05101, 2017.",
+   "target": "arXiv 预印本 arXiv:1711.05101, 2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:1711.05101, 2017.",
+     "target": "arXiv 预印本 arXiv:1711.05101, 2017。",
+     "from": 0,
+     "to": 38,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.7597,
+       "y0": 0.5494,
+       "x1": 0.881,
+       "y1": 0.5624
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5655,
+       "x1": 0.3236,
+       "y1": 0.5785
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "contact",
+   "col": -1,
+   "order": 10,
+   "line_from": 27,
+   "line_to": 29,
+   "char_start": 1711,
+   "char_end": 1904,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5923,
+    "x1": 0.8815,
+    "y1": 0.6374
+   },
+   "size": 12.0,
+   "source": "S. Lundberg. The art of prompt design: Prompt boundaries and token healing, 2023. URL https://towardsdatascience.com/the-art-of-prompt-design-prompt-bound aries-and-token-healing-3b2448b0be38 .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "S. Lundberg.",
+     "target": "S. Lundberg.",
+     "from": 0,
+     "to": 12,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5923,
+       "x1": 0.2266,
+       "y1": 0.6052
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The art of prompt design: Prompt boundaries and token healing, 2023.",
+     "target": "The art of prompt design: Prompt boundaries and token healing, 2023.",
+     "from": 13,
+     "to": 81,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.2356,
+       "y0": 0.5923,
+       "x1": 0.8456,
+       "y1": 0.6052
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://towardsdatascience.com/the-art-of-prompt-design-prompt-bound aries-and-token-healing-3b2448b0be38 .",
+     "target": "URL https://towardsdatascience.com/the-art-of-prompt-design-prompt-bound aries-and-token-healing-3b2448b0be38 .",
+     "from": 82,
+     "to": 193,
+     "line_from": 27,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.8546,
+       "y0": 0.5923,
+       "x1": 0.8815,
+       "y1": 0.6052
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6066,
+       "x1": 0.881,
+       "y1": 0.6208
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6227,
+       "x1": 0.5262,
+       "y1": 0.6374
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b11",
+   "role": "reference",
+   "col": -1,
+   "order": 11,
+   "line_from": 30,
+   "line_to": 31,
+   "char_start": 1905,
+   "char_end": 2075,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6512,
+    "x1": 0.881,
+    "y1": 0.6803
+   },
+   "size": 10.9,
+   "source": "Y. Luo, Z. Zhang, R. Wu, H. Liu, Y. Jin, K. Zheng, M. Wang, Z. He, G. Hu, L. Chen, et al. Ascend HiFloat8 format for deep learning. arXiv preprint arXiv:2409.16626, 2024.",
+   "target": "Y. Luo, Z. Zhang, R. Wu, H. Liu, Y. Jin, K. Zheng, M. Wang, Z. He, G. Hu, L. Chen, 等。Ascend HiFloat8 深度学习格式。\narXiv 预印本 arXiv:2409.16626, 2024。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y. Luo, Z. Zhang, R. Wu, H. Liu, Y. Jin, K. Zheng, M. Wang, Z. He, G. Hu, L. Chen, et al. Ascend HiFloat8 format for deep learning.",
+     "target": "Y. Luo, Z. Zhang, R. Wu, H. Liu, Y. Jin, K. Zheng, M. Wang, Z. He, G. Hu, L. Chen, 等。Ascend HiFloat8 深度学习格式。",
+     "from": 0,
+     "to": 131,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6512,
+       "x1": 0.881,
+       "y1": 0.6642
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6673,
+       "x1": 0.4129,
+       "y1": 0.6803
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2409.16626, 2024.",
+     "target": "arXiv 预印本 arXiv:2409.16626, 2024。",
+     "from": 132,
+     "to": 170,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.421,
+       "y0": 0.6673,
+       "x1": 0.7291,
+       "y1": 0.6803
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "line_from": 32,
+   "line_to": 32,
+   "char_start": 2076,
+   "char_end": 2080,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.694,
+    "x1": 0.1705,
+    "y1": 0.707
+   },
+   "role": "junk",
+   "source": "MAA.",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 33,
+   "line_to": 33,
+   "char_start": 2081,
+   "char_end": 2134,
+   "rect": {
+    "x0": 0.1862,
+    "y0": 0.694,
+    "x1": 0.6592,
+    "y1": 0.707
+   },
+   "size": 10.9,
+   "source": "American invitational mathematics examination - aime.",
+   "target": "美国邀请数学考试 - aime。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "American invitational mathematics examination - aime.",
+     "target": "美国邀请数学考试 - aime。",
+     "from": 0,
+     "to": 53,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.1862,
+       "y0": 0.694,
+       "x1": 0.6592,
+       "y1": 0.707
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "contact",
+   "col": -1,
+   "order": 14,
+   "line_from": 34,
+   "line_to": 36,
+   "char_start": 2135,
+   "char_end": 2302,
+   "rect": {
+    "x0": 0.132,
+    "y0": 0.694,
+    "x1": 0.881,
+    "y1": 0.7392
+   },
+   "size": 10.9,
+   "source": "In American Invitational Mathematics Examination - AIME 2024, February 2024. URL https://maa.org/math -competitions/american-invitational-mathematics-examination-aime.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In American Invitational Mathematics Examination - AIME 2024, February 2024.",
+     "target": "In American Invitational Mathematics Examination - AIME 2024, February 2024.",
+     "from": 0,
+     "to": 76,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.675,
+       "y0": 0.694,
+       "x1": 0.881,
+       "y1": 0.707
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7083,
+       "x1": 0.6364,
+       "y1": 0.7231
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "URL https://maa.org/math -competitions/american-invitational-mathematics-examination-aime.",
+     "target": "URL https://maa.org/math -competitions/american-invitational-mathematics-examination-aime.",
+     "from": 77,
+     "to": 167,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.6461,
+       "y0": 0.7083,
+       "x1": 0.881,
+       "y1": 0.7231
+      },
+      {
+       "x0": 0.132,
+       "y0": 0.7244,
+       "x1": 0.8181,
+       "y1": 0.7392
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b15",
+   "role": "reference",
+   "col": -1,
+   "order": 15,
+   "line_from": 37,
+   "line_to": 38,
+   "char_start": 2303,
+   "char_end": 2498,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.753,
+    "x1": 0.8842,
+    "y1": 0.782
+   },
+   "size": 10.9,
+   "source": "P. Micikevicius, D. Stosic, N. Burgess, M. Cornea, P. Dubey, R. Grisenthwaite, S. Ha, A. Heinecke, P. Judd, J. Kamalu, et al. FP8 formats for deep learning. arXiv preprint arXiv:2209.05433, 2022.",
+   "target": "P. Micikevicius, D. Stosic, N. Burgess, M. Cornea, P. Dubey, R. Grisenthwaite, S. Ha, A. Heinecke, P. Judd, J. Kamalu, et al. 面向深度学习的FP8格式。\narXiv预印本arXiv:2209.05433, 2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "P. Micikevicius, D. Stosic, N. Burgess, M. Cornea, P. Dubey, R. Grisenthwaite, S. Ha, A. Heinecke, P. Judd, J. Kamalu, et al. FP8 formats for deep learning.",
+     "target": "P. Micikevicius, D. Stosic, N. Burgess, M. Cornea, P. Dubey, R. Grisenthwaite, S. Ha, A. Heinecke, P. Judd, J. Kamalu, et al. 面向深度学习的FP8格式。",
+     "from": 0,
+     "to": 156,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.753,
+       "x1": 0.8832,
+       "y1": 0.7659
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7691,
+       "x1": 0.5808,
+       "y1": 0.782
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2209.05433, 2022.",
+     "target": "arXiv预印本arXiv:2209.05433, 2022。",
+     "from": 157,
+     "to": 195,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.5886,
+       "y0": 0.7691,
+       "x1": 0.8842,
+       "y1": 0.782
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "contact",
+   "col": -1,
+   "order": 16,
+   "line_from": 39,
+   "line_to": 40,
+   "char_start": 2499,
+   "char_end": 2662,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7958,
+    "x1": 0.881,
+    "y1": 0.8249
+   },
+   "size": 10.9,
+   "source": "Mistral. Cheaper, better, faster, stronger: Continuing to push the frontier of ai and making it accessible to all, 2024. URL https://mistral.ai/news/mixtral-8x22b.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Mistral.",
+     "target": "Mistral.",
+     "from": 0,
+     "to": 8,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7958,
+       "x1": 0.1832,
+       "y1": 0.8088
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Cheaper, better, faster, stronger: Continuing to push the frontier of ai and making it accessible to all, 2024.",
+     "target": "Cheaper, better, faster, stronger: Continuing to push the frontier of ai and making it accessible to all, 2024.",
+     "from": 9,
+     "to": 120,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.1912,
+       "y0": 0.7958,
+       "x1": 0.881,
+       "y1": 0.8088
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8101,
+       "x1": 0.3596,
+       "y1": 0.8249
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://mistral.ai/news/mixtral-8x22b.",
+     "target": "URL https://mistral.ai/news/mixtral-8x22b.",
+     "from": 121,
+     "to": 163,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.3688,
+       "y0": 0.8101,
+       "x1": 0.7578,
+       "y1": 0.8249
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b17",
+   "role": "body",
+   "col": -1,
+   "order": 17,
+   "line_from": 41,
+   "line_to": 43,
+   "char_start": 2663,
+   "char_end": 2867,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8386,
+    "x1": 0.884,
+    "y1": 0.8838
+   },
+   "size": 10.9,
+   "source": "S. Narang, G. Diamos, E. Elsen, P. Micikevicius, J. Alben, D. Garcia, B. Ginsburg, M. Houston, O. Kuchaiev, G. Venkatesh, et al. Mixed precision training. In Int. Conf. on Learning Representation, 2017.",
+   "target": "S. Narang, G. Diamos, E. Elsen, P. Micikevicius, J. Alben, D. Garcia, B. Ginsburg, M. Houston, O. Kuchaiev, G. Venkatesh, et al. 混合精度训练。\nIn Int.\nConf.\non Learning Representation, 2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "S. Narang, G. Diamos, E. Elsen, P. Micikevicius, J. Alben, D. Garcia, B. Ginsburg, M. Houston, O. Kuchaiev, G. Venkatesh, et al. Mixed precision training.",
+     "target": "S. Narang, G. Diamos, E. Elsen, P. Micikevicius, J. Alben, D. Garcia, B. Ginsburg, M. Houston, O. Kuchaiev, G. Venkatesh, et al. 混合精度训练。",
+     "from": 0,
+     "to": 154,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8386,
+       "x1": 0.884,
+       "y1": 0.8516
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8547,
+       "x1": 0.6662,
+       "y1": 0.8677
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In Int.",
+     "target": "In Int.",
+     "from": 155,
+     "to": 162,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.6744,
+       "y0": 0.8547,
+       "x1": 0.7323,
+       "y1": 0.8677
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Conf.",
+     "target": "Conf.",
+     "from": 163,
+     "to": 168,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.7405,
+       "y0": 0.8547,
+       "x1": 0.7818,
+       "y1": 0.8677
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "on Learning Representation, 2017.",
+     "target": "on Learning Representation, 2017。",
+     "from": 169,
+     "to": 202,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.7901,
+       "y0": 0.8547,
+       "x1": 0.881,
+       "y1": 0.8677
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8708,
+       "x1": 0.3097,
+       "y1": 0.8838
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 18,
+  "translated": 13,
+  "cached": 5,
+  "failed": 0,
+  "override": 0,
+  "skipped": 5,
+  "skipped_zh": 0,
+  "sentences": 49,
+  "sentences_translated": 49,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

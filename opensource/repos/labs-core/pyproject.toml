@@ -1,0 +1,41 @@
+# 由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "labs-core"
+version = "1.54.0"
+description = "核心存储与配置（SQLite 真源层 + 配置解析）"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "zjnote contributors"}]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Text Processing",
+]
+dependencies = [
+
+]
+
+[project.optional-dependencies]
+keyring = [
+    "keyring>=24",
+]
+
+[project.urls]
+Homepage = "https://github.com/CWave-007/zjnote-labs-core"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"labs_core" = ["migrations/0001_init.sql", "migrations/0002_fts_triggers.sql", "migrations/0003_layout_version.sql", "migrations/0004_layout_cols.sql", "migrations/0005_jobs_ask.sql", "migrations/0006_page_tables.sql", "migrations/0007_recommend_runs.sql", "migrations/0008_recommend_seen.sql", "migrations/0009_collections.sql", "migrations/0010_survey_outlines.sql", "migrations/0011_slice_churn.sql", "migrations/0012_job_progress_counts.sql", "migrations/0013_job_key_cancel.sql", "migrations/0014_slice_churn_new.sql", "migrations/0015_progress_unit.sql", "migrations/0016_documents_list_index.sql", "migrations/0017_page_layout_lv_scan.sql", "migrations/0018_doc_type.sql", "migrations/0019_jobs_updated_at.sql", "migrations/0020_jobs_control.sql", "migrations/0021_job_retry_fields.sql", "migrations/0022_slice_set_fingerprint.sql"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,713 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 9,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.451,
+  "gutter_score": 0.562,
+  "signals": {
+   "seg_ratio": 0.451,
+   "scan": 0.562,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.59,
+   "source": null
+  },
+  "body_gutter": 306.0,
+  "body_gutter_band": [
+   0.16,
+   0.41
+  ],
+  "split_gutter": 0.5
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 323,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.0896,
+    "x1": 0.8235,
+    "y1": 0.1435
+   },
+   "size": 10.0,
+   "source": "Table 3: Variations on the Transformer architecture. Unlisted values are identical to those of the base model. All metrics are on the English-to-German translation development set, newstest2013. Listed perplexities are per-wordpiece, according to our byte-pair encoding, and should not be compared to per-word perplexities.",
+   "target": "表 3：Transformer 架构的变体。\n未列出的数值与基础模型相同。\n所有指标均在英德翻译开发集 newstest2013 上测得。\n所列困惑度是按我们的字节对编码计算的每子词（wordpiece）困惑度，不应与每词困惑度相比较。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 3: Variations on the Transformer architecture.",
+     "target": "表 3：Transformer 架构的变体。",
+     "from": 0,
+     "to": 52,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.0896,
+       "x1": 0.5029,
+       "y1": 0.1022
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Unlisted values are identical to those of the base model.",
+     "target": "未列出的数值与基础模型相同。",
+     "from": 53,
+     "to": 110,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.5092,
+       "y0": 0.0896,
+       "x1": 0.8235,
+       "y1": 0.1022
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1034,
+       "x1": 0.2165,
+       "y1": 0.1159
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "All metrics are on the English-to-German translation development set, newstest2013.",
+     "target": "所有指标均在英德翻译开发集 newstest2013 上测得。",
+     "from": 111,
+     "to": 194,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.2232,
+       "y0": 0.1034,
+       "x1": 0.7768,
+       "y1": 0.1159
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Listed perplexities are per-wordpiece, according to our byte-pair encoding, and should not be compared to per-word perplexities.",
+     "target": "所列困惑度是按我们的字节对编码计算的每子词（wordpiece）困惑度，不应与每词困惑度相比较。",
+     "from": 195,
+     "to": 323,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.7835,
+       "y0": 0.1034,
+       "x1": 0.8235,
+       "y1": 0.1159
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1171,
+       "x1": 0.8235,
+       "y1": 0.1297
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1309,
+       "x1": 0.3195,
+       "y1": 0.1435
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1903,
+    "y0": 0.1495,
+    "x1": 0.8215023364896089,
+    "y1": 0.4834
+   },
+   "size": 10.0,
+   "source": " | N | dmodel | dff | h | dk | dv | Pdrop | ϵls | train steps | PPL (dev) | BLEU (dev) | params ×106\nbase | 6 | 512 | 2048 | 8 | 64 | 64 | 0.1 | 0.1 | 100K | 4.92 | 25.8 | 65\n |  |  |  | 1 | 512 | 512 |  |  |  | 5.29 | 24.9\n |  |  |  | 4 | 128 | 128 |  |  |  | 5.00 | 25.5\n(A)\n |  |  |  | 16 | 32 | 32 |  |  |  | 4.91 | 25.8\n |  |  |  | 32 | 16 | 16 |  |  |  | 5.01 | 25.4\n |  |  |  |  | 16 |  |  |  |  | 5.16 | 25.1 | 58\n(B)\n |  |  |  |  | 32 |  |  |  |  | 5.01 | 25.4 | 60\n | 2 |  |  |  |  |  |  |  |  | 6.11 | 23.7 | 36\n | 4 |  |  |  |  |  |  |  |  | 5.19 | 25.3 | 50\n | 8 |  |  |  |  |  |  |  |  | 4.88 | 25.5 | 80\n(C) |  | 256 |  |  | 32 | 32 |  |  |  | 5.75 | 24.5 | 28\n |  | 1024 |  |  | 128 | 128 |  |  |  | 4.66 | 26.0 | 168\n |  |  | 1024 |  |  |  |  |  |  | 5.12 | 25.4 | 53\n |  |  | 4096 |  |  |  |  |  |  | 4.75 | 26.2 | 90\n |  |  |  |  |  |  | 0.0 |  |  | 5.77 | 24.6\n |  |  |  |  |  |  | 0.2 |  |  | 4.95 | 25.5\n(D)\n |  |  |  |  |  |  |  | 0.0 |  | 4.67 | 25.3\n |  |  |  |  |  |  |  | 0.2 |  | 5.47 | 25.7\n(E) |  |  |  |  | positional embedding instead of sinusoids |  |  |  |  | 4.92 | 25.7\nbig | 6 | 1024 | 4096 | 16 |  |  | 0.3 |  | 300K | 4.33 | 26.4 | 213",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 76,
+   "line_to": 77,
+   "char_start": 866,
+   "char_end": 1020,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5221,
+    "x1": 0.8235,
+    "y1": 0.5484
+   },
+   "size": 10.0,
+   "source": "development set, newstest2013. We used beam search as described in the previous section, but no checkpoint averaging. We present these results in Table 3.",
+   "target": "开发集 newstest2013。\n我们使用了上一节所述的束搜索，但未使用检查点平均。\n我们在表 3 中给出这些结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "development set, newstest2013.",
+     "target": "开发集 newstest2013。",
+     "from": 0,
+     "to": 30,
+     "line_from": 76,
+     "line_to": 76,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5221,
+       "x1": 0.3808,
+       "y1": 0.5347
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We used beam search as described in the previous section, but no checkpoint averaging.",
+     "target": "我们使用了上一节所述的束搜索，但未使用检查点平均。",
+     "from": 31,
+     "to": 117,
+     "line_from": 76,
+     "line_to": 77,
+     "rects": [
+      {
+       "x0": 0.3876,
+       "y0": 0.5221,
+       "x1": 0.8235,
+       "y1": 0.5347
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5359,
+       "x1": 0.3132,
+       "y1": 0.5484
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We present these results in Table 3.",
+     "target": "我们在表 3 中给出这些结果。",
+     "from": 118,
+     "to": 154,
+     "line_from": 77,
+     "line_to": 77,
+     "rects": [
+      {
+       "x0": 0.3197,
+       "y0": 0.5359,
+       "x1": 0.554,
+       "y1": 0.5484
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 78,
+   "line_to": 80,
+   "char_start": 1021,
+   "char_end": 1311,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5566,
+    "x1": 0.8256,
+    "y1": 0.5967
+   },
+   "size": 10.0,
+   "source": "In Table 3 rows (A), we vary the number of attention heads and the attention key and value dimensions, keeping the amount of computation constant, as described in Section 3.2.2. While single-head attention is 0.9 BLEU worse than the best setting, quality also drops off with too many heads.",
+   "target": "在表 3 的 (A) 行中，我们改变注意力头数以及注意力键和值的维度，同时保持计算量不变，如第 3.2.2 节所述。\n虽然单头注意力比最佳设置差 0.9 BLEU，但头数过多时质量也会下降。",
+   "sentences": [
+    {
+     "i": 3,
+     "source": "In Table 3 rows (A), we vary the number of attention heads and the attention key and value dimensions, keeping the amount of computation constant, as described in Section 3.2.2.",
+     "target": "在表 3 的 (A) 行中，我们改变注意力头数以及注意力键和值的维度，同时保持计算量不变，如第 3.2.2 节所述。",
+     "from": 155,
+     "to": 332,
+     "line_from": 78,
+     "line_to": 79,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5566,
+       "x1": 0.8256,
+       "y1": 0.5691
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5703,
+       "x1": 0.6969,
+       "y1": 0.5829
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "While single-head attention is 0.9 BLEU worse than the best setting, quality also drops off with too many heads.",
+     "target": "虽然单头注意力比最佳设置差 0.9 BLEU，但头数过多时质量也会下降。",
+     "from": 333,
+     "to": 445,
+     "line_from": 79,
+     "line_to": 80,
+     "rects": [
+      {
+       "x0": 0.7039,
+       "y0": 0.5703,
+       "x1": 0.8235,
+       "y1": 0.5829
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5841,
+       "x1": 0.7856,
+       "y1": 0.5967
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 81,
+   "line_to": 86,
+   "char_start": 1312,
+   "char_end": 1842,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6045,
+    "x1": 0.8256,
+    "y1": 0.6862
+   },
+   "size": 10.0,
+   "source": "In Table 3 rows (B), we observe that reducing the attention key size d k hurts model quality. This suggests that determining compatibility is not easy and that a more sophisticated compatibility function than dot product may be beneficial. We further observe in rows (C) and (D) that, as expected, bigger models are better, and dropout is very helpful in avoiding over-fitting. In row (E) we replace our sinusoidal positional encoding with learned positional embeddings [9], and observe nearly identical results to the base model.",
+   "target": "在表 3 的 (B) 行中，我们观察到减小注意力键大小 d k 会损害模型质量。\n这表明确定兼容性并不容易，并且比点积更复杂的兼容性函数可能是有益的。\n我们进一步在 (C) 和 (D) 行中观察到，正如预期，更大的模型更好，而 dropout 在避免过拟合方面非常有帮助。\n在 (E) 行中，我们用学习到的位置嵌入 [9] 替换正弦位置编码，并观察到与基础模型几乎相同的结果。",
+   "sentences": [
+    {
+     "i": 5,
+     "source": "In Table 3 rows (B), we observe that reducing the attention key size d k hurts model quality.",
+     "target": "在表 3 的 (B) 行中，我们观察到减小注意力键大小 d k 会损害模型质量。",
+     "from": 446,
+     "to": 539,
+     "line_from": 81,
+     "line_to": 81,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6045,
+       "x1": 0.7905,
+       "y1": 0.6183
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "This suggests that determining compatibility is not easy and that a more sophisticated compatibility function than dot product may be beneficial.",
+     "target": "这表明确定兼容性并不容易，并且比点积更复杂的兼容性函数可能是有益的。",
+     "from": 540,
+     "to": 685,
+     "line_from": 81,
+     "line_to": 83,
+     "rects": [
+      {
+       "x0": 0.7971,
+       "y0": 0.6045,
+       "x1": 0.8235,
+       "y1": 0.6183
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6186,
+       "x1": 0.8241,
+       "y1": 0.6312
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6323,
+       "x1": 0.4565,
+       "y1": 0.6449
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "We further observe in rows (C) and (D) that, as expected, bigger models are better, and dropout is very helpful in avoiding over-fitting.",
+     "target": "我们进一步在 (C) 和 (D) 行中观察到，正如预期，更大的模型更好，而 dropout 在避免过拟合方面非常有帮助。",
+     "from": 686,
+     "to": 823,
+     "line_from": 83,
+     "line_to": 84,
+     "rects": [
+      {
+       "x0": 0.4629,
+       "y0": 0.6323,
+       "x1": 0.8256,
+       "y1": 0.6449
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6461,
+       "x1": 0.6635,
+       "y1": 0.6587
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "In row (E) we replace our sinusoidal positional encoding with learned positional embeddings [9], and observe nearly identical results to the base model.",
+     "target": "在 (E) 行中，我们用学习到的位置嵌入 [9] 替换正弦位置编码，并观察到与基础模型几乎相同的结果。",
+     "from": 824,
+     "to": 976,
+     "line_from": 84,
+     "line_to": 86,
+     "rects": [
+      {
+       "x0": 0.6697,
+       "y0": 0.6461,
+       "x1": 0.8238,
+       "y1": 0.6587
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6599,
+       "x1": 0.8235,
+       "y1": 0.6725
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6737,
+       "x1": 0.3415,
+       "y1": 0.6862
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 87,
+   "line_to": 87,
+   "char_start": 1843,
+   "char_end": 1875,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7074,
+    "x1": 0.4183,
+    "y1": 0.72
+   },
+   "size": 10.0,
+   "source": "6.3 English Constituency Parsing",
+   "target": "6.3 英语成分句法分析",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6.3 English Constituency Parsing",
+     "target": "6.3 英语成分句法分析",
+     "from": 0,
+     "to": 32,
+     "line_from": 87,
+     "line_to": 87,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7074,
+       "x1": 0.4183,
+       "y1": 0.72
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 88,
+   "line_to": 99,
+   "char_start": 1876,
+   "char_end": 2976,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.7339,
+    "x1": 0.8256,
+    "y1": 0.9118
+   },
+   "size": 10.0,
+   "source": "To evaluate if the Transformer can generalize to other tasks we performed experiments on English constituency parsing. This task presents specific challenges: the output is subject to strong structural constraints and is significantly longer than the input. Furthermore, RNN sequence-to-sequence models have not been able to attain state-of-the-art results in small-data regimes [37]. We trained a 4-layer transformer with dmodel = 1024 on the Wall Street Journal (WSJ) portion of the Penn Treebank [25], about 40K training sentences. We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37]. We used a vocabulary of 16K tokens for the WSJ only setting and a vocabulary of 32K tokens for the semi-supervised setting. We performed only a small number of experiments to select the dropout, both attention and residual (section 5.4), learning rates and beam size on the Section 22 development set, all other parameters remained unchanged from the English-to-German base translation model. During inference, we",
+   "target": "为了评估 Transformer 能否泛化到其他任务，我们在英语成分句法分析上进行了实验。\n该任务提出了特定挑战：输出受到强结构约束，并且显著长于输入。\n此外，RNN 序列到序列模型在小数据情形下未能达到当前最优结果 [37]。\n我们在 Penn Treebank [25] 的 Wall Street Journal（WSJ）部分训练了一个 4 层 Transformer，dmodel = 1024，约 40K 条训练句子。\n我们还在半监督设置下对其进行了训练，使用了来自约 17M 句子的更大的 high-confidence 和 BerkleyParser 语料库 [37]。\n对于仅 WSJ 设置，我们使用了 16K 个 token 的词表；对于半监督设置，我们使用了 32K 个 token 的词表。\n我们仅在 Section 22 开发集上进行了少量实验，以选择 dropout（包括注意力和残差，见第 5.4 节）、学习率和 beam size，所有其他参数均与英德基础翻译模型保持不变。\n在推理过程中，我们",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To evaluate if the Transformer can generalize to other tasks we performed experiments on English constituency parsing.",
+     "target": "为了评估 Transformer 能否泛化到其他任务，我们在英语成分句法分析上进行了实验。",
+     "from": 0,
+     "to": 118,
+     "line_from": 88,
+     "line_to": 89,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.7339,
+       "x1": 0.8235,
+       "y1": 0.7465
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7477,
+       "x1": 0.3071,
+       "y1": 0.7602
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This task presents specific challenges: the output is subject to strong structural constraints and is significantly longer than the input.",
+     "target": "该任务提出了特定挑战：输出受到强结构约束，并且显著长于输入。",
+     "from": 119,
+     "to": 257,
+     "line_from": 89,
+     "line_to": 90,
+     "rects": [
+      {
+       "x0": 0.3134,
+       "y0": 0.7477,
+       "x1": 0.8235,
+       "y1": 0.7602
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7614,
+       "x1": 0.5591,
+       "y1": 0.774
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Furthermore, RNN sequence-to-sequence models have not been able to attain state-of-the-art results in small-data regimes [37].",
+     "target": "此外，RNN 序列到序列模型在小数据情形下未能达到当前最优结果 [37]。",
+     "from": 258,
+     "to": 384,
+     "line_from": 90,
+     "line_to": 91,
+     "rects": [
+      {
+       "x0": 0.5661,
+       "y0": 0.7614,
+       "x1": 0.8235,
+       "y1": 0.774
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7752,
+       "x1": 0.7322,
+       "y1": 0.7878
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "We trained a 4-layer transformer with dmodel = 1024 on the Wall Street Journal (WSJ) portion of the Penn Treebank [25], about 40K training sentences.",
+     "target": "我们在 Penn Treebank [25] 的 Wall Street Journal（WSJ）部分训练了一个 4 层 Transformer，dmodel = 1024，约 40K 条训练句子。",
+     "from": 385,
+     "to": 534,
+     "line_from": 92,
+     "line_to": 93,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.7956,
+       "x1": 0.8235,
+       "y1": 0.8093
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8097,
+       "x1": 0.501,
+       "y1": 0.8222
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37].",
+     "target": "我们还在半监督设置下对其进行了训练，使用了来自约 17M 句子的更大的 high-confidence 和 BerkleyParser 语料库 [37]。",
+     "from": 535,
+     "to": 686,
+     "line_from": 93,
+     "line_to": 95,
+     "rects": [
+      {
+       "x0": 0.5077,
+       "y0": 0.8097,
+       "x1": 0.8256,
+       "y1": 0.8222
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8234,
+       "x1": 0.8235,
+       "y1": 0.836
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8372,
+       "x1": 0.2102,
+       "y1": 0.8498
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "We used a vocabulary of 16K tokens for the WSJ only setting and a vocabulary of 32K tokens for the semi-supervised setting.",
+     "target": "对于仅 WSJ 设置，我们使用了 16K 个 token 的词表；对于半监督设置，我们使用了 32K 个 token 的词表。",
+     "from": 687,
+     "to": 810,
+     "line_from": 95,
+     "line_to": 96,
+     "rects": [
+      {
+       "x0": 0.2169,
+       "y0": 0.8372,
+       "x1": 0.8235,
+       "y1": 0.8498
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.851,
+       "x1": 0.3808,
+       "y1": 0.8636
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "We performed only a small number of experiments to select the dropout, both attention and residual (section 5.4), learning rates and beam size on the Section 22 development set, all other parameters remained unchanged from the English-to-German base translation model.",
+     "target": "我们仅在 Section 22 开发集上进行了少量实验，以选择 dropout（包括注意力和残差，见第 5.4 节）、学习率和 beam size，所有其他参数均与英德基础翻译模型保持不变。",
+     "from": 811,
+     "to": 1079,
+     "line_from": 97,
+     "line_to": 99,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.8717,
+       "x1": 0.8235,
+       "y1": 0.8843
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.8855,
+       "x1": 0.8235,
+       "y1": 0.898
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8992,
+       "x1": 0.6725,
+       "y1": 0.9118
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "During inference, we",
+     "target": "在推理过程中，我们",
+     "from": 1080,
+     "to": 1100,
+     "line_from": 99,
+     "line_to": 99,
+     "rects": [
+      {
+       "x0": 0.6797,
+       "y0": 0.8992,
+       "x1": 0.8235,
+       "y1": 0.9118
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 6,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 22,
+  "sentences_translated": 22,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

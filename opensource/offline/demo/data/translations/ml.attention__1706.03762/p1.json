@@ -1,0 +1,890 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 1,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.891,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.891,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": 223.38,
+  "body_gutter_band": [
+   0.16,
+   0.41
+  ],
+  "split_gutter": 0.365
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "title",
+   "col": -1,
+   "order": 0,
+   "line_from": 3,
+   "line_to": 3,
+   "char_start": 174,
+   "char_end": 199,
+   "rect": {
+    "x0": 0.3456,
+    "y0": 0.1874,
+    "x1": 0.6534,
+    "y1": 0.2091
+   },
+   "size": 17.2,
+   "source": "Attention Is All You Need",
+   "target": "注意力就是你所需要的一切",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Attention Is All You Need",
+     "target": "注意力就是你所需要的一切",
+     "from": 0,
+     "to": 25,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3456,
+       "y0": 0.1874,
+       "x1": 0.6534,
+       "y1": 0.2091
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 0,
+   "line_to": 2,
+   "char_start": 0,
+   "char_end": 173,
+   "rect": {
+    "x0": 0.2031,
+    "y0": 0.0917,
+    "x1": 0.7972,
+    "y1": 0.142
+   },
+   "size": 12.0,
+   "source": "Provided proper attribution is provided, Google hereby grants permission to reproduce the tables and figures in this paper solely for use in journalistic or scholarly works.",
+   "target": "在提供适当署名的情况下，Google 特此授予许可，允许仅为新闻或学术作品之目的复制本文中的表格和图片。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Provided proper attribution is provided, Google hereby grants permission to reproduce the tables and figures in this paper solely for use in journalistic or scholarly works.",
+     "target": "在提供适当署名的情况下，Google 特此授予许可，允许仅为新闻或学术作品之目的复制本文中的表格和图片。",
+     "from": 0,
+     "to": 173,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.2037,
+       "y0": 0.0917,
+       "x1": 0.7963,
+       "y1": 0.1067
+      },
+      {
+       "x0": 0.2031,
+       "y0": 0.1093,
+       "x1": 0.7972,
+       "y1": 0.1244
+      },
+      {
+       "x0": 0.4372,
+       "y0": 0.1269,
+       "x1": 0.5662,
+       "y1": 0.142
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "contact",
+   "col": -1,
+   "order": 2,
+   "line_from": 4,
+   "line_to": 18,
+   "char_start": 200,
+   "char_end": 340,
+   "rect": {
+    "x0": 0.1907,
+    "y0": 0.2948,
+    "x1": 0.8124,
+    "y1": 0.3999
+   },
+   "size": 10.0,
+   "source": "Ashish Vaswani∗ Google Brain avaswani@google.com\nNoam Shazeer ∗ Niki Parmar ∗ Jakob Uszkoreit ∗ Google Brain Google Research Google Research noam@google.com nikip@google.com usz@google.com\nLlion Jones ∗ Google Research llion@google.com\nAidan N. Gomez ∗ † Łukasz Kaiser ∗ University of Toronto Google Brain aidan@cs.toronto.edu lukaszkaiser@google.com",
+   "target": "Ashish Vaswani∗ Google Brain avaswani@google.com\nNoam Shazeer ∗ Niki Parmar ∗ Jakob Uszkoreit ∗ Google Brain Google Research Google Research noam@google.com nikip@google.com usz@google.com\nLlion Jones ∗ Google Research llion@google.com\nAidan N. Gomez ∗ † Łukasz Kaiser ∗ University of Toronto Google Brain aidan@cs.toronto.edu lukaszkaiser@google.com",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Ashish Vaswani∗ Google Brain avaswani@google.com\nNoam Shazeer ∗ Niki Parmar ∗ Jakob Uszkoreit ∗ Google Brain Google Research Google Research noam@google.com nikip@google.com usz@google.com\nLlion Jones ∗ Google Research llion@google.com\nAidan N. Gomez ∗ † Łukasz Kaiser ∗ University of Toronto Google Brain aidan@cs.toronto.edu lukaszkaiser@google.com",
+     "target": "Ashish Vaswani∗ Google Brain avaswani@google.com\nNoam Shazeer ∗ Niki Parmar ∗ Jakob Uszkoreit ∗ Google Brain Google Research Google Research noam@google.com nikip@google.com usz@google.com\nLlion Jones ∗ Google Research llion@google.com\nAidan N. Gomez ∗ † Łukasz Kaiser ∗ University of Toronto Google Brain aidan@cs.toronto.edu lukaszkaiser@google.com",
+     "from": 0,
+     "to": 350,
+     "line_from": 4,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.2172,
+       "y0": 0.2948,
+       "x1": 0.3332,
+       "y1": 0.3091
+      },
+      {
+       "x0": 0.2277,
+       "y0": 0.3103,
+       "x1": 0.3159,
+       "y1": 0.3229
+      },
+      {
+       "x0": 0.1907,
+       "y0": 0.3242,
+       "x1": 0.353,
+       "y1": 0.3368
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "contact",
+   "col": 1,
+   "order": 3,
+   "line_from": 19,
+   "line_to": 20,
+   "char_start": 551,
+   "char_end": 598,
+   "rect": {
+    "x0": 0.3889,
+    "y0": 0.421,
+    "x1": 0.6111,
+    "y1": 0.4493
+   },
+   "size": 10.0,
+   "source": "Illia Polosukhin ∗ ‡ illia.polosukhin@gmail.com",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Illia Polosukhin ∗ ‡ illia.polosukhin@gmail.com",
+     "target": "Illia Polosukhin ∗ ‡ illia.polosukhin@gmail.com",
+     "from": 0,
+     "to": 47,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.4392,
+       "y0": 0.421,
+       "x1": 0.5667,
+       "y1": 0.4353
+      },
+      {
+       "x0": 0.3889,
+       "y0": 0.4367,
+       "x1": 0.6111,
+       "y1": 0.4493
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b4",
+   "role": "heading",
+   "col": -1,
+   "order": 4,
+   "line_from": 21,
+   "line_to": 21,
+   "char_start": 599,
+   "char_end": 607,
+   "rect": {
+    "x0": 0.4637,
+    "y0": 0.4865,
+    "x1": 0.5363,
+    "y1": 0.5016
+   },
+   "size": 12.0,
+   "source": "Abstract",
+   "target": "摘要",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Abstract",
+     "target": "摘要",
+     "from": 0,
+     "to": 8,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.4637,
+       "y0": 0.4865,
+       "x1": 0.5363,
+       "y1": 0.5016
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 22,
+   "line_to": 36,
+   "char_start": 608,
+   "char_end": 1748,
+   "rect": {
+    "x0": 0.2346,
+    "y0": 0.5217,
+    "x1": 0.7676,
+    "y1": 0.7271
+   },
+   "size": 10.0,
+   "source": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 Englishto-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+   "target": "主流的序列转换（将输入序列映射为输出序列的任务）模型基于包含编码器（将输入序列编码为表示的网络部分）和解码器（根据编码表示生成输出序列的网络部分）的复杂循环或卷积神经网络（用卷积核提取局部特征的神经网络）。\n性能最好的模型还通过注意力机制（对序列不同位置分配权重的建模方法）连接编码器和解码器。\n我们提出一种新的简单网络架构 Transformer（完全基于注意力机制的新型网络架构），它完全基于注意力机制，彻底摒弃了循环和卷积。\n在两个机器翻译（自动将一种语言翻译为另一种语言）任务上的实验表明，这些模型质量更优，同时更易于并行化，训练所需时间显著更少。\n我们的模型在 WMT 2014（2014年机器翻译研讨会评测数据集）英德翻译任务上达到 28.4 BLEU（机器翻译质量的常用自动评价指标），比现有最佳结果（包括集成模型（组合多个模型输出以提升效果的方法））高出 2 BLEU 以上。\n在 WMT 2014 英法翻译任务上，我们的模型在 8 块 GPU 上训练 3.5 天后，建立了新的单模型当前最优（该任务上已报道的最好性能）BLEU 分数 41.8，仅为文献中最佳模型训练成本的一小部分。\n我们通过将 Transformer 成功应用于训练数据充足和有限的英语成分句法分析（分析句子成分层次结构的任务），表明它能很好地泛化到其他任务。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder.",
+     "target": "主流的序列转换（将输入序列映射为输出序列的任务）模型基于包含编码器（将输入序列编码为表示的网络部分）和解码器（根据编码表示生成输出序列的网络部分）的复杂循环或卷积神经网络（用卷积核提取局部特征的神经网络）。",
+     "from": 0,
+     "to": 144,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.2346,
+       "y0": 0.5217,
+       "x1": 0.7652,
+       "y1": 0.5342
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5354,
+       "x1": 0.703,
+       "y1": 0.548
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The best performing models also connect the encoder and decoder through an attention mechanism.",
+     "target": "性能最好的模型还通过注意力机制（对序列不同位置分配权重的建模方法）连接编码器和解码器。",
+     "from": 145,
+     "to": 240,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.7099,
+       "y0": 0.5354,
+       "x1": 0.7649,
+       "y1": 0.548
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5492,
+       "x1": 0.7649,
+       "y1": 0.5618
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.563,
+       "x1": 0.308,
+       "y1": 0.5756
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+     "target": "我们提出一种新的简单网络架构 Transformer（完全基于注意力机制的新型网络架构），它完全基于注意力机制，彻底摒弃了循环和卷积。",
+     "from": 241,
+     "to": 395,
+     "line_from": 25,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.3152,
+       "y0": 0.563,
+       "x1": 0.767,
+       "y1": 0.5756
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5768,
+       "x1": 0.7649,
+       "y1": 0.5893
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5905,
+       "x1": 0.2987,
+       "y1": 0.6031
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train.",
+     "target": "在两个机器翻译（自动将一种语言翻译为另一种语言）任务上的实验表明，这些模型质量更优，同时更易于并行化，训练所需时间显著更少。",
+     "from": 396,
+     "to": 564,
+     "line_from": 27,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.3057,
+       "y0": 0.5905,
+       "x1": 0.7649,
+       "y1": 0.6031
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.6043,
+       "x1": 0.7655,
+       "y1": 0.6169
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.6181,
+       "x1": 0.3737,
+       "y1": 0.6307
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Our model achieves 28.4 BLEU on the WMT 2014 Englishto-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU.",
+     "target": "我们的模型在 WMT 2014（2014年机器翻译研讨会评测数据集）英德翻译任务上达到 28.4 BLEU（机器翻译质量的常用自动评价指标），比现有最佳结果（包括集成模型（组合多个模型输出以提升效果的方法））高出 2 BLEU 以上。",
+     "from": 565,
+     "to": 723,
+     "line_from": 29,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.381,
+       "y0": 0.6181,
+       "x1": 0.7676,
+       "y1": 0.6307
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.6319,
+       "x1": 0.7649,
+       "y1": 0.6444
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.6456,
+       "x1": 0.4124,
+       "y1": 0.6582
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature.",
+     "target": "在 WMT 2014 英法翻译任务上，我们的模型在 8 块 GPU 上训练 3.5 天后，建立了新的单模型当前最优（该任务上已报道的最好性能）BLEU 分数 41.8，仅为文献中最佳模型训练成本的一小部分。",
+     "from": 724,
+     "to": 974,
+     "line_from": 31,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.4192,
+       "y0": 0.6456,
+       "x1": 0.767,
+       "y1": 0.6582
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.6594,
+       "x1": 0.7652,
+       "y1": 0.672
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.6732,
+       "x1": 0.7649,
+       "y1": 0.6858
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.6869,
+       "x1": 0.4444,
+       "y1": 0.6995
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+     "target": "我们通过将 Transformer 成功应用于训练数据充足和有限的英语成分句法分析（分析句子成分层次结构的任务），表明它能很好地泛化到其他任务。",
+     "from": 975,
+     "to": 1138,
+     "line_from": 34,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4509,
+       "y0": 0.6869,
+       "x1": 0.7649,
+       "y1": 0.6995
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.7007,
+       "x1": 0.7649,
+       "y1": 0.7133
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.7145,
+       "x1": 0.4351,
+       "y1": 0.7271
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "Transformer",
+     "zh": "Transformer"
+    },
+    {
+     "term": "sequence transduction",
+     "zh": "序列转换"
+    },
+    {
+     "term": "convolutional neural network",
+     "zh": "卷积神经网络"
+    },
+    {
+     "term": "encoder",
+     "zh": "编码器"
+    },
+    {
+     "term": "decoder",
+     "zh": "解码器"
+    },
+    {
+     "term": "attention mechanism",
+     "zh": "注意力机制"
+    },
+    {
+     "term": "BLEU",
+     "zh": "BLEU"
+    },
+    {
+     "term": "WMT 2014",
+     "zh": "WMT 2014"
+    },
+    {
+     "term": "ensemble",
+     "zh": "集成模型"
+    },
+    {
+     "term": "state-of-the-art",
+     "zh": "当前最优"
+    },
+    {
+     "term": "constituency parsing",
+     "zh": "成分句法分析"
+    },
+    {
+     "term": "machine translation",
+     "zh": "机器翻译"
+    }
+   ]
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 37,
+   "line_to": 45,
+   "char_start": 1749,
+   "char_end": 2655,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7541,
+    "x1": 0.824,
+    "y1": 0.868
+   },
+   "size": 9.0,
+   "source": "∗ Equal contribution. Listing order is random. Jakob proposed replacing RNNs with self-attention and started the effort to evaluate this idea. Ashish, with Illia, designed and implemented the first Transformer models and has been crucially involved in every aspect of this work. Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and became the other person involved in nearly every detail. Niki designed, implemented, tuned and evaluated countless model variants in our original codebase and tensor2tensor. Llion also experimented with novel model variants, was responsible for our initial codebase, and efficient inference and visualizations. Lukasz and Aidan spent countless long days designing various parts of and implementing tensor2tensor, replacing our earlier codebase, greatly improving results and massively accelerating our research.",
+   "target": "∗ 同等贡献。\n署名顺序为随机排列。\nJakob 提出用自注意力（同一序列内部各位置间的注意力机制）替代 RNN，并启动了评估这一想法的相关工作。\nAshish 与 Illia 共同设计并实现了首批 Transformer 模型，并在本工作的各个方面发挥了关键作用。\nNoam 提出了缩放点积注意力（用点积计算相似度并缩放的注意力）、多头注意力（并行执行多组注意力的机制）以及无参数的位置表示（编码序列位置信息的表示方式），并成为几乎参与每个细节的另一位成员。\nNiki 在我们最初的代码库和 tensor2tensor（Google开发的序列建模代码库）中设计、实现、调优并评估了无数模型变体。\nLlion 还试验了新颖的模型变体，负责我们最初的代码库，以及高效推理和可视化工作。\nLukasz 和 Aidan 花费了无数漫长时日设计并实现 tensor2tensor 的各个部分，替换了我们早先的代码库，大幅提升了结果并极大加速了我们的研究。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "∗ Equal contribution.",
+     "target": "∗ 同等贡献。",
+     "from": 0,
+     "to": 21,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1958,
+       "y0": 0.7541,
+       "x1": 0.3179,
+       "y1": 0.7674
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Listing order is random.",
+     "target": "署名顺序为随机排列。",
+     "from": 22,
+     "to": 46,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.3237,
+       "y0": 0.7541,
+       "x1": 0.4632,
+       "y1": 0.7674
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Jakob proposed replacing RNNs with self-attention and started the effort to evaluate this idea.",
+     "target": "Jakob 提出用自注意力（同一序列内部各位置间的注意力机制）替代 RNN，并启动了评估这一想法的相关工作。",
+     "from": 47,
+     "to": 142,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.469,
+       "y0": 0.7541,
+       "x1": 0.8235,
+       "y1": 0.7674
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7687,
+       "x1": 0.3689,
+       "y1": 0.78
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Ashish, with Illia, designed and implemented the first Transformer models and has been crucially involved in every aspect of this work.",
+     "target": "Ashish 与 Illia 共同设计并实现了首批 Transformer 模型，并在本工作的各个方面发挥了关键作用。",
+     "from": 143,
+     "to": 278,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.3747,
+       "y0": 0.7687,
+       "x1": 0.8235,
+       "y1": 0.78
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7813,
+       "x1": 0.5058,
+       "y1": 0.7926
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and became the other person involved in nearly every detail.",
+     "target": "Noam 提出了缩放点积注意力（用点积计算相似度并缩放的注意力）、多头注意力（并行执行多组注意力的机制）以及无参数的位置表示（编码序列位置信息的表示方式），并成为几乎参与每个细节的另一位成员。",
+     "from": 279,
+     "to": 451,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.5116,
+       "y0": 0.7813,
+       "x1": 0.8235,
+       "y1": 0.7926
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7938,
+       "x1": 0.824,
+       "y1": 0.8052
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8064,
+       "x1": 0.2181,
+       "y1": 0.8177
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Niki designed, implemented, tuned and evaluated countless model variants in our original codebase and tensor2tensor.",
+     "target": "Niki 在我们最初的代码库和 tensor2tensor（Google开发的序列建模代码库）中设计、实现、调优并评估了无数模型变体。",
+     "from": 452,
+     "to": 568,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.224,
+       "y0": 0.8064,
+       "x1": 0.8235,
+       "y1": 0.8177
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.819,
+       "x1": 0.2581,
+       "y1": 0.8303
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Llion also experimented with novel model variants, was responsible for our initial codebase, and efficient inference and visualizations.",
+     "target": "Llion 还试验了新颖的模型变体，负责我们最初的代码库，以及高效推理和可视化工作。",
+     "from": 569,
+     "to": 705,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.2639,
+       "y0": 0.819,
+       "x1": 0.8235,
+       "y1": 0.8303
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8316,
+       "x1": 0.3998,
+       "y1": 0.8429
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Lukasz and Aidan spent countless long days designing various parts of and implementing tensor2tensor, replacing our earlier codebase, greatly improving results and massively accelerating our research.",
+     "target": "Lukasz 和 Aidan 花费了无数漫长时日设计并实现 tensor2tensor 的各个部分，替换了我们早先的代码库，大幅提升了结果并极大加速了我们的研究。",
+     "from": 706,
+     "to": 906,
+     "line_from": 43,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.4055,
+       "y0": 0.8316,
+       "x1": 0.8235,
+       "y1": 0.8429
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8441,
+       "x1": 0.8235,
+       "y1": 0.8555
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8567,
+       "x1": 0.2521,
+       "y1": 0.868
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "self-attention",
+     "zh": "自注意力"
+    },
+    {
+     "term": "scaled dot-product attention",
+     "zh": "缩放点积注意力"
+    },
+    {
+     "term": "multi-head attention",
+     "zh": "多头注意力"
+    },
+    {
+     "term": "position representation",
+     "zh": "位置表示"
+    },
+    {
+     "term": "tensor2tensor",
+     "zh": "tensor2tensor"
+    }
+   ]
+  },
+  {
+   "block_id": "b7",
+   "role": "affiliation",
+   "col": -1,
+   "order": 7,
+   "line_from": 46,
+   "line_to": 47,
+   "char_start": 2656,
+   "char_end": 2738,
+   "rect": {
+    "x0": 0.1964,
+    "y0": 0.8685,
+    "x1": 0.458,
+    "y1": 0.8957
+   },
+   "size": 9.0,
+   "source": "† Work performed while at Google Brain. ‡ Work performed while at Google Research.",
+   "target": "† 在 Google Brain 工作期间完成的工作。\n‡ 在 Google Research 工作期间完成的工作。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "† Work performed while at Google Brain.",
+     "target": "† 在 Google Brain 工作期间完成的工作。",
+     "from": 0,
+     "to": 39,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.1964,
+       "y0": 0.8685,
+       "x1": 0.4368,
+       "y1": 0.8819
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "‡ Work performed while at Google Research.",
+     "target": "‡ 在 Google Research 工作期间完成的工作。",
+     "from": 40,
+     "to": 82,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.1964,
+       "y0": 0.8824,
+       "x1": 0.458,
+       "y1": 0.8957
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "affiliation",
+   "col": -1,
+   "order": 8,
+   "line_from": 48,
+   "line_to": 48,
+   "char_start": 2739,
+   "char_end": 2829,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.9253,
+    "x1": 0.7519,
+    "y1": 0.9366
+   },
+   "size": 9.0,
+   "source": "31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA.",
+   "target": "第31届神经信息处理系统会议（NIPS 2017），美国加利福尼亚州长滩。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA.",
+     "target": "第31届神经信息处理系统会议（NIPS 2017），美国加利福尼亚州长滩。",
+     "from": 0,
+     "to": 90,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.9253,
+       "x1": 0.7519,
+       "y1": 0.9366
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 9,
+  "translated": 8,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 23,
+  "sentences_translated": 23,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

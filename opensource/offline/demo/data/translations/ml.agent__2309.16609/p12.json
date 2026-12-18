@@ -1,0 +1,733 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 12,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.564,
+  "gutter_score": 0.47,
+  "signals": {
+   "seg_ratio": 0.564,
+   "scan": 0.47,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.56,
+   "source": null
+  },
+  "body_gutter": 393.21000000000004,
+  "body_gutter_band": [
+   0.16,
+   0.41
+  ],
+  "split_gutter": 0.6425
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": 0,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 130,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.1031,
+    "x1": 0.8235,
+    "y1": 0.1296
+   },
+   "size": 10.0,
+   "source": "Table 5: Performance of aligned models on widely-used benchmarks. We report both zero-shot and few-shot performance of the models.",
+   "target": "表 5：对齐模型在广泛使用的基准上的性能。\n我们报告模型的零样本和少样本性能。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 5: Performance of aligned models on widely-used benchmarks.",
+     "target": "表 5：对齐模型在广泛使用的基准上的性能。",
+     "from": 0,
+     "to": 65,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.1031,
+       "x1": 0.6436,
+       "y1": 0.1158
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We report both zero-shot and few-shot performance of the models.",
+     "target": "我们报告模型的零样本和少样本性能。",
+     "from": 66,
+     "to": 130,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.6508,
+       "y0": 0.1031,
+       "x1": 0.8235,
+       "y1": 0.1158
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.117,
+       "x1": 0.4437,
+       "y1": 0.1296
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1959,
+    "y0": 0.1356,
+    "x1": 0.8073679107466555,
+    "y1": 0.3732
+   },
+   "size": 10.0,
+   "source": "Model Params MMLU C-Eval GSM8K HumanEval BBH\n0-shot / 5-shot 0-shot / 5-shot 0-shot / 8-shot 0-shot 0-shot / 3-shot\nProprietary models\nGPT-3.5 - - / 69.1 - / 52.5 - / 78.2 73.2 - / 70.1\nGPT-4 - - / 83.0 - / 69.9 - / 91.4 86.6 - / 86.7\nOpen-source models\nChatGLM2 6B 45.5 / 46.0 50.1 / 52.6 - / 28.8 11.0 - / 32.7\nInternLM-Chat 7B - / 51.1 - / 53.6 - / 33.0 14.6 - / 32.5\nBaichuan2-Chat 13B 7B - - / 52.9 / 57.3 - - / 56.7 / 55.6 - - / 32.8 / 55.3 13.4 17.7 - - / 35.8 / 49.9\n7B - / 46.2 - / 31.9 - / 26.3 12.2 - / 35.6\nLLAMA 2-CHAT 13B - / 54.6 - / 36.2 - / 37.1 18.9 - / 40.1\n70B - / 63.8 - / 44.3 - / 59.3 32.3 - / 60.8\n1.8B 42.4 / 43.9 50.7 / 50.3 27.8 / 19.5 14.6 27.1 / 25.0\nQWEN-CHAT 7B 55.8 / 57.0 59.7 / 59.3 50.3 / 54.1 37.2 39.6 / 46.7\n14B 64.6 / 66.5 69.8 / 71.7 60.1 / 59.3 43.9 46.9 / 58.7",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 32,
+   "line_to": 36,
+   "char_start": 935,
+   "char_end": 1346,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4129,
+    "x1": 0.8256,
+    "y1": 0.4809
+   },
+   "size": 10.0,
+   "source": "except ChatGPT (OpenAI, 2022) and LLAMA 2-CHAT -70B (Touvron et al., 2023b) in all datasets, including MMLU (Hendrycks et al., 2020), C-Eval (Huang et al., 2023), GSM8K (Cobbe et al., 2021), HumanEval (Chen et al., 2021), and BBH (Suzgun et al., 2022). In particular, QWEN ’s performance in HumanEval, which measures the quality of generated codes, is significantly higher than that of other open-source models.",
+   "target": "除 ChatGPT（OpenAI, 2022）和 LLAMA 2-CHAT -70B（Touvron et al., 2023b）外，所有数据集均包括 MMLU（Hendrycks et al., 2020）、C-Eval（Huang et al., 2023）、GSM8K（Cobbe et al., 2021）、HumanEval（Chen et al., 2021）和 BBH（Suzgun et al., 2022）。\n特别是，QWEN 在衡量生成代码质量的 HumanEval 上的性能显著高于其他开源模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "except ChatGPT (OpenAI, 2022) and LLAMA 2-CHAT -70B (Touvron et al., 2023b) in all datasets, including MMLU (Hendrycks et al., 2020), C-Eval (Huang et al., 2023), GSM8K (Cobbe et al., 2021), HumanEval (Chen et al., 2021), and BBH (Suzgun et al., 2022).",
+     "target": "除 ChatGPT（OpenAI, 2022）和 LLAMA 2-CHAT -70B（Touvron et al., 2023b）外，所有数据集均包括 MMLU（Hendrycks et al., 2020）、C-Eval（Huang et al., 2023）、GSM8K（Cobbe et al., 2021）、HumanEval（Chen et al., 2021）和 BBH（Suzgun et al., 2022）。",
+     "from": 0,
+     "to": 252,
+     "line_from": 32,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4129,
+       "x1": 0.8256,
+       "y1": 0.4255
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4268,
+       "x1": 0.8256,
+       "y1": 0.4393
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4406,
+       "x1": 0.5876,
+       "y1": 0.4532
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In particular, QWEN ’s performance in HumanEval, which measures the quality of generated codes, is significantly higher than that of other open-source models.",
+     "target": "特别是，QWEN 在衡量生成代码质量的 HumanEval 上的性能显著高于其他开源模型。",
+     "from": 253,
+     "to": 411,
+     "line_from": 34,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.5944,
+       "y0": 0.4406,
+       "x1": 0.8235,
+       "y1": 0.4532
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4544,
+       "x1": 0.8235,
+       "y1": 0.467
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4683,
+       "x1": 0.3487,
+       "y1": 0.4809
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 37,
+   "line_to": 41,
+   "char_start": 1347,
+   "char_end": 1810,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.4897,
+    "x1": 0.8256,
+    "y1": 0.5576
+   },
+   "size": 10.0,
+   "source": "Moreover, QWEN ’s performance is consistently better than that of open-source models of similar size, such as LLaMA2 (Touvron et al., 2023b), ChatGLM2 (ChatGLM2 Team, 2023), InternLM (InternLM Team, 2023), and Baichuan2 (Yang et al., 2023). This suggests that our alignment approach, which involves fine-tuning the model on a large dataset of human conversations, has been effective in improving the model’s ability to understand and generate human-like language.",
+   "target": "此外，QWEN 的性能始终优于同等规模的开源模型，如 LLaMA2（Touvron et al., 2023b）、ChatGLM2（ChatGLM2 Team, 2023）、InternLM（InternLM Team, 2023）和 Baichuan2（Yang et al., 2023）。\n这表明我们的对齐方法——即在大量人类对话数据集上微调模型——有效提升了模型理解和生成类人语言的能力。",
+   "sentences": [
+    {
+     "i": 2,
+     "source": "Moreover, QWEN ’s performance is consistently better than that of open-source models of similar size, such as LLaMA2 (Touvron et al., 2023b), ChatGLM2 (ChatGLM2 Team, 2023), InternLM (InternLM Team, 2023), and Baichuan2 (Yang et al., 2023).",
+     "target": "此外，QWEN 的性能始终优于同等规模的开源模型，如 LLaMA2（Touvron et al., 2023b）、ChatGLM2（ChatGLM2 Team, 2023）、InternLM（InternLM Team, 2023）和 Baichuan2（Yang et al., 2023）。",
+     "from": 412,
+     "to": 652,
+     "line_from": 37,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4897,
+       "x1": 0.8256,
+       "y1": 0.5022
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5035,
+       "x1": 0.8235,
+       "y1": 0.5161
+      },
+      {
+       "x0": 0.176,
+       "y0": 0.5173,
+       "x1": 0.493,
+       "y1": 0.5299
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "This suggests that our alignment approach, which involves fine-tuning the model on a large dataset of human conversations, has been effective in improving the model’s ability to understand and generate human-like language.",
+     "target": "这表明我们的对齐方法——即在大量人类对话数据集上微调模型——有效提升了模型理解和生成类人语言的能力。",
+     "from": 653,
+     "to": 875,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.4997,
+       "y0": 0.5173,
+       "x1": 0.8235,
+       "y1": 0.5299
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5312,
+       "x1": 0.8235,
+       "y1": 0.5437
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.545,
+       "x1": 0.6933,
+       "y1": 0.5576
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 42,
+   "line_to": 45,
+   "char_start": 1811,
+   "char_end": 2212,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5664,
+    "x1": 0.8241,
+    "y1": 0.6205
+   },
+   "size": 10.0,
+   "source": "Despite this, we have reservations about the ability of traditional benchmark evaluation to accurately measure the performance and potential of chat models trained with alignment techniques in today’s landscape. The results mentioned earlier provide some evidence of our competitive standing, but we believe that it is crucial to develop new evaluation methods specifically tailored to aligned models.",
+   "target": "尽管如此，我们对传统基准评估在当今环境下能否准确衡量经对齐技术训练的对话模型的性能和潜力持保留态度。\n上述结果为我们具有竞争力提供了一些证据，但我们认为，开发专门针对对齐模型的新评估方法至关重要。",
+   "sentences": [
+    {
+     "i": 4,
+     "source": "Despite this, we have reservations about the ability of traditional benchmark evaluation to accurately measure the performance and potential of chat models trained with alignment techniques in today’s landscape.",
+     "target": "尽管如此，我们对传统基准评估在当今环境下能否准确衡量经对齐技术训练的对话模型的性能和潜力持保留态度。",
+     "from": 876,
+     "to": 1087,
+     "line_from": 42,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5664,
+       "x1": 0.8241,
+       "y1": 0.579
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5802,
+       "x1": 0.8235,
+       "y1": 0.5928
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5941,
+       "x1": 0.2425,
+       "y1": 0.6066
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "The results mentioned earlier provide some evidence of our competitive standing, but we believe that it is crucial to develop new evaluation methods specifically tailored to aligned models.",
+     "target": "上述结果为我们具有竞争力提供了一些证据，但我们认为，开发专门针对对齐模型的新评估方法至关重要。",
+     "from": 1088,
+     "to": 1277,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.2491,
+       "y0": 0.5941,
+       "x1": 0.8235,
+       "y1": 0.6066
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6079,
+       "x1": 0.8164,
+       "y1": 0.6205
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 46,
+   "line_to": 54,
+   "char_start": 2213,
+   "char_end": 3053,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.6293,
+    "x1": 0.8256,
+    "y1": 0.924
+   },
+   "size": 10.0,
+   "source": "We believe that human evaluation is crucial, which is why we have created a carefully curated dataset for this purpose. Our process involved collecting 300 instructions in Chinese that covered a wide range of topics, including knowledge, language understanding, creative writing, coding, and mathematics. To evaluate the performance of different models, we chose the SFT version of QWEN -CHAT -7B and the SFT and RLHF versions of QWEN -CHAT -14B, and added two strong baselines, GPT-3.5 and GPT-4 4, for comparison. For each instruction, we asked three annotators to rank the model responses by the overall score of helpfulness, informativeness, validity, and other relevant factors. Our dataset and evaluation methodology provides a comprehensive and rigorous assessment of the capabilities of different language models in various domains.",
+   "target": "我们认为人工评估至关重要，这正是我们为此精心构建数据集的原因。\n我们的过程包括收集 300 条中文指令，涵盖知识、语言理解、创意写作、编程和数学等广泛主题。\n为评估不同模型的性能，我们选择了 QWEN -CHAT -7B 的 SFT 版本以及 QWEN -CHAT -14B 的 SFT 和 RLHF 版本，并加入 GPT-3.5 和 GPT-4 4 两个强基线进行比较。\n对于每条指令，我们让三名标注者根据有用性、信息量、有效性及其他相关因素的综合得分对模型回复进行排序。\n我们的数据集和评估方法对不同语言模型在各领域的能力提供了全面而严格的评估。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We believe that human evaluation is crucial, which is why we have created a carefully curated dataset for this purpose.",
+     "target": "我们认为人工评估至关重要，这正是我们为此精心构建数据集的原因。",
+     "from": 0,
+     "to": 119,
+     "line_from": 46,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.6293,
+       "x1": 0.8235,
+       "y1": 0.6419
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6428,
+       "x1": 0.3416,
+       "y1": 0.6557
+      },
+      {
+       "x0": 0.1971,
+       "y0": 0.9108,
+       "x1": 0.8178,
+       "y1": 0.924
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Our process involved collecting 300 instructions in Chinese that covered a wide range of topics, including knowledge, language understanding, creative writing, coding, and mathematics.",
+     "target": "我们的过程包括收集 300 条中文指令，涵盖知识、语言理解、创意写作、编程和数学等广泛主题。",
+     "from": 120,
+     "to": 304,
+     "line_from": 47,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.3482,
+       "y0": 0.6428,
+       "x1": 0.8235,
+       "y1": 0.6557
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.657,
+       "x1": 0.8256,
+       "y1": 0.6695
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6708,
+       "x1": 0.2878,
+       "y1": 0.6834
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "To evaluate the performance of different models, we chose the SFT version of QWEN -CHAT -7B and the SFT and RLHF versions of QWEN -CHAT -14B, and added two strong baselines, GPT-3.5 and GPT-4 4, for comparison.",
+     "target": "为评估不同模型的性能，我们选择了 QWEN -CHAT -7B 的 SFT 版本以及 QWEN -CHAT -14B 的 SFT 和 RLHF 版本，并加入 GPT-3.5 和 GPT-4 4 两个强基线进行比较。",
+     "from": 305,
+     "to": 515,
+     "line_from": 49,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.2948,
+       "y0": 0.6708,
+       "x1": 0.8235,
+       "y1": 0.6834
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.6846,
+       "x1": 0.8235,
+       "y1": 0.6972
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6969,
+       "x1": 0.4868,
+       "y1": 0.711
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "For each instruction, we asked three annotators to rank the model responses by the overall score of helpfulness, informativeness, validity, and other relevant factors.",
+     "target": "对于每条指令，我们让三名标注者根据有用性、信息量、有效性及其他相关因素的综合得分对模型回复进行排序。",
+     "from": 516,
+     "to": 683,
+     "line_from": 51,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.4934,
+       "y0": 0.6969,
+       "x1": 0.8235,
+       "y1": 0.711
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7123,
+       "x1": 0.8238,
+       "y1": 0.7249
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7261,
+       "x1": 0.2935,
+       "y1": 0.7387
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Our dataset and evaluation methodology provides a comprehensive and rigorous assessment of the capabilities of different language models in various domains.",
+     "target": "我们的数据集和评估方法对不同语言模型在各领域的能力提供了全面而严格的评估。",
+     "from": 684,
+     "to": 840,
+     "line_from": 53,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.3004,
+       "y0": 0.7261,
+       "x1": 0.8235,
+       "y1": 0.7387
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.74,
+       "x1": 0.6915,
+       "y1": 0.7526
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 55,
+   "line_to": 64,
+   "char_start": 3054,
+   "char_end": 4024,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.7614,
+    "x1": 0.8238,
+    "y1": 0.8846
+   },
+   "size": 10.0,
+   "source": "Figure 4 illustrates the win rates of the various models. For each model, we report the percentage of wins, ties, and losses against GPT-3.5, with the segments of each bar from bottom to top representing these statistics. The experimental results clearly demonstrate that the RLHF model outperforms the SFT models by significant margins, indicating that RLHF can encourage the model to generate responses that are more preferred by humans. In terms of overall performance, we find that the RLHF model significantly outperforms the SFT models, falling behind GPT-4. This indicates the effectiveness of RLHF for aligning to human preference. To provide a more comprehensive understanding of the models’ performance, we include a case study with examples from different models in Appendix A.2.2. Nonetheless, it remains difficult to accurately capture the gap between our 4 To obtain the results from the models, we use the OpenAI APIs of GPT-3.5-turbo-0613 and GPT-4-0613.",
+   "target": "图 4 展示了各模型的胜率。\n对于每个模型，我们报告其相对于 GPT-3.5 的胜、平、负百分比，每个条形从下到上的分段代表这些统计量。\n实验结果清楚地表明，RLHF 模型显著优于 SFT 模型，这表明基于人类反馈的强化学习能够促使模型生成更受人类偏好的回复。\n在整体性能方面，我们发现基于人类反馈的强化学习模型显著优于监督微调模型，但落后于GPT-4。\n这表明基于人类反馈的强化学习在对齐人类偏好方面的有效性。\n为了更全面地理解模型的性能，我们在附录A.2.2中加入了包含不同模型示例的案例研究。\n尽管如此，仍难以准确捕捉我们4个模型之间的差距。为获取模型结果，我们使用了GPT-3.5-turbo-0613和GPT-4-0613的OpenAI API。",
+   "sentences": [
+    {
+     "i": 5,
+     "source": "Figure 4 illustrates the win rates of the various models.",
+     "target": "图 4 展示了各模型的胜率。",
+     "from": 841,
+     "to": 898,
+     "line_from": 55,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7614,
+       "x1": 0.5416,
+       "y1": 0.7739
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "For each model, we report the percentage of wins, ties, and losses against GPT-3.5, with the segments of each bar from bottom to top representing these statistics.",
+     "target": "对于每个模型，我们报告其相对于 GPT-3.5 的胜、平、负百分比，每个条形从下到上的分段代表这些统计量。",
+     "from": 899,
+     "to": 1062,
+     "line_from": 55,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.548,
+       "y0": 0.7614,
+       "x1": 0.8235,
+       "y1": 0.7739
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.7752,
+       "x1": 0.8235,
+       "y1": 0.7878
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.789,
+       "x1": 0.2935,
+       "y1": 0.8016
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "The experimental results clearly demonstrate that the RLHF model outperforms the SFT models by significant margins, indicating that RLHF can encourage the model to generate responses that are more preferred by humans.",
+     "target": "实验结果清楚地表明，RLHF 模型显著优于 SFT 模型，这表明基于人类反馈的强化学习能够促使模型生成更受人类偏好的回复。",
+     "from": 1063,
+     "to": 1280,
+     "line_from": 57,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.3004,
+       "y0": 0.789,
+       "x1": 0.8235,
+       "y1": 0.8016
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8029,
+       "x1": 0.8235,
+       "y1": 0.8155
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8167,
+       "x1": 0.4794,
+       "y1": 0.8293
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "In terms of overall performance, we find that the RLHF model significantly outperforms the SFT models, falling behind GPT-4.",
+     "target": "在整体性能方面，我们发现基于人类反馈的强化学习模型显著优于监督微调模型，但落后于GPT-4。",
+     "from": 1281,
+     "to": 1405,
+     "line_from": 59,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.4862,
+       "y0": 0.8167,
+       "x1": 0.8235,
+       "y1": 0.8293
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8306,
+       "x1": 0.7145,
+       "y1": 0.8431
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "This indicates the effectiveness of RLHF for aligning to human preference.",
+     "target": "这表明基于人类反馈的强化学习在对齐人类偏好方面的有效性。",
+     "from": 1406,
+     "to": 1480,
+     "line_from": 60,
+     "line_to": 61,
+     "rects": [
+      {
+       "x0": 0.7217,
+       "y0": 0.8306,
+       "x1": 0.8235,
+       "y1": 0.8431
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8444,
+       "x1": 0.596,
+       "y1": 0.857
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "To provide a more comprehensive understanding of the models’ performance, we include a case study with examples from different models in Appendix A.2.2.",
+     "target": "为了更全面地理解模型的性能，我们在附录A.2.2中加入了包含不同模型示例的案例研究。",
+     "from": 1481,
+     "to": 1633,
+     "line_from": 61,
+     "line_to": 63,
+     "rects": [
+      {
+       "x0": 0.6031,
+       "y0": 0.8444,
+       "x1": 0.8235,
+       "y1": 0.857
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8582,
+       "x1": 0.8235,
+       "y1": 0.8708
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8721,
+       "x1": 0.3367,
+       "y1": 0.8846
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "Nonetheless, it remains difficult to accurately capture the gap between our 4 To obtain the results from the models, we use the OpenAI APIs of GPT-3.5-turbo-0613 and GPT-4-0613.",
+     "target": "尽管如此，仍难以准确捕捉我们4个模型之间的差距。为获取模型结果，我们使用了GPT-3.5-turbo-0613和GPT-4-0613的OpenAI API。",
+     "from": 1634,
+     "to": 1811,
+     "line_from": 63,
+     "line_to": 63,
+     "rects": [
+      {
+       "x0": 0.3431,
+       "y0": 0.8721,
+       "x1": 0.8238,
+       "y1": 0.8846
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 6,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 20,
+  "sentences_translated": 20,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

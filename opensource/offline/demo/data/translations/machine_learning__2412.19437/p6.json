@@ -1,0 +1,889 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 6,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.0,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.0,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 2,
+   "char_start": 0,
+   "char_end": 192,
+   "rect": {
+    "x0": 0.1643,
+    "y0": 0.1047,
+    "x1": 0.881,
+    "y1": 0.1499
+   },
+   "size": 10.9,
+   "source": "verification and reflection patterns of R1 into DeepSeek-V3 and notably improves its reasoning performance. Meanwhile, we also maintain control over the output style and length of DeepSeek-V3.",
+   "target": "将R1的验证与反思模式融入DeepSeek-V3，并显著提升了其推理性能。\n同时，我们也对DeepSeek-V3的输出风格和长度保持控制。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "verification and reflection patterns of R1 into DeepSeek-V3 and notably improves its reasoning performance.",
+     "target": "将R1的验证与反思模式融入DeepSeek-V3，并显著提升了其推理性能。",
+     "from": 0,
+     "to": 107,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1643,
+       "y0": 0.1047,
+       "x1": 0.881,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.1208,
+       "x1": 0.3524,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Meanwhile, we also maintain control over the output style and length of DeepSeek-V3.",
+     "target": "同时，我们也对DeepSeek-V3的输出风格和长度保持控制。",
+     "from": 108,
+     "to": 192,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.3609,
+       "y0": 0.1208,
+       "x1": 0.8809,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.1369,
+       "x1": 0.3549,
+       "y1": 0.1499
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 3,
+   "line_to": 12,
+   "char_start": 193,
+   "char_end": 960,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1608,
+    "x1": 0.8832,
+    "y1": 0.3269
+   },
+   "size": 10.9,
+   "source": "Summary of Core Evaluation Results • Knowledge : (1) On educational benchmarks such as MMLU, MMLU-Pro, and GPQA, DeepSeek-V3 outperforms all other open-source models, achieving 88.5 on MMLU, 75.9 on MMLU-Pro, and 59.1 on GPQA. Its performance is comparable to leading closed-source models like GPT-4o and Claude-Sonnet-3.5, narrowing the gap between open-source and closed-source models in this domain. (2) For factuality benchmarks, DeepSeek-V3 demonstrates superior performance among open-source models on both SimpleQA and Chinese SimpleQA. While it trails behind GPT-4o and Claude-Sonnet-3.5 in English factual knowledge (SimpleQA), it surpasses these models in Chinese factual knowledge (Chinese SimpleQA), highlighting its strength in Chinese factual knowledge.",
+   "target": "核心评估结果摘要 • 知识：(1) 在MMLU、MMLU-Pro和GPQA等教育类基准测试上，DeepSeek-V3优于所有其他开源模型，在MMLU上达到88.5，在MMLU-Pro上达到75.9，在GPQA上达到59.1。\n其性能与GPT-4o和Claude-Sonnet-3.5等领先闭源模型相当，缩小了该领域开源模型与闭源模型之间的差距。\n(2) 在事实性基准测试上，DeepSeek-V3在SimpleQA和Chinese SimpleQA上均展现出开源模型中的更优性能。\n尽管在英文事实知识（SimpleQA）上落后于GPT-4o和Claude-Sonnet-3.5，但在中文事实知识（Chinese SimpleQA）上超越了这些模型，凸显了其在中文事实知识方面的优势。",
+   "sentences": [
+    {
+     "i": 2,
+     "source": "Summary of Core Evaluation Results • Knowledge : (1) On educational benchmarks such as MMLU, MMLU-Pro, and GPQA, DeepSeek-V3 outperforms all other open-source models, achieving 88.5 on MMLU, 75.9 on MMLU-Pro, and 59.1 on GPQA.",
+     "target": "核心评估结果摘要 • 知识：(1) 在MMLU、MMLU-Pro和GPQA等教育类基准测试上，DeepSeek-V3优于所有其他开源模型，在MMLU上达到88.5，在MMLU-Pro上达到75.9，在GPQA上达到59.1。",
+     "from": 193,
+     "to": 419,
+     "line_from": 3,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1608,
+       "x1": 0.4285,
+       "y1": 0.1738
+      },
+      {
+       "x0": 0.1446,
+       "y0": 0.185,
+       "x1": 0.8832,
+       "y1": 0.1982
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.2013,
+       "x1": 0.881,
+       "y1": 0.2142
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.2174,
+       "x1": 0.4176,
+       "y1": 0.2303
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Its performance is comparable to leading closed-source models like GPT-4o and Claude-Sonnet-3.5, narrowing the gap between open-source and closed-source models in this domain.",
+     "target": "其性能与GPT-4o和Claude-Sonnet-3.5等领先闭源模型相当，缩小了该领域开源模型与闭源模型之间的差距。",
+     "from": 420,
+     "to": 595,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.426,
+       "y0": 0.2174,
+       "x1": 0.8809,
+       "y1": 0.2303
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.2335,
+       "x1": 0.881,
+       "y1": 0.2464
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.2496,
+       "x1": 0.51,
+       "y1": 0.2625
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "(2) For factuality benchmarks, DeepSeek-V3 demonstrates superior performance among open-source models on both SimpleQA and Chinese SimpleQA.",
+     "target": "(2) 在事实性基准测试上，DeepSeek-V3在SimpleQA和Chinese SimpleQA上均展现出开源模型中的更优性能。",
+     "from": 596,
+     "to": 736,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.5186,
+       "y0": 0.2496,
+       "x1": 0.881,
+       "y1": 0.2625
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.2657,
+       "x1": 0.881,
+       "y1": 0.2786
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.2818,
+       "x1": 0.3032,
+       "y1": 0.2947
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "While it trails behind GPT-4o and Claude-Sonnet-3.5 in English factual knowledge (SimpleQA), it surpasses these models in Chinese factual knowledge (Chinese SimpleQA), highlighting its strength in Chinese factual knowledge.",
+     "target": "尽管在英文事实知识（SimpleQA）上落后于GPT-4o和Claude-Sonnet-3.5，但在中文事实知识（Chinese SimpleQA）上超越了这些模型，凸显了其在中文事实知识方面的优势。",
+     "from": 737,
+     "to": 960,
+     "line_from": 10,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.3114,
+       "y0": 0.2818,
+       "x1": 0.8809,
+       "y1": 0.2947
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.2978,
+       "x1": 0.881,
+       "y1": 0.3108
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.3139,
+       "x1": 0.71,
+       "y1": 0.3269
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 13,
+   "line_to": 14,
+   "char_start": 961,
+   "char_end": 1132,
+   "rect": {
+    "x0": 0.1446,
+    "y0": 0.3298,
+    "x1": 0.8842,
+    "y1": 0.3591
+   },
+   "size": 10.9,
+   "source": "• Code, Math, and Reasoning : (1) DeepSeek-V3 achieves state-of-the-art performance on math-related benchmarks among all non-long-CoT open-source and closed-source models.",
+   "target": "• 代码、数学与推理：(1) 在所有非长链思维（non-long-CoT）开源和闭源模型中，DeepSeek-V3在数学相关基准测试上取得了最先进的性能。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Code, Math, and Reasoning : (1) DeepSeek-V3 achieves state-of-the-art performance on math-related benchmarks among all non-long-CoT open-source and closed-source models.",
+     "target": "• 代码、数学与推理：(1) 在所有非长链思维（non-long-CoT）开源和闭源模型中，DeepSeek-V3在数学相关基准测试上取得了最先进的性能。",
+     "from": 0,
+     "to": 171,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.3298,
+       "x1": 0.8809,
+       "y1": 0.343
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.3461,
+       "x1": 0.8842,
+       "y1": 0.3591
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 15,
+   "line_to": 21,
+   "char_start": 1133,
+   "char_end": 1696,
+   "rect": {
+    "x0": 0.1649,
+    "y0": 0.3622,
+    "x1": 0.8833,
+    "y1": 0.4717
+   },
+   "size": 10.9,
+   "source": "Notably, it even outperforms o1-preview on specific benchmarks, such as MATH-500, demonstrating its robust mathematical reasoning capabilities. (2) On coding-related tasks, DeepSeek-V3 emerges as the top-performing model for coding competition benchmarks, such as LiveCodeBench, solidifying its position as the leading model in this domain. For engineering-related tasks, while DeepSeek-V3 performs slightly below Claude-Sonnet-3.5, it still outpaces all other models by a significant margin, demonstrating its competitiveness across diverse technical benchmarks.",
+   "target": "值得注意的是，它在MATH-500等特定基准测试上甚至超越了o1-preview，展现了其稳健的数学推理能力。\n(2) 在编码相关任务上，DeepSeek-V3成为LiveCodeBench等编码竞赛基准测试中表现最佳的模型，巩固了其在该领域的领先地位。\n在工程相关任务上，尽管DeepSeek-V3的表现略低于Claude-Sonnet-3.5，但仍以显著优势领先于所有其他模型，展现了其在多样化技术基准测试中的竞争力。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Notably, it even outperforms o1-preview on specific benchmarks, such as MATH-500, demonstrating its robust mathematical reasoning capabilities.",
+     "target": "值得注意的是，它在MATH-500等特定基准测试上甚至超越了o1-preview，展现了其稳健的数学推理能力。",
+     "from": 0,
+     "to": 143,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.1649,
+       "y0": 0.3622,
+       "x1": 0.8832,
+       "y1": 0.3752
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.3783,
+       "x1": 0.6517,
+       "y1": 0.3913
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "(2) On coding-related tasks, DeepSeek-V3 emerges as the top-performing model for coding competition benchmarks, such as LiveCodeBench, solidifying its position as the leading model in this domain.",
+     "target": "(2) 在编码相关任务上，DeepSeek-V3成为LiveCodeBench等编码竞赛基准测试中表现最佳的模型，巩固了其在该领域的领先地位。",
+     "from": 144,
+     "to": 340,
+     "line_from": 16,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.6597,
+       "y0": 0.3783,
+       "x1": 0.8832,
+       "y1": 0.3913
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.3944,
+       "x1": 0.8833,
+       "y1": 0.4074
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.4105,
+       "x1": 0.8487,
+       "y1": 0.4235
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "For engineering-related tasks, while DeepSeek-V3 performs slightly below Claude-Sonnet-3.5, it still outpaces all other models by a significant margin, demonstrating its competitiveness across diverse technical benchmarks.",
+     "target": "在工程相关任务上，尽管DeepSeek-V3的表现略低于Claude-Sonnet-3.5，但仍以显著优势领先于所有其他模型，展现了其在多样化技术基准测试中的竞争力。",
+     "from": 341,
+     "to": 563,
+     "line_from": 18,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.8569,
+       "y0": 0.4105,
+       "x1": 0.8813,
+       "y1": 0.4235
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.4266,
+       "x1": 0.8832,
+       "y1": 0.4396
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.4427,
+       "x1": 0.8809,
+       "y1": 0.4557
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.4588,
+       "x1": 0.4635,
+       "y1": 0.4717
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 22,
+   "line_to": 31,
+   "char_start": 1697,
+   "char_end": 2585,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.4829,
+    "x1": 0.8842,
+    "y1": 0.6407
+   },
+   "size": 10.9,
+   "source": "In the remainder of this paper, we first present a detailed exposition of our DeepSeek-V3 model architecture (Section 2). Subsequently, we introduce our infrastructures, encompassing our compute clusters, the training framework, the support for FP8 training, the inference deployment strategy, and our suggestions on future hardware design. Next, we describe our pre-training process, including the construction of training data, hyper-parameter settings, longcontext extension techniques, the associated evaluations, as well as some discussions (Section 4). Thereafter, we discuss our efforts on post-training, which include Supervised Fine-Tuning (SFT), Reinforcement Learning (RL), the corresponding evaluations, and discussions (Section 5). Lastly, we conclude this work, discuss existing limitations of DeepSeek-V3, and propose potential directions for future research (Section 6).",
+   "target": "在本文余下部分，我们首先详细阐述DeepSeek-V3的模型架构（第2节）。\n随后，我们介绍我们的基础设施，包括计算集群、训练框架、对FP8训练的支持、推理部署策略，以及我们对未来硬件设计的建议。\n接下来，我们描述预训练过程，包括训练数据的构建、超参数设置、长上下文扩展技术、相关评估以及一些讨论（第4节）。\n之后，我们讨论在后训练方面的工作，包括监督微调（SFT）、强化学习（RL）、相应的评估和讨论（第5节）。\n最后，我们总结本工作，讨论DeepSeek-V3的现有局限性，并提出未来研究的潜在方向（第6节）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In the remainder of this paper, we first present a detailed exposition of our DeepSeek-V3 model architecture (Section 2).",
+     "target": "在本文余下部分，我们首先详细阐述DeepSeek-V3的模型架构（第2节）。",
+     "from": 0,
+     "to": 121,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.4829,
+       "x1": 0.881,
+       "y1": 0.4959
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.499,
+       "x1": 0.3758,
+       "y1": 0.512
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Subsequently, we introduce our infrastructures, encompassing our compute clusters, the training framework, the support for FP8 training, the inference deployment strategy, and our suggestions on future hardware design.",
+     "target": "随后，我们介绍我们的基础设施，包括计算集群、训练框架、对FP8训练的支持、推理部署策略，以及我们对未来硬件设计的建议。",
+     "from": 122,
+     "to": 340,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.384,
+       "y0": 0.499,
+       "x1": 0.881,
+       "y1": 0.512
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5151,
+       "x1": 0.881,
+       "y1": 0.5281
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5312,
+       "x1": 0.6929,
+       "y1": 0.5442
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Next, we describe our pre-training process, including the construction of training data, hyper-parameter settings, longcontext extension techniques, the associated evaluations, as well as some discussions (Section 4).",
+     "target": "接下来，我们描述预训练过程，包括训练数据的构建、超参数设置、长上下文扩展技术、相关评估以及一些讨论（第4节）。",
+     "from": 341,
+     "to": 558,
+     "line_from": 25,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.7014,
+       "y0": 0.5312,
+       "x1": 0.8813,
+       "y1": 0.5442
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.5473,
+       "x1": 0.884,
+       "y1": 0.5603
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5634,
+       "x1": 0.8842,
+       "y1": 0.5764
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Thereafter, we discuss our efforts on post-training, which include Supervised Fine-Tuning (SFT), Reinforcement Learning (RL), the corresponding evaluations, and discussions (Section 5).",
+     "target": "之后，我们讨论在后训练方面的工作，包括监督微调（SFT）、强化学习（RL）、相应的评估和讨论（第5节）。",
+     "from": 559,
+     "to": 744,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.5795,
+       "x1": 0.8832,
+       "y1": 0.5924
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5956,
+       "x1": 0.8195,
+       "y1": 0.6085
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Lastly, we conclude this work, discuss existing limitations of DeepSeek-V3, and propose potential directions for future research (Section 6).",
+     "target": "最后，我们总结本工作，讨论DeepSeek-V3的现有局限性，并提出未来研究的潜在方向（第6节）。",
+     "from": 745,
+     "to": 886,
+     "line_from": 29,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.8275,
+       "y0": 0.5956,
+       "x1": 0.8832,
+       "y1": 0.6085
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.6117,
+       "x1": 0.881,
+       "y1": 0.6246
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6278,
+       "x1": 0.4468,
+       "y1": 0.6407
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 32,
+   "line_to": 32,
+   "char_start": 2586,
+   "char_end": 2601,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6653,
+    "x1": 0.2695,
+    "y1": 0.6807
+   },
+   "size": 13.0,
+   "source": "2. Architecture",
+   "target": "2.\n架构",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.",
+     "target": "2.",
+     "from": 0,
+     "to": 2,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6653,
+       "x1": 0.1391,
+       "y1": 0.6807
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Architecture",
+     "target": "架构",
+     "from": 3,
+     "to": 15,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1491,
+       "y0": 0.6653,
+       "x1": 0.2695,
+       "y1": 0.6807
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 33,
+   "line_to": 38,
+   "char_start": 2602,
+   "char_end": 3088,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.6973,
+    "x1": 0.884,
+    "y1": 0.7908
+   },
+   "size": 10.9,
+   "source": "We first introduce the basic architecture of DeepSeek-V3, featured by Multi-head Latent Attention (MLA) (DeepSeek-AI, 2024c) for efficient inference and DeepSeekMoE (Dai et al., 2024) for economical training. Then, we present a Multi-Token Prediction (MTP) training objective, which we have observed to enhance the overall performance on evaluation benchmarks. For other minor details not explicitly mentioned, DeepSeek-V3 adheres to the settings of DeepSeek- V2 (DeepSeek-AI, 2024c).",
+   "target": "我们首先介绍 DeepSeek-V3 的基本架构，其特点是采用多头潜在注意力（MLA）（DeepSeek-AI, 2024c）以实现高效推理，并采用 DeepSeekMoE（Dai et al., 2024）以实现经济训练。\n然后，我们提出一种多token预测（MTP）训练目标，我们观察到该目标能提升在评估基准测试上的整体性能。\n对于未明确提及的其他次要细节，DeepSeek-V3 遵循 DeepSeek-V2（DeepSeek-AI, 2024c）的设置。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We first introduce the basic architecture of DeepSeek-V3, featured by Multi-head Latent Attention (MLA) (DeepSeek-AI, 2024c) for efficient inference and DeepSeekMoE (Dai et al., 2024) for economical training.",
+     "target": "我们首先介绍 DeepSeek-V3 的基本架构，其特点是采用多头潜在注意力（MLA）（DeepSeek-AI, 2024c）以实现高效推理，并采用 DeepSeekMoE（Dai et al., 2024）以实现经济训练。",
+     "from": 0,
+     "to": 208,
+     "line_from": 33,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1181,
+       "y0": 0.6973,
+       "x1": 0.884,
+       "y1": 0.7103
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7134,
+       "x1": 0.8828,
+       "y1": 0.7264
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7295,
+       "x1": 0.3184,
+       "y1": 0.7425
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Then, we present a Multi-Token Prediction (MTP) training objective, which we have observed to enhance the overall performance on evaluation benchmarks.",
+     "target": "然后，我们提出一种多token预测（MTP）训练目标，我们观察到该目标能提升在评估基准测试上的整体性能。",
+     "from": 209,
+     "to": 360,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.3267,
+       "y0": 0.7295,
+       "x1": 0.8832,
+       "y1": 0.7425
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.7456,
+       "x1": 0.8462,
+       "y1": 0.7586
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "For other minor details not explicitly mentioned, DeepSeek-V3 adheres to the settings of DeepSeek- V2 (DeepSeek-AI, 2024c).",
+     "target": "对于未明确提及的其他次要细节，DeepSeek-V3 遵循 DeepSeek-V2（DeepSeek-AI, 2024c）的设置。",
+     "from": 361,
+     "to": 484,
+     "line_from": 36,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.855,
+       "y0": 0.7456,
+       "x1": 0.8813,
+       "y1": 0.7586
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7617,
+       "x1": 0.884,
+       "y1": 0.7747
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.7778,
+       "x1": 0.3228,
+       "y1": 0.7908
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "heading",
+   "col": -1,
+   "order": 7,
+   "line_from": 39,
+   "line_to": 39,
+   "char_start": 3089,
+   "char_end": 3112,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8147,
+    "x1": 0.3079,
+    "y1": 0.8276
+   },
+   "size": 10.9,
+   "source": "2.1. Basic Architecture",
+   "target": "2.1.\n基本架构",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.1.",
+     "target": "2.1.",
+     "from": 0,
+     "to": 4,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8147,
+       "x1": 0.1519,
+       "y1": 0.8276
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Basic Architecture",
+     "target": "基本架构",
+     "from": 5,
+     "to": 23,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1601,
+       "y0": 0.8147,
+       "x1": 0.3079,
+       "y1": 0.8276
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 40,
+   "line_to": 43,
+   "char_start": 3113,
+   "char_end": 3475,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.8414,
+    "x1": 0.8828,
+    "y1": 0.9026
+   },
+   "size": 10.9,
+   "source": "The basic architecture of DeepSeek-V3 is still within the Transformer (Vaswani et al., 2017) framework. For efficient inference and economical training, DeepSeek-V3 also adopts MLA and DeepSeekMoE, which have been thoroughly validated by DeepSeek-V2. Compared with DeepSeek-V2, an exception is that we additionally introduce an auxiliary-loss-free load balancing",
+   "target": "DeepSeek-V3 的基本架构仍处于 Transformer（Vaswani et al., 2017）框架之内。\n为实现高效推理和经济训练，DeepSeek-V3 同样采用了 MLA 和 DeepSeekMoE，这两者已被 DeepSeek-V2 充分验证。\n与 DeepSeek-V2 相比，一个例外是我们额外引入了无辅助损失的负载均衡",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The basic architecture of DeepSeek-V3 is still within the Transformer (Vaswani et al., 2017) framework.",
+     "target": "DeepSeek-V3 的基本架构仍处于 Transformer（Vaswani et al., 2017）框架之内。",
+     "from": 0,
+     "to": 103,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.8414,
+       "x1": 0.8828,
+       "y1": 0.8544
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8575,
+       "x1": 0.2067,
+       "y1": 0.8705
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "For efficient inference and economical training, DeepSeek-V3 also adopts MLA and DeepSeekMoE, which have been thoroughly validated by DeepSeek-V2.",
+     "target": "为实现高效推理和经济训练，DeepSeek-V3 同样采用了 MLA 和 DeepSeekMoE，这两者已被 DeepSeek-V2 充分验证。",
+     "from": 104,
+     "to": 250,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.2154,
+       "y0": 0.8575,
+       "x1": 0.8817,
+       "y1": 0.8705
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8736,
+       "x1": 0.7525,
+       "y1": 0.8865
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Compared with DeepSeek-V2, an exception is that we additionally introduce an auxiliary-loss-free load balancing",
+     "target": "与 DeepSeek-V2 相比，一个例外是我们额外引入了无辅助损失的负载均衡",
+     "from": 251,
+     "to": 362,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.7617,
+       "y0": 0.8736,
+       "x1": 0.881,
+       "y1": 0.8865
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8897,
+       "x1": 0.8809,
+       "y1": 0.9026
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 9,
+  "translated": 9,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 25,
+  "sentences_translated": 25,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

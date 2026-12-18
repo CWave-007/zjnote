@@ -1,0 +1,1256 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 13,
+ "target": "zh",
+ "regions_sig": "7437e501ecb7a841",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1685,
+    "y0": 0.0899,
+    "x1": 0.8327,
+    "y1": 0.3921,
+    "reason": "caption_anchor:junk",
+    "crop_meta": {
+     "mode": "expand",
+     "reason": "thin+cluster+caption_incl+caption_out",
+     "ink_keep": 2.063,
+     "fig_rect_layout": {
+      "x0": 0.1997,
+      "y0": 0.3048,
+      "x1": 0.8225,
+      "y1": 0.3616
+     }
+    }
+   },
+   "reason": "caption_anchor:junk",
+   "crop_meta": {
+    "mode": "expand",
+    "reason": "thin+cluster+caption_incl+caption_out",
+    "ink_keep": 2.063,
+    "fig_rect_layout": {
+     "x0": 0.1997,
+     "y0": 0.3048,
+     "x1": 0.8225,
+     "y1": 0.3616
+    }
+   },
+   "texts": [
+    {
+     "source": "Attention Visualizations",
+     "target": "注意力可视化",
+     "box": [
+      0.018,
+      0.012,
+      0.31,
+      0.048
+     ],
+     "box_page": [
+      0.1765,
+      0.0915,
+      0.3771,
+      0.1066
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "It",
+     "target": "这",
+     "box": [
+      0.047,
+      0.329,
+      0.058,
+      0.364
+     ],
+     "box_page": [
+      0.3388,
+      0.1659,
+      0.3462,
+      0.2063
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "is",
+     "target": "是",
+     "box": [
+      0.083,
+      0.329,
+      0.094,
+      0.364
+     ],
+     "box_page": [
+      0.2596,
+      0.1841,
+      0.2702,
+      0.2056
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "this",
+     "target": "这个",
+     "box": [
+      0.146,
+      0.329,
+      0.168,
+      0.364
+     ],
+     "box_page": [
+      0.253,
+      0.3016,
+      0.2706,
+      0.3231
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "spirit",
+     "target": "精神",
+     "box": [
+      0.181,
+      0.329,
+      0.21,
+      0.364
+     ],
+     "box_page": [
+      0.2887,
+      0.1893,
+      0.308,
+      0.1999
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "that",
+     "target": "即",
+     "box": [
+      0.22,
+      0.329,
+      0.246,
+      0.364
+     ],
+     "box_page": [
+      0.2904,
+      0.1827,
+      0.3089,
+      0.2059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "a",
+     "target": "一个",
+     "box": [
+      0.259,
+      0.329,
+      0.269,
+      0.364
+     ],
+     "box_page": [
+      0.3141,
+      0.1972,
+      0.3268,
+      0.2026
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "majority",
+     "target": "多数",
+     "box": [
+      0.278,
+      0.329,
+      0.326,
+      0.364
+     ],
+     "box_page": [
+      0.3274,
+      0.3012,
+      0.3485,
+      0.3426
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "American",
+     "target": "美国",
+     "box": [
+      0.356,
+      0.329,
+      0.405,
+      0.364
+     ],
+     "box_page": [
+      0.3674,
+      0.1589,
+      0.3846,
+      0.2059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "governments",
+     "target": "政府",
+     "box": [
+      0.414,
+      0.329,
+      0.476,
+      0.364
+     ],
+     "box_page": [
+      0.3852,
+      0.1424,
+      0.4059,
+      0.2063
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "have",
+     "target": "已经",
+     "box": [
+      0.486,
+      0.329,
+      0.514,
+      0.364
+     ],
+     "box_page": [
+      0.4061,
+      0.1784,
+      0.4224,
+      0.2056
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "passed",
+     "target": "通过",
+     "box": [
+      0.523,
+      0.329,
+      0.562,
+      0.364
+     ],
+     "box_page": [
+      0.4239,
+      0.1679,
+      0.4433,
+      0.2059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "new",
+     "target": "新的",
+     "box": [
+      0.573,
+      0.329,
+      0.598,
+      0.364
+     ],
+     "box_page": [
+      0.4457,
+      0.182,
+      0.4603,
+      0.2056
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "laws",
+     "target": "法律",
+     "box": [
+      0.608,
+      0.329,
+      0.636,
+      0.364
+     ],
+     "box_page": [
+      0.4631,
+      0.1797,
+      0.4803,
+      0.2053
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "since",
+     "target": "自",
+     "box": [
+      0.646,
+      0.329,
+      0.678,
+      0.364
+     ],
+     "box_page": [
+      0.4826,
+      0.177,
+      0.499,
+      0.2063
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2009",
+     "target": "2009",
+     "box": [
+      0.688,
+      0.329,
+      0.718,
+      0.364
+     ],
+     "box_page": [
+      0.4996,
+      0.1784,
+      0.5181,
+      0.2063
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "making",
+     "target": "使得",
+     "box": [
+      0.728,
+      0.329,
+      0.768,
+      0.364
+     ],
+     "box_page": [
+      0.5183,
+      0.1673,
+      0.5399,
+      0.2069
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "the",
+     "target": "该",
+     "box": [
+      0.779,
+      0.329,
+      0.8,
+      0.364
+     ],
+     "box_page": [
+      0.5388,
+      0.1857,
+      0.5559,
+      0.2059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "registration",
+     "target": "登记",
+     "box": [
+      0.81,
+      0.329,
+      0.868,
+      0.364
+     ],
+     "box_page": [
+      0.5575,
+      0.1515,
+      0.5764,
+      0.2056
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "or",
+     "target": "或",
+     "box": [
+      0.878,
+      0.329,
+      0.892,
+      0.364
+     ],
+     "box_page": [
+      0.6382,
+      0.1773,
+      0.646,
+      0.2049
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "voting",
+     "target": "投票",
+     "box": [
+      0.901,
+      0.329,
+      0.934,
+      0.364
+     ],
+     "box_page": [
+      0.5949,
+      0.173,
+      0.616,
+      0.2059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "process",
+     "target": "过程",
+     "box": [
+      0.944,
+      0.329,
+      0.982,
+      0.364
+     ],
+     "box_page": [
+      0.6171,
+      0.1656,
+      0.6329,
+      0.2056
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "more",
+     "target": "更加",
+     "box": [
+      0.992,
+      0.329,
+      1.0,
+      0.364
+     ],
+     "box_page": [
+      0.6362,
+      0.3023,
+      0.6503,
+      0.3295
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "difficult",
+     "target": "困难",
+     "box": [
+      0.992,
+      0.329,
+      1.0,
+      0.364
+     ],
+     "box_page": [
+      0.6514,
+      0.169,
+      0.6703,
+      0.2063
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": ".",
+     "target": ".",
+     "box": [
+      0.992,
+      0.329,
+      1.0,
+      0.364
+     ],
+     "box_page": [
+      0.8274,
+      0.1893,
+      0.8327,
+      0.1999
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "<EOS>",
+     "target": "<EOS>",
+     "box": [
+      0.992,
+      0.329,
+      1.0,
+      0.364
+     ],
+     "box_page": [
+      0.6901,
+      0.3012,
+      0.7091,
+      0.3406
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<pad>",
+     "target": "<pad>",
+     "box": [
+      0.992,
+      0.329,
+      1.0,
+      0.364
+     ],
+     "box_page": [
+      0.748,
+      0.172,
+      0.7669,
+      0.2059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "in",
+     "target": "在",
+     "box": [
+      0.116,
+      0.697,
+      0.127,
+      0.732
+     ],
+     "box_page": [
+      0.4583,
+      0.3026,
+      0.4819,
+      0.349
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "spirit",
+     "target": "精神",
+     "box": [
+      0.181,
+      0.697,
+      0.21,
+      0.732
+     ],
+     "box_page": [
+      0.2887,
+      0.3005,
+      0.308,
+      0.3111
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "that",
+     "target": "即",
+     "box": [
+      0.22,
+      0.697,
+      0.246,
+      0.732
+     ],
+     "box_page": [
+      0.2908,
+      0.3012,
+      0.3093,
+      0.3248
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "American",
+     "target": "美国",
+     "box": [
+      0.356,
+      0.697,
+      0.405,
+      0.732
+     ],
+     "box_page": [
+      0.3674,
+      0.3026,
+      0.3846,
+      0.349
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "governments",
+     "target": "政府",
+     "box": [
+      0.414,
+      0.697,
+      0.476,
+      0.732
+     ],
+     "box_page": [
+      0.3852,
+      0.3012,
+      0.4059,
+      0.3648
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "have",
+     "target": "已经",
+     "box": [
+      0.486,
+      0.697,
+      0.514,
+      0.732
+     ],
+     "box_page": [
+      0.4052,
+      0.3019,
+      0.4237,
+      0.3295
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "passed",
+     "target": "通过",
+     "box": [
+      0.523,
+      0.697,
+      0.562,
+      0.732
+     ],
+     "box_page": [
+      0.4239,
+      0.3019,
+      0.4433,
+      0.3399
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "new",
+     "target": "新的",
+     "box": [
+      0.573,
+      0.697,
+      0.598,
+      0.732
+     ],
+     "box_page": [
+      0.4457,
+      0.3029,
+      0.4603,
+      0.3251
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "laws",
+     "target": "法律",
+     "box": [
+      0.608,
+      0.697,
+      0.636,
+      0.732
+     ],
+     "box_page": [
+      0.4635,
+      0.3019,
+      0.4798,
+      0.3265
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "since",
+     "target": "自",
+     "box": [
+      0.646,
+      0.697,
+      0.678,
+      0.732
+     ],
+     "box_page": [
+      0.4826,
+      0.3026,
+      0.499,
+      0.3305
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2009",
+     "target": "2009",
+     "box": [
+      0.688,
+      0.697,
+      0.718,
+      0.732
+     ],
+     "box_page": [
+      0.4996,
+      0.3023,
+      0.5177,
+      0.3298
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "making",
+     "target": "使得",
+     "box": [
+      0.728,
+      0.697,
+      0.768,
+      0.732
+     ],
+     "box_page": [
+      0.5192,
+      0.3016,
+      0.5385,
+      0.3399
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "registration",
+     "target": "登记",
+     "box": [
+      0.81,
+      0.697,
+      0.868,
+      0.732
+     ],
+     "box_page": [
+      0.5566,
+      0.3023,
+      0.5768,
+      0.3564
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "voting",
+     "target": "投票",
+     "box": [
+      0.901,
+      0.697,
+      0.934,
+      0.732
+     ],
+     "box_page": [
+      0.5953,
+      0.3016,
+      0.6151,
+      0.3345
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "process",
+     "target": "过程",
+     "box": [
+      0.944,
+      0.697,
+      0.982,
+      0.732
+     ],
+     "box_page": [
+      0.6171,
+      0.3019,
+      0.6329,
+      0.3413
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "difficult",
+     "target": "困难",
+     "box": [
+      0.992,
+      0.697,
+      1.0,
+      0.732
+     ],
+     "box_page": [
+      0.6518,
+      0.3012,
+      0.6708,
+      0.3372
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": ".",
+     "target": ".",
+     "box": [
+      0.992,
+      0.697,
+      1.0,
+      0.732
+     ],
+     "box_page": [
+      0.8274,
+      0.3005,
+      0.8327,
+      0.3111
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "SO>",
+     "target": "SO>",
+     "box_page": [
+      0.6897,
+      0.1676,
+      0.7086,
+      0.2063
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7097,
+      0.1716,
+      0.7286,
+      0.2059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7288,
+      0.172,
+      0.7482,
+      0.2059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7667,
+      0.172,
+      0.7865,
+      0.2059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7858,
+      0.172,
+      0.8052,
+      0.2059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.8054,
+      0.172,
+      0.8239,
+      0.2053
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7097,
+      0.3016,
+      0.7295,
+      0.3355
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7288,
+      0.3016,
+      0.7482,
+      0.3359
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.748,
+      0.3016,
+      0.7669,
+      0.3359
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7667,
+      0.3016,
+      0.7865,
+      0.3359
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7858,
+      0.3016,
+      0.8052,
+      0.3355
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.8054,
+      0.3016,
+      0.8243,
+      0.3355
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.1685,
+    "y0": 0.0899,
+    "x1": 0.8327,
+    "y1": 0.3921
+   },
+   "crop_dpi": 200,
+   "crop_sha": "9d9f69c3dcc11866",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 83,
+    "texts": 56,
+    "snapped": 2,
+    "precise": 52,
+    "ocr": 48,
+    "pixels": 0,
+    "vlm": 4,
+    "ocr_boxes": 50,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "fit_sliced": 8,
+    "fit_estimate": 3,
+    "extra": 13,
+    "extra_added": 13,
+    "deduped": 7,
+    "line_merged": 4,
+    "dropped_fragments": 3,
+    "extra_translated": 28,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "prose": 1,
+    "symbol": 55
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 56,
+  "translated": 56,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "garbage": 2,
+  "renderable": 50
+ },
+ "terms_sig": "6b93ebf98b74",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1685,
+    "y0": 0.0899,
+    "x1": 0.8327,
+    "y1": 0.3921
+   },
+   "binding_missing": false,
+   "texts_total": 56,
+   "texts_renderable": 50,
+   "reason": "caption_anchor:junk",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 38,
+   "texts_translatable": 1,
+   "texts_kept_as_is": 18,
+   "texts_missing_zh": 0,
+   "texts_acronym": 0,
+   "texts_axis_title": 0
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

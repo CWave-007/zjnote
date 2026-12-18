@@ -1,0 +1,369 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 25,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.087,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.087,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": 235.13401999999996,
+  "body_gutter_band": [
+   0.16,
+   0.535
+  ],
+  "split_gutter": 0.395
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 0,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1321975018563515,
+    "y0": 0.107,
+    "x1": 0.8678027544749811,
+    "y1": 0.6254
+   },
+   "size": 10.0,
+   "source": " | Benchmark (Metric) | # Shots | DeepSeek-V2 Base | Qwen2.5 72B Base | LLaMA-3.1 405B Base | DeepSeek-V3 Base\n | Architecture | - | MoE | Dense | Dense | MoE\n | # Activated Params | - | 21B | 72B | 405B | 37B\n | # Total Params | - | 236B | 72B | 405B | 671B\n | Pile-test (BPB) | - | 0.606 | 0.638 | 0.542 | 0.548\n | BBH (EM) | 3-shot | 78.8 | 79.8 | 82.9 | 87.5\n | MMLU (EM) | 5-shot | 78.4 | 85.0 | 84.4 | 87.1\n | MMLU-Redux (EM) | 5-shot | 75.6 | 83.2 | 81.3 | 86.2\n | MMLU-Pro (EM) | 5-shot | 51.4 | 58.3 | 52.8 | 64.4\n | DROP (F1) | 3-shot | 80.4 | 80.6 | 86.0 | 89.0\n | ARC-Easy (EM) | 25-shot | 97.6 | 98.4 | 98.4 | 98.9\n | ARC-Challenge (EM) | 25-shot | 92.2 | 94.5 | 95.3 | 95.3\nEnglish\n | HellaSwag (EM) | 10-shot | 87.1 | 84.8 | 89.2 | 88.9\n | PIQA (EM) | 0-shot | 83.9 | 82.6 | 85.9 | 84.7\n | WinoGrande (EM) | 5-shot | 86.3 | 82.3 | 85.2 | 84.9\n | RACE-Middle (EM) | 5-shot | 73.1 | 68.1 | 74.2 | 67.1\n | RACE-High (EM) | 5-shot | 52.6 | 50.3 | 56.8 | 51.3\n | TriviaQA (EM) | 5-shot | 80.0 | 71.9 | 82.7 | 82.9\n | NaturalQuestions (EM) | 5-shot | 38.6 | 33.2 | 41.5 | 40.0\n | AGIEval (EM) | 0-shot | 57.5 | 75.8 | 60.6 | 79.6\n | HumanEval (Pass@1) | 0-shot | 43.3 | 53.0 | 54.9 | 65.2\n | MBPP (Pass@1) | 3-shot | 65.0 | 72.6 | 68.4 | 75.4\nCode\n | LiveCodeBench-Base (Pass@1) | 3-shot | 11.6 | 12.9 | 15.5 | 19.4\n | CRUXEval-I (EM) | 2-shot | 52.5 | 59.1 | 58.5 | 67.3\n | CRUXEval-O (EM) | 2-shot | 49.8 | 59.9 | 59.9 | 69.8\n | GSM8K (EM) | 8-shot | 81.6 | 88.3 | 83.5 | 89.3\nMath | MATH (EM) | 4-shot | 43.4 | 54.4 | 49.0 | 61.6\n | MGSM (EM) | 8-shot | 63.6 | 76.2 | 69.9 | 79.8\n | CMath (EM) | 3-shot | 78.7 | 84.5 | 77.3 | 90.7\n | CLUEWSC (EM) | 5-shot | 82.0 | 82.5 | 83.0 | 82.7\n | C-Eval (EM) | 5-shot | 81.4 | 89.2 | 72.5 | 90.1\n | CMMLU (EM) | 5-shot | 84.0 | 89.5 | 73.7 | 88.8\nChinese | CMRC (EM) | 1-shot | 77.4 | 75.8 | 76.0 | 76.3\n | C3 (EM) | 0-shot | 77.4 | 76.7 | 79.7 | 78.6\n | CCPM (EM) | 0-shot | 93.0 | 88.5 | 78.6 | 92.0\nMultilingual | MMMLU-non-English (EM) | 5-shot | 64.0 | 74.8 | 73.8 | 79.4",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b30",
+   "role": "caption",
+   "col": -1,
+   "order": 1,
+   "line_from": 89,
+   "line_to": 92,
+   "char_start": 1564,
+   "char_end": 1926,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.6417,
+    "x1": 0.884,
+    "y1": 0.7046
+   },
+   "size": 10.9,
+   "source": "Table 3 | Comparison among DeepSeek-V3-Base and other representative open-source base models. All models are evaluated in our internal framework and share the same evaluation setting. Scores with a gap not exceeding 0.3 are considered to be at the same level. DeepSeek- V3-Base achieves the best performance on most benchmarks, especially on math and code tasks.",
+   "target": "表 3 | DeepSeek-V3-Base 与其他代表性开源基础模型之间的比较。\n所有模型均在我们的内部框架中评估，并共享相同的评估设置。\n差距不超过 0.3 的分数被视为处于同一水平。\nDeepSeek-V3-Base 在大多数基准测试上取得了最佳性能，尤其是在数学和代码任务上。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 3 | Comparison among DeepSeek-V3-Base and other representative open-source base models.",
+     "target": "表 3 | DeepSeek-V3-Base 与其他代表性开源基础模型之间的比较。",
+     "from": 0,
+     "to": 93,
+     "line_from": 89,
+     "line_to": 90,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.6417,
+       "x1": 0.8809,
+       "y1": 0.6563
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6595,
+       "x1": 0.1796,
+       "y1": 0.6724
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "All models are evaluated in our internal framework and share the same evaluation setting.",
+     "target": "所有模型均在我们的内部框架中评估，并共享相同的评估设置。",
+     "from": 94,
+     "to": 183,
+     "line_from": 90,
+     "line_to": 91,
+     "rects": [
+      {
+       "x0": 0.1883,
+       "y0": 0.6595,
+       "x1": 0.881,
+       "y1": 0.6724
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6755,
+       "x1": 0.1841,
+       "y1": 0.6885
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Scores with a gap not exceeding 0.3 are considered to be at the same level.",
+     "target": "差距不超过 0.3 的分数被视为处于同一水平。",
+     "from": 184,
+     "to": 259,
+     "line_from": 91,
+     "line_to": 91,
+     "rects": [
+      {
+       "x0": 0.1922,
+       "y0": 0.6755,
+       "x1": 0.8026,
+       "y1": 0.6885
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "DeepSeek- V3-Base achieves the best performance on most benchmarks, especially on math and code tasks.",
+     "target": "DeepSeek-V3-Base 在大多数基准测试上取得了最佳性能，尤其是在数学和代码任务上。",
+     "from": 260,
+     "to": 362,
+     "line_from": 91,
+     "line_to": 92,
+     "rects": [
+      {
+       "x0": 0.8108,
+       "y0": 0.6755,
+       "x1": 0.884,
+       "y1": 0.6885
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.6916,
+       "x1": 0.881,
+       "y1": 0.7046
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b31",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 93,
+   "line_to": 96,
+   "char_start": 1927,
+   "char_end": 2225,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7332,
+    "x1": 0.8833,
+    "y1": 0.7944
+   },
+   "size": 10.9,
+   "source": "of DeepSeek-V2-Base exhibits a slight difference from our previously reported results. Overall, DeepSeek-V3-Base comprehensively outperforms DeepSeek-V2-Base and Qwen2.5 72B Base, and surpasses LLaMA-3.1 405B Base in the majority of benchmarks, essentially becoming the strongest open-source model.",
+   "target": "DeepSeek-V2-Base 的结果与我们此前报告的结果存在轻微差异。\n总体而言，DeepSeek-V3-Base 全面优于 DeepSeek-V2-Base 和 Qwen2.5 72B Base，并在大多数基准测试上超过 LLaMA-3.1 405B Base，基本成为最强的开源模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "of DeepSeek-V2-Base exhibits a slight difference from our previously reported results.",
+     "target": "DeepSeek-V2-Base 的结果与我们此前报告的结果存在轻微差异。",
+     "from": 0,
+     "to": 86,
+     "line_from": 93,
+     "line_to": 93,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7332,
+       "x1": 0.8109,
+       "y1": 0.7461
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Overall, DeepSeek-V3-Base comprehensively outperforms DeepSeek-V2-Base and Qwen2.5 72B Base, and surpasses LLaMA-3.1 405B Base in the majority of benchmarks, essentially becoming the strongest open-source model.",
+     "target": "总体而言，DeepSeek-V3-Base 全面优于 DeepSeek-V2-Base 和 Qwen2.5 72B Base，并在大多数基准测试上超过 LLaMA-3.1 405B Base，基本成为最强的开源模型。",
+     "from": 87,
+     "to": 298,
+     "line_from": 93,
+     "line_to": 96,
+     "rects": [
+      {
+       "x0": 0.8189,
+       "y0": 0.7332,
+       "x1": 0.8833,
+       "y1": 0.7461
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7492,
+       "x1": 0.8832,
+       "y1": 0.7622
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7653,
+       "x1": 0.8809,
+       "y1": 0.7783
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7814,
+       "x1": 0.3575,
+       "y1": 0.7944
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b32",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 97,
+   "line_to": 102,
+   "char_start": 2226,
+   "char_end": 2774,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8056,
+    "x1": 0.8832,
+    "y1": 0.899
+   },
+   "size": 10.9,
+   "source": "From a more detailed perspective, we compare DeepSeek-V3-Base with the other open-source base models individually. (1) Compared with DeepSeek-V2-Base, due to the improvements in our model architecture, the scale-up of the model size and training tokens, and the enhancement of data quality, DeepSeek-V3-Base achieves significantly better performance as expected. (2) Compared with Qwen2.5 72B Base, the state-of-the-art Chinese open-source model, with only half of the activated parameters, DeepSeek-V3-Base also demonstrates remarkable advantages,",
+   "target": "从更细致的角度看，我们将 DeepSeek-V3-Base 与其他开源基础模型逐一进行比较。\n（1）与 DeepSeek-V2-Base 相比，得益于我们模型架构的改进、模型规模和训练 token 数量的扩大以及数据质量的提升，DeepSeek-V3-Base 如预期般取得了显著更好的性能。\n（2）与 Qwen2.5 72B Base 这一最先进的中文开源模型相比，DeepSeek-V3-Base 仅用一半的激活参数，也展现出显著优势，",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "From a more detailed perspective, we compare DeepSeek-V3-Base with the other open-source base models individually.",
+     "target": "从更细致的角度看，我们将 DeepSeek-V3-Base 与其他开源基础模型逐一进行比较。",
+     "from": 0,
+     "to": 114,
+     "line_from": 97,
+     "line_to": 98,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.8056,
+       "x1": 0.881,
+       "y1": 0.8185
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8217,
+       "x1": 0.3355,
+       "y1": 0.8346
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "(1) Compared with DeepSeek-V2-Base, due to the improvements in our model architecture, the scale-up of the model size and training tokens, and the enhancement of data quality, DeepSeek-V3-Base achieves significantly better performance as expected.",
+     "target": "（1）与 DeepSeek-V2-Base 相比，得益于我们模型架构的改进、模型规模和训练 token 数量的扩大以及数据质量的提升，DeepSeek-V3-Base 如预期般取得了显著更好的性能。",
+     "from": 115,
+     "to": 362,
+     "line_from": 98,
+     "line_to": 100,
+     "rects": [
+      {
+       "x0": 0.3441,
+       "y0": 0.8217,
+       "x1": 0.881,
+       "y1": 0.8346
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8378,
+       "x1": 0.8809,
+       "y1": 0.8507
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8539,
+       "x1": 0.8496,
+       "y1": 0.8668
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "(2) Compared with Qwen2.5 72B Base, the state-of-the-art Chinese open-source model, with only half of the activated parameters, DeepSeek-V3-Base also demonstrates remarkable advantages,",
+     "target": "（2）与 Qwen2.5 72B Base 这一最先进的中文开源模型相比，DeepSeek-V3-Base 仅用一半的激活参数，也展现出显著优势，",
+     "from": 363,
+     "to": 548,
+     "line_from": 100,
+     "line_to": 102,
+     "rects": [
+      {
+       "x0": 0.8579,
+       "y0": 0.8539,
+       "x1": 0.8828,
+       "y1": 0.8668
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8699,
+       "x1": 0.8817,
+       "y1": 0.8829
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.886,
+       "x1": 0.8832,
+       "y1": 0.899
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 4,
+  "translated": 3,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 9,
+  "sentences_translated": 9,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

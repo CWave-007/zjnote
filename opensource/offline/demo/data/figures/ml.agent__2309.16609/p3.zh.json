@@ -1,0 +1,404 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 3,
+ "target": "zh",
+ "regions_sig": "d3a17cbb413f0892",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.2446,
+    "y0": 0.4804,
+    "x1": 0.79,
+    "y1": 0.6732,
+    "reason": "ink:region",
+    "crop_meta": {
+     "mode": "asis",
+     "reason": "fig_rect",
+     "ink_keep": null,
+     "fig_rect_layout": null
+    }
+   },
+   "reason": "ink:region",
+   "crop_meta": {
+    "mode": "asis",
+    "reason": "fig_rect",
+    "ink_keep": null,
+    "fig_rect_layout": null
+   },
+   "texts": [
+    {
+     "source": "QWEN",
+     "target": "QWEN",
+     "box": [
+      0.0,
+      0.24,
+      0.108,
+      0.32
+     ],
+     "box_page": [
+      0.2446,
+      0.5299,
+      0.2762,
+      0.5389
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "QWEN-PMP",
+     "target": "QWEN-PMP",
+     "box": [
+      0.292,
+      0.02,
+      0.436,
+      0.1
+     ],
+     "box_page": [
+      0.4113,
+      0.4896,
+      0.4697,
+      0.4986
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "QWEN-RM",
+     "target": "QWEN-RM",
+     "box": [
+      0.562,
+      0.02,
+      0.69,
+      0.1
+     ],
+     "box_page": [
+      0.5683,
+      0.4896,
+      0.6206,
+      0.4986
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "QWEN-Chat",
+     "target": "QWEN-Chat",
+     "box": [
+      0.292,
+      0.22,
+      0.436,
+      0.3
+     ],
+     "box_page": [
+      0.411,
+      0.5299,
+      0.47,
+      0.5389
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "QWEN-Chat-RLHF",
+     "target": "QWEN-Chat-RLHF",
+     "box": [
+      0.54,
+      0.22,
+      0.73,
+      0.3
+     ],
+     "box_page": [
+      0.5507,
+      0.5301,
+      0.6382,
+      0.5391
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Code-QWEN",
+     "target": "Code-QWEN",
+     "box": [
+      0.292,
+      0.42,
+      0.436,
+      0.5
+     ],
+     "box_page": [
+      0.4091,
+      0.5682,
+      0.472,
+      0.5772
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "Code-QWEN-Chat",
+     "target": "Code-QWEN-Chat",
+     "box": [
+      0.54,
+      0.42,
+      0.73,
+      0.5
+     ],
+     "box_page": [
+      0.5493,
+      0.5682,
+      0.6396,
+      0.5772
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Math-QWEN-Chat",
+     "target": "Math-QWEN-Chat",
+     "box": [
+      0.292,
+      0.62,
+      0.436,
+      0.7
+     ],
+     "box_page": [
+      0.4067,
+      0.6065,
+      0.4964,
+      0.6155
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "QWEN-VL",
+     "target": "QWEN-VL",
+     "box": [
+      0.292,
+      0.82,
+      0.436,
+      0.9
+     ],
+     "box_page": [
+      0.4171,
+      0.6475,
+      0.4639,
+      0.6565
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "QWEN-VL-Chat",
+     "target": "QWEN-VL-Chat",
+     "box": [
+      0.562,
+      0.82,
+      0.706,
+      0.9
+     ],
+     "box_page": [
+      0.5545,
+      0.6475,
+      0.6286,
+      0.6565
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "Pretrain Models",
+     "target": "预训练模型",
+     "box": [
+      0.9,
+      0.16,
+      0.96,
+      0.24
+     ],
+     "box_page": [
+      0.7492,
+      0.5168,
+      0.779,
+      0.5318
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "RM Models",
+     "target": "奖励模型",
+     "box": [
+      0.9,
+      0.32,
+      0.96,
+      0.4
+     ],
+     "box_page": [
+      0.7506,
+      0.5471,
+      0.779,
+      0.5621
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "SFT Models",
+     "target": "监督微调模型",
+     "box": [
+      0.9,
+      0.48,
+      0.96,
+      0.56
+     ],
+     "box_page": [
+      0.7506,
+      0.5802,
+      0.779,
+      0.5952
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "RLHF Models",
+     "target": "基于人类反馈的强化学习模型",
+     "box": [
+      0.9,
+      0.64,
+      0.96,
+      0.72
+     ],
+     "box_page": [
+      0.7506,
+      0.6125,
+      0.779,
+      0.6275
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.2446,
+    "y0": 0.4804,
+    "x1": 0.79,
+    "y1": 0.6732
+   },
+   "crop_dpi": 200,
+   "crop_sha": "38ab6ce4503b80d2",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "acronym_case_fixed": 10,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 32,
+    "texts": 14,
+    "snapped": 14,
+    "precise": 14,
+    "extra_translated": 14,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "symbol": 11,
+    "prose": 1,
+    "term": 2
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 14,
+  "translated": 14,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "renderable": 14
+ },
+ "terms_sig": "36738bb738a0",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.2446,
+    "y0": 0.4804,
+    "x1": 0.79,
+    "y1": 0.6732
+   },
+   "binding_missing": false,
+   "texts_total": 14,
+   "texts_renderable": 14,
+   "reason": "ink:region",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 4,
+   "texts_translatable": 1,
+   "texts_kept_as_is": 10,
+   "texts_missing_zh": 0,
+   "texts_acronym": 7,
+   "texts_axis_title": 0
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

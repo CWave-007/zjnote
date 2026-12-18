@@ -1,0 +1,479 @@
+# 开源发布清单（单一真源）：opensource/build_repos.py 读它生成 opensource/repos/*。
+# 改这里 → 重跑 `python3 opensource/build_repos.py` → 提交。`--check` 会在 CI 里挡住漂移。
+#
+# 设计约束（第四十六轮，用户要求"除启动外不改已有代码"）：
+#   · 主仓 zjnote/ 是**单一真源**，一个字节都不动；
+#   · 子仓是**派生快照**：把模块复制进 <pkg>/ 并把仓内导入改写成绝对 labs_* 形式；
+#   · 因此主仓行为零风险，子仓可 pip install 独立使用（每条依赖都由生成器实测校验）。
+#
+# 划分依据不是"看起来该拆"，而是第四十六轮实测的**强连通块（SCC）**：
+#   · reading 的 9 个模块（layout/figures/figbind/figfind/figtruth/tables/cropfit/translate/docterms）
+#     互相 import，构成一个不可分的块 → 只能同仓；
+#   · ingest.classify + survey.{compare,merge,runs,slices} + collect 构成第二个块 → 只能同仓；
+#   · ingest.{bibverify,import_} 构成第三个块 → 只能同仓。
+#   于是"10 个子仓"落成"8 个真实可独立仓 + app 主仓"，证据见 opensource/audit/dependency-matrix.md。
+
+meta:
+  version_source: zjnote/__init__.py
+  license: MIT
+  copyright: "2026 zjnote contributors"
+  # 组织名已拍板：CWave-007（主仓 https://github.com/CWave-007/zjnote；
+  # 子仓按 subrepo_homepage 模板派生 https://github.com/CWave-007/zjnote-labs-<name>）。
+  homepage: "https://github.com/CWave-007/zjnote"
+  subrepo_homepage: "https://github.com/CWave-007/zjnote-labs-{name}"
+  # 与主仓 pyproject.toml 的 requires-python **同口径**（P0-5 X-01）；
+  # build_repos.py 会在生成/--check 时校验两者一致，不一致直接 fail。
+  python_requires: ">=3.11"
+  repo_prefix: labs        # 子仓目录名 labs-<name>，包名 labs_<name>
+
+# 不发布的模块（明确记录，防止"以为发了其实没发"）
+excluded:
+  cli_drivers:             # 全部 CLI 驱动留在主仓：它们编排 app 全链路（api/qa/rag/eval）
+    - zjnote/cli.py
+    - zjnote/core/cli.py
+    - zjnote/llm/cli.py
+    - zjnote/reading/cli.py
+    - zjnote/rag/cli.py
+    - zjnote/survey/cli.py
+    - zjnote/ingest/cli.py
+    - zjnote/notes/cli.py
+    - zjnote/recommend/cli.py
+    - zjnote/api/cli.py
+  app_layer:               # 产品壳：FastAPI 路由 + 作业调度 + 前端
+    - zjnote/api
+    - zjnote/reading/batch.py
+  gates:                   # 质量门（用户决策：门禁不单独开源）
+    - zjnote/qa
+    - zjnote/gold
+
+repos:
+  - name: core
+    pkg: labs_core
+    title: "核心存储与配置（SQLite 真源层 + 配置解析）"
+    summary: >-
+      本地知识库的存储层与配置层：SQLite schema/migrations、文件真源读写、
+      引用格式化、memo、配置解析（provider/route/budget）。零第三方运行时依赖。
+    roots:                 # 源路径 -> 包内目标（目录以 / 结尾，"" = 包根）
+      zjnote/core/: ""
+      zjnote/config.py: config.py
+      zjnote/settings_store.py: settings_store.py
+    exclude:                 # 整机内存诊断（登记跨仓缓存清单），只被 api 层使用，随 app 留主仓
+      - zjnote/core/meminfo.py
+    data:
+      zjnote/core/migrations/: migrations/
+    deps: []
+    external:
+      required: []
+      optional:
+        keyring: ["keyring>=24"]
+    patches:
+      - file: config.py
+        find: |
+          # 默认：包所在目录的父目录（库根含 zjnote/ 与 papers/）
+              return Path(__file__).resolve().parent.parent
+        replace: |
+          # 独立安装（pip install labs-core）时包不在库根内，默认回落到当前工作目录；
+          # 需要固定库根时设 ZJNOTE_HOME。主仓仍由 zjnote/ 的父目录确定，行为不变。
+              return Path.cwd().resolve()
+        why: "独立安装后 __file__ 在 site-packages 内，包父目录不再是库根"
+    allow_upward: []
+    api:
+      - "labs_core.config: load_settings / Settings（库根、数据目录、provider、预算）"
+      - "labs_core.store: connect / migrate(settings, conn) / set_setting / get_setting / stats / session"
+      - "labs_core.files: 真源文件读写（papers/ notes/ 下的 md + 元数据）"
+      - "labs_core.cite: GB/T 7714 引用串格式化"
+      - "labs_core.settings_store: 设置项落盘（zjnote.json 的安全写入）"
+    quickstart: |
+      ```python
+      import os
+      os.environ["ZJNOTE_HOME"] = "/path/to/your/library"   # 库根：含 papers/ notes/ data/
+      from labs_core.config import load_settings
+      from labs_core import store
+
+      s = load_settings(); s.ensure_dirs()
+      c = store.connect(s)
+      store.migrate(s, c)
+      print([r[0] for r in c.execute("select name from sqlite_master where type='table'")])
+      ```
+    selftest: |
+      import tempfile, pathlib
+      from labs_core.config import load_settings
+      from labs_core import store
+      with tempfile.TemporaryDirectory() as td:
+          load_settings(root=pathlib.Path(td))
+          c = store.connect(load_settings(root=pathlib.Path(td)))
+          store.migrate(load_settings(root=pathlib.Path(td)), c)
+          n = c.execute("select count(*) from sqlite_master where type='table'").fetchone()[0]
+          print(f"  表数量={n}")
+          assert n >= 5, n
+
+  - name: llm
+    pkg: labs_llm
+    title: "模型接入层（provider / 路由 / 长缓存 / 预算）"
+    summary: >-
+      多源 OpenAI 兼容接入：provider 注册、按任务路由、长期响应缓存、
+      逐次计费与预算闸门、prompt 模板。只用标准库（urllib），不绑定 SDK。
+    roots:
+      zjnote/llm/: ""
+    data: {}
+    deps: [core]
+    external:
+      required: []
+      optional: {}
+    patches: []
+    allow_upward: []
+    api:
+      - "labs_llm.client: LLM(settings) / chat(task, messages) / chat_json / vision / vision_json / route"
+
+      - "labs_llm.providers: provider 注册与模型能力表"
+      - "labs_llm.cache: 长期响应缓存（按 prompt+model 键）"
+      - "labs_llm.budget: 预算记账（tokens/金额）与闸门"
+      - "labs_llm.prompts: 任务 prompt 模板"
+    quickstart: |
+      ```python
+      import os
+      os.environ["ZJNOTE_HOME"] = "/path/to/your/library"
+      from labs_core.config import load_settings
+      from labs_llm.client import LLM
+
+      s = load_settings()
+      llm = LLM(s)
+      # 走配置里 route("ask") 指向的 provider/模型；密钥按 api_key_ref（env:/file:/keyring:）解析
+      res = llm.chat("ask", [{"role": "user", "content": "用一句话解释 paged attention"}])
+      print(res.text, res.tokens_out)
+      ```
+    selftest: |
+      import tempfile, pathlib
+      from labs_core.config import load_settings
+      from labs_llm import budget
+      with tempfile.TemporaryDirectory() as td:
+          s = load_settings(root=pathlib.Path(td))
+          b = budget.Budget(s) if hasattr(budget, "Budget") else None
+          print(f"  预算模块={budget.__name__} 接口={[x for x in dir(budget) if not x.startswith('_')][:6]}")
+
+  - name: taxonomy
+    pkg: labs_taxonomy
+    title: "学科门类库（taxonomy / 可解释分类 / 文件重定位）"
+    summary: >-
+      规范化学科门类树 + 可解释打分分类（arxiv 类目 + 关键词，标题加权，置信度不足即 unclassified）
+      + 按门类把文件搬进目录（原子搬移 + 回滚记录）。门类是数据（yaml），可自行扩展。
+    roots:
+      zjnote/ingest/taxonomy.py: taxonomy.py
+      zjnote/ingest/relocate.py: relocate.py
+    data:
+      zjnote/data/taxonomy.yaml: data/taxonomy.yaml
+    deps: [core]
+    external:
+      # F-01 修好后（v1.45.0：兜底解析与 yaml.safe_load 逐字段相等），PyYAML 回到**可选**：
+      # 装了就用 yaml（快），没装就用内置解析（等价）。第四十六轮曾把它临时改成硬依赖。
+      required: []
+      optional:
+        pyyaml: ["PyYAML>=6"]
+    patches:
+      - file: taxonomy.py
+        find: 'TAXO_PATH = Path(__file__).resolve().parent.parent / "data" / "taxonomy.yaml"'
+        replace: 'TAXO_PATH = Path(__file__).resolve().parent / "data" / "taxonomy.yaml"'
+        why: "门类数据随包发布（labs_taxonomy/data/taxonomy.yaml）"
+    allow_upward: []
+    api:
+      - "labs_taxonomy.taxonomy: load() / topics() / path_of(slug) / classify(title=, abstract=, cats=)"
+      - "labs_taxonomy.relocate: move_paper(settings, old_doc_id, new_domain) 原子搬移（目录+meta+索引）"
+    quickstart: |
+      ```python
+      from labs_taxonomy import taxonomy as tx
+      tree = tx.load()
+      print(len(tree["disciplines"]), "个门类")
+      r = tx.classify(title="PagedAttention for LLM Serving", cats=["cs.LG"])
+      print(r["topic"], r["confidence"], r["reason"])
+      ```
+    selftest: |
+      from labs_taxonomy import taxonomy as tx
+      t = tx.load()
+      print(f"  门类={len(t.get('disciplines') or [])} 默认={t.get('default_topic')}")
+      assert t.get("disciplines")
+
+  - name: reading
+    pkg: labs_reading
+    # v1.53.0（L1-B）：阅读器子仓按 AGPL-3.0-or-later；PyMuPDF 作为核心依赖随包/随仓分发。
+    license: AGPL-3.0-or-later
+    title: "PDF 版面解析（栏/块/表/图 + 图内文字 + 对照翻译）"
+    summary: >-
+      单篇 PDF 的深度解析：栏检测与阅读序、段落切分与合并、表格重建、
+      图卡识别与图内文字（词层/像素/离线 OCR/VLM 四级）、对照翻译与术语表。
+    roots:
+      zjnote/reading/: ""
+    exclude:                 # 批处理驱动（调 api.jobs 排队），属产品壳，留主仓
+      - zjnote/reading/batch.py
+    data:
+      zjnote/reading/figure_vocab.bin: figure_vocab.bin
+      zjnote/reading/glossary_dict.json: glossary_dict.json
+    deps: [core, llm]
+    external:
+      required:
+        - "pdfplumber>=0.11"
+        - "pypdfium2>=4"
+        - "pypdf>=4"
+        - "Pillow>=10"
+        - "numpy>=1.26"
+        - "opencv-python-headless>=4.9"
+        - "PyMuPDF>=1.24"              # v1.53.0 L1-B：AGPL 核心依赖（不再可选）
+      optional:
+        ocr: ["rapidocr-onnxruntime>=1.3", "onnxruntime>=1.17"]
+    patches: []
+    allow_upward:
+      - from: zjnote.reading.layout
+        to: zjnote.rag.index
+        why: "页面自愈重排要读 rag 的 LAYOUT_VERSION 触发重索引；两处都是 try/except 包裹的可选增强"
+      - from: zjnote.reading.figures
+        to: zjnote.rag.index
+        why: "同上：图卡侧车版本号与 LAYOUT_VERSION 对齐，缺失时回落固定值"
+    api:
+      - "labs_reading.layout: page_blocks(settings, doc_id, page) → 块语义（角色/段落/题注/图卡）"
+      - "labs_reading.layout: split_paragraphs(blocks) / looks_like_non_prose_fragment(text)"
+      - "注：'PDF 取词 → 聚行判栏' 在 labs-rag（`_page_layout`），本仓吃已抽好的页行数据"
+      - "labs_reading.render: 页面/裁剪渲染为 PNG（pypdfium2）"
+      - "labs_reading.figures: 图卡抽取 + 图内文字"
+      - "labs_reading.figbind: 图卡与正文/题注绑定"
+      - "labs_reading.translate: 对照翻译（术语表 + 缓存）"
+      - "labs_reading.labels / cropfit / tables / tabular: 标签框、裁图适配、表格重建"
+    quickstart: |
+      ```python
+      import os
+      os.environ["ZJNOTE_HOME"] = "/path/to/your/library"
+      from labs_core.config import load_settings
+      from labs_reading import layout as L
+
+      s = load_settings()
+      pb = L.page_blocks(s, "my.doc-id", 1)        # 库内文档
+      for b in pb["blocks"][:5]:
+          print(b["role"], (b.get("text") or "")[:60])
+      ```
+    selftest: |
+      # 只用纯函数：不依赖库根、不依赖网络
+      from labs_reading.layout import split_paragraphs, looks_like_non_prose_fragment
+      blocks = [{"block_id": "b0", "text": "Hello world. This is a sentence.",
+                 "rect": {"x0": 0, "y0": 0, "x1": 100, "y1": 10}}]
+      n_split = split_paragraphs(blocks)          # 就地切分，返回切点数（int）
+      print(f"  段落切点={n_split} 块数={len(blocks)} 非散文判定={looks_like_non_prose_fragment('Fig. 3: results')}")
+      assert isinstance(n_split, int) and len(blocks) >= 1
+
+  - name: rag
+    pkg: labs_rag
+    title: "检索与问答（索引 / 召回 / 带引用回答 / 自检）"
+    summary: >-
+      把库里的 PDF 变成可检索的块索引（FTS + 向量双路），召回 + 重排，
+      回答带可点引用，回答后自检引用是否落在原文。
+    roots:
+      zjnote/rag/: ""
+    data: {}
+    deps: [core, llm, reading]
+    external:
+      required:
+        - "pdfplumber>=0.11"
+      optional: {}
+    vendored:                # 与主仓 qa/resource.py 逐字节一致（仅换位置）
+      zjnote/qa/resource.py: _compat/resource.py
+    patches: []
+    allow_upward: []
+    api:
+      - "labs_rag.index: build(settings, workers=) / index_document(settings, doc_id) / LAYOUT_VERSION"
+      - "labs_rag.retrieve: 检索（FTS + 向量 + 融合）"
+      - "labs_rag.answer: 带引用的回答"
+      - "labs_rag.verify: 引用落地自检"
+      - "labs_rag.history: 问答历史"
+    quickstart: |
+      ```python
+      import os
+      os.environ["ZJNOTE_HOME"] = "/path/to/your/library"
+      from labs_core.config import load_settings
+      from labs_rag import index, retrieve
+
+      s = load_settings()
+      index.build(s, workers=2)                   # 建/增量更新索引
+      hits = retrieve.search(s, "paged attention", k=5)
+      for h in hits:
+          print(round(h["score"], 3), h["doc_id"], h["page"])
+      ```
+    selftest: |
+      import tempfile, pathlib
+      from labs_core.config import load_settings
+      from labs_rag import index as R
+      with tempfile.TemporaryDirectory() as td:
+          s = load_settings(root=pathlib.Path(td)); s.ensure_dirs()
+          print(f"  LAYOUT_VERSION={R.LAYOUT_VERSION} 接口={[x for x in dir(R) if x.islower() and not x.startswith('_')][:6]}")
+
+  - name: survey
+    pkg: labs_survey
+    title: "文献调研流水线（切片 / 大纲 / 编译 / 合并 / 对比）"
+    summary: >-
+      以库内语料做主题切片 → 大纲 → 分节编译 → 合并去重 → 多版本对比。
+      切片支持 churn 追踪（新论文入片、旧片失效），中间产物可复现。
+    roots:
+      zjnote/survey/: ""
+      zjnote/ingest/classify.py: classify.py
+      zjnote/collect.py: collect.py
+    data: {}
+    deps: [core, llm, taxonomy]
+    external:
+      required: []
+      optional: {}
+    patches: []
+    allow_upward: []
+    api:
+      - "labs_survey.slices: 主题切片（建片/入片/churn）"
+      - "labs_survey.outline / outline_store: 大纲生成与持久化"
+      - "labs_survey.compile: 分节编译（LLM）"
+      - "labs_survey.merge: 合并/去重/引用对齐"
+      - "labs_survey.compare: 多版本差异对比"
+      - "labs_survey.classify / collect: 门类归并、语料收集"
+    quickstart: |
+      ```python
+      import os
+      os.environ["ZJNOTE_HOME"] = "/path/to/your/library"
+      from labs_core.config import load_settings
+      from labs_survey import slices, outline
+
+      s = load_settings()
+      sl = slices.build(s, topic="paged attention", max_docs=20)
+      print(len(sl["doc_ids"]), "篇入选")
+      ol = outline.make(s, sl)
+      print(ol["title"])
+      ```
+    selftest: |
+      import tempfile, pathlib
+      from labs_core.config import load_settings
+      from labs_survey import merge as M
+      with tempfile.TemporaryDirectory() as td:
+          load_settings(root=pathlib.Path(td))
+          print(f"  merge 接口={[x for x in dir(M) if x.islower() and not x.startswith('_')][:8]}")
+
+  - name: ingest
+    pkg: labs_ingest
+    title: "入库流水线（元数据核验 / 笔记生成 / 四桶 / 修复）"
+    summary: >-
+      从乱名 PDF/ZIP/Zotero 导出到"可检索的库内文档"：文件名解析、元数据核验
+      （Crossref/arXiv）、作者与标题清洗、笔记生成、分桶落盘、去重与修复。含用户笔记同步。
+    roots:
+      zjnote/ingest/: ""
+      zjnote/notes/: notes/
+    data: {}
+    deps: [core, llm, reading, rag, taxonomy, survey, bibverify]
+    external:
+      required:
+        - "pdfplumber>=0.11"
+        - "requests>=2.31"
+      optional:
+        pyyaml: ["PyYAML>=6"]
+    patches: []
+    allow_upward: []
+    api:
+      - "labs_ingest.import_: import_pdf(settings, pdf, domain=, note=) / import_arxiv(settings, arxiv_id) / ingest_warnings(meta)"
+      - "labs_ingest.bibverify: DOI/arXiv/Crossref 元数据核验"
+      - "labs_ingest.authors / titlefix: 作者与标题清洗"
+      - "labs_ingest.notes_gen: 阅读笔记生成"
+      - "labs_ingest.repair / rehome / remove: 库内修复与搬家"
+      - "labs_ingest.notes: 用户笔记 service（excerpt/note 双向同步）"
+    quickstart: |
+      ```python
+      import os
+      os.environ["ZJNOTE_HOME"] = "/path/to/your/library"
+      from labs_core.config import load_settings
+      from labs_ingest import import_ as ingest
+
+      s = load_settings()
+      r = ingest.import_pdf(s, "/tmp/some-paper.pdf", domain="ml.serving")
+      print(r.get("doc_id"), r.get("title", {}).get("value") if isinstance(r.get("title"), dict) else r.get("title"))
+      ```
+    selftest: |
+      from labs_ingest import import_ as I, zotero
+      print(f"  import_ 接口={[x for x in dir(I) if x.islower() and not x.startswith('_')][:6]}")
+      print(f"  zotero 接口={[x for x in dir(zotero) if x.islower() and not x.startswith('_')][:4]}")
+
+  - name: bibverify
+    pkg: labs_bibverify
+    title: "元数据核验（DOI/arXiv/Crossref 交叉核验 + 标题与作者清洗）"
+    summary: >-
+      入库前的"元数据可信度"层：标题相似度与碎裂判定、作者姓名对齐与匹配强度、
+      DOI 语法与 arXiv 号归一、以及 arXiv/Crossref 记录的直接解析（纯函数，离线可测）。
+      联网核验（Crossref/arXiv API）自带缓存与退避重试，缺网时降级为"仅语法校验"。
+    roots:
+      zjnote/ingest/bibverify.py: bibverify.py
+      zjnote/ingest/titlefix.py: titlefix.py
+      zjnote/ingest/authors.py: authors.py
+      zjnote/ingest/arxivmeta.py: arxivmeta.py
+    data: {}
+    deps: [core]
+    external:
+      required: ["pdfplumber>=0.11", "requests>=2.31"]
+      optional: {}
+    patches: []
+    allow_upward:
+      - from: zjnote.ingest.authors
+        to: zjnote.reading.pdfsrc
+        why: "PDF 词级兜底抽作者；try/except 包裹，未装 labs-reading 时退回 pdfplumber 文本层"
+      - from: zjnote.ingest.authors
+        to: zjnote.ingest.authors_llm
+        why: "可选 VLM 复核（authors_llm 本就不在主仓内，缺了就是跳过）"
+    api:
+      - "labs_bibverify.bibverify: norm_title / title_sim / person_key / authors_match / doi_syntax_ok / doi_from_text / is_arxiv_doi"
+      - "labs_bibverify.bibverify: verify_document（联网核验；断网时降级为语法校验）"
+      - "labs_bibverify.titlefix: looks_garbled / sane_meta_title / extract_title / best_title"
+      - "labs_bibverify.authors: extract_authors（三级来源标注 pdf-meta → xmp → pdf-text）"
+      - "labs_bibverify.arxivmeta: parse_arxiv_api / parse_arxiv_abs_html（纯解析）"
+    quickstart: |
+      ```python
+      from labs_bibverify import bibverify as BV, arxivmeta, titlefix
+
+      print(BV.doi_syntax_ok("10.1145/1234567.7654321"))     # True
+      print(BV.title_sim("Paged Attention for LLM Serving",
+                         "PagedAttention: Efficient Memory Management"))  # 0~1
+      print(BV.authors_match(["Wei Zhang", "Ana Silva"], ["Wei Zhang", "A. Silva"]))
+      print(arxivmeta.parse_arxiv_api(xml_text)["title"])
+      print(titlefix.looks_garbled("E S O L L M"), titlefix.sane_meta_title("Microsoft Word - x.doc"))
+      ```
+    selftest: |
+      from labs_bibverify import bibverify as BV, titlefix as TF
+      xml = ('<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>T</title>'
+             '<summary>S</summary><author><name>N</name></author>'
+             '<published>2024-05-17T00:00:00Z</published></entry></feed>')
+      from labs_bibverify import arxivmeta as AM
+      r = AM.parse_arxiv_api(xml)
+      print(f"  arXiv 解析={r.get('title')!r} 年份={r.get('year')} DOI 语法={BV.doi_syntax_ok('10.1/x')}")
+      assert r.get("title") == "T" and r.get("year") == 2024
+      assert TF.looks_garbled("E S O L L M") is True
+
+  - name: recommend
+    pkg: labs_recommend
+    title: "每日推荐（兴趣画像 / 经典文献 / 排序）"
+    summary: >-
+      从库内阅读行为建兴趣画像，结合领域经典清单与检索召回排序，
+      产出"今天读什么"（可解释：命中关键词/门类/新鲜度各占多少）。
+    roots:
+      zjnote/recommend/: ""
+    data: {}
+    deps: [core, llm, rag, taxonomy]
+    external:
+      required: []
+      optional: {}
+    patches: []
+    allow_upward: []
+    api:
+      - "labs_recommend.profile: upsert / list_entries / effective / infer_from_activity（兴趣画像）"
+      - "labs_recommend.classics: 领域经典清单"
+      - "labs_recommend.fetch: 候选抓取（arXiv/库内）"
+      - "labs_recommend.rank: run_daily(settings, limit=) / history / get_run / due_info"
+    quickstart: |
+      ```python
+      import os
+      os.environ["ZJNOTE_HOME"] = "/path/to/your/library"
+      from labs_core.config import load_settings
+      from labs_recommend import profile, rank
+
+      s = load_settings()
+      prof = profile.effective(s)                       # 现画像（关键词/门类/作者）
+      run = rank.run_daily(s, limit=5, use_web=False)    # 只在库内候选上排序，不联网
+      print(prof.keys(), len(run.get("items") or []))
+      ```
+    selftest: |
+      from labs_recommend import rank
+      print(f"  rank 接口={[x for x in dir(rank) if x.islower() and not x.startswith('_')][:8]}")

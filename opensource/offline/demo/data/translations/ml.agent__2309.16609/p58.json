@@ -1,0 +1,552 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 58,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.143,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.143,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 4,
+   "char_start": 0,
+   "char_end": 287,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.1087,
+    "x1": 0.7389,
+    "y1": 0.1829
+   },
+   "size": 9.0,
+   "source": "There is an error in your code: In this line of code if node. right : tmp.append(node. left ), you should be adding the right child node to the tmp list, but you wrote node. left instead, so only the left child node will be added to the tmp list. The correct code should be node. right .",
+   "target": "你的代码中有一个错误：在这行代码中 if node.\nright : tmp.append(node.\nleft )，你应该把右子节点加入 tmp 列表，但你写成了 node.\nleft，因此只有左子节点会被加入 tmp 列表。\n正确的代码应为 node.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "There is an error in your code: In this line of code if node.",
+     "target": "你的代码中有一个错误：在这行代码中 if node.",
+     "from": 0,
+     "to": 61,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1087,
+       "x1": 0.5315,
+       "y1": 0.12
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1337,
+       "x1": 0.7096,
+       "y1": 0.1451
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "right : tmp.append(node.",
+     "target": "right : tmp.append(node.",
+     "from": 62,
+     "to": 86,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.7154,
+       "y0": 0.1337,
+       "x1": 0.7388,
+       "y1": 0.1451
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1464,
+       "x1": 0.461,
+       "y1": 0.1577
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "left ), you should be adding the right child node to the tmp list, but you wrote node.",
+     "target": "left )，你应该把右子节点加入 tmp 列表，但你写成了 node.",
+     "from": 87,
+     "to": 173,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.4667,
+       "y0": 0.1464,
+       "x1": 0.7388,
+       "y1": 0.1577
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.159,
+       "x1": 0.5631,
+       "y1": 0.1703
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "left instead, so only the left child node will be added to the tmp list.",
+     "target": "left，因此只有左子节点会被加入 tmp 列表。",
+     "from": 174,
+     "to": 246,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.5688,
+       "y0": 0.159,
+       "x1": 0.7389,
+       "y1": 0.1703
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1716,
+       "x1": 0.5866,
+       "y1": 0.1829
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "The correct code should be node.",
+     "target": "正确的代码应为 node.",
+     "from": 247,
+     "to": 279,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.5923,
+       "y0": 0.1716,
+       "x1": 0.6378,
+       "y1": 0.1829
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 5,
+   "line_to": 22,
+   "char_start": 288,
+   "char_end": 925,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.1966,
+    "x1": 0.7389,
+    "y1": 0.4345
+   },
+   "size": 9.0,
+   "source": "The correct code is as follows: def maxDepth(self, root : TreeNode) − > int: if node. left : tmp.append(node. left ) if node. right : tmp.append(node. right ) queue = tmp res += 1 return res The idea of this solution is: in each iteration, traverse all the nodes in the current level, and add all the nodes in the next level to the queue for the next iteration. So after each iteration, the depth res is increased by 1. Continue this process until the queue for traversal is empty, and the depth at that time is the maximum depth of the binary tree.",
+   "target": "正确的代码如下：def maxDepth(self, root : TreeNode) − > int: if node.\nleft : tmp.append(node.\nleft ) if node.\nright : tmp.append(node.\nright ) queue = tmp res += 1 return res 该解法的思路是：在每次迭代中，遍历当前层的所有节点，并将下一层的所有节点加入队列以供下一次迭代使用。\n因此每次迭代后，深度 res 增加 1。\n继续此过程，直到用于遍历的队列为空，此时的深度即为二叉树的最大深度。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The correct code is as follows: def maxDepth(self, root : TreeNode) − > int: if node.",
+     "target": "正确的代码如下：def maxDepth(self, root : TreeNode) − > int: if node.",
+     "from": 0,
+     "to": 85,
+     "line_from": 5,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1966,
+       "x1": 0.731,
+       "y1": 0.208
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.209,
+       "x1": 0.4647,
+       "y1": 0.2206
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.2847,
+       "x1": 0.6711,
+       "y1": 0.2961
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.2973,
+       "x1": 0.6843,
+       "y1": 0.3087
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.3099,
+       "x1": 0.4325,
+       "y1": 0.3212
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "left : tmp.append(node.",
+     "target": "left : tmp.append(node.",
+     "from": 86,
+     "to": 109,
+     "line_from": 14,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.4394,
+       "y0": 0.3099,
+       "x1": 0.4875,
+       "y1": 0.3212
+      },
+      {
+       "x0": 0.4133,
+       "y0": 0.3225,
+       "x1": 0.4658,
+       "y1": 0.3338
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.335,
+       "x1": 0.4214,
+       "y1": 0.3464
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "left ) if node.",
+     "target": "left ) if node.",
+     "from": 110,
+     "to": 125,
+     "line_from": 16,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.4278,
+       "y0": 0.335,
+       "x1": 0.4472,
+       "y1": 0.3464
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3602,
+       "x1": 0.413,
+       "y1": 0.3716
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "right : tmp.append(node.",
+     "target": "right : tmp.append(node.",
+     "from": 126,
+     "to": 150,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.4185,
+       "y0": 0.3602,
+       "x1": 0.5488,
+       "y1": 0.3716
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "right ) queue = tmp res += 1 return res The idea of this solution is: in each iteration, traverse all the nodes in the current level, and add all the nodes in the next level to the queue for the next iteration.",
+     "target": "right ) queue = tmp res += 1 return res 该解法的思路是：在每次迭代中，遍历当前层的所有节点，并将下一层的所有节点加入队列以供下一次迭代使用。",
+     "from": 151,
+     "to": 361,
+     "line_from": 17,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.5542,
+       "y0": 0.3602,
+       "x1": 0.7389,
+       "y1": 0.3716
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3728,
+       "x1": 0.7388,
+       "y1": 0.3841
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3854,
+       "x1": 0.7388,
+       "y1": 0.3967
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.398,
+       "x1": 0.5489,
+       "y1": 0.4093
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "So after each iteration, the depth res is increased by 1.",
+     "target": "因此每次迭代后，深度 res 增加 1。",
+     "from": 362,
+     "to": 419,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.5547,
+       "y0": 0.398,
+       "x1": 0.7388,
+       "y1": 0.4093
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4106,
+       "x1": 0.4979,
+       "y1": 0.4219
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Continue this process until the queue for traversal is empty, and the depth at that time is the maximum depth of the binary tree.",
+     "target": "继续此过程，直到用于遍历的队列为空，此时的深度即为二叉树的最大深度。",
+     "from": 420,
+     "to": 549,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.5039,
+       "y0": 0.4106,
+       "x1": 0.7388,
+       "y1": 0.4219
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4231,
+       "x1": 0.42,
+       "y1": 0.4345
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 7,
+   "line_to": 11,
+   "char_start": 365,
+   "char_end": 452,
+   "rect": {
+    "x0": 0.3826,
+    "y0": 0.2218,
+    "x1": 0.5303,
+    "y1": 0.2835
+   },
+   "size": 9.0,
+   "source": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue:",
+   "target": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue:",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue:",
+     "target": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue:",
+     "from": 0,
+     "to": 87,
+     "line_from": 7,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.3847,
+       "y0": 0.2218,
+       "x1": 0.5218,
+       "y1": 0.2332
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.2344,
+       "x1": 0.5284,
+       "y1": 0.2458
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.247,
+       "x1": 0.4615,
+       "y1": 0.2584
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.2596,
+       "x1": 0.463,
+       "y1": 0.2709
+      },
+      {
+       "x0": 0.4126,
+       "y0": 0.2721,
+       "x1": 0.5303,
+       "y1": 0.2835
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "line_from": 23,
+   "line_to": 23,
+   "char_start": 926,
+   "char_end": 958,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.4587,
+    "x1": 0.4582,
+    "y1": 0.4713
+   },
+   "role": "junk",
+   "source": "A.3 ANALYSIS OF CODE INTERPRETER",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 24,
+   "line_to": 26,
+   "char_start": 959,
+   "char_end": 1140,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4846,
+    "x1": 0.8239,
+    "y1": 0.5249
+   },
+   "size": 10.0,
+   "source": "Here we provide a case of comparison between CODE LLA MA and QWEN -CHAT. This case demonstrates the advantages of QWEN -CHAT in processing tabular data and performing complex tasks.",
+   "target": "这里我们提供一个 CODE LLA MA 与 QWEN -CHAT 的对比案例。\n该案例展示了 QWEN -CHAT 在处理表格数据和执行复杂任务方面的优势。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Here we provide a case of comparison between CODE LLA MA and QWEN -CHAT.",
+     "target": "这里我们提供一个 CODE LLA MA 与 QWEN -CHAT 的对比案例。",
+     "from": 0,
+     "to": 72,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4846,
+       "x1": 0.7446,
+       "y1": 0.4972
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This case demonstrates the advantages of QWEN -CHAT in processing tabular data and performing complex tasks.",
+     "target": "该案例展示了 QWEN -CHAT 在处理表格数据和执行复杂任务方面的优势。",
+     "from": 73,
+     "to": 181,
+     "line_from": 24,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.7525,
+       "y0": 0.4846,
+       "x1": 0.8235,
+       "y1": 0.4972
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4985,
+       "x1": 0.8239,
+       "y1": 0.511
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5123,
+       "x1": 0.2131,
+       "y1": 0.5249
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 5,
+  "translated": 4,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 15,
+  "sentences_translated": 15,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

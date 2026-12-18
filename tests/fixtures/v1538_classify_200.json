@@ -1,0 +1,6034 @@
+{
+"note": "v1.53.7 (commit c2780b7) baseline classify outputs on 200 deterministic titles; v1.53.8 must be byte-identical",
+"count": 200,
+"cases": [
+{
+"src": "topic:optics.cpo",
+"title": "optical interconnect optical interconnects co-packaged optics",
+"expect": {
+"topic": "optics.cpo",
+"topics": [
+"optics.cpo"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "classified",
+"confidence": 0.847,
+"candidates": [
+{
+"topic": "optics.cpo",
+"name": "光互连与共封装光学",
+"score": 12.7
+},
+{
+"topic": "net.protocol",
+"name": "传输协议与拥塞控制",
+"score": 2.0
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:optics.transmission",
+"title": "pam4 pam-4 imdd",
+"expect": {
+"topic": "optics.transmission",
+"topics": [
+"optics.transmission"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "classified",
+"confidence": 0.952,
+"candidates": [
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 6.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:optics.switching",
+"title": "optical switch optical switching ocs",
+"expect": {
+"topic": "optics.switching",
+"topics": [
+"optics.switching"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "classified",
+"confidence": 0.754,
+"candidates": [
+{
+"topic": "optics.switching",
+"name": "光交换与光网络",
+"score": 9.5
+},
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 2.8
+},
+{
+"topic": "net.optical-dcn",
+"name": "光交换数据中心与拓扑",
+"score": 2.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:optics.fiber",
+"title": "hollow core hollow-core anti-resonant",
+"expect": {
+"topic": "optics.fiber",
+"topics": [
+"optics.fiber"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "classified",
+"confidence": 0.96,
+"candidates": [
+{
+"topic": "optics.fiber",
+"name": "光纤与空芯光纤",
+"score": 7.2
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:optics.silicon-photonics",
+"title": "silicon photonics silicon photonic microring",
+"expect": {
+"topic": "optics.silicon-photonics",
+"topics": [
+"optics.silicon-photonics"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "classified",
+"confidence": 0.801,
+"candidates": [
+{
+"topic": "optics.silicon-photonics",
+"name": "硅基光子集成器件",
+"score": 10.78
+},
+{
+"topic": "optics.cpo",
+"name": "光互连与共封装光学",
+"score": 2.38
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 2.38
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:optics.coherent",
+"title": "coherent qam 16qam",
+"expect": {
+"topic": "optics.coherent",
+"topics": [
+"optics.coherent"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "classified",
+"confidence": 0.952,
+"candidates": [
+{
+"topic": "optics.coherent",
+"name": "相干光通信与DSP",
+"score": 6.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:optics.free-space",
+"title": "free-space free space fso",
+"expect": {
+"topic": "optics.free-space",
+"topics": [
+"optics.free-space"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "classified",
+"confidence": 0.96,
+"candidates": [
+{
+"topic": "optics.free-space",
+"name": "自由空间与无线光通信",
+"score": 7.2
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:optics.sensing",
+"title": "fiber sensing fibre sensing distributed acoustic",
+"expect": {
+"topic": null,
+"topics": [
+"optics.sensing"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "pending_topic",
+"confidence": 0.536,
+"candidates": [
+{
+"topic": "optics.sensing",
+"name": "光纤传感与分布式感知",
+"score": 9.6
+},
+{
+"topic": "optics.fiber",
+"name": "光纤与空芯光纤",
+"score": 8.0
+},
+{
+"topic": "ee.analog-ic",
+"name": "模拟与混合信号集成电路",
+"score": 2.8
+}
+],
+"reason": "方向不确定（0.54 < 0.55），先挂到光电子学"
+}
+},
+{
+"src": "topic:optics.quantum",
+"title": "quantum key key distribution qkd",
+"expect": {
+"topic": "optics.quantum",
+"topics": [
+"optics.quantum"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "classified",
+"confidence": 0.857,
+"candidates": [
+{
+"topic": "optics.quantum",
+"name": "光量子通信与QKD",
+"score": 8.4
+},
+{
+"topic": "qic.qubit",
+"name": "超导与硅基量子比特",
+"score": 1.1
+},
+{
+"topic": "qic.circuit",
+"name": "量子算法与误差缓解",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.microdevices",
+"title": "nanoelectronics nanowire nanotube",
+"expect": {
+"topic": "ee.microdevices",
+"topics": [
+"ee.microdevices"
+],
+"discipline": "electronics",
+"field": "microdevices",
+"status": "classified",
+"confidence": 0.757,
+"candidates": [
+{
+"topic": "ee.microdevices",
+"name": "微纳电子器件与集成",
+"score": 8.4
+},
+{
+"topic": "ee.mems",
+"name": "微机电系统与传感器",
+"score": 2.4
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.mems",
+"title": "mems nems microelectromechanical",
+"expect": {
+"topic": "ee.mems",
+"topics": [
+"ee.mems"
+],
+"discipline": "electronics",
+"field": "microdevices",
+"status": "classified",
+"confidence": 0.952,
+"candidates": [
+{
+"topic": "ee.mems",
+"name": "微机电系统与传感器",
+"score": 6.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.power-devices",
+"title": "power semiconductor power device mosfet",
+"expect": {
+"topic": "ee.power-devices",
+"topics": [
+"ee.power-devices"
+],
+"discipline": "electronics",
+"field": "semiconductor_devices",
+"status": "classified",
+"confidence": 0.852,
+"candidates": [
+{
+"topic": "ee.power-devices",
+"name": "功率半导体器件",
+"score": 9.8
+},
+{
+"topic": "ee.widebandgap",
+"name": "宽禁带与化合物半导体",
+"score": 1.4
+},
+{
+"topic": "phys.applied",
+"name": "器件物理与实验测量",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.widebandgap",
+"title": "wide bandgap wide-bandgap compound semiconductor",
+"expect": {
+"topic": "ee.widebandgap",
+"topics": [
+"ee.widebandgap"
+],
+"discipline": "electronics",
+"field": "semiconductor_devices",
+"status": "classified",
+"confidence": 0.6,
+"candidates": [
+{
+"topic": "ee.widebandgap",
+"name": "宽禁带与化合物半导体",
+"score": 8.7
+},
+{
+"topic": "ee.power-devices",
+"name": "功率半导体器件",
+"score": 5.5
+},
+{
+"topic": "phys.condensed",
+"name": "关联电子与超导",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.analog-ic",
+"title": "analog circuit analog ic mixed-signal",
+"expect": {
+"topic": "ee.analog-ic",
+"topics": [
+"ee.analog-ic"
+],
+"discipline": "electronics",
+"field": "circuits",
+"status": "classified",
+"confidence": 0.86,
+"candidates": [
+{
+"topic": "ee.analog-ic",
+"name": "模拟与混合信号集成电路",
+"score": 9.68
+},
+{
+"topic": "ee.rf-circuit",
+"name": "射频与毫米波电路",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.rf-circuit",
+"title": "rf circuit mmwave millimeter wave",
+"expect": {
+"topic": "ee.rf-circuit",
+"topics": [
+"ee.rf-circuit"
+],
+"discipline": "electronics",
+"field": "circuits",
+"status": "classified",
+"confidence": 0.966,
+"candidates": [
+{
+"topic": "ee.rf-circuit",
+"name": "射频与毫米波电路",
+"score": 8.4
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.display",
+"title": "oled micro-led microled",
+"expect": {
+"topic": "ee.display",
+"topics": [
+"ee.display"
+],
+"discipline": "electronics",
+"field": "display_tech",
+"status": "classified",
+"confidence": 0.8,
+"candidates": [
+{
+"topic": "ee.display",
+"name": "显示器件与微显示",
+"score": 7.6
+},
+{
+"topic": "ee.image-sensor",
+"name": "图像传感器与探测阵列",
+"score": 1.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.image-sensor",
+"title": "cmos image sensor image sensor photodetector array",
+"expect": {
+"topic": "ee.image-sensor",
+"topics": [
+"ee.image-sensor"
+],
+"discipline": "electronics",
+"field": "display_tech",
+"status": "classified",
+"confidence": 0.827,
+"candidates": [
+{
+"topic": "ee.image-sensor",
+"name": "图像传感器与探测阵列",
+"score": 17.34
+},
+{
+"topic": "ee.display",
+"name": "显示器件与微显示",
+"score": 3.34
+},
+{
+"topic": "optics.silicon-photonics",
+"name": "硅基光子集成器件",
+"score": 3.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.machines",
+"title": "electrical machine electric machine induction motor",
+"expect": {
+"topic": "ee.machines",
+"topics": [
+"ee.machines"
+],
+"discipline": "electrical",
+"field": "machines",
+"status": "classified",
+"confidence": 0.791,
+"candidates": [
+{
+"topic": "ee.machines",
+"name": "电机设计与电磁分析",
+"score": 12.64
+},
+{
+"topic": "ee.drives",
+"name": "电机驱动与调速",
+"score": 3.04
+},
+{
+"topic": "ee.powerelec",
+"name": "电力电子变换器",
+"score": 3.04
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.drives",
+"title": "motor drive variable speed drive field oriented control",
+"expect": {
+"topic": "ee.drives",
+"topics": [
+"ee.drives"
+],
+"discipline": "electrical",
+"field": "machines",
+"status": "classified",
+"confidence": 0.844,
+"candidates": [
+{
+"topic": "ee.drives",
+"name": "电机驱动与调速",
+"score": 12.48
+},
+{
+"topic": "ee.analog-ic",
+"name": "模拟与混合信号集成电路",
+"score": 2.0
+},
+{
+"topic": "ctrl.mpc",
+"name": "模型预测与最优控制",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.powerelec",
+"title": "power electronics dc-dc converter dc/ac inverter",
+"expect": {
+"topic": "ee.powerelec",
+"topics": [
+"ee.powerelec"
+],
+"discipline": "electrical",
+"field": "machines",
+"status": "classified",
+"confidence": 0.906,
+"candidates": [
+{
+"topic": "ee.powerelec",
+"name": "电力电子变换器",
+"score": 10.38
+},
+{
+"topic": "ee.machines",
+"name": "电机设计与电磁分析",
+"score": 0.78
+},
+{
+"topic": "ee.drives",
+"name": "电机驱动与调速",
+"score": 0.78
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.high-voltage",
+"title": "high voltage insulation partial discharge",
+"expect": {
+"topic": "ee.high-voltage",
+"topics": [
+"ee.high-voltage"
+],
+"discipline": "electrical",
+"field": "machines",
+"status": "classified",
+"confidence": 0.794,
+"candidates": [
+{
+"topic": "ee.high-voltage",
+"name": "高电压与绝缘技术",
+"score": 8.88
+},
+{
+"topic": "proc.etch",
+"name": "刻蚀与薄膜沉积工艺",
+"score": 2.0
+},
+{
+"topic": "comm.iot",
+"name": "物联网与低功耗广域网",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.grid-connection",
+"title": "grid connection grid-connected grid code",
+"expect": {
+"topic": "ee.grid-connection",
+"topics": [
+"ee.grid-connection"
+],
+"discipline": "electrical",
+"field": "machines",
+"status": "classified",
+"confidence": 0.919,
+"candidates": [
+{
+"topic": "ee.grid-connection",
+"name": "并网与电能质量",
+"score": 8.88
+},
+{
+"topic": "ee.machines",
+"name": "电机设计与电磁分析",
+"score": 0.48
+},
+{
+"topic": "ee.drives",
+"name": "电机驱动与调速",
+"score": 0.48
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.power-ops",
+"title": "optimal power flow power flow unit commitment",
+"expect": {
+"topic": "ee.power-ops",
+"topics": [
+"ee.power-ops"
+],
+"discipline": "electrical",
+"field": "power_systems_app",
+"status": "classified",
+"confidence": 0.736,
+"candidates": [
+{
+"topic": "ee.power-ops",
+"name": "电力系统调度与潮流分析",
+"score": 13.36
+},
+{
+"topic": "ee.analog-ic",
+"name": "模拟与混合信号集成电路",
+"score": 4.48
+},
+{
+"topic": "ee.protection",
+"name": "继电保护与稳定控制",
+"score": 2.56
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ee.protection",
+"title": "protective relay relay protection differential protection",
+"expect": {
+"topic": "ee.protection",
+"topics": [
+"ee.protection"
+],
+"discipline": "electrical",
+"field": "power_systems_app",
+"status": "classified",
+"confidence": 0.873,
+"candidates": [
+{
+"topic": "ee.protection",
+"name": "继电保护与稳定控制",
+"score": 10.88
+},
+{
+"topic": "ee.power-ops",
+"name": "电力系统调度与潮流分析",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:fer.fe-hfo2",
+"title": "ferroelectric hfo2 hafnium oxide",
+"expect": {
+"topic": "fer.fe-hfo2",
+"topics": [
+"fer.fe-hfo2"
+],
+"discipline": "microelectronics",
+"field": "ferroelectric",
+"status": "classified",
+"confidence": 0.805,
+"candidates": [
+{
+"topic": "fer.fe-hfo2",
+"name": "HfO2基铁电与负电容晶体管",
+"score": 9.1
+},
+{
+"topic": "fer.fe-perovskite",
+"name": "钙钛矿铁电与畴动力学",
+"score": 1.9
+},
+{
+"topic": "mem.rram",
+"name": "阻变存储与忆阻器",
+"score": 1.9
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:fer.fe-perovskite",
+"title": "pzt batio3 perovskite ferroelectric",
+"expect": {
+"topic": "fer.fe-perovskite",
+"topics": [
+"fer.fe-perovskite"
+],
+"discipline": "microelectronics",
+"field": "ferroelectric",
+"status": "classified",
+"confidence": 0.664,
+"candidates": [
+{
+"topic": "fer.fe-perovskite",
+"name": "钙钛矿铁电与畴动力学",
+"score": 9.9
+},
+{
+"topic": "fer.fe-hfo2",
+"name": "HfO2基铁电与负电容晶体管",
+"score": 4.7
+},
+{
+"topic": "mem.rram",
+"name": "阻变存储与忆阻器",
+"score": 2.7
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mem.rram",
+"title": "rram reram resistive switching",
+"expect": {
+"topic": "mem.rram",
+"topics": [
+"mem.rram"
+],
+"discipline": "microelectronics",
+"field": "ferroelectric",
+"status": "classified",
+"confidence": 0.732,
+"candidates": [
+{
+"topic": "mem.rram",
+"name": "阻变存储与忆阻器",
+"score": 8.48
+},
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 2.8
+},
+{
+"topic": "fer.fe-hfo2",
+"name": "HfO2基铁电与负电容晶体管",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mem.dram",
+"title": "dram sram edram",
+"expect": {
+"topic": "mem.dram",
+"topics": [
+"mem.dram"
+],
+"discipline": "microelectronics",
+"field": "memory_device",
+"status": "classified",
+"confidence": 0.744,
+"candidates": [
+{
+"topic": "mem.dram",
+"name": "DRAM与高速缓存电路",
+"score": 8.7
+},
+{
+"topic": "mem.nand",
+"name": "闪存与三维存储",
+"score": 2.7
+},
+{
+"topic": "mem.eemram",
+"name": "MRAM/PCM/CIM等新型存储",
+"score": 2.7
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mem.nand",
+"title": "nand flash 3d nand flash memory",
+"expect": {
+"topic": "mem.nand",
+"topics": [
+"mem.nand"
+],
+"discipline": "microelectronics",
+"field": "memory_device",
+"status": "classified",
+"confidence": 0.791,
+"candidates": [
+{
+"topic": "mem.nand",
+"name": "闪存与三维存储",
+"score": 12.64
+},
+{
+"topic": "mem.dram",
+"name": "DRAM与高速缓存电路",
+"score": 3.04
+},
+{
+"topic": "mem.eemram",
+"name": "MRAM/PCM/CIM等新型存储",
+"score": 3.04
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mem.eemram",
+"title": "mram stt-mram phase change memory",
+"expect": {
+"topic": "mem.eemram",
+"topics": [
+"mem.eemram"
+],
+"discipline": "microelectronics",
+"field": "memory_device",
+"status": "classified",
+"confidence": 0.893,
+"candidates": [
+{
+"topic": "mem.eemram",
+"name": "MRAM/PCM/CIM等新型存储",
+"score": 9.2
+},
+{
+"topic": "mem.dram",
+"name": "DRAM与高速缓存电路",
+"score": 0.8
+},
+{
+"topic": "mem.nand",
+"name": "闪存与三维存储",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:dev.physics",
+"title": "device simulation tcad drift diffusion",
+"expect": {
+"topic": "dev.physics",
+"topics": [
+"dev.physics"
+],
+"discipline": "microelectronics",
+"field": "device_physics",
+"status": "classified",
+"confidence": 0.763,
+"candidates": [
+{
+"topic": "dev.physics",
+"name": "半导体器件物理与仿真",
+"score": 11.76
+},
+{
+"topic": "dev.quantum-transport",
+"name": "量子输运与低维结构",
+"score": 3.36
+},
+{
+"topic": "phys.plasma",
+"name": "等离子体物理与聚变",
+"score": 2.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:dev.quantum-transport",
+"title": "quantum transport quantum hall topological insulator",
+"expect": {
+"topic": "dev.quantum-transport",
+"topics": [
+"dev.quantum-transport"
+],
+"discipline": "microelectronics",
+"field": "device_physics",
+"status": "classified",
+"confidence": 0.695,
+"candidates": [
+{
+"topic": "dev.quantum-transport",
+"name": "量子输运与低维结构",
+"score": 10.88
+},
+{
+"topic": "dev.physics",
+"name": "半导体器件物理与仿真",
+"score": 4.48
+},
+{
+"topic": "phys.topological",
+"name": "拓扑物态与输运",
+"score": 3.5
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:fab.characterization",
+"title": "nanofabrication electron beam lithography focused ion beam",
+"expect": {
+"topic": "fab.characterization",
+"topics": [
+"fab.characterization"
+],
+"discipline": "microelectronics",
+"field": "nanofab",
+"status": "classified",
+"confidence": 0.664,
+"candidates": [
+{
+"topic": "fab.characterization",
+"name": "微纳加工与表征技术",
+"score": 15.42
+},
+{
+"topic": "proc.litho",
+"name": "光刻与图形化工艺",
+"score": 7.5
+},
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:proc.litho",
+"title": "lithography euv lithography photoresist",
+"expect": {
+"topic": "proc.litho",
+"topics": [
+"proc.litho"
+],
+"discipline": "microelectronics",
+"field": "process",
+"status": "classified",
+"confidence": 0.805,
+"candidates": [
+{
+"topic": "proc.litho",
+"name": "光刻与图形化工艺",
+"score": 9.1
+},
+{
+"topic": "proc.etch",
+"name": "刻蚀与薄膜沉积工艺",
+"score": 1.9
+},
+{
+"topic": "proc.defect",
+"name": "工艺缺陷与器件可靠性",
+"score": 1.9
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:proc.etch",
+"title": "etching reactive ion etching plasma etch",
+"expect": {
+"topic": "proc.etch",
+"topics": [
+"proc.etch"
+],
+"discipline": "microelectronics",
+"field": "process",
+"status": "classified",
+"confidence": 0.754,
+"candidates": [
+{
+"topic": "proc.etch",
+"name": "刻蚀与薄膜沉积工艺",
+"score": 10.4
+},
+{
+"topic": "phys.plasma",
+"name": "等离子体物理与聚变",
+"score": 3.1
+},
+{
+"topic": "phys.nuclear",
+"name": "核物理与粒子加速器",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:proc.defect",
+"title": "defect density reliability bias temperature instability",
+"expect": {
+"topic": "proc.defect",
+"topics": [
+"proc.defect"
+],
+"discipline": "microelectronics",
+"field": "process",
+"status": "classified",
+"confidence": 0.811,
+"candidates": [
+{
+"topic": "proc.defect",
+"name": "工艺缺陷与器件可靠性",
+"score": 9.9
+},
+{
+"topic": "net.reliability",
+"name": "集群可靠性与运维",
+"score": 2.0
+},
+{
+"topic": "ee.power-ops",
+"name": "电力系统调度与潮流分析",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:pkg.tsv",
+"title": "tsv through silicon via 2.5d",
+"expect": {
+"topic": "pkg.tsv",
+"topics": [
+"pkg.tsv"
+],
+"discipline": "microelectronics",
+"field": "packaging",
+"status": "classified",
+"confidence": 0.84,
+"candidates": [
+{
+"topic": "pkg.tsv",
+"name": "TSV与2.5D/3D集成",
+"score": 10.0
+},
+{
+"topic": "pkg.chiplet",
+"name": "Chiplet与异构集成",
+"score": 1.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:pkg.chiplet",
+"title": "chiplet chiplets heterogeneous integration",
+"expect": {
+"topic": "pkg.chiplet",
+"topics": [
+"pkg.chiplet"
+],
+"discipline": "microelectronics",
+"field": "packaging",
+"status": "classified",
+"confidence": 0.696,
+"candidates": [
+{
+"topic": "pkg.chiplet",
+"name": "Chiplet与异构集成",
+"score": 8.0
+},
+{
+"topic": "optics.silicon-photonics",
+"name": "硅基光子集成器件",
+"score": 3.2
+},
+{
+"topic": "hpc.heterogeneous",
+"name": "异构计算与可移植性",
+"score": 2.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:net.dc-network",
+"title": "datacenter network data center network data centre",
+"expect": {
+"topic": "net.dc-network",
+"topics": [
+"net.dc-network"
+],
+"discipline": "computer_science",
+"field": "networks",
+"status": "classified",
+"confidence": 0.867,
+"candidates": [
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 12.4
+},
+{
+"topic": "net.protocol",
+"name": "传输协议与拥塞控制",
+"score": 1.6
+},
+{
+"topic": "net.collective",
+"name": "集合通信与网络内计算",
+"score": 1.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:net.protocol",
+"title": "tcp transport protocol flow scheduling",
+"expect": {
+"topic": "net.protocol",
+"topics": [
+"net.protocol"
+],
+"discipline": "computer_science",
+"field": "networks",
+"status": "classified",
+"confidence": 0.683,
+"candidates": [
+{
+"topic": "net.protocol",
+"name": "传输协议与拥塞控制",
+"score": 8.4
+},
+{
+"topic": "comm.mac",
+"name": "MAC协议与资源调度",
+"score": 3.6
+},
+{
+"topic": "comm.iot",
+"name": "物联网与低功耗广域网",
+"score": 1.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:net.collective",
+"title": "collective collectives allreduce",
+"expect": {
+"topic": "net.collective",
+"topics": [
+"net.collective"
+],
+"discipline": "computer_science",
+"field": "networks",
+"status": "classified",
+"confidence": 0.952,
+"candidates": [
+{
+"topic": "net.collective",
+"name": "集合通信与网络内计算",
+"score": 6.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:net.optical-dcn",
+"title": "optical circuit switch ocs reconfigurable",
+"expect": {
+"topic": "net.optical-dcn",
+"topics": [
+"net.optical-dcn"
+],
+"discipline": "computer_science",
+"field": "networks",
+"status": "classified",
+"confidence": 0.73,
+"candidates": [
+{
+"topic": "net.optical-dcn",
+"name": "光交换数据中心与拓扑",
+"score": 9.2
+},
+{
+"topic": "optics.switching",
+"name": "光交换与光网络",
+"score": 3.1
+},
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 2.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:net.disaggregation",
+"title": "disaggregat disaggregation memory pooling",
+"expect": {
+"topic": "net.disaggregation",
+"topics": [
+"net.disaggregation"
+],
+"discipline": "computer_science",
+"field": "networks",
+"status": "classified",
+"confidence": 0.96,
+"candidates": [
+{
+"topic": "net.disaggregation",
+"name": "内存与资源解耦池化",
+"score": 7.2
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:net.reliability",
+"title": "reliability failure failures",
+"expect": {
+"topic": "net.reliability",
+"topics": [
+"net.reliability"
+],
+"discipline": "computer_science",
+"field": "networks",
+"status": "classified",
+"confidence": 0.698,
+"candidates": [
+{
+"topic": "net.reliability",
+"name": "集群可靠性与运维",
+"score": 6.0
+},
+{
+"topic": "proc.defect",
+"name": "工艺缺陷与器件可靠性",
+"score": 2.3
+},
+{
+"topic": "fer.fe-hfo2",
+"name": "HfO2基铁电与负电容晶体管",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ml.efficiency",
+"title": "efficiency efficient performance",
+"expect": {
+"topic": "ml.efficiency",
+"topics": [
+"ml.efficiency"
+],
+"discipline": "computer_science",
+"field": "machine_learning",
+"status": "classified",
+"confidence": 0.952,
+"candidates": [
+{
+"topic": "ml.efficiency",
+"name": "模型效率与系统",
+"score": 6.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ml.serving",
+"title": "serving inference llm serving",
+"expect": {
+"topic": "ml.serving",
+"topics": [
+"ml.serving"
+],
+"discipline": "computer_science",
+"field": "machine_learning",
+"status": "classified",
+"confidence": 0.822,
+"candidates": [
+{
+"topic": "ml.serving",
+"name": "LLM 推理服务与调度",
+"score": 8.8
+},
+{
+"topic": "ml.efficiency",
+"name": "模型效率与系统",
+"score": 1.6
+},
+{
+"topic": "ml.training",
+"name": "大模型训练系统",
+"score": 1.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ml.training",
+"title": "training distributed training pretraining",
+"expect": {
+"topic": "ml.training",
+"topics": [
+"ml.training"
+],
+"discipline": "computer_science",
+"field": "machine_learning",
+"status": "classified",
+"confidence": 0.879,
+"candidates": [
+{
+"topic": "ml.training",
+"name": "大模型训练系统",
+"score": 8.0
+},
+{
+"topic": "ml.efficiency",
+"name": "模型效率与系统",
+"score": 0.8
+},
+{
+"topic": "ml.serving",
+"name": "LLM 推理服务与调度",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ml.moe",
+"title": "mixture of experts mixture-of-experts mixture experts",
+"expect": {
+"topic": "ml.moe",
+"topics": [
+"ml.moe"
+],
+"discipline": "computer_science",
+"field": "machine_learning",
+"status": "classified",
+"confidence": 0.97,
+"candidates": [
+{
+"topic": "ml.moe",
+"name": "稀疏专家模型（MoE）",
+"score": 9.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ml.compression",
+"title": "quantization quantized int4",
+"expect": {
+"topic": "ml.compression",
+"topics": [
+"ml.compression"
+],
+"discipline": "computer_science",
+"field": "machine_learning",
+"status": "classified",
+"confidence": 0.952,
+"candidates": [
+{
+"topic": "ml.compression",
+"name": "量化压缩与稀疏化",
+"score": 6.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ml.attention",
+"title": "attention flash attention flashattention",
+"expect": {
+"topic": "ml.attention",
+"topics": [
+"ml.attention"
+],
+"discipline": "computer_science",
+"field": "machine_learning",
+"status": "classified",
+"confidence": 0.96,
+"candidates": [
+{
+"topic": "ml.attention",
+"name": "注意力与长上下文",
+"score": 7.2
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ml.agent",
+"title": "agent agents agentic",
+"expect": {
+"topic": "ml.agent",
+"topics": [
+"ml.agent"
+],
+"discipline": "computer_science",
+"field": "machine_learning",
+"status": "classified",
+"confidence": 0.723,
+"candidates": [
+{
+"topic": "ml.agent",
+"name": "智能体与工具使用",
+"score": 6.0
+},
+{
+"topic": "comm.iot",
+"name": "物联网与低功耗广域网",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ml.multimodal",
+"title": "multimodal multi-modal sensor fusion",
+"expect": {
+"topic": "ml.multimodal",
+"topics": [
+"ml.multimodal"
+],
+"discipline": "computer_science",
+"field": "machine_learning",
+"status": "classified",
+"confidence": 0.699,
+"candidates": [
+{
+"topic": "ml.multimodal",
+"name": "多模态与感知融合",
+"score": 7.2
+},
+{
+"topic": "phys.plasma",
+"name": "等离子体物理与聚变",
+"score": 2.8
+},
+{
+"topic": "phys.nuclear",
+"name": "核物理与粒子加速器",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ml.hardware",
+"title": "kernel kernels compiler",
+"expect": {
+"topic": "ml.hardware",
+"topics": [
+"ml.hardware"
+],
+"discipline": "computer_science",
+"field": "machine_learning",
+"status": "classified",
+"confidence": 0.708,
+"candidates": [
+{
+"topic": "ml.hardware",
+"name": "加速器内核与编译",
+"score": 6.3
+},
+{
+"topic": "net.collective",
+"name": "集合通信与网络内计算",
+"score": 2.3
+},
+{
+"topic": "hpc.heterogeneous",
+"name": "异构计算与可移植性",
+"score": 1.9
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:hpc.heterogeneous",
+"title": "portability performance portability kokkos",
+"expect": {
+"topic": "hpc.heterogeneous",
+"topics": [
+"hpc.heterogeneous"
+],
+"discipline": "computer_science",
+"field": "hpc",
+"status": "classified",
+"confidence": 0.758,
+"candidates": [
+{
+"topic": "hpc.heterogeneous",
+"name": "异构计算与可移植性",
+"score": 7.2
+},
+{
+"topic": "ml.efficiency",
+"name": "模型效率与系统",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sys.arch",
+"title": "microarchitecture cache coherence memory hierarchy",
+"expect": {
+"topic": "sys.arch",
+"topics": [
+"sys.arch"
+],
+"discipline": "computer_science",
+"field": "systems",
+"status": "classified",
+"confidence": 0.793,
+"candidates": [
+{
+"topic": "sys.arch",
+"name": "处理器微架构与存储层次",
+"score": 10.96
+},
+{
+"topic": "sys.os",
+"name": "操作系统与虚拟化",
+"score": 2.56
+},
+{
+"topic": "sys.storage",
+"name": "存储系统与文件系统",
+"score": 2.56
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sys.os",
+"title": "operating system kernel scheduler virtual machine",
+"expect": {
+"topic": "sys.os",
+"topics": [
+"sys.os"
+],
+"discipline": "computer_science",
+"field": "systems",
+"status": "classified",
+"confidence": 0.781,
+"candidates": [
+{
+"topic": "sys.os",
+"name": "操作系统与虚拟化",
+"score": 17.04
+},
+{
+"topic": "ml.hardware",
+"name": "加速器内核与编译",
+"score": 4.48
+},
+{
+"topic": "sys.arch",
+"name": "处理器微架构与存储层次",
+"score": 3.04
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sys.storage",
+"title": "storage system file system ssd",
+"expect": {
+"topic": "sys.storage",
+"topics": [
+"sys.storage"
+],
+"discipline": "computer_science",
+"field": "systems",
+"status": "classified",
+"confidence": 0.785,
+"candidates": [
+{
+"topic": "sys.storage",
+"name": "存储系统与文件系统",
+"score": 8.4
+},
+{
+"topic": "ml.agent",
+"name": "智能体与工具使用",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sec.crypto",
+"title": "cryptography encryption homomorphic encryption",
+"expect": {
+"topic": "sec.crypto",
+"topics": [
+"sec.crypto"
+],
+"discipline": "computer_science",
+"field": "security",
+"status": "classified",
+"confidence": 0.822,
+"candidates": [
+{
+"topic": "sec.crypto",
+"name": "密码学与安全协议",
+"score": 8.8
+},
+{
+"topic": "sec.systems",
+"name": "系统与硬件安全",
+"score": 1.6
+},
+{
+"topic": "sec.ai-security",
+"name": "AI安全与隐私保护",
+"score": 1.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sec.systems",
+"title": "side channel side-channel fault injection",
+"expect": {
+"topic": "sec.systems",
+"topics": [
+"sec.systems"
+],
+"discipline": "computer_science",
+"field": "security",
+"status": "classified",
+"confidence": 0.808,
+"candidates": [
+{
+"topic": "sec.systems",
+"name": "系统与硬件安全",
+"score": 9.68
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 2.0
+},
+{
+"topic": "net.reliability",
+"name": "集群可靠性与运维",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sec.ai-security",
+"title": "adversarial example prompt injection model extraction",
+"expect": {
+"topic": "sec.ai-security",
+"topics": [
+"sec.ai-security"
+],
+"discipline": "computer_science",
+"field": "security",
+"status": "classified",
+"confidence": 0.97,
+"candidates": [
+{
+"topic": "sec.ai-security",
+"name": "AI安全与隐私保护",
+"score": 9.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:db.query",
+"title": "query optimization query processing execution engine",
+"expect": {
+"topic": "db.query",
+"topics": [
+"db.query"
+],
+"discipline": "computer_science",
+"field": "data_management",
+"status": "classified",
+"confidence": 0.778,
+"candidates": [
+{
+"topic": "db.query",
+"name": "查询处理与优化",
+"score": 10.88
+},
+{
+"topic": "energy.engine",
+"name": "内燃机与动力传动",
+"score": 2.8
+},
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:db.transaction",
+"title": "transaction oltp concurrency control",
+"expect": {
+"topic": "db.transaction",
+"topics": [
+"db.transaction"
+],
+"discipline": "computer_science",
+"field": "data_management",
+"status": "classified",
+"confidence": 0.851,
+"candidates": [
+{
+"topic": "db.transaction",
+"name": "存储引擎与事务并发",
+"score": 8.0
+},
+{
+"topic": "ctrl.mpc",
+"name": "模型预测与最优控制",
+"score": 1.1
+},
+{
+"topic": "ctrl.robust",
+"name": "鲁棒与自适应控制",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:db.vector",
+"title": "vector database vector search ann search",
+"expect": {
+"topic": "db.vector",
+"topics": [
+"db.vector"
+],
+"discipline": "computer_science",
+"field": "data_management",
+"status": "classified",
+"confidence": 0.884,
+"candidates": [
+{
+"topic": "db.vector",
+"name": "向量数据库与检索",
+"score": 10.7
+},
+{
+"topic": "db.query",
+"name": "查询处理与优化",
+"score": 1.1
+},
+{
+"topic": "db.transaction",
+"name": "存储引擎与事务并发",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:cg.rendering",
+"title": "ray tracing rendering neural radiance field",
+"expect": {
+"topic": "cg.rendering",
+"topics": [
+"cg.rendering"
+],
+"discipline": "computer_science",
+"field": "graphics",
+"status": "classified",
+"confidence": 0.831,
+"candidates": [
+{
+"topic": "cg.rendering",
+"name": "渲染与视触知觉",
+"score": 11.68
+},
+{
+"topic": "cg.geometry",
+"name": "几何处理与三维重建",
+"score": 2.08
+},
+{
+"topic": "cg.sci-vis",
+"name": "科学可视化与仿真动画",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:cg.geometry",
+"title": "mesh geometry processing point cloud",
+"expect": {
+"topic": "cg.geometry",
+"topics": [
+"cg.geometry"
+],
+"discipline": "computer_science",
+"field": "graphics",
+"status": "classified",
+"confidence": 0.815,
+"candidates": [
+{
+"topic": "cg.geometry",
+"name": "几何处理与三维重建",
+"score": 10.48
+},
+{
+"topic": "cg.rendering",
+"name": "渲染与视触知觉",
+"score": 2.08
+},
+{
+"topic": "cg.sci-vis",
+"name": "科学可视化与仿真动画",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:cg.sci-vis",
+"title": "scientific visualization volume rendering isosurface",
+"expect": {
+"topic": "cg.sci-vis",
+"topics": [
+"cg.sci-vis"
+],
+"discipline": "computer_science",
+"field": "graphics",
+"status": "classified",
+"confidence": 0.719,
+"candidates": [
+{
+"topic": "cg.sci-vis",
+"name": "科学可视化与仿真动画",
+"score": 10.0
+},
+{
+"topic": "cg.rendering",
+"name": "渲染与视触知觉",
+"score": 3.6
+},
+{
+"topic": "cg.geometry",
+"name": "几何处理与三维重建",
+"score": 1.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ic.evolutionary",
+"title": "evolutionary computation genetic algorithm differential evolution",
+"expect": {
+"topic": "ic.evolutionary",
+"topics": [
+"ic.evolutionary"
+],
+"discipline": "computing",
+"field": "intelligent_computing",
+"status": "classified",
+"confidence": 0.559,
+"candidates": [
+{
+"topic": "ic.evolutionary",
+"name": "进化计算与群体智能",
+"score": 9.6
+},
+{
+"topic": "math.optimization",
+"name": "进化与组合优化",
+"score": 7.28
+},
+{
+"topic": "math.convex",
+"name": "凸优化与连续优化理论",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ic.neurocomputing",
+"title": "fuzzy logic fuzzy set neuro-fuzzy",
+"expect": {
+"topic": "ic.neurocomputing",
+"topics": [
+"ic.neurocomputing"
+],
+"discipline": "computing",
+"field": "intelligent_computing",
+"status": "classified",
+"confidence": 0.86,
+"candidates": [
+{
+"topic": "ic.neurocomputing",
+"name": "神经计算与模糊系统",
+"score": 9.68
+},
+{
+"topic": "ic.evolutionary",
+"name": "进化计算与群体智能",
+"score": 1.28
+},
+{
+"topic": "ic.general",
+"name": "智能计算总论",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ic.general",
+"title": "intelligent computing computing paradigms computing paradigm",
+"expect": {
+"topic": "ic.general",
+"topics": [
+"ic.general"
+],
+"discipline": "computing",
+"field": "intelligent_computing",
+"status": "classified",
+"confidence": 0.97,
+"candidates": [
+{
+"topic": "ic.general",
+"name": "智能计算总论",
+"score": 9.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sc.fem",
+"title": "finite element finite element method fem",
+"expect": {
+"topic": "sc.fem",
+"topics": [
+"sc.fem"
+],
+"discipline": "computing",
+"field": "scientific_computing",
+"status": "classified",
+"confidence": 0.846,
+"candidates": [
+{
+"topic": "sc.fem",
+"name": "有限元与有限体积方法",
+"score": 11.36
+},
+{
+"topic": "sc.pde",
+"name": "偏微分方程数值方法与CFD",
+"score": 1.76
+},
+{
+"topic": "sc.uq",
+"name": "不确定性量化与验证确认",
+"score": 1.76
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sc.pde",
+"title": "partial differential equation cfd solver turbulence model",
+"expect": {
+"topic": "sc.pde",
+"topics": [
+"sc.pde"
+],
+"discipline": "computing",
+"field": "scientific_computing",
+"status": "classified",
+"confidence": 0.632,
+"candidates": [
+{
+"topic": "sc.pde",
+"name": "偏微分方程数值方法与CFD",
+"score": 14.14
+},
+{
+"topic": "math.pde",
+"name": "偏微分方程与调和分析",
+"score": 7.92
+},
+{
+"topic": "math.analysis",
+"name": "泛函分析与算子理论",
+"score": 3.52
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sc.uq",
+"title": "uncertainty quantification surrogate model polynomial chaos",
+"expect": {
+"topic": "sc.uq",
+"topics": [
+"sc.uq"
+],
+"discipline": "computing",
+"field": "scientific_computing",
+"status": "classified",
+"confidence": 0.807,
+"candidates": [
+{
+"topic": "sc.uq",
+"name": "不确定性量化与验证确认",
+"score": 9.6
+},
+{
+"topic": "optics.cpo",
+"name": "光互连与共封装光学",
+"score": 2.0
+},
+{
+"topic": "a4s.pinn",
+"name": "物理信息神经网络与神经算子",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:num.linalg",
+"title": "numerical linear algebra matrix decomposition iterative solver",
+"expect": {
+"topic": "num.linalg",
+"topics": [
+"num.linalg"
+],
+"discipline": "computing",
+"field": "numerical",
+"status": "classified",
+"confidence": 0.758,
+"candidates": [
+{
+"topic": "num.linalg",
+"name": "数值线性代数与迭代求解",
+"score": 15.42
+},
+{
+"topic": "num.optim",
+"name": "数值优化算法",
+"score": 4.62
+},
+{
+"topic": "math.optimization",
+"name": "进化与组合优化",
+"score": 0.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:num.optim",
+"title": "numerical optimization gradient descent newton method",
+"expect": {
+"topic": "num.optim",
+"topics": [
+"num.optim"
+],
+"discipline": "computing",
+"field": "numerical",
+"status": "classified",
+"confidence": 0.807,
+"candidates": [
+{
+"topic": "num.optim",
+"name": "数值优化算法",
+"score": 9.6
+},
+{
+"topic": "ml.training",
+"name": "大模型训练系统",
+"score": 2.0
+},
+{
+"topic": "math.optimization",
+"name": "进化与组合优化",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.design",
+"title": "machine element gear gearbox",
+"expect": {
+"topic": "mec.design",
+"topics": [
+"mec.design"
+],
+"discipline": "computing",
+"field": "design",
+"status": "classified",
+"confidence": 0.796,
+"candidates": [
+{
+"topic": "mec.design",
+"name": "机械零件与结构设计",
+"score": 9.28
+},
+{
+"topic": "mec.reliability",
+"name": "疲劳寿命与可靠性设计",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.reliability",
+"title": "fatigue fatigue life crack growth",
+"expect": {
+"topic": "mec.reliability",
+"topics": [
+"mec.reliability"
+],
+"discipline": "computing",
+"field": "design",
+"status": "classified",
+"confidence": 0.808,
+"candidates": [
+{
+"topic": "mec.reliability",
+"name": "疲劳寿命与可靠性设计",
+"score": 9.68
+},
+{
+"topic": "net.protocol",
+"name": "传输协议与拥塞控制",
+"score": 2.0
+},
+{
+"topic": "me.mechanics-material",
+"name": "材料力学行为与断裂",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.dynamics",
+"title": "modal analysis natural frequency mode shape",
+"expect": {
+"topic": "mec.dynamics",
+"topics": [
+"mec.dynamics"
+],
+"discipline": "computing",
+"field": "dynamics",
+"status": "classified",
+"confidence": 0.873,
+"candidates": [
+{
+"topic": "mec.dynamics",
+"name": "结构动力学与模态分析",
+"score": 10.88
+},
+{
+"topic": "mec.rotor",
+"name": "转子动力学与多体系统",
+"score": 1.28
+},
+{
+"topic": "math.optimization",
+"name": "进化与组合优化",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.rotor",
+"title": "rotor dynamics rotordynamics unbalance",
+"expect": {
+"topic": "mec.rotor",
+"topics": [
+"mec.rotor"
+],
+"discipline": "computing",
+"field": "dynamics",
+"status": "classified",
+"confidence": 0.672,
+"candidates": [
+{
+"topic": "mec.rotor",
+"name": "转子动力学与多体系统",
+"score": 6.356
+},
+{
+"topic": "ee.machines",
+"name": "电机设计与电磁分析",
+"score": 2.8
+},
+{
+"topic": "ee.drives",
+"name": "电机驱动与调速",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.flight",
+"title": "flight dynamics uav unmanned aerial vehicle",
+"expect": {
+"topic": "mec.flight",
+"topics": [
+"mec.flight"
+],
+"discipline": "computing",
+"field": "flight_dynamics",
+"status": "classified",
+"confidence": 0.977,
+"candidates": [
+{
+"topic": "mec.flight",
+"name": "飞行力学与无人机控制",
+"score": 12.64
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.machining",
+"title": "machining cutting force tool wear",
+"expect": {
+"topic": "mec.machining",
+"topics": [
+"mec.machining"
+],
+"discipline": "computing",
+"field": "manufacturing",
+"status": "classified",
+"confidence": 0.815,
+"candidates": [
+{
+"topic": "mec.machining",
+"name": "切削加工与精密制造",
+"score": 10.48
+},
+{
+"topic": "mec.am",
+"name": "增材制造与成形工艺",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.am",
+"title": "additive manufacturing 3d printing selective laser melting",
+"expect": {
+"topic": "mec.am",
+"topics": [
+"mec.am"
+],
+"discipline": "computing",
+"field": "manufacturing",
+"status": "classified",
+"confidence": 0.884,
+"candidates": [
+{
+"topic": "mec.am",
+"name": "增材制造与成形工艺",
+"score": 12.08
+},
+{
+"topic": "mec.machining",
+"name": "切削加工与精密制造",
+"score": 1.28
+},
+{
+"topic": "optics.cpo",
+"name": "光互连与共封装光学",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.heat",
+"title": "heat transfer conjugate heat convection",
+"expect": {
+"topic": "mec.heat",
+"topics": [
+"mec.heat"
+],
+"discipline": "computing",
+"field": "thermal",
+"status": "classified",
+"confidence": 0.763,
+"candidates": [
+{
+"topic": "mec.heat",
+"name": "传热与热管理",
+"score": 11.76
+},
+{
+"topic": "mec.fluids",
+"name": "流体力学与叶轮机械基础",
+"score": 3.36
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.fluids",
+"title": "fluid dynamics turbomachinery boundary layer",
+"expect": {
+"topic": "mec.fluids",
+"topics": [
+"mec.fluids"
+],
+"discipline": "computing",
+"field": "thermal",
+"status": "classified",
+"confidence": 0.966,
+"candidates": [
+{
+"topic": "mec.fluids",
+"name": "流体力学与叶轮机械基础",
+"score": 8.4
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.mechanism",
+"title": "parallel mechanism stewart platform linkage",
+"expect": {
+"topic": "mec.mechanism",
+"topics": [
+"mec.mechanism"
+],
+"discipline": "computing",
+"field": "mechanism",
+"status": "classified",
+"confidence": 0.815,
+"candidates": [
+{
+"topic": "mec.mechanism",
+"name": "机构学与并联机构",
+"score": 10.48
+},
+{
+"topic": "mec.compliant",
+"name": "柔性机构与柔顺设计",
+"score": 2.08
+},
+{
+"topic": "hpc.heterogeneous",
+"name": "异构计算与可移植性",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:mec.compliant",
+"title": "compliant mechanism flexure hinge pseudo-rigid-body",
+"expect": {
+"topic": "mec.compliant",
+"topics": [
+"mec.compliant"
+],
+"discipline": "computing",
+"field": "mechanism",
+"status": "classified",
+"confidence": 0.86,
+"candidates": [
+{
+"topic": "mec.compliant",
+"name": "柔性机构与柔顺设计",
+"score": 9.68
+},
+{
+"topic": "mec.mechanism",
+"name": "机构学与并联机构",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.optoelectronic",
+"title": "electro-optic electrooptic pockels",
+"expect": {
+"topic": "me.optoelectronic",
+"topics": [
+"me.optoelectronic"
+],
+"discipline": "materials",
+"field": "optical_materials",
+"status": "classified",
+"confidence": 0.747,
+"candidates": [
+{
+"topic": "me.optoelectronic",
+"name": "电光与非线性光学材料",
+"score": 6.8
+},
+{
+"topic": "optics.cpo",
+"name": "光互连与共封装光学",
+"score": 2.0
+},
+{
+"topic": "me.thin-film",
+"name": "光电薄膜与集成材料",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.thin-film",
+"title": "thin film epitaxial film oxide film",
+"expect": {
+"topic": "me.thin-film",
+"topics": [
+"me.thin-film"
+],
+"discipline": "materials",
+"field": "optical_materials",
+"status": "classified",
+"confidence": 0.791,
+"candidates": [
+{
+"topic": "me.thin-film",
+"name": "光电薄膜与集成材料",
+"score": 12.64
+},
+{
+"topic": "me.optoelectronic",
+"name": "电光与非线性光学材料",
+"score": 3.04
+},
+{
+"topic": "me.metals",
+"name": "金属合金与组织性能",
+"score": 0.48
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.metals",
+"title": "alloy steel titanium alloy",
+"expect": {
+"topic": "me.metals",
+"topics": [
+"me.metals"
+],
+"discipline": "materials",
+"field": "metals",
+"status": "classified",
+"confidence": 0.767,
+"candidates": [
+{
+"topic": "me.metals",
+"name": "金属合金与组织性能",
+"score": 9.9
+},
+{
+"topic": "me.mechanics-material",
+"name": "材料力学行为与断裂",
+"score": 2.7
+},
+{
+"topic": "me.optoelectronic",
+"name": "电光与非线性光学材料",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.mechanics-material",
+"title": "yield strength plasticity work hardening",
+"expect": {
+"topic": "me.mechanics-material",
+"topics": [
+"me.mechanics-material"
+],
+"discipline": "materials",
+"field": "metals",
+"status": "classified",
+"confidence": 0.785,
+"candidates": [
+{
+"topic": "me.mechanics-material",
+"name": "材料力学行为与断裂",
+"score": 8.4
+},
+{
+"topic": "energy.resilience",
+"name": "电力系统弹性与故障恢复",
+"score": 2.0
+},
+{
+"topic": "proc.litho",
+"name": "光刻与图形化工艺",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.polymer",
+"title": "polymer copolymer polymerization",
+"expect": {
+"topic": "me.polymer",
+"topics": [
+"me.polymer"
+],
+"discipline": "materials",
+"field": "polymers",
+"status": "classified",
+"confidence": 0.782,
+"candidates": [
+{
+"topic": "me.polymer",
+"name": "高分子合成与结构表征",
+"score": 7.9
+},
+{
+"topic": "me.composite",
+"name": "复合材料与界面",
+"score": 1.9
+},
+{
+"topic": "me.optoelectronic",
+"name": "电光与非线性光学材料",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.composite",
+"title": "composite fiber reinforced interface",
+"expect": {
+"topic": "me.composite",
+"topics": [
+"me.composite"
+],
+"discipline": "materials",
+"field": "polymers",
+"status": "classified",
+"confidence": 0.758,
+"candidates": [
+{
+"topic": "me.composite",
+"name": "复合材料与界面",
+"score": 7.2
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 2.0
+},
+{
+"topic": "optics.fiber",
+"name": "光纤与空芯光纤",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.ceramics",
+"title": "ceramic sintering grain growth",
+"expect": {
+"topic": "me.ceramics",
+"topics": [
+"me.ceramics"
+],
+"discipline": "materials",
+"field": "ceramics",
+"status": "classified",
+"confidence": 0.749,
+"candidates": [
+{
+"topic": "me.ceramics",
+"name": "陶瓷烧结与显微组织",
+"score": 10.38
+},
+{
+"topic": "me.piezoelectric",
+"name": "压电与介电陶瓷",
+"score": 3.18
+},
+{
+"topic": "me.optoelectronic",
+"name": "电光与非线性光学材料",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.piezoelectric",
+"title": "piezoelectric dielectric constant pzt",
+"expect": {
+"topic": "me.piezoelectric",
+"topics": [
+"me.piezoelectric"
+],
+"discipline": "materials",
+"field": "ceramics",
+"status": "classified",
+"confidence": 0.699,
+"candidates": [
+{
+"topic": "me.piezoelectric",
+"name": "压电与介电陶瓷",
+"score": 7.2
+},
+{
+"topic": "fer.fe-perovskite",
+"name": "钙钛矿铁电与畴动力学",
+"score": 2.8
+},
+{
+"topic": "fer.fe-hfo2",
+"name": "HfO2基铁电与负电容晶体管",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.battery",
+"title": "cathode anode solid electrolyte",
+"expect": {
+"topic": "me.battery",
+"topics": [
+"me.battery"
+],
+"discipline": "materials",
+"field": "energy_materials",
+"status": "classified",
+"confidence": 0.76,
+"candidates": [
+{
+"topic": "me.battery",
+"name": "电池与储能材料",
+"score": 10.08
+},
+{
+"topic": "me.solar",
+"name": "光伏与光电转换材料",
+"score": 2.88
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.solar",
+"title": "photovoltaic perovskite solar silicon heterojunction",
+"expect": {
+"topic": "me.solar",
+"topics": [
+"me.solar"
+],
+"discipline": "materials",
+"field": "energy_materials",
+"status": "classified",
+"confidence": 0.772,
+"candidates": [
+{
+"topic": "me.solar",
+"name": "光伏与光电转换材料",
+"score": 10.48
+},
+{
+"topic": "ee.microdevices",
+"name": "微纳电子器件与集成",
+"score": 2.8
+},
+{
+"topic": "me.battery",
+"name": "电池与储能材料",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.dft-md",
+"title": "density functional theory dft molecular dynamics",
+"expect": {
+"topic": "me.dft-md",
+"topics": [
+"me.dft-md"
+],
+"discipline": "materials",
+"field": "computational_materials",
+"status": "classified",
+"confidence": 0.783,
+"candidates": [
+{
+"topic": "me.dft-md",
+"name": "第一性原理与分子动力学",
+"score": 12.64
+},
+{
+"topic": "chem.spectroscopy",
+"name": "光谱与量子化学",
+"score": 3.2
+},
+{
+"topic": "me.multiscale",
+"name": "相场与多尺度模拟",
+"score": 3.04
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.multiscale",
+"title": "phase field multiscale kinetic monte carlo",
+"expect": {
+"topic": "me.multiscale",
+"topics": [
+"me.multiscale"
+],
+"discipline": "materials",
+"field": "computational_materials",
+"status": "classified",
+"confidence": 0.873,
+"candidates": [
+{
+"topic": "me.multiscale",
+"name": "相场与多尺度模拟",
+"score": 10.88
+},
+{
+"topic": "me.dft-md",
+"name": "第一性原理与分子动力学",
+"score": 1.28
+},
+{
+"topic": "me.materials-informatics",
+"name": "材料信息学与高通量筛选",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:me.materials-informatics",
+"title": "high throughput screening materials genome materials database",
+"expect": {
+"topic": "me.materials-informatics",
+"topics": [
+"me.materials-informatics"
+],
+"discipline": "materials",
+"field": "computational_materials",
+"status": "classified",
+"confidence": 0.795,
+"candidates": [
+{
+"topic": "me.materials-informatics",
+"name": "材料信息学与高通量筛选",
+"score": 14.14
+},
+{
+"topic": "me.dft-md",
+"name": "第一性原理与分子动力学",
+"score": 3.34
+},
+{
+"topic": "me.multiscale",
+"name": "相场与多尺度模拟",
+"score": 3.34
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:phys.applied",
+"title": "device physics device characterization measurement setup",
+"expect": {
+"topic": "phys.applied",
+"topics": [
+"phys.applied"
+],
+"discipline": "physics",
+"field": "applied_physics",
+"status": "classified",
+"confidence": 0.796,
+"candidates": [
+{
+"topic": "phys.applied",
+"name": "器件物理与实验测量",
+"score": 13.26
+},
+{
+"topic": "ee.power-devices",
+"name": "功率半导体器件",
+"score": 3.1
+},
+{
+"topic": "ee.widebandgap",
+"name": "宽禁带与化合物半导体",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:phys.condensed",
+"title": "superconductivity high-tc strongly correlated",
+"expect": {
+"topic": "phys.condensed",
+"topics": [
+"phys.condensed"
+],
+"discipline": "physics",
+"field": "condensed",
+"status": "classified",
+"confidence": 0.879,
+"candidates": [
+{
+"topic": "phys.condensed",
+"name": "关联电子与超导",
+"score": 8.0
+},
+{
+"topic": "phys.topological",
+"name": "拓扑物态与输运",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:phys.topological",
+"title": "topological insulator majorana berry phase",
+"expect": {
+"topic": "phys.topological",
+"topics": [
+"phys.topological"
+],
+"discipline": "physics",
+"field": "condensed",
+"status": "classified",
+"confidence": 0.604,
+"candidates": [
+{
+"topic": "phys.topological",
+"name": "拓扑物态与输运",
+"score": 8.4
+},
+{
+"topic": "dev.quantum-transport",
+"name": "量子输运与低维结构",
+"score": 5.2
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:phys.optics",
+"title": "metasurface metastructure nanophotonics",
+"expect": {
+"topic": "phys.optics",
+"topics": [
+"phys.optics"
+],
+"discipline": "physics",
+"field": "optics_phys",
+"status": "classified",
+"confidence": 0.829,
+"candidates": [
+{
+"topic": "phys.optics",
+"name": "超表面与纳米光子学",
+"score": 6.8
+},
+{
+"topic": "optics.cpo",
+"name": "光互连与共封装光学",
+"score": 1.1
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:phys.optomech",
+"title": "optomechanics cavity optomechanics nonlinear optics",
+"expect": {
+"topic": "phys.optomech",
+"topics": [
+"phys.optomech"
+],
+"discipline": "physics",
+"field": "optics_phys",
+"status": "classified",
+"confidence": 0.78,
+"candidates": [
+{
+"topic": "phys.optomech",
+"name": "腔光力与非线性光学",
+"score": 11.28
+},
+{
+"topic": "phys.optics",
+"name": "超表面与纳米光子学",
+"score": 2.88
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:phys.quantum",
+"title": "quantum measurement decoherence quantum state tomography",
+"expect": {
+"topic": "phys.quantum",
+"topics": [
+"phys.quantum"
+],
+"discipline": "physics",
+"field": "quantum_phys",
+"status": "classified",
+"confidence": 0.905,
+"candidates": [
+{
+"topic": "phys.quantum",
+"name": "量子测量与量子信息基础",
+"score": 13.26
+},
+{
+"topic": "phys.applied",
+"name": "器件物理与实验测量",
+"score": 1.1
+},
+{
+"topic": "qic.qubit",
+"name": "超导与硅基量子比特",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:geo.seismology",
+"title": "seismology seismic wave earthquake source",
+"expect": {
+"topic": "geo.seismology",
+"topics": [
+"geo.seismology"
+],
+"discipline": "physics",
+"field": "geophysics",
+"status": "classified",
+"confidence": 0.732,
+"candidates": [
+{
+"topic": "geo.seismology",
+"name": "地震学与地球内部探测",
+"score": 11.76
+},
+{
+"topic": "optics.sensing",
+"name": "光纤传感与分布式感知",
+"score": 4.0
+},
+{
+"topic": "geo.space",
+"name": "空间物理与太阳活动",
+"score": 3.36
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:geo.space",
+"title": "space weather solar wind magnetosphere",
+"expect": {
+"topic": "geo.space",
+"topics": [
+"geo.space"
+],
+"discipline": "physics",
+"field": "geophysics",
+"status": "classified",
+"confidence": 0.86,
+"candidates": [
+{
+"topic": "geo.space",
+"name": "空间物理与太阳活动",
+"score": 9.68
+},
+{
+"topic": "geo.seismology",
+"name": "地震学与地球内部探测",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:phys.plasma",
+"title": "plasma magnetohydrodynamics tokamak",
+"expect": {
+"topic": "phys.plasma",
+"topics": [
+"phys.plasma"
+],
+"discipline": "physics",
+"field": "plasma",
+"status": "classified",
+"confidence": 0.744,
+"candidates": [
+{
+"topic": "phys.plasma",
+"name": "等离子体物理与聚变",
+"score": 8.7
+},
+{
+"topic": "phys.nuclear",
+"name": "核物理与粒子加速器",
+"score": 2.7
+},
+{
+"topic": "phys.applied",
+"name": "器件物理与实验测量",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:phys.nuclear",
+"title": "nuclear reaction neutron radioisotope",
+"expect": {
+"topic": "phys.nuclear",
+"topics": [
+"phys.nuclear"
+],
+"discipline": "physics",
+"field": "plasma",
+"status": "classified",
+"confidence": 0.796,
+"candidates": [
+{
+"topic": "phys.nuclear",
+"name": "核物理与粒子加速器",
+"score": 9.28
+},
+{
+"topic": "phys.plasma",
+"name": "等离子体物理与聚变",
+"score": 2.08
+},
+{
+"topic": "chem.physical",
+"name": "反应动力学与电化学",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:chem.physical",
+"title": "reaction kinetics activation energy rate constant",
+"expect": {
+"topic": "chem.physical",
+"topics": [
+"chem.physical"
+],
+"discipline": "chemistry",
+"field": "physical_chem",
+"status": "classified",
+"confidence": 0.908,
+"candidates": [
+{
+"topic": "chem.physical",
+"name": "反应动力学与电化学",
+"score": 13.9
+},
+{
+"topic": "chem.spectroscopy",
+"name": "光谱与量子化学",
+"score": 1.1
+},
+{
+"topic": "chem.cheminf",
+"name": "分子表示与反应预测",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:chem.spectroscopy",
+"title": "spectroscopy raman infrared spectrum",
+"expect": {
+"topic": "chem.spectroscopy",
+"topics": [
+"chem.spectroscopy"
+],
+"discipline": "chemistry",
+"field": "physical_chem",
+"status": "classified",
+"confidence": 0.783,
+"candidates": [
+{
+"topic": "chem.spectroscopy",
+"name": "光谱与量子化学",
+"score": 8.3
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 2.0
+},
+{
+"topic": "chem.physical",
+"name": "反应动力学与电化学",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:chem.cheminf",
+"title": "cheminformatics molecular descriptor qsar",
+"expect": {
+"topic": "chem.cheminf",
+"topics": [
+"chem.cheminf"
+],
+"discipline": "chemistry",
+"field": "cheminformatics",
+"status": "classified",
+"confidence": 0.814,
+"candidates": [
+{
+"topic": "chem.cheminf",
+"name": "分子表示与反应预测",
+"score": 10.08
+},
+{
+"topic": "me.materials-informatics",
+"name": "材料信息学与高通量筛选",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:chem.materials",
+"title": "nanoparticle nanocrystal self-assembly",
+"expect": {
+"topic": "chem.materials",
+"topics": [
+"chem.materials"
+],
+"discipline": "chemistry",
+"field": "materials_chem",
+"status": "classified",
+"confidence": 0.8,
+"candidates": [
+{
+"topic": "chem.materials",
+"name": "纳米材料与自组装",
+"score": 7.6
+},
+{
+"topic": "chem.mof",
+"name": "多孔材料与MOF框架",
+"score": 1.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:chem.mof",
+"title": "metal organic framework mof coordination polymer",
+"expect": {
+"topic": "chem.mof",
+"topics": [
+"chem.mof"
+],
+"discipline": "chemistry",
+"field": "materials_chem",
+"status": "classified",
+"confidence": 0.825,
+"candidates": [
+{
+"topic": "chem.mof",
+"name": "多孔材料与MOF框架",
+"score": 16.08
+},
+{
+"topic": "me.polymer",
+"name": "高分子合成与结构表征",
+"score": 3.1
+},
+{
+"topic": "ee.power-devices",
+"name": "功率半导体器件",
+"score": 2.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:chem.catalysis",
+"title": "catalyst catalytic heterogeneous catalysis",
+"expect": {
+"topic": "chem.catalysis",
+"topics": [
+"chem.catalysis"
+],
+"discipline": "chemistry",
+"field": "catalysis",
+"status": "classified",
+"confidence": 0.798,
+"candidates": [
+{
+"topic": "chem.catalysis",
+"name": "多相与均相催化",
+"score": 9.1
+},
+{
+"topic": "hpc.heterogeneous",
+"name": "异构计算与可移植性",
+"score": 2.0
+},
+{
+"topic": "chem.reactor",
+"name": "反应器与过程分离工程",
+"score": 1.9
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:chem.reactor",
+"title": "reactor chemical reactor process design",
+"expect": {
+"topic": "chem.reactor",
+"topics": [
+"chem.reactor"
+],
+"discipline": "chemistry",
+"field": "catalysis",
+"status": "classified",
+"confidence": 0.815,
+"candidates": [
+{
+"topic": "chem.reactor",
+"name": "反应器与过程分离工程",
+"score": 10.48
+},
+{
+"topic": "chem.catalysis",
+"name": "多相与均相催化",
+"score": 2.08
+},
+{
+"topic": "chem.electrocatalysis",
+"name": "电催化与能源转化",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:chem.electrocatalysis",
+"title": "electrocatalysis oxygen evolution hydrogen evolution",
+"expect": {
+"topic": "chem.electrocatalysis",
+"topics": [
+"chem.electrocatalysis"
+],
+"discipline": "chemistry",
+"field": "catalysis",
+"status": "classified",
+"confidence": 0.73,
+"candidates": [
+{
+"topic": "chem.electrocatalysis",
+"name": "电催化与能源转化",
+"score": 8.4
+},
+{
+"topic": "energy.storage",
+"name": "电池储能与氢能",
+"score": 2.8
+},
+{
+"topic": "chem.physical",
+"name": "反应动力学与电化学",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:comm.modulation",
+"title": "modulation coding ldpc",
+"expect": {
+"topic": "comm.modulation",
+"topics": [
+"comm.modulation"
+],
+"discipline": "info_comm",
+"field": "comm_systems",
+"status": "classified",
+"confidence": 0.766,
+"candidates": [
+{
+"topic": "comm.modulation",
+"name": "调制编码与信道建模",
+"score": 8.2
+},
+{
+"topic": "comm.mimo",
+"name": "MIMO与多用户通信",
+"score": 2.2
+},
+{
+"topic": "comm.wireless",
+"name": "无线信道传播与射频资源",
+"score": 0.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:comm.mimo",
+"title": "mimo massive mimo precoding",
+"expect": {
+"topic": "comm.mimo",
+"topics": [
+"comm.mimo"
+],
+"discipline": "info_comm",
+"field": "comm_systems",
+"status": "classified",
+"confidence": 0.725,
+"candidates": [
+{
+"topic": "comm.mimo",
+"name": "MIMO与多用户通信",
+"score": 11.1
+},
+{
+"topic": "comm.modulation",
+"name": "调制编码与信道建模",
+"score": 3.9
+},
+{
+"topic": "comm.wireless",
+"name": "无线信道传播与射频资源",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:comm.wireless",
+"title": "wireless channel propagation path loss",
+"expect": {
+"topic": "comm.wireless",
+"topics": [
+"comm.wireless"
+],
+"discipline": "info_comm",
+"field": "wireless",
+"status": "classified",
+"confidence": 0.769,
+"candidates": [
+{
+"topic": "comm.wireless",
+"name": "无线信道传播与射频资源",
+"score": 11.58
+},
+{
+"topic": "comm.antenna",
+"name": "天线与射频前端",
+"score": 3.18
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:comm.antenna",
+"title": "antenna antenna array patch antenna",
+"expect": {
+"topic": "comm.antenna",
+"topics": [
+"comm.antenna"
+],
+"discipline": "info_comm",
+"field": "wireless",
+"status": "classified",
+"confidence": 0.901,
+"candidates": [
+{
+"topic": "comm.antenna",
+"name": "天线与射频前端",
+"score": 12.7
+},
+{
+"topic": "comm.wireless",
+"name": "无线信道传播与射频资源",
+"score": 1.1
+},
+{
+"topic": "comm.modulation",
+"name": "调制编码与信道建模",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:comm.mac",
+"title": "mac protocol contention scheduling",
+"expect": {
+"topic": "comm.mac",
+"topics": [
+"comm.mac"
+],
+"discipline": "info_comm",
+"field": "networking_protocol",
+"status": "classified",
+"confidence": 0.76,
+"candidates": [
+{
+"topic": "comm.mac",
+"name": "MAC协议与资源调度",
+"score": 10.08
+},
+{
+"topic": "comm.iot",
+"name": "物联网与低功耗广域网",
+"score": 2.88
+},
+{
+"topic": "ctrl.mpc",
+"name": "模型预测与最优控制",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:comm.iot",
+"title": "iot internet of things nb-iot",
+"expect": {
+"topic": "comm.iot",
+"topics": [
+"comm.iot"
+],
+"discipline": "info_comm",
+"field": "networking_protocol",
+"status": "classified",
+"confidence": 0.831,
+"candidates": [
+{
+"topic": "comm.iot",
+"name": "物联网与低功耗广域网",
+"score": 10.16
+},
+{
+"topic": "comm.mac",
+"name": "MAC协议与资源调度",
+"score": 1.76
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:em.microwave",
+"title": "microwave millimeter wave component radar",
+"expect": {
+"topic": "em.microwave",
+"topics": [
+"em.microwave"
+],
+"discipline": "info_comm",
+"field": "electromagnetics",
+"status": "classified",
+"confidence": 0.741,
+"candidates": [
+{
+"topic": "em.microwave",
+"name": "微波毫米波器件与雷达",
+"score": 10.0
+},
+{
+"topic": "ee.rf-circuit",
+"name": "射频与毫米波电路",
+"score": 3.2
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sp.filter",
+"title": "adaptive filter kalman filter wiener filter",
+"expect": {
+"topic": "sp.filter",
+"topics": [
+"sp.filter"
+],
+"discipline": "info_comm",
+"field": "signal_proc",
+"status": "classified",
+"confidence": 0.831,
+"candidates": [
+{
+"topic": "sp.filter",
+"name": "滤波与谱分析",
+"score": 11.68
+},
+{
+"topic": "sp.sensor-array",
+"name": "阵列信号处理与波束形成",
+"score": 2.08
+},
+{
+"topic": "sp.speech",
+"name": "语音与音频处理",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sp.sensor-array",
+"title": "array signal processing beamforming direction of arrival",
+"expect": {
+"topic": "sp.sensor-array",
+"topics": [
+"sp.sensor-array"
+],
+"discipline": "info_comm",
+"field": "signal_proc",
+"status": "classified",
+"confidence": 0.802,
+"candidates": [
+{
+"topic": "sp.sensor-array",
+"name": "阵列信号处理与波束形成",
+"score": 11.28
+},
+{
+"topic": "comm.mimo",
+"name": "MIMO与多用户通信",
+"score": 2.48
+},
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:sp.speech",
+"title": "speech recognition speech enhancement speech synthesis",
+"expect": {
+"topic": "sp.speech",
+"topics": [
+"sp.speech"
+],
+"discipline": "info_comm",
+"field": "signal_proc",
+"status": "classified",
+"confidence": 0.807,
+"candidates": [
+{
+"topic": "sp.speech",
+"name": "语音与音频处理",
+"score": 9.6
+},
+{
+"topic": "ml.multimodal",
+"name": "多模态与感知融合",
+"score": 2.0
+},
+{
+"topic": "me.optoelectronic",
+"name": "电光与非线性光学材料",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ctrl.mpc",
+"title": "model predictive control mpc optimal control",
+"expect": {
+"topic": "ctrl.mpc",
+"topics": [
+"ctrl.mpc"
+],
+"discipline": "control",
+"field": "control_theory",
+"status": "classified",
+"confidence": 0.756,
+"candidates": [
+{
+"topic": "ctrl.mpc",
+"name": "模型预测与最优控制",
+"score": 13.74
+},
+{
+"topic": "ctrl.robust",
+"name": "鲁棒与自适应控制",
+"score": 4.14
+},
+{
+"topic": "ctrl.robot-manip",
+"name": "机械臂运动控制与抓取",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ctrl.robust",
+"title": "robust control h-infinity adaptive control",
+"expect": {
+"topic": "ctrl.robust",
+"topics": [
+"ctrl.robust"
+],
+"discipline": "control",
+"field": "control_theory",
+"status": "classified",
+"confidence": 0.801,
+"candidates": [
+{
+"topic": "ctrl.robust",
+"name": "鲁棒与自适应控制",
+"score": 10.78
+},
+{
+"topic": "ctrl.mpc",
+"name": "模型预测与最优控制",
+"score": 2.38
+},
+{
+"topic": "ctrl.robot-manip",
+"name": "机械臂运动控制与抓取",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ctrl.robot-manip",
+"title": "manipulator robot arm end effector",
+"expect": {
+"topic": "ctrl.robot-manip",
+"topics": [
+"ctrl.robot-manip"
+],
+"discipline": "control",
+"field": "robotics_ctrl",
+"status": "classified",
+"confidence": 0.84,
+"candidates": [
+{
+"topic": "ctrl.robot-manip",
+"name": "机械臂运动控制与抓取",
+"score": 10.0
+},
+{
+"topic": "ctrl.mobile-robot",
+"name": "移动机器人与定位建图",
+"score": 1.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ctrl.mobile-robot",
+"title": "mobile robot slam localization",
+"expect": {
+"topic": "ctrl.mobile-robot",
+"topics": [
+"ctrl.mobile-robot"
+],
+"discipline": "control",
+"field": "robotics_ctrl",
+"status": "classified",
+"confidence": 0.76,
+"candidates": [
+{
+"topic": "ctrl.mobile-robot",
+"name": "移动机器人与定位建图",
+"score": 10.08
+},
+{
+"topic": "ctrl.robot-manip",
+"name": "机械臂运动控制与抓取",
+"score": 2.88
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:auto.driving",
+"title": "autonomous driving perception planning decision",
+"expect": {
+"topic": "auto.driving",
+"topics": [
+"auto.driving"
+],
+"discipline": "control",
+"field": "autonomous",
+"status": "classified",
+"confidence": 0.732,
+"candidates": [
+{
+"topic": "auto.driving",
+"name": "自动驾驶感知与规划决策",
+"score": 11.76
+},
+{
+"topic": "ml.agent",
+"name": "智能体与工具使用",
+"score": 4.0
+},
+{
+"topic": "auto.multi-agent",
+"name": "多智能体协同与编队",
+"score": 3.36
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:auto.multi-agent",
+"title": "multi-agent coordination formation control consensus control",
+"expect": {
+"topic": "auto.multi-agent",
+"topics": [
+"auto.multi-agent"
+],
+"discipline": "control",
+"field": "autonomous",
+"status": "classified",
+"confidence": 0.722,
+"candidates": [
+{
+"topic": "auto.multi-agent",
+"name": "多智能体协同与编队",
+"score": 11.18
+},
+{
+"topic": "ml.agent",
+"name": "智能体与工具使用",
+"score": 4.0
+},
+{
+"topic": "auto.driving",
+"name": "自动驾驶感知与规划决策",
+"score": 1.58
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ctrl.sysid",
+"title": "system identification parameter estimation state space identification",
+"expect": {
+"topic": "ctrl.sysid",
+"topics": [
+"ctrl.sysid"
+],
+"discipline": "control",
+"field": "system_identification",
+"status": "classified",
+"confidence": 0.924,
+"candidates": [
+{
+"topic": "ctrl.sysid",
+"name": "系统辨识与学习控制",
+"score": 13.36
+},
+{
+"topic": "sp.filter",
+"name": "滤波与谱分析",
+"score": 0.8
+},
+{
+"topic": "sp.sensor-array",
+"name": "阵列信号处理与波束形成",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ctrl.process",
+"title": "process control pid control plc",
+"expect": {
+"topic": "ctrl.process",
+"topics": [
+"ctrl.process"
+],
+"discipline": "control",
+"field": "industrial_ctrl",
+"status": "classified",
+"confidence": 0.78,
+"candidates": [
+{
+"topic": "ctrl.process",
+"name": "过程控制与回路整定",
+"score": 14.06
+},
+{
+"topic": "ctrl.fault",
+"name": "故障诊断与容错控制",
+"score": 3.66
+},
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:ctrl.fault",
+"title": "fault diagnosis fault detection fault tolerant control",
+"expect": {
+"topic": "ctrl.fault",
+"topics": [
+"ctrl.fault"
+],
+"discipline": "control",
+"field": "industrial_ctrl",
+"status": "classified",
+"confidence": 0.843,
+"candidates": [
+{
+"topic": "ctrl.fault",
+"name": "故障诊断与容错控制",
+"score": 12.38
+},
+{
+"topic": "net.reliability",
+"name": "集群可靠性与运维",
+"score": 2.0
+},
+{
+"topic": "ctrl.process",
+"name": "过程控制与回路整定",
+"score": 1.58
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:energy.microgrid",
+"title": "microgrid islanded operation grid dispatch",
+"expect": {
+"topic": "energy.microgrid",
+"topics": [
+"energy.microgrid"
+],
+"discipline": "energy",
+"field": "power_systems",
+"status": "classified",
+"confidence": 0.824,
+"candidates": [
+{
+"topic": "energy.microgrid",
+"name": "微电网与并网调度",
+"score": 10.3
+},
+{
+"topic": "energy.resilience",
+"name": "电力系统弹性与故障恢复",
+"score": 1.9
+},
+{
+"topic": "energy.pv-wind",
+"name": "光伏与风电系统",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:energy.resilience",
+"title": "resilience restoration fault recovery",
+"expect": {
+"topic": "energy.resilience",
+"topics": [
+"energy.resilience"
+],
+"discipline": "energy",
+"field": "power_systems",
+"status": "classified",
+"confidence": 0.626,
+"candidates": [
+{
+"topic": "energy.resilience",
+"name": "电力系统弹性与故障恢复",
+"score": 7.2
+},
+{
+"topic": "net.reliability",
+"name": "集群可靠性与运维",
+"score": 4.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:energy.pv-wind",
+"title": "photovoltaic system pv system maximum power point",
+"expect": {
+"topic": "energy.pv-wind",
+"topics": [
+"energy.pv-wind"
+],
+"discipline": "energy",
+"field": "renewable",
+"status": "classified",
+"confidence": 0.796,
+"candidates": [
+{
+"topic": "energy.pv-wind",
+"name": "光伏与风电系统",
+"score": 12.08
+},
+{
+"topic": "me.solar",
+"name": "光伏与光电转换材料",
+"score": 2.8
+},
+{
+"topic": "ml.hardware",
+"name": "加速器内核与编译",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:energy.storage",
+"title": "battery energy storage energy storage system battery management",
+"expect": {
+"topic": "energy.storage",
+"topics": [
+"energy.storage"
+],
+"discipline": "energy",
+"field": "renewable",
+"status": "classified",
+"confidence": 0.791,
+"candidates": [
+{
+"topic": "energy.storage",
+"name": "电池储能与氢能",
+"score": 13.28
+},
+{
+"topic": "sys.storage",
+"name": "存储系统与文件系统",
+"score": 3.2
+},
+{
+"topic": "ml.agent",
+"name": "智能体与工具使用",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:energy.combustion",
+"title": "combustion flame premixed flame",
+"expect": {
+"topic": "energy.combustion",
+"topics": [
+"energy.combustion"
+],
+"discipline": "energy",
+"field": "combustion",
+"status": "classified",
+"confidence": 0.943,
+"candidates": [
+{
+"topic": "energy.combustion",
+"name": "层流/湍流燃烧与排放",
+"score": 9.9
+},
+{
+"topic": "energy.microgrid",
+"name": "微电网与并网调度",
+"score": 0.3
+},
+{
+"topic": "energy.resilience",
+"name": "电力系统弹性与故障恢复",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:energy.turbomachinery",
+"title": "gas turbine steam turbine compressor",
+"expect": {
+"topic": "energy.turbomachinery",
+"topics": [
+"energy.turbomachinery"
+],
+"discipline": "energy",
+"field": "thermal_eng",
+"status": "classified",
+"confidence": 0.753,
+"candidates": [
+{
+"topic": "energy.turbomachinery",
+"name": "燃气轮机与循环效率",
+"score": 12.06
+},
+{
+"topic": "energy.engine",
+"name": "内燃机与动力传动",
+"score": 3.66
+},
+{
+"topic": "ml.compression",
+"name": "量化压缩与稀疏化",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:energy.engine",
+"title": "internal combustion engine engine combustion engine",
+"expect": {
+"topic": "energy.engine",
+"topics": [
+"energy.engine"
+],
+"discipline": "energy",
+"field": "thermal_eng",
+"status": "classified",
+"confidence": 0.759,
+"candidates": [
+{
+"topic": "energy.engine",
+"name": "内燃机与动力传动",
+"score": 10.7
+},
+{
+"topic": "energy.combustion",
+"name": "层流/湍流燃烧与排放",
+"score": 3.1
+},
+{
+"topic": "energy.turbomachinery",
+"name": "燃气轮机与循环效率",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:civil.structures",
+"title": "reinforced concrete steel structure structural analysis",
+"expect": {
+"topic": "civil.structures",
+"topics": [
+"civil.structures"
+],
+"discipline": "civil_env",
+"field": "structures",
+"status": "classified",
+"confidence": 0.798,
+"candidates": [
+{
+"topic": "civil.structures",
+"name": "结构分析与设计",
+"score": 12.46
+},
+{
+"topic": "civil.seismic",
+"name": "抗震与结构健康监测",
+"score": 2.86
+},
+{
+"topic": "me.metals",
+"name": "金属合金与组织性能",
+"score": 2.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:civil.seismic",
+"title": "seismic design earthquake structural health monitoring",
+"expect": {
+"topic": "civil.seismic",
+"topics": [
+"civil.seismic"
+],
+"discipline": "civil_env",
+"field": "structures",
+"status": "classified",
+"confidence": 0.751,
+"candidates": [
+{
+"topic": "civil.seismic",
+"name": "抗震与结构健康监测",
+"score": 12.94
+},
+{
+"topic": "optics.sensing",
+"name": "光纤传感与分布式感知",
+"score": 4.0
+},
+{
+"topic": "civil.structures",
+"name": "结构分析与设计",
+"score": 3.34
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:civil.geotech",
+"title": "soil mechanics foundation bearing capacity",
+"expect": {
+"topic": "civil.geotech",
+"topics": [
+"civil.geotech"
+],
+"discipline": "civil_env",
+"field": "geotech",
+"status": "classified",
+"confidence": 0.772,
+"candidates": [
+{
+"topic": "civil.geotech",
+"name": "土力学与地基基础",
+"score": 10.48
+},
+{
+"topic": "mec.design",
+"name": "机械零件与结构设计",
+"score": 2.8
+},
+{
+"topic": "civil.tunnel",
+"name": "隧道与地下结构",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:civil.tunnel",
+"title": "tunnel tunnelling shield tunneling",
+"expect": {
+"topic": "civil.tunnel",
+"topics": [
+"civil.tunnel"
+],
+"discipline": "civil_env",
+"field": "geotech",
+"status": "classified",
+"confidence": 0.879,
+"candidates": [
+{
+"topic": "civil.tunnel",
+"name": "隧道与地下结构",
+"score": 8.0
+},
+{
+"topic": "civil.geotech",
+"name": "土力学与地基基础",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:civil.water",
+"title": "wastewater water treatment membrane bioreactor",
+"expect": {
+"topic": "civil.water",
+"topics": [
+"civil.water"
+],
+"discipline": "civil_env",
+"field": "environmental",
+"status": "classified",
+"confidence": 0.747,
+"candidates": [
+{
+"topic": "civil.water",
+"name": "水处理与污水资源化",
+"score": 12.24
+},
+{
+"topic": "civil.air",
+"name": "大气污染与碳减排",
+"score": 3.84
+},
+{
+"topic": "chem.reactor",
+"name": "反应器与过程分离工程",
+"score": 2.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:civil.air",
+"title": "air pollution pm2.5 atmospheric chemistry",
+"expect": {
+"topic": "civil.air",
+"topics": [
+"civil.air"
+],
+"discipline": "civil_env",
+"field": "environmental",
+"status": "classified",
+"confidence": 0.86,
+"candidates": [
+{
+"topic": "civil.air",
+"name": "大气污染与碳减排",
+"score": 9.68
+},
+{
+"topic": "civil.water",
+"name": "水处理与污水资源化",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:civil.traffic",
+"title": "traffic flow transportation network traffic signal",
+"expect": {
+"topic": "civil.traffic",
+"topics": [
+"civil.traffic"
+],
+"discipline": "civil_env",
+"field": "transport",
+"status": "classified",
+"confidence": 0.756,
+"candidates": [
+{
+"topic": "civil.traffic",
+"name": "交通流与信号控制",
+"score": 13.74
+},
+{
+"topic": "civil.transit",
+"name": "轨道与路面交通工程",
+"score": 4.14
+},
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:civil.transit",
+"title": "rail transit metro high speed rail",
+"expect": {
+"topic": "civil.transit",
+"topics": [
+"civil.transit"
+],
+"discipline": "civil_env",
+"field": "transport",
+"status": "classified",
+"confidence": 0.873,
+"candidates": [
+{
+"topic": "civil.transit",
+"name": "轨道与路面交通工程",
+"score": 10.88
+},
+{
+"topic": "civil.traffic",
+"name": "交通流与信号控制",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:bio.oct",
+"title": "optical coherence tomography oct confocal microscopy",
+"expect": {
+"topic": "bio.oct",
+"topics": [
+"bio.oct"
+],
+"discipline": "biomedical",
+"field": "biomedical_imaging",
+"status": "classified",
+"confidence": 0.855,
+"candidates": [
+{
+"topic": "bio.oct",
+"name": "光学相干断层与显微成像",
+"score": 11.2
+},
+{
+"topic": "bio.ct-mri",
+"name": "CT/MRI与超声成像",
+"score": 1.6
+},
+{
+"topic": "optics.cpo",
+"name": "光互连与共封装光学",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:bio.ct-mri",
+"title": "computed tomography mri ultrasound",
+"expect": {
+"topic": "bio.ct-mri",
+"topics": [
+"bio.ct-mri"
+],
+"discipline": "biomedical",
+"field": "biomedical_imaging",
+"status": "classified",
+"confidence": 0.796,
+"candidates": [
+{
+"topic": "bio.ct-mri",
+"name": "CT/MRI与超声成像",
+"score": 9.28
+},
+{
+"topic": "bio.oct",
+"name": "光学相干断层与显微成像",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:bio.biosignal",
+"title": "ecg emg photoplethysmography",
+"expect": {
+"topic": "bio.biosignal",
+"topics": [
+"bio.biosignal"
+],
+"discipline": "biomedical",
+"field": "biosignals",
+"status": "classified",
+"confidence": 0.966,
+"candidates": [
+{
+"topic": "bio.biosignal",
+"name": "心电肌电等生理信号分析",
+"score": 8.4
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:bio.bci",
+"title": "brain computer interface bci eeg",
+"expect": {
+"topic": "bio.bci",
+"topics": [
+"bio.bci"
+],
+"discipline": "biomedical",
+"field": "neural_eng",
+"status": "classified",
+"confidence": 0.78,
+"candidates": [
+{
+"topic": "bio.bci",
+"name": "脑机接口与神经解码",
+"score": 11.28
+},
+{
+"topic": "bio.neurodata",
+"name": "神经数据与电生理分析",
+"score": 2.88
+},
+{
+"topic": "me.composite",
+"name": "复合材料与界面",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:bio.neurodata",
+"title": "spike sorting electrophysiology patch clamp",
+"expect": {
+"topic": "bio.neurodata",
+"topics": [
+"bio.neurodata"
+],
+"discipline": "biomedical",
+"field": "neural_eng",
+"status": "classified",
+"confidence": 0.815,
+"candidates": [
+{
+"topic": "bio.neurodata",
+"name": "神经数据与电生理分析",
+"score": 10.48
+},
+{
+"topic": "bio.bci",
+"name": "脑机接口与神经解码",
+"score": 2.08
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:bio.biomaterials",
+"title": "biomaterial tissue engineering scaffold",
+"expect": {
+"topic": "bio.biomaterials",
+"topics": [
+"bio.biomaterials"
+],
+"discipline": "biomedical",
+"field": "biomechanics",
+"status": "classified",
+"confidence": 0.76,
+"candidates": [
+{
+"topic": "bio.biomaterials",
+"name": "生物材料与组织工程",
+"score": 10.08
+},
+{
+"topic": "bio.hemodynamics",
+"name": "血液动力学与生物流体",
+"score": 2.88
+},
+{
+"topic": "energy.engine",
+"name": "内燃机与动力传动",
+"score": 2.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:bio.hemodynamics",
+"title": "hemodynamics blood flow arterial wall",
+"expect": {
+"topic": "bio.hemodynamics",
+"topics": [
+"bio.hemodynamics"
+],
+"discipline": "biomedical",
+"field": "biomechanics",
+"status": "classified",
+"confidence": 0.893,
+"candidates": [
+{
+"topic": "bio.hemodynamics",
+"name": "血液动力学与生物流体",
+"score": 9.2
+},
+{
+"topic": "bio.biomaterials",
+"name": "生物材料与组织工程",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:bio.genomics",
+"title": "genome sequencing transcriptome",
+"expect": {
+"topic": "bio.genomics",
+"topics": [
+"bio.genomics"
+],
+"discipline": "biomedical",
+"field": "bioinformatics",
+"status": "classified",
+"confidence": 0.8,
+"candidates": [
+{
+"topic": "bio.genomics",
+"name": "基因组与转录组分析",
+"score": 7.6
+},
+{
+"topic": "bio.protein",
+"name": "蛋白质结构与分子模拟",
+"score": 1.6
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:bio.protein",
+"title": "protein structure protein folding molecular docking",
+"expect": {
+"topic": "bio.protein",
+"topics": [
+"bio.protein"
+],
+"discipline": "biomedical",
+"field": "bioinformatics",
+"status": "classified",
+"confidence": 0.81,
+"candidates": [
+{
+"topic": "bio.protein",
+"name": "蛋白质结构与分子模拟",
+"score": 12.16
+},
+{
+"topic": "bio.genomics",
+"name": "基因组与转录组分析",
+"score": 2.56
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:math.optimization",
+"title": "evolutionary genetic algorithm quantum-inspired",
+"expect": {
+"topic": "math.optimization",
+"topics": [
+"math.optimization"
+],
+"discipline": "math",
+"field": "optimization",
+"status": "classified",
+"confidence": 0.706,
+"candidates": [
+{
+"topic": "math.optimization",
+"name": "进化与组合优化",
+"score": 10.08
+},
+{
+"topic": "qic.quantum-inspired",
+"name": "量子启发优化（QIEA）",
+"score": 3.9
+},
+{
+"topic": "ic.evolutionary",
+"name": "进化计算与群体智能",
+"score": 3.2
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:math.convex",
+"title": "convex optimization linear programming semidefinite programming",
+"expect": {
+"topic": "math.convex",
+"topics": [
+"math.convex"
+],
+"discipline": "math",
+"field": "optimization",
+"status": "classified",
+"confidence": 0.78,
+"candidates": [
+{
+"topic": "math.convex",
+"name": "凸优化与连续优化理论",
+"score": 12.96
+},
+{
+"topic": "math.optimization",
+"name": "进化与组合优化",
+"score": 3.36
+},
+{
+"topic": "math.scheduling",
+"name": "图论与组合调度",
+"score": 3.36
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:math.scheduling",
+"title": "graph theory combinatorial matching",
+"expect": {
+"topic": "math.scheduling",
+"topics": [
+"math.scheduling"
+],
+"discipline": "math",
+"field": "optimization",
+"status": "classified",
+"confidence": 0.96,
+"candidates": [
+{
+"topic": "math.scheduling",
+"name": "图论与组合调度",
+"score": 7.2
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:math.analysis",
+"title": "functional analysis hilbert space banach space",
+"expect": {
+"topic": "math.analysis",
+"topics": [
+"math.analysis"
+],
+"discipline": "math",
+"field": "analysis",
+"status": "classified",
+"confidence": 0.798,
+"candidates": [
+{
+"topic": "math.analysis",
+"name": "泛函分析与算子理论",
+"score": 12.46
+},
+{
+"topic": "math.pde",
+"name": "偏微分方程与调和分析",
+"score": 2.86
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:math.pde",
+"title": "partial differential equation elliptic equation parabolic equation",
+"expect": {
+"topic": "math.pde",
+"topics": [
+"math.pde"
+],
+"discipline": "math",
+"field": "analysis",
+"status": "classified",
+"confidence": 0.689,
+"candidates": [
+{
+"topic": "math.pde",
+"name": "偏微分方程与调和分析",
+"score": 14.32
+},
+{
+"topic": "sc.pde",
+"name": "偏微分方程数值方法与CFD",
+"score": 6.16
+},
+{
+"topic": "math.analysis",
+"name": "泛函分析与算子理论",
+"score": 3.52
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:math.algebra",
+"title": "representation theory lie algebra commutative algebra",
+"expect": {
+"topic": "math.algebra",
+"topics": [
+"math.algebra"
+],
+"discipline": "math",
+"field": "algebra",
+"status": "classified",
+"confidence": 0.798,
+"candidates": [
+{
+"topic": "math.algebra",
+"name": "代数结构与表示论",
+"score": 12.46
+},
+{
+"topic": "math.geometry",
+"name": "代数几何与数论",
+"score": 2.86
+},
+{
+"topic": "math.optimization",
+"name": "进化与组合优化",
+"score": 0.3
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:math.geometry",
+"title": "algebraic geometry number theory moduli space",
+"expect": {
+"topic": "math.geometry",
+"topics": [
+"math.geometry"
+],
+"discipline": "math",
+"field": "algebra",
+"status": "classified",
+"confidence": 0.756,
+"candidates": [
+{
+"topic": "math.geometry",
+"name": "代数几何与数论",
+"score": 13.74
+},
+{
+"topic": "math.algebra",
+"name": "代数结构与表示论",
+"score": 4.14
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:math.probability",
+"title": "stochastic process martingale brownian motion",
+"expect": {
+"topic": "math.probability",
+"topics": [
+"math.probability"
+],
+"discipline": "math",
+"field": "probability",
+"status": "classified",
+"confidence": 0.836,
+"candidates": [
+{
+"topic": "math.probability",
+"name": "随机过程与极限理论",
+"score": 11.76
+},
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:math.statistics",
+"title": "statistical inference hypothesis testing confidence interval",
+"expect": {
+"topic": "math.statistics",
+"topics": [
+"math.statistics"
+],
+"discipline": "math",
+"field": "statistics",
+"status": "classified",
+"confidence": 0.797,
+"candidates": [
+{
+"topic": "math.statistics",
+"name": "统计推断与假设检验",
+"score": 12.16
+},
+{
+"topic": "ml.serving",
+"name": "LLM 推理服务与调度",
+"score": 2.8
+},
+{
+"topic": "math.causality",
+"name": "因果推断与实验设计",
+"score": 2.56
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:math.causality",
+"title": "causal inference potential outcome instrumental variable",
+"expect": {
+"topic": "math.causality",
+"topics": [
+"math.causality"
+],
+"discipline": "math",
+"field": "statistics",
+"status": "classified",
+"confidence": 0.778,
+"candidates": [
+{
+"topic": "math.causality",
+"name": "因果推断与实验设计",
+"score": 10.88
+},
+{
+"topic": "ml.serving",
+"name": "LLM 推理服务与调度",
+"score": 2.8
+},
+{
+"topic": "math.statistics",
+"name": "统计推断与假设检验",
+"score": 1.28
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:qic.qubit",
+"title": "qubit superconducting qubit transmon",
+"expect": {
+"topic": "qic.qubit",
+"topics": [
+"qic.qubit"
+],
+"discipline": "interdisciplinary",
+"field": "quantum",
+"status": "classified",
+"confidence": 0.777,
+"candidates": [
+{
+"topic": "qic.qubit",
+"name": "超导与硅基量子比特",
+"score": 8.0
+},
+{
+"topic": "optics.quantum",
+"name": "光量子通信与QKD",
+"score": 2.0
+},
+{
+"topic": "qic.circuit",
+"name": "量子算法与误差缓解",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:qic.circuit",
+"title": "quantum algorithm quantum circuit quantum error correction",
+"expect": {
+"topic": "qic.circuit",
+"topics": [
+"qic.circuit"
+],
+"discipline": "interdisciplinary",
+"field": "quantum",
+"status": "classified",
+"confidence": 0.557,
+"candidates": [
+{
+"topic": "qic.circuit",
+"name": "量子算法与误差缓解",
+"score": 11.9
+},
+{
+"topic": "phys.quantum",
+"name": "量子测量与量子信息基础",
+"score": 9.18
+},
+{
+"topic": "qic.qubit",
+"name": "超导与硅基量子比特",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:qic.quantum-inspired",
+"title": "quantum-inspired qiea quantum genetic",
+"expect": {
+"topic": "qic.quantum-inspired",
+"topics": [
+"qic.quantum-inspired"
+],
+"discipline": "interdisciplinary",
+"field": "quantum",
+"status": "classified",
+"confidence": 0.66,
+"candidates": [
+{
+"topic": "qic.quantum-inspired",
+"name": "量子启发优化（QIEA）",
+"score": 9.9
+},
+{
+"topic": "math.optimization",
+"name": "进化与组合优化",
+"score": 4.8
+},
+{
+"topic": "qic.qubit",
+"name": "超导与硅基量子比特",
+"score": 2.7
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:a4s.pinn",
+"title": "physics-informed neural network pinn neural operator",
+"expect": {
+"topic": "a4s.pinn",
+"topics": [
+"a4s.pinn"
+],
+"discipline": "interdisciplinary",
+"field": "ai4science",
+"status": "classified",
+"confidence": 0.791,
+"candidates": [
+{
+"topic": "a4s.pinn",
+"name": "物理信息神经网络与神经算子",
+"score": 12.64
+},
+{
+"topic": "a4s.symbolic",
+"name": "科学发现与符号回归",
+"score": 3.04
+},
+{
+"topic": "ee.power-devices",
+"name": "功率半导体器件",
+"score": 2.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:a4s.symbolic",
+"title": "symbolic regression equation discovery automated scientific discovery",
+"expect": {
+"topic": "a4s.symbolic",
+"topics": [
+"a4s.symbolic"
+],
+"discipline": "interdisciplinary",
+"field": "ai4science",
+"status": "classified",
+"confidence": 0.884,
+"candidates": [
+{
+"topic": "a4s.symbolic",
+"name": "科学发现与符号回归",
+"score": 12.08
+},
+{
+"topic": "a4s.pinn",
+"name": "物理信息神经网络与神经算子",
+"score": 1.28
+},
+{
+"topic": "math.statistics",
+"name": "统计推断与假设检验",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:pcom.optical-nn",
+"title": "optical neural network photonic computing photonic neural network",
+"expect": {
+"topic": "pcom.optical-nn",
+"topics": [
+"pcom.optical-nn"
+],
+"discipline": "interdisciplinary",
+"field": "photonic_computing",
+"status": "classified",
+"confidence": 0.802,
+"candidates": [
+{
+"topic": "pcom.optical-nn",
+"name": "光学神经网络与光计算",
+"score": 15.52
+},
+{
+"topic": "pcom.neuromorphic",
+"name": "类脑计算与脉冲神经网络",
+"score": 3.52
+},
+{
+"topic": "optics.cpo",
+"name": "光互连与共封装光学",
+"score": 2.2
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:pcom.neuromorphic",
+"title": "neuromorphic spiking neural network snn",
+"expect": {
+"topic": "pcom.neuromorphic",
+"topics": [
+"pcom.neuromorphic"
+],
+"discipline": "interdisciplinary",
+"field": "photonic_computing",
+"status": "classified",
+"confidence": 0.706,
+"candidates": [
+{
+"topic": "pcom.neuromorphic",
+"name": "类脑计算与脉冲神经网络",
+"score": 11.26
+},
+{
+"topic": "ic.neurocomputing",
+"name": "神经计算与模糊系统",
+"score": 4.4
+},
+{
+"topic": "pcom.optical-nn",
+"name": "光学神经网络与光计算",
+"score": 2.86
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "topic:unclassified",
+"title": "未分类（待定）",
+"expect": {
+"topic": null,
+"discipline": null,
+"field": null,
+"status": "unclassified",
+"confidence": 0.0,
+"candidates": [],
+"reason": "标题/摘要里没有任何门类关键词"
+}
+},
+{
+"src": "field:electronics/photonics",
+"title": "photonic optical laser modulator",
+"expect": {
+"topic": "optics.silicon-photonics",
+"topics": [
+"optics.silicon-photonics"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "classified",
+"confidence": 0.602,
+"candidates": [
+{
+"topic": "optics.silicon-photonics",
+"name": "硅基光子集成器件",
+"score": 5.0
+},
+{
+"topic": "optics.cpo",
+"name": "光互连与共封装光学",
+"score": 3.0
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 3.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:electronics/microdevices",
+"title": "nanoelectronics transistor nanowire nanotube",
+"expect": {
+"topic": "ee.microdevices",
+"topics": [
+"ee.microdevices"
+],
+"discipline": "electronics",
+"field": "microdevices",
+"status": "classified",
+"confidence": 0.757,
+"candidates": [
+{
+"topic": "ee.microdevices",
+"name": "微纳电子器件与集成",
+"score": 8.4
+},
+{
+"topic": "ee.mems",
+"name": "微机电系统与传感器",
+"score": 2.4
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:electronics/semiconductor_devices",
+"title": "MOSFET IGBT HEMT GaN",
+"expect": {
+"topic": "ee.power-devices",
+"topics": [
+"ee.power-devices"
+],
+"discipline": "electronics",
+"field": "semiconductor_devices",
+"status": "classified",
+"confidence": 0.794,
+"candidates": [
+{
+"topic": "ee.power-devices",
+"name": "功率半导体器件",
+"score": 10.4
+},
+{
+"topic": "ee.widebandgap",
+"name": "宽禁带与化合物半导体",
+"score": 2.4
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:electronics/circuits",
+"title": "analog circuit ADC DAC PLL",
+"expect": {
+"topic": "ee.analog-ic",
+"topics": [
+"ee.analog-ic"
+],
+"discipline": "electronics",
+"field": "circuits",
+"status": "classified",
+"confidence": 0.792,
+"candidates": [
+{
+"topic": "ee.analog-ic",
+"name": "模拟与混合信号集成电路",
+"score": 12.08
+},
+{
+"topic": "ee.rf-circuit",
+"name": "射频与毫米波电路",
+"score": 2.88
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:electronics/display_tech",
+"title": "OLED micro-LED LCD display",
+"expect": {
+"topic": "ee.display",
+"topics": [
+"ee.display"
+],
+"discipline": "electronics",
+"field": "display_tech",
+"status": "classified",
+"confidence": 0.794,
+"candidates": [
+{
+"topic": "ee.display",
+"name": "显示器件与微显示",
+"score": 10.4
+},
+{
+"topic": "ee.image-sensor",
+"name": "图像传感器与探测阵列",
+"score": 2.4
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:electrical/machines",
+"title": "induction motor permanent magnet PM synchronous torque",
+"expect": {
+"topic": "ee.machines",
+"topics": [
+"ee.machines"
+],
+"discipline": "electrical",
+"field": "machines",
+"status": "classified",
+"confidence": 0.712,
+"candidates": [
+{
+"topic": "ee.machines",
+"name": "电机设计与电磁分析",
+"score": 10.24
+},
+{
+"topic": "ee.drives",
+"name": "电机驱动与调速",
+"score": 3.84
+},
+{
+"topic": "ee.powerelec",
+"name": "电力电子变换器",
+"score": 3.84
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:electrical/power_systems_app",
+"title": "power flow state estimation unit commitment economic dispatch",
+"expect": {
+"topic": "ee.power-ops",
+"topics": [
+"ee.power-ops"
+],
+"discipline": "electrical",
+"field": "power_systems_app",
+"status": "classified",
+"confidence": 0.801,
+"candidates": [
+{
+"topic": "ee.power-ops",
+"name": "电力系统调度与潮流分析",
+"score": 16.64
+},
+{
+"topic": "ee.protection",
+"name": "继电保护与稳定控制",
+"score": 3.84
+},
+{
+"topic": "sp.filter",
+"name": "滤波与谱分析",
+"score": 0.8
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:microelectronics/ferroelectric",
+"title": "ferroelectric HfO2 PZT BaTiO3",
+"expect": {
+"topic": "fer.fe-hfo2",
+"topics": [
+"fer.fe-hfo2",
+"fer.fe-perovskite"
+],
+"discipline": "microelectronics",
+"field": "ferroelectric",
+"status": "multi",
+"confidence": 0.489,
+"candidates": [
+{
+"topic": "fer.fe-hfo2",
+"name": "HfO2基铁电与负电容晶体管",
+"score": 6.7
+},
+{
+"topic": "fer.fe-perovskite",
+"name": "钙钛矿铁电与畴动力学",
+"score": 6.7
+},
+{
+"topic": "mem.rram",
+"name": "阻变存储与忆阻器",
+"score": 2.7
+}
+],
+"reason": "并列方向 2 个（置信度 0.49 但分差 ≤15%）"
+}
+},
+{
+"src": "field:microelectronics/memory_device",
+"title": "DRAM SRAM NAND flash 3D NAND",
+"expect": {
+"topic": "mem.nand",
+"topics": [
+"mem.nand"
+],
+"discipline": "microelectronics",
+"field": "memory_device",
+"status": "classified",
+"confidence": 0.558,
+"candidates": [
+{
+"topic": "mem.nand",
+"name": "闪存与三维存储",
+"score": 10.06
+},
+{
+"topic": "mem.dram",
+"name": "DRAM与高速缓存电路",
+"score": 7.66
+},
+{
+"topic": "mem.eemram",
+"name": "MRAM/PCM/CIM等新型存储",
+"score": 3.66
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:microelectronics/device_physics",
+"title": "band structure carrier mobility quantum transport TCAD",
+"expect": {
+"topic": "dev.physics",
+"topics": [
+"dev.physics"
+],
+"discipline": "microelectronics",
+"field": "device_physics",
+"status": "classified",
+"confidence": 0.678,
+"candidates": [
+{
+"topic": "dev.physics",
+"name": "半导体器件物理与仿真",
+"score": 15.44
+},
+{
+"topic": "dev.quantum-transport",
+"name": "量子输运与低维结构",
+"score": 7.04
+},
+{
+"topic": "qic.qubit",
+"name": "超导与硅基量子比特",
+"score": 1.1
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:microelectronics/nanofab",
+"title": "nanofabrication electron beam lithography focused ion beam atomic force microscopy",
+"expect": {
+"topic": "fab.characterization",
+"topics": [
+"fab.characterization"
+],
+"discipline": "microelectronics",
+"field": "nanofab",
+"status": "classified",
+"confidence": 0.727,
+"candidates": [
+{
+"topic": "fab.characterization",
+"name": "微纳加工与表征技术",
+"score": 20.78
+},
+{
+"topic": "proc.litho",
+"name": "光刻与图形化工艺",
+"score": 7.5
+},
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 2.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:microelectronics/process",
+"title": "lithography etching deposition CMP",
+"expect": {
+"topic": "proc.etch",
+"topics": [
+"proc.etch"
+],
+"discipline": "microelectronics",
+"field": "process",
+"status": "classified",
+"confidence": 0.573,
+"candidates": [
+{
+"topic": "proc.etch",
+"name": "刻蚀与薄膜沉积工艺",
+"score": 6.7
+},
+{
+"topic": "proc.litho",
+"name": "光刻与图形化工艺",
+"score": 4.7
+},
+{
+"topic": "proc.defect",
+"name": "工艺缺陷与器件可靠性",
+"score": 2.7
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:microelectronics/packaging",
+"title": "packaging TSV flip chip 2.5D",
+"expect": {
+"topic": "pkg.tsv",
+"topics": [
+"pkg.tsv",
+"pkg.chiplet"
+],
+"discipline": "microelectronics",
+"field": "packaging",
+"status": "multi",
+"confidence": 0.518,
+"candidates": [
+{
+"topic": "pkg.tsv",
+"name": "TSV与2.5D/3D集成",
+"score": 7.18
+},
+{
+"topic": "pkg.chiplet",
+"name": "Chiplet与异构集成",
+"score": 6.38
+},
+{
+"topic": "proc.defect",
+"name": "工艺缺陷与器件可靠性",
+"score": 2.3
+}
+],
+"reason": "并列方向 2 个（置信度 0.52 但分差 ≤15%）"
+}
+},
+{
+"src": "field:computer_science/networks",
+"title": "network datacenter congestion control RDMA",
+"expect": {
+"topic": "net.dc-network",
+"topics": [
+"net.dc-network"
+],
+"discipline": "computer_science",
+"field": "networks",
+"status": "classified",
+"confidence": 0.718,
+"candidates": [
+{
+"topic": "net.dc-network",
+"name": "数据中心网络",
+"score": 8.08
+},
+{
+"topic": "net.protocol",
+"name": "传输协议与拥塞控制",
+"score": 2.88
+},
+{
+"topic": "net.collective",
+"name": "集合通信与网络内计算",
+"score": 2.88
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "field:computer_science/machine_learning",
+"title": "learning neural transformer LLM",
+"expect": {
+"topic": "ml.efficiency",
+"topics": [
+"ml.efficiency",
+"ml.serving",
+"ml.training"
+],
+"discipline": "computer_science",
+"field": "machine_learning",
+"status": "multi",
+"confidence": 0.471,
+"candidates": [
+{
+"topic": "ml.efficiency",
+"name": "模型效率与系统",
+"score": 2.4
+},
+{
+"topic": "ml.serving",
+"name": "LLM 推理服务与调度",
+"score": 2.4
+},
+{
+"topic": "ml.training",
+"name": "大模型训练系统",
+"score": 2.4
+}
+],
+"reason": "并列方向 3 个（置信度 0.47 但分差 ≤15%）"
+}
+},
+{
+"src": "disc:electronics",
+"title": "photonic optical laser photodetector",
+"expect": {
+"topic": "optics.silicon-photonics",
+"topics": [
+"optics.silicon-photonics"
+],
+"discipline": "electronics",
+"field": "photonics",
+"status": "classified",
+"confidence": 0.602,
+"candidates": [
+{
+"topic": "optics.silicon-photonics",
+"name": "硅基光子集成器件",
+"score": 5.0
+},
+{
+"topic": "optics.cpo",
+"name": "光互连与共封装光学",
+"score": 3.0
+},
+{
+"topic": "optics.transmission",
+"name": "光传输与调制",
+"score": 3.0
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "disc:electrical",
+"title": "electrical machine power electronics high voltage inverter",
+"expect": {
+"topic": "ee.machines",
+"topics": [
+"ee.machines",
+"ee.powerelec",
+"ee.high-voltage"
+],
+"discipline": "electrical",
+"field": "machines",
+"status": "multi",
+"confidence": 0.487,
+"candidates": [
+{
+"topic": "ee.machines",
+"name": "电机设计与电磁分析",
+"score": 5.44
+},
+{
+"topic": "ee.powerelec",
+"name": "电力电子变换器",
+"score": 5.44
+},
+{
+"topic": "ee.high-voltage",
+"name": "高电压与绝缘技术",
+"score": 5.44
+}
+],
+"reason": "并列方向 3 个（置信度 0.49 但分差 ≤15%）"
+}
+},
+{
+"src": "disc:microelectronics",
+"title": "integrated circuit lithography wafer ferroelectric",
+"expect": {
+"topic": "fer.fe-hfo2",
+"topics": [
+"fer.fe-hfo2",
+"proc.litho"
+],
+"discipline": "microelectronics",
+"field": "ferroelectric",
+"status": "multi",
+"confidence": 0.48,
+"candidates": [
+{
+"topic": "fer.fe-hfo2",
+"name": "HfO2基铁电与负电容晶体管",
+"score": 3.58
+},
+{
+"topic": "proc.litho",
+"name": "光刻与图形化工艺",
+"score": 3.58
+},
+{
+"topic": "fer.fe-perovskite",
+"name": "钙钛矿铁电与畴动力学",
+"score": 1.58
+}
+],
+"reason": "并列方向 2 个（置信度 0.48 但分差 ≤15%）"
+}
+},
+{
+"src": "disc:computer_science",
+"title": "algorithm computer system operating system database",
+"expect": {
+"topic": "sys.os",
+"topics": [
+"sys.os"
+],
+"discipline": "computer_science",
+"field": "systems",
+"status": "classified",
+"confidence": 0.682,
+"candidates": [
+{
+"topic": "sys.os",
+"name": "操作系统与虚拟化",
+"score": 5.44
+},
+{
+"topic": "sys.arch",
+"name": "处理器微架构与存储层次",
+"score": 2.24
+},
+{
+"topic": "sys.storage",
+"name": "存储系统与文件系统",
+"score": 2.24
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "disc:computing",
+"title": "numerical simulation finite element finite volume high performance",
+"expect": {
+"topic": "sc.fem",
+"topics": [
+"sc.fem"
+],
+"discipline": "computing",
+"field": "scientific_computing",
+"status": "classified",
+"confidence": 0.698,
+"candidates": [
+{
+"topic": "sc.fem",
+"name": "有限元与有限体积方法",
+"score": 9.92
+},
+{
+"topic": "ml.efficiency",
+"name": "模型效率与系统",
+"score": 4.0
+},
+{
+"topic": "sc.pde",
+"name": "偏微分方程数值方法与CFD",
+"score": 3.52
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "disc:materials",
+"title": "thin film barium titanate lithium niobate material",
+"expect": {
+"topic": "me.optoelectronic",
+"topics": [
+"me.optoelectronic"
+],
+"discipline": "materials",
+"field": "optical_materials",
+"status": "classified",
+"confidence": 0.574,
+"candidates": [
+{
+"topic": "me.optoelectronic",
+"name": "电光与非线性光学材料",
+"score": 11.2
+},
+{
+"topic": "me.thin-film",
+"name": "光电薄膜与集成材料",
+"score": 8.0
+},
+{
+"topic": "me.piezoelectric",
+"name": "压电与介电陶瓷",
+"score": 4.16
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "disc:physics",
+"title": "condensed matter quantum plasma thermodynamics",
+"expect": {
+"topic": "phys.plasma",
+"topics": [
+"phys.plasma"
+],
+"discipline": "physics",
+"field": "plasma",
+"status": "classified",
+"confidence": 0.603,
+"candidates": [
+{
+"topic": "phys.plasma",
+"name": "等离子体物理与聚变",
+"score": 3.58
+},
+{
+"topic": "phys.condensed",
+"name": "关联电子与超导",
+"score": 2.06
+},
+{
+"topic": "phys.topological",
+"name": "拓扑物态与输运",
+"score": 2.06
+}
+],
+"reason": "关键词/类目加权打分"
+}
+},
+{
+"src": "disc:chemistry",
+"title": "molecule reaction synthesis catalyst",
+"expect": {
+"topic": "chem.catalysis",
+"topics": [
+"chem.catalysis"
+],
+"discipline": "chemistry",
+"field": "catalysis",
+"status": "classified",
+"confidence": 0.667,
+"candidates": [
+{
+"topic": "chem.catalysis",
+"name": "多相与均相催化",
+"score": 3.4
+},
+{
+"topic": "chem.reactor",
+"name": "反应器与过程分离工程",
+"score": 1.4
+},
+{
+"topic": "chem.electrocatalysis",
+"name": "电催化与能源转化",
+"score": 1.4
+}
+],
+"reason": "关键词/类目加权打分"
+}
+}
+]
+}

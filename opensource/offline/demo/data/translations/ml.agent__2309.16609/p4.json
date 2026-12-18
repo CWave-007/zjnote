@@ -1,0 +1,1067 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 4,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.216,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.216,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 342,
+   "rect": {
+    "x0": 0.2147,
+    "y0": 0.1058,
+    "x1": 0.8239,
+    "y1": 0.1602
+   },
+   "size": 10.0,
+   "source": "1. The base language models, namely QWEN, have undergone extensive training using up to 3 trillion tokens of diverse texts and codes, encompassing a wide range of areas. These models have consistently demonstrated superior performance across a multitude of downstream tasks, even when compared to their more significantly larger counterparts.",
+   "target": "1.\n基础语言模型，即 QWEN，使用了多达 3 万亿 token 的多样文本和代码进行了广泛训练，涵盖广泛的领域。\n这些模型在众多下游任务上始终展现出卓越的性能，即使与规模显著更大的同类模型相比也是如此。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "1.",
+     "target": "1.",
+     "from": 0,
+     "to": 2,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.2147,
+       "y0": 0.1058,
+       "x1": 0.2284,
+       "y1": 0.1187
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The base language models, namely QWEN, have undergone extensive training using up to 3 trillion tokens of diverse texts and codes, encompassing a wide range of areas.",
+     "target": "基础语言模型，即 QWEN，使用了多达 3 万亿 token 的多样文本和代码进行了广泛训练，涵盖广泛的领域。",
+     "from": 3,
+     "to": 169,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.2352,
+       "y0": 0.1058,
+       "x1": 0.8239,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.1199,
+       "x1": 0.7404,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "These models have consistently demonstrated superior performance across a multitude of downstream tasks, even when compared to their more significantly larger counterparts.",
+     "target": "这些模型在众多下游任务上始终展现出卓越的性能，即使与规模显著更大的同类模型相比也是如此。",
+     "from": 170,
+     "to": 342,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.7468,
+       "y0": 0.1199,
+       "x1": 0.8235,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.1338,
+       "x1": 0.8235,
+       "y1": 0.1463
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.1476,
+       "x1": 0.7165,
+       "y1": 0.1602
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 10,
+   "char_start": 343,
+   "char_end": 903,
+   "rect": {
+    "x0": 0.2147,
+    "y0": 0.1672,
+    "x1": 0.8256,
+    "y1": 0.2628
+   },
+   "size": 10.0,
+   "source": "2. The QWEN -CHAT models have been carefully finetuned on a curated dataset relevant to task performing, chat, tool use, agent, safety, etc. The benchmark evaluation demonstrates that the SFT models can achieve superior performance. Furthermore, we have trained reward models to mimic human preference and applied them in RLHF for chat models that can produce responses preferred by humans. Through the human evaluation of a challenging test, we find that QWEN -CHAT models trained with RLHF are highly competitive, still falling behind GPT-4 on our benchmark.",
+   "target": "2.\nQWEN-CHAT 模型在与任务执行、对话、工具使用、智能体、安全等相关的精选数据集上进行了精心微调。基准评估表明，监督微调模型能够取得卓越的性能。\n此外，我们训练了奖励模型以模拟人类偏好，并将其应用于对话模型的基于人类反馈的强化学习中，从而能够产生人类偏好的回复。\n通过对一项具有挑战性的测试进行人工评估，我们发现使用基于人类反馈的强化学习训练的 QWEN-CHAT 模型极具竞争力，但在我们的基准上仍落后于 GPT-4。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.",
+     "target": "2.",
+     "from": 0,
+     "to": 2,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.2147,
+       "y0": 0.1672,
+       "x1": 0.2279,
+       "y1": 0.1798
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The QWEN -CHAT models have been carefully finetuned on a curated dataset relevant to task performing, chat, tool use, agent, safety, etc. The benchmark evaluation demonstrates that the SFT models can achieve superior performance.",
+     "target": "QWEN-CHAT 模型在与任务执行、对话、工具使用、智能体、安全等相关的精选数据集上进行了精心微调。基准评估表明，监督微调模型能够取得卓越的性能。",
+     "from": 3,
+     "to": 232,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.2346,
+       "y0": 0.1672,
+       "x1": 0.8239,
+       "y1": 0.1798
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.181,
+       "x1": 0.8235,
+       "y1": 0.1936
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.1949,
+       "x1": 0.5713,
+       "y1": 0.2074
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Furthermore, we have trained reward models to mimic human preference and applied them in RLHF for chat models that can produce responses preferred by humans.",
+     "target": "此外，我们训练了奖励模型以模拟人类偏好，并将其应用于对话模型的基于人类反馈的强化学习中，从而能够产生人类偏好的回复。",
+     "from": 233,
+     "to": 390,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.5783,
+       "y0": 0.1949,
+       "x1": 0.8235,
+       "y1": 0.2074
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.2087,
+       "x1": 0.8235,
+       "y1": 0.2213
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.2225,
+       "x1": 0.4844,
+       "y1": 0.2351
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Through the human evaluation of a challenging test, we find that QWEN -CHAT models trained with RLHF are highly competitive, still falling behind GPT-4 on our benchmark.",
+     "target": "通过对一项具有挑战性的测试进行人工评估，我们发现使用基于人类反馈的强化学习训练的 QWEN-CHAT 模型极具竞争力，但在我们的基准上仍落后于 GPT-4。",
+     "from": 391,
+     "to": 560,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.491,
+       "y0": 0.2225,
+       "x1": 0.8256,
+       "y1": 0.2351
+      },
+      {
+       "x0": 0.2345,
+       "y0": 0.2364,
+       "x1": 0.8235,
+       "y1": 0.249
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.2502,
+       "x1": 0.4529,
+       "y1": 0.2628
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 11,
+   "line_to": 18,
+   "char_start": 904,
+   "char_end": 1546,
+   "rect": {
+    "x0": 0.2147,
+    "y0": 0.2698,
+    "x1": 0.8262,
+    "y1": 0.3793
+   },
+   "size": 10.0,
+   "source": "3. In addition, we present specialized models called CODE -QWEN, which includes CODE - QWEN -7B and CODE -QWEN -14B, as well as their chat models, CODE -QWEN -14B- CHAT and CODE -QWEN -7B-CHAT. Specifically, CODE -QWEN has been pre-trained on extensive datasets of code and further fine-tuned to handle conversations related to code generation, debugging, and interpretation. The results of experiments conducted on benchmark datasets, such as HumanEval (Chen et al., 2021), MBPP (Austin et al., 2021), and HumanEvalPack (Muennighoff et al., 2023), demonstrate the high level of proficiency of CODE -QWEN in code understanding and generation.",
+   "target": "3.\n此外，我们提出了名为 CODE-QWEN 的专用模型，包括 CODE-QWEN-7B 和 CODE-QWEN-14B，以及它们的对话模型 CODE-QWEN-14B-CHAT 和 CODE-QWEN-7B-CHAT。\n具体而言，CODE-QWEN 在大量代码数据集上进行了预训练，并进一步微调以处理与代码生成、调试和解释相关的对话。\n在 HumanEval（Chen et al., 2021）、MBPP（Austin et al., 2021）和 HumanEvalPack（Muennighoff et al., 2023）等基准数据集上进行的实验结果表明，CODE-QWEN 在代码理解和生成方面具有高水平的熟练度。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.",
+     "target": "3.",
+     "from": 0,
+     "to": 2,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.2147,
+       "y0": 0.2698,
+       "x1": 0.2289,
+       "y1": 0.2824
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In addition, we present specialized models called CODE -QWEN, which includes CODE - QWEN -7B and CODE -QWEN -14B, as well as their chat models, CODE -QWEN -14B- CHAT and CODE -QWEN -7B-CHAT.",
+     "target": "此外，我们提出了名为 CODE-QWEN 的专用模型，包括 CODE-QWEN-7B 和 CODE-QWEN-14B，以及它们的对话模型 CODE-QWEN-14B-CHAT 和 CODE-QWEN-7B-CHAT。",
+     "from": 3,
+     "to": 193,
+     "line_from": 11,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.236,
+       "y0": 0.2698,
+       "x1": 0.8262,
+       "y1": 0.2824
+      },
+      {
+       "x0": 0.2355,
+       "y0": 0.2837,
+       "x1": 0.8262,
+       "y1": 0.2962
+      },
+      {
+       "x0": 0.2355,
+       "y0": 0.2975,
+       "x1": 0.4629,
+       "y1": 0.3101
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Specifically, CODE -QWEN has been pre-trained on extensive datasets of code and further fine-tuned to handle conversations related to code generation, debugging, and interpretation.",
+     "target": "具体而言，CODE-QWEN 在大量代码数据集上进行了预训练，并进一步微调以处理与代码生成、调试和解释相关的对话。",
+     "from": 194,
+     "to": 375,
+     "line_from": 13,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.4707,
+       "y0": 0.2975,
+       "x1": 0.8235,
+       "y1": 0.3101
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3113,
+       "x1": 0.8235,
+       "y1": 0.3239
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3252,
+       "x1": 0.553,
+       "y1": 0.3377
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The results of experiments conducted on benchmark datasets, such as HumanEval (Chen et al., 2021), MBPP (Austin et al., 2021), and HumanEvalPack (Muennighoff et al., 2023), demonstrate the high level of proficiency of CODE -QWEN in code understanding and generation.",
+     "target": "在 HumanEval（Chen et al., 2021）、MBPP（Austin et al., 2021）和 HumanEvalPack（Muennighoff et al., 2023）等基准数据集上进行的实验结果表明，CODE-QWEN 在代码理解和生成方面具有高水平的熟练度。",
+     "from": 376,
+     "to": 642,
+     "line_from": 15,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.5597,
+       "y0": 0.3252,
+       "x1": 0.8235,
+       "y1": 0.3377
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.339,
+       "x1": 0.8256,
+       "y1": 0.3516
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3528,
+       "x1": 0.8241,
+       "y1": 0.3654
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3667,
+       "x1": 0.5967,
+       "y1": 0.3793
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "affiliation",
+   "col": -1,
+   "order": 3,
+   "line_from": 19,
+   "line_to": 23,
+   "char_start": 1547,
+   "char_end": 1933,
+   "rect": {
+    "x0": 0.2147,
+    "y0": 0.3863,
+    "x1": 0.8262,
+    "y1": 0.4542
+   },
+   "size": 10.0,
+   "source": "4. This research additionally introduces MATH -QWEN -CHAT specifically designed to tackle mathematical problems. Our results show that both MATH -QWEN -7B-CHAT and MATH - QWEN -14B-CHAT outperform open-sourced models in the same sizes with large margins and are approaching GPT-3.5 on math-related benchmark datasets such as GSM8K (Cobbe et al., 2021) and MATH (Hendrycks et al., 2021).",
+   "target": "4.\n本研究还引入了专门用于解决数学问题的 MATH-QWEN-CHAT。\n我们的结果表明，MATH-QWEN-7B-CHAT 和 MATH-QWEN-14B-CHAT 均以较大幅度优于同等规模的开源模型，并在 GSM8K（Cobbe et al., 2021）和 MATH（Hendrycks et al., 2021）等数学相关基准数据集上接近 GPT-3.5。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.",
+     "target": "4.",
+     "from": 0,
+     "to": 2,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.2147,
+       "y0": 0.3863,
+       "x1": 0.2284,
+       "y1": 0.3989
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This research additionally introduces MATH -QWEN -CHAT specifically designed to tackle mathematical problems.",
+     "target": "本研究还引入了专门用于解决数学问题的 MATH-QWEN-CHAT。",
+     "from": 3,
+     "to": 112,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.2352,
+       "y0": 0.3863,
+       "x1": 0.8235,
+       "y1": 0.3989
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4001,
+       "x1": 0.3977,
+       "y1": 0.4127
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Our results show that both MATH -QWEN -7B-CHAT and MATH - QWEN -14B-CHAT outperform open-sourced models in the same sizes with large margins and are approaching GPT-3.5 on math-related benchmark datasets such as GSM8K (Cobbe et al., 2021) and MATH (Hendrycks et al., 2021).",
+     "target": "我们的结果表明，MATH-QWEN-7B-CHAT 和 MATH-QWEN-14B-CHAT 均以较大幅度优于同等规模的开源模型，并在 GSM8K（Cobbe et al., 2021）和 MATH（Hendrycks et al., 2021）等数学相关基准数据集上接近 GPT-3.5。",
+     "from": 113,
+     "to": 386,
+     "line_from": 20,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.405,
+       "y0": 0.4001,
+       "x1": 0.8262,
+       "y1": 0.4127
+      },
+      {
+       "x0": 0.2355,
+       "y0": 0.4139,
+       "x1": 0.8235,
+       "y1": 0.4265
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4278,
+       "x1": 0.8235,
+       "y1": 0.4404
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4416,
+       "x1": 0.5565,
+       "y1": 0.4542
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 24,
+   "line_to": 29,
+   "char_start": 1934,
+   "char_end": 2397,
+   "rect": {
+    "x0": 0.2147,
+    "y0": 0.4612,
+    "x1": 0.8235,
+    "y1": 0.543
+   },
+   "size": 10.0,
+   "source": "5. Besides, we have open-sourced QWEN -VL and QWEN -VL-CHAT, which have the versatile ability to comprehend visual and language instructions. These models outperform the current open-source vision-language models across various evaluation benchmarks and support text recognition and visual grounding in both Chinese and English languages. Moreover, these models enable multi-image conversations and storytelling. Further details can be found in Bai et al. (2023).",
+   "target": "5.\n此外，我们还开源了 QWEN-VL 和 QWEN-VL-CHAT，它们具备理解视觉和语言指令的多功能能力。\n这些模型在多项评估基准上优于当前的开源视觉-语言模型，并支持中英文的文本识别和视觉定位。\n此外，这些模型支持多图对话和故事讲述。\n更多细节可参见 Bai et al. (2023)。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.",
+     "target": "5.",
+     "from": 0,
+     "to": 2,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.2147,
+       "y0": 0.4612,
+       "x1": 0.229,
+       "y1": 0.4738
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Besides, we have open-sourced QWEN -VL and QWEN -VL-CHAT, which have the versatile ability to comprehend visual and language instructions.",
+     "target": "此外，我们还开源了 QWEN-VL 和 QWEN-VL-CHAT，它们具备理解视觉和语言指令的多功能能力。",
+     "from": 3,
+     "to": 141,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.2362,
+       "y0": 0.4612,
+       "x1": 0.8235,
+       "y1": 0.4738
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4751,
+       "x1": 0.5907,
+       "y1": 0.4876
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "These models outperform the current open-source vision-language models across various evaluation benchmarks and support text recognition and visual grounding in both Chinese and English languages.",
+     "target": "这些模型在多项评估基准上优于当前的开源视觉-语言模型，并支持中英文的文本识别和视觉定位。",
+     "from": 142,
+     "to": 338,
+     "line_from": 25,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.5972,
+       "y0": 0.4751,
+       "x1": 0.8235,
+       "y1": 0.4876
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4889,
+       "x1": 0.8235,
+       "y1": 0.5015
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5027,
+       "x1": 0.7153,
+       "y1": 0.5153
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Moreover, these models enable multi-image conversations and storytelling.",
+     "target": "此外，这些模型支持多图对话和故事讲述。",
+     "from": 339,
+     "to": 412,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.7221,
+       "y0": 0.5027,
+       "x1": 0.8235,
+       "y1": 0.5153
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5166,
+       "x1": 0.6251,
+       "y1": 0.5292
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Further details can be found in Bai et al. (2023).",
+     "target": "更多细节可参见 Bai et al. (2023)。",
+     "from": 413,
+     "to": 463,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.6319,
+       "y0": 0.5166,
+       "x1": 0.8235,
+       "y1": 0.5292
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5304,
+       "x1": 0.3617,
+       "y1": 0.543
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 30,
+   "line_to": 32,
+   "char_start": 2398,
+   "char_end": 2642,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5586,
+    "x1": 0.8235,
+    "y1": 0.5989
+   },
+   "size": 10.0,
+   "source": "Now, we officially open-source the 14B-parameter and 7B-parameter base pretrained models QWEN and aligned chat models QWEN -CHAT2. This release aims at providing more comprehensive and powerful LLMs at developer- or application-friendly scales.",
+   "target": "现在我们正式开源 140 亿参数和 70 亿参数的基础预训练模型 QWEN 以及对齐后的对话模型 QWEN-CHAT2。\n此次发布旨在提供规模适合开发者或应用、更全面且更强大的大语言模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Now, we officially open-source the 14B-parameter and 7B-parameter base pretrained models QWEN and aligned chat models QWEN -CHAT2.",
+     "target": "现在我们正式开源 140 亿参数和 70 亿参数的基础预训练模型 QWEN 以及对齐后的对话模型 QWEN-CHAT2。",
+     "from": 0,
+     "to": 130,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5586,
+       "x1": 0.8231,
+       "y1": 0.5712
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5709,
+       "x1": 0.4353,
+       "y1": 0.585
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This release aims at providing more comprehensive and powerful LLMs at developer- or application-friendly scales.",
+     "target": "此次发布旨在提供规模适合开发者或应用、更全面且更强大的大语言模型。",
+     "from": 131,
+     "to": 244,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.4425,
+       "y0": 0.5709,
+       "x1": 0.8235,
+       "y1": 0.585
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5863,
+       "x1": 0.5661,
+       "y1": 0.5989
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 33,
+   "line_to": 38,
+   "char_start": 2643,
+   "char_end": 3234,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.6077,
+    "x1": 0.8241,
+    "y1": 0.6895
+   },
+   "size": 10.0,
+   "source": "The structure of this report is as follows: Section 2 describes our approach to pretraining and results of QWEN. Section 3 covers our methodology for alignment and reports the results of both automatic evaluation and human evaluation. Additionally, this section describes details about our efforts in building chat models capable of tool use, code interpreter, and agent. In Sections 4 and 5, we delve into specialized models of coding and math and their performance. Section 6 provides an overview of relevant related work, and Section 7 concludes this paper and points out our future work.",
+   "target": "本报告的结构如下：第 2 节描述我们的预训练方法和 QWEN 的结果。\n第 3 节介绍我们的对齐方法，并报告自动评估和人工评估的结果。\n此外，本节还详细介绍了我们在构建具备工具使用、代码解释器和智能体能力的对话模型方面的工作。\n在第 4 节和第 5 节中，我们深入探讨编程和数学的专用模型及其性能。\n第 6 节概述相关相关工作，第 7 节总结本文并指出我们的未来工作。",
+   "sentences": [
+    {
+     "i": 2,
+     "source": "The structure of this report is as follows: Section 2 describes our approach to pretraining and results of QWEN.",
+     "target": "本报告的结构如下：第 2 节描述我们的预训练方法和 QWEN 的结果。",
+     "from": 245,
+     "to": 357,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.6077,
+       "x1": 0.8235,
+       "y1": 0.6203
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6215,
+       "x1": 0.2299,
+       "y1": 0.6341
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Section 3 covers our methodology for alignment and reports the results of both automatic evaluation and human evaluation.",
+     "target": "第 3 节介绍我们的对齐方法，并报告自动评估和人工评估的结果。",
+     "from": 358,
+     "to": 479,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.2365,
+       "y0": 0.6215,
+       "x1": 0.8235,
+       "y1": 0.6341
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6354,
+       "x1": 0.3878,
+       "y1": 0.6479
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Additionally, this section describes details about our efforts in building chat models capable of tool use, code interpreter, and agent.",
+     "target": "此外，本节还详细介绍了我们在构建具备工具使用、代码解释器和智能体能力的对话模型方面的工作。",
+     "from": 480,
+     "to": 616,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.3944,
+       "y0": 0.6354,
+       "x1": 0.8235,
+       "y1": 0.6479
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6492,
+       "x1": 0.6294,
+       "y1": 0.6618
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "In Sections 4 and 5, we delve into specialized models of coding and math and their performance.",
+     "target": "在第 4 节和第 5 节中，我们深入探讨编程和数学的专用模型及其性能。",
+     "from": 617,
+     "to": 712,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.6359,
+       "y0": 0.6492,
+       "x1": 0.8235,
+       "y1": 0.6618
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.663,
+       "x1": 0.615,
+       "y1": 0.6756
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Section 6 provides an overview of relevant related work, and Section 7 concludes this paper and points out our future work.",
+     "target": "第 6 节概述相关相关工作，第 7 节总结本文并指出我们的未来工作。",
+     "from": 713,
+     "to": 836,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.6217,
+       "y0": 0.663,
+       "x1": 0.8241,
+       "y1": 0.6756
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6769,
+       "x1": 0.7717,
+       "y1": 0.6895
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "heading",
+   "col": -1,
+   "order": 7,
+   "line_from": 39,
+   "line_to": 39,
+   "char_start": 3235,
+   "char_end": 3248,
+   "rect": {
+    "x0": 0.177,
+    "y0": 0.7122,
+    "x1": 0.3232,
+    "y1": 0.7273
+   },
+   "size": 12.0,
+   "source": "2 PRETRAINING",
+   "target": "2 预训练",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2 PRETRAINING",
+     "target": "2 预训练",
+     "from": 0,
+     "to": 13,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.177,
+       "y0": 0.7122,
+       "x1": 0.3232,
+       "y1": 0.7273
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 40,
+   "line_to": 44,
+   "char_start": 3249,
+   "char_end": 3660,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.7446,
+    "x1": 0.8239,
+    "y1": 0.8125
+   },
+   "size": 10.0,
+   "source": "The pretraining stage involves learning vast amount of data to acquire a comprehensive understanding of the world and its various complexities. This includes not only basic language capabilities but also advanced skills such as arithmetic, coding, and logical reasoning. In this section, we introduce the data, the model design and scaling, as well as the comprehensive evaluation results on benchmark datasets.",
+   "target": "预训练阶段涉及学习海量数据，以全面理解世界及其各种复杂性。\n这不仅包括基础语言能力，还包括算术、编程和逻辑推理等高级技能。\n在本节中，我们介绍数据、模型设计与扩展，以及在基准数据集上的综合评估结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The pretraining stage involves learning vast amount of data to acquire a comprehensive understanding of the world and its various complexities.",
+     "target": "预训练阶段涉及学习海量数据，以全面理解世界及其各种复杂性。",
+     "from": 0,
+     "to": 143,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.7446,
+       "x1": 0.8235,
+       "y1": 0.7571
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7584,
+       "x1": 0.4429,
+       "y1": 0.771
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This includes not only basic language capabilities but also advanced skills such as arithmetic, coding, and logical reasoning.",
+     "target": "这不仅包括基础语言能力，还包括算术、编程和逻辑推理等高级技能。",
+     "from": 144,
+     "to": 270,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.4493,
+       "y0": 0.7584,
+       "x1": 0.8235,
+       "y1": 0.771
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7722,
+       "x1": 0.6035,
+       "y1": 0.7848
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In this section, we introduce the data, the model design and scaling, as well as the comprehensive evaluation results on benchmark datasets.",
+     "target": "在本节中，我们介绍数据、模型设计与扩展，以及在基准数据集上的综合评估结果。",
+     "from": 271,
+     "to": 411,
+     "line_from": 42,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.61,
+       "y0": 0.7722,
+       "x1": 0.8235,
+       "y1": 0.7848
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7861,
+       "x1": 0.8239,
+       "y1": 0.7986
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7999,
+       "x1": 0.2321,
+       "y1": 0.8125
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "affiliation",
+   "col": -1,
+   "order": 9,
+   "line_from": 45,
+   "line_to": 49,
+   "char_start": 3661,
+   "char_end": 4011,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.8323,
+    "x1": 0.8256,
+    "y1": 0.924
+   },
+   "size": 10.0,
+   "source": "2.1 DATA The size of data has proven to be a crucial factor in developing a robust large language model, as highlighted in previous research (Hoffmann et al., 2022; Touvron et al., 2023b). To create an effective pretraining dataset, it is essential to ensure that the data are diverse and cover a wide range 2 GitHub: https://github.com/QwenLM/Qwen .",
+   "target": "2.1 数据 数据规模已被证明是开发稳健大语言模型的关键因素，正如先前研究（Hoffmann et al., 2022; Touvron et al., 2023b）所强调的那样。\n要构建有效的预训练数据集，必须确保数据具有多样性并覆盖广泛范围 2 GitHub：https://github.com/QwenLM/Qwen 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.1 DATA The size of data has proven to be a crucial factor in developing a robust large language model, as highlighted in previous research (Hoffmann et al., 2022; Touvron et al., 2023b).",
+     "target": "2.1 数据 数据规模已被证明是开发稳健大语言模型的关键因素，正如先前研究（Hoffmann et al., 2022; Touvron et al., 2023b）所强调的那样。",
+     "from": 0,
+     "to": 188,
+     "line_from": 45,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.8323,
+       "x1": 0.2536,
+       "y1": 0.8449
+      },
+      {
+       "x0": 0.176,
+       "y0": 0.8585,
+       "x1": 0.8256,
+       "y1": 0.8711
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8724,
+       "x1": 0.7359,
+       "y1": 0.885
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To create an effective pretraining dataset, it is essential to ensure that the data are diverse and cover a wide range 2 GitHub: https://github.com/QwenLM/Qwen .",
+     "target": "要构建有效的预训练数据集，必须确保数据具有多样性并覆盖广泛范围 2 GitHub：https://github.com/QwenLM/Qwen 。",
+     "from": 189,
+     "to": 350,
+     "line_from": 47,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.7426,
+       "y0": 0.8724,
+       "x1": 0.8235,
+       "y1": 0.885
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8862,
+       "x1": 0.8235,
+       "y1": 0.8988
+      },
+      {
+       "x0": 0.1971,
+       "y0": 0.9108,
+       "x1": 0.5228,
+       "y1": 0.924
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 10,
+  "translated": 10,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 32,
+  "sentences_translated": 32,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,1901 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 13,
+ "target": "zh",
+ "regions_sig": "2e59317a80cd7bb9",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.166,
+    "y0": 0.1234,
+    "x1": 0.8279,
+    "y1": 0.4458,
+    "reason": "vector",
+    "crop_meta": {
+     "mode": "asis",
+     "reason": "fig_rect",
+     "ink_keep": null,
+     "fig_rect_layout": null
+    }
+   },
+   "reason": "vector",
+   "crop_meta": {
+    "mode": "asis",
+    "reason": "fig_rect",
+    "ink_keep": null,
+    "fig_rect_layout": null
+   },
+   "texts": [
+    {
+     "source": "QWEN-7B-Chat (SFT)",
+     "target": "QWEN-7B-Chat（监督微调）",
+     "box": [
+      0.07,
+      0.015,
+      0.225,
+      0.045
+     ],
+     "box_page": [
+      0.2339,
+      0.1251,
+      0.3416,
+      0.1382
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "QWEN-14B-Chat (SFT)",
+     "target": "QWEN-14B-Chat（监督微调）",
+     "box": [
+      0.305,
+      0.015,
+      0.46,
+      0.045
+     ],
+     "box_page": [
+      0.4092,
+      0.1258,
+      0.5233,
+      0.1379
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "QWEN-14B-Chat (RLHF)",
+     "target": "QWEN-14B-Chat（基于人类反馈的强化学习）",
+     "box": [
+      0.545,
+      0.015,
+      0.705,
+      0.045
+     ],
+     "box_page": [
+      0.5914,
+      0.1258,
+      0.7126,
+      0.1375
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "GPT-4",
+     "target": "GPT-4",
+     "box": [
+      0.81,
+      0.015,
+      0.865,
+      0.045
+     ],
+     "box_page": [
+      0.7811,
+      0.1258,
+      0.8178,
+      0.1371
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "100",
+     "target": "100",
+     "box": [
+      0.01,
+      0.115,
+      0.04,
+      0.14
+     ],
+     "box_page": [
+      0.1782,
+      0.1652,
+      0.1997,
+      0.1769
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "80",
+     "target": "80",
+     "box": [
+      0.015,
+      0.305,
+      0.04,
+      0.33
+     ],
+     "box_page": [
+      0.1833,
+      0.2153,
+      0.1997,
+      0.2271
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "60",
+     "target": "60",
+     "box": [
+      0.015,
+      0.495,
+      0.04,
+      0.52
+     ],
+     "box_page": [
+      0.1833,
+      0.2658,
+      0.1992,
+      0.2768
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "40",
+     "target": "40",
+     "box": [
+      0.015,
+      0.685,
+      0.04,
+      0.71
+     ],
+     "box_page": [
+      0.1833,
+      0.316,
+      0.1997,
+      0.3277
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "20",
+     "target": "20",
+     "box": [
+      0.015,
+      0.875,
+      0.04,
+      0.9
+     ],
+     "box_page": [
+      0.1833,
+      0.3661,
+      0.1997,
+      0.3775
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "43.3",
+     "target": "43.3",
+     "box": [
+      0.092,
+      0.075,
+      0.12,
+      0.1
+     ],
+     "box_page": [
+      0.2269,
+      0.1476,
+      0.2454,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "37.0",
+     "target": "37.0",
+     "box": [
+      0.13,
+      0.075,
+      0.158,
+      0.1
+     ],
+     "box_page": [
+      0.252,
+      0.1476,
+      0.2706,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "32.4",
+     "target": "32.4",
+     "box": [
+      0.168,
+      0.075,
+      0.196,
+      0.1
+     ],
+     "box_page": [
+      0.2772,
+      0.1476,
+      0.2957,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "24.0",
+     "target": "24.0",
+     "box": [
+      0.206,
+      0.075,
+      0.234,
+      0.1
+     ],
+     "box_page": [
+      0.4129,
+      0.3404,
+      0.4459,
+      0.3657
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "37.8",
+     "target": "37.8",
+     "box": [
+      0.252,
+      0.075,
+      0.28,
+      0.1
+     ],
+     "box_page": [
+      0.3328,
+      0.1476,
+      0.3513,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "33.9",
+     "target": "33.9",
+     "box": [
+      0.29,
+      0.075,
+      0.318,
+      0.1
+     ],
+     "box_page": [
+      0.5585,
+      0.1559,
+      0.579,
+      0.1722
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "25.0",
+     "target": "25.0",
+     "box": [
+      0.328,
+      0.075,
+      0.356,
+      0.1
+     ],
+     "box_page": [
+      0.6598,
+      0.2866,
+      0.771,
+      0.3238
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": true,
+     "kind": "symbol",
+     "merged": true,
+     "merged_axis": "x"
+    },
+    {
+     "source": "22.8",
+     "target": "22.8",
+     "box": [
+      0.366,
+      0.075,
+      0.394,
+      0.1
+     ],
+     "box_page": [
+      0.4083,
+      0.1476,
+      0.4268,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "30.0",
+     "target": "30.0",
+     "box": [
+      0.412,
+      0.075,
+      0.44,
+      0.1
+     ],
+     "box_page": [
+      0.4387,
+      0.1476,
+      0.4572,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "16.0",
+     "target": "16.0",
+     "box": [
+      0.45,
+      0.075,
+      0.478,
+      0.1
+     ],
+     "box_page": [
+      0.4639,
+      0.1476,
+      0.4824,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "27.3",
+     "target": "27.3",
+     "box": [
+      0.488,
+      0.075,
+      0.516,
+      0.1
+     ],
+     "box_page": [
+      0.489,
+      0.1476,
+      0.5075,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "16.7",
+     "target": "16.7",
+     "box": [
+      0.526,
+      0.075,
+      0.554,
+      0.1
+     ],
+     "box_page": [
+      0.5142,
+      0.1476,
+      0.5327,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "45.0",
+     "target": "45.0",
+     "box": [
+      0.572,
+      0.075,
+      0.6,
+      0.1
+     ],
+     "box_page": [
+      0.5186,
+      0.1559,
+      0.5382,
+      0.1722
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "42.7",
+     "target": "42.7",
+     "box": [
+      0.61,
+      0.075,
+      0.638,
+      0.1
+     ],
+     "box_page": [
+      0.5698,
+      0.1476,
+      0.5883,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "39.3",
+     "target": "39.3",
+     "box": [
+      0.648,
+      0.075,
+      0.676,
+      0.1
+     ],
+     "box_page": [
+      0.6605,
+      0.2103,
+      0.681,
+      0.2267
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "31.3",
+     "target": "31.3",
+     "box": [
+      0.686,
+      0.075,
+      0.714,
+      0.1
+     ],
+     "box_page": [
+      0.5766,
+      0.1512,
+      0.6068,
+      0.174
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "47.5",
+     "target": "47.5",
+     "box": [
+      0.732,
+      0.075,
+      0.76,
+      0.1
+     ],
+     "box_page": [
+      0.6505,
+      0.1476,
+      0.669,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "31.7",
+     "target": "31.7",
+     "box": [
+      0.77,
+      0.075,
+      0.798,
+      0.1
+     ],
+     "box_page": [
+      0.6757,
+      0.1476,
+      0.6942,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "21.7",
+     "target": "21.7",
+     "box": [
+      0.808,
+      0.075,
+      0.836,
+      0.1
+     ],
+     "box_page": [
+      0.7008,
+      0.1476,
+      0.7193,
+      0.1556
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "20.8",
+     "target": "20.8",
+     "box": [
+      0.846,
+      0.075,
+      0.874,
+      0.1
+     ],
+     "box_page": [
+      0.68,
+      0.1526,
+      0.7065,
+      0.1726
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "60.0",
+     "target": "60.0",
+     "box": [
+      0.892,
+      0.075,
+      0.92,
+      0.1
+     ],
+     "box_page": [
+      0.7194,
+      0.1512,
+      0.7483,
+      0.1733
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "59.2",
+     "target": "59.2",
+     "box": [
+      0.93,
+      0.075,
+      0.958,
+      0.1
+     ],
+     "box_page": [
+      0.7422,
+      0.1562,
+      0.7612,
+      0.1722
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "43.3",
+     "target": "43.3",
+     "box": [
+      0.968,
+      0.075,
+      0.996,
+      0.1
+     ],
+     "box_page": [
+      0.7802,
+      0.2049,
+      0.8039,
+      0.2242
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "28.3",
+     "target": "28.3",
+     "box": [
+      0.092,
+      0.415,
+      0.12,
+      0.44
+     ],
+     "box_page": [
+      0.2093,
+      0.258,
+      0.2428,
+      0.284
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "32.3",
+     "target": "32.3",
+     "box": [
+      0.13,
+      0.375,
+      0.158,
+      0.4
+     ],
+     "box_page": [
+      0.2307,
+      0.2433,
+      0.2613,
+      0.2679
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "28.9",
+     "target": "28.9",
+     "box": [
+      0.168,
+      0.335,
+      0.196,
+      0.36
+     ],
+     "box_page": [
+      0.2483,
+      0.2318,
+      0.2827,
+      0.2579
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "32.2",
+     "target": "32.2",
+     "box": [
+      0.206,
+      0.285,
+      0.234,
+      0.31
+     ],
+     "box_page": [
+      0.2701,
+      0.2107,
+      0.3021,
+      0.2349
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "31.1",
+     "target": "31.1",
+     "box": [
+      0.252,
+      0.405,
+      0.28,
+      0.43
+     ],
+     "box_page": [
+      0.3109,
+      0.2447,
+      0.3448,
+      0.2704
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "33.3",
+     "target": "33.3",
+     "box": [
+      0.29,
+      0.375,
+      0.318,
+      0.4
+     ],
+     "box_page": [
+      0.3317,
+      0.2354,
+      0.3634,
+      0.2611
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "32.8",
+     "target": "32.8",
+     "box": [
+      0.328,
+      0.305,
+      0.356,
+      0.33
+     ],
+     "box_page": [
+      0.3831,
+      0.2217,
+      0.4016,
+      0.2298
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "40.0",
+     "target": "40.0",
+     "box": [
+      0.366,
+      0.285,
+      0.394,
+      0.31
+     ],
+     "box_page": [
+      0.3785,
+      0.2071,
+      0.4046,
+      0.2382
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "46.0",
+     "target": "46.0",
+     "box": [
+      0.412,
+      0.375,
+      0.44,
+      0.4
+     ],
+     "box_page": [
+      0.4134,
+      0.2257,
+      0.445,
+      0.2496
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "54.7",
+     "target": "54.7",
+     "box": [
+      0.45,
+      0.245,
+      0.478,
+      0.27
+     ],
+     "box_page": [
+      0.4338,
+      0.1913,
+      0.4635,
+      0.2149
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "33.3",
+     "target": "33.3",
+     "box": [
+      0.488,
+      0.335,
+      0.516,
+      0.36
+     ],
+     "box_page": [
+      0.4528,
+      0.2186,
+      0.4858,
+      0.2446
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "47.3",
+     "target": "47.3",
+     "box": [
+      0.526,
+      0.245,
+      0.554,
+      0.27
+     ],
+     "box_page": [
+      0.4732,
+      0.1913,
+      0.5062,
+      0.2167
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "19.7",
+     "target": "19.7",
+     "box": [
+      0.572,
+      0.445,
+      0.6,
+      0.47
+     ],
+     "box_page": [
+      0.5446,
+      0.2669,
+      0.5631,
+      0.2749
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "22.7",
+     "target": "22.7",
+     "box": [
+      0.61,
+      0.415,
+      0.638,
+      0.44
+     ],
+     "box_page": [
+      0.5698,
+      0.2572,
+      0.5883,
+      0.2653
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "21.0",
+     "target": "21.0",
+     "box": [
+      0.648,
+      0.435,
+      0.676,
+      0.46
+     ],
+     "box_page": [
+      0.5605,
+      0.2469,
+      0.5911,
+      0.2894
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "19.0",
+     "target": "19.0",
+     "box": [
+      0.686,
+      0.375,
+      0.714,
+      0.4
+     ],
+     "box_page": [
+      0.578,
+      0.229,
+      0.6073,
+      0.2525
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "29.2",
+     "target": "29.2",
+     "box": [
+      0.732,
+      0.465,
+      0.76,
+      0.49
+     ],
+     "box_page": [
+      0.6165,
+      0.2691,
+      0.6486,
+      0.2948
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "34.2",
+     "target": "34.2",
+     "box": [
+      0.77,
+      0.375,
+      0.798,
+      0.4
+     ],
+     "box_page": [
+      0.6364,
+      0.2286,
+      0.6694,
+      0.2557
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "39.2",
+     "target": "39.2",
+     "box": [
+      0.808,
+      0.285,
+      0.836,
+      0.31
+     ],
+     "box_page": [
+      0.6545,
+      0.302,
+      0.6894,
+      0.3288
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "33.3",
+     "target": "33.3",
+     "box": [
+      0.846,
+      0.285,
+      0.874,
+      0.31
+     ],
+     "box_page": [
+      0.6782,
+      0.2028,
+      0.7093,
+      0.2267
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "22.5",
+     "target": "22.5",
+     "box": [
+      0.892,
+      0.545,
+      0.92,
+      0.57
+     ],
+     "box_page": [
+      0.7176,
+      0.3006,
+      0.751,
+      0.3256
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "25.0",
+     "target": "25.0",
+     "box": [
+      0.93,
+      0.515,
+      0.958,
+      0.54
+     ],
+     "box_page": [
+      0.7384,
+      0.2992,
+      0.771,
+      0.3238
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "26.7",
+     "target": "26.7",
+     "box": [
+      0.968,
+      0.435,
+      0.996,
+      0.46
+     ],
+     "box_page": [
+      0.7579,
+      0.258,
+      0.7923,
+      0.2851
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "28.4",
+     "target": "28.4",
+     "box": [
+      0.092,
+      0.645,
+      0.12,
+      0.67
+     ],
+     "box_page": [
+      0.2098,
+      0.33,
+      0.2423,
+      0.3549
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "30.7",
+     "target": "30.7",
+     "box": [
+      0.13,
+      0.625,
+      0.158,
+      0.65
+     ],
+     "box_page": [
+      0.2297,
+      0.3242,
+      0.2609,
+      0.3485
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "38.7",
+     "target": "38.7",
+     "box": [
+      0.168,
+      0.555,
+      0.196,
+      0.58
+     ],
+     "box_page": [
+      0.2506,
+      0.3027,
+      0.2804,
+      0.3288
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "43.8",
+     "target": "43.8",
+     "box": [
+      0.206,
+      0.525,
+      0.234,
+      0.55
+     ],
+     "box_page": [
+      0.2705,
+      0.2913,
+      0.3017,
+      0.3162
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "31.1",
+     "target": "31.1",
+     "box": [
+      0.252,
+      0.635,
+      0.28,
+      0.66
+     ],
+     "box_page": [
+      0.3113,
+      0.3246,
+      0.343,
+      0.3474
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "32.8",
+     "target": "32.8",
+     "box": [
+      0.29,
+      0.615,
+      0.318,
+      0.64
+     ],
+     "box_page": [
+      0.3317,
+      0.3181,
+      0.3643,
+      0.3438
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "42.2",
+     "target": "42.2",
+     "box": [
+      0.328,
+      0.525,
+      0.356,
+      0.55
+     ],
+     "box_page": [
+      0.3521,
+      0.2959,
+      0.3833,
+      0.3195
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "37.2",
+     "target": "37.2",
+     "box": [
+      0.366,
+      0.555,
+      0.394,
+      0.58
+     ],
+     "box_page": [
+      0.3707,
+      0.3074,
+      0.4046,
+      0.3334
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "29.3",
+     "target": "29.3",
+     "box": [
+      0.45,
+      0.635,
+      0.478,
+      0.66
+     ],
+     "box_page": [
+      0.4305,
+      0.3271,
+      0.4663,
+      0.3549
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "39.3",
+     "target": "39.3",
+     "box": [
+      0.488,
+      0.555,
+      0.516,
+      0.58
+     ],
+     "box_page": [
+      0.4546,
+      0.3038,
+      0.4844,
+      0.3266
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "36.0",
+     "target": "36.0",
+     "box": [
+      0.526,
+      0.585,
+      0.554,
+      0.61
+     ],
+     "box_page": [
+      0.4746,
+      0.311,
+      0.5067,
+      0.3356
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "35.3",
+     "target": "35.3",
+     "box": [
+      0.572,
+      0.615,
+      0.6,
+      0.64
+     ],
+     "box_page": [
+      0.5149,
+      0.3124,
+      0.5465,
+      0.3374
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "34.7",
+     "target": "34.7",
+     "box": [
+      0.61,
+      0.615,
+      0.638,
+      0.64
+     ],
+     "box_page": [
+      0.5358,
+      0.3131,
+      0.5679,
+      0.3392
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "39.7",
+     "target": "39.7",
+     "box": [
+      0.648,
+      0.555,
+      0.676,
+      0.58
+     ],
+     "box_page": [
+      0.5543,
+      0.301,
+      0.5864,
+      0.3274
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "49.7",
+     "target": "49.7",
+     "box": [
+      0.686,
+      0.485,
+      0.714,
+      0.51
+     ],
+     "box_page": [
+      0.5761,
+      0.2773,
+      0.6064,
+      0.3012
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "23.3",
+     "target": "23.3",
+     "box": [
+      0.732,
+      0.665,
+      0.76,
+      0.69
+     ],
+     "box_page": [
+      0.6165,
+      0.3421,
+      0.649,
+      0.3685
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "34.2",
+     "target": "34.2",
+     "box": [
+      0.77,
+      0.585,
+      0.798,
+      0.61
+     ],
+     "box_page": [
+      0.6355,
+      0.3135,
+      0.6704,
+      0.341
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "45.8",
+     "target": "45.8",
+     "box": [
+      0.846,
+      0.495,
+      0.874,
+      0.52
+     ],
+     "box_page": [
+      0.6772,
+      0.2866,
+      0.7098,
+      0.3109
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "17.5",
+     "target": "17.5",
+     "box": [
+      0.892,
+      0.705,
+      0.92,
+      0.73
+     ],
+     "box_page": [
+      0.7194,
+      0.3583,
+      0.7501,
+      0.38
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "15.8",
+     "target": "15.8",
+     "box": [
+      0.93,
+      0.735,
+      0.958,
+      0.76
+     ],
+     "box_page": [
+      0.7408,
+      0.3611,
+      0.7701,
+      0.3861
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "30.0",
+     "target": "30.0",
+     "box": [
+      0.968,
+      0.615,
+      0.996,
+      0.64
+     ],
+     "box_page": [
+      0.7598,
+      0.3264,
+      0.7905,
+      0.3506
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Average",
+     "target": "平均",
+     "box": [
+      0.105,
+      0.945,
+      0.175,
+      0.97
+     ],
+     "box_page": [
+      0.2325,
+      0.4213,
+      0.2794,
+      0.4352
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Knowledge",
+     "target": "知识",
+     "box": [
+      0.255,
+      0.945,
+      0.34,
+      0.97
+     ],
+     "box_page": [
+      0.3285,
+      0.422,
+      0.3893,
+      0.4348
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Language Understanding",
+     "target": "语言理解",
+     "box": [
+      0.395,
+      0.945,
+      0.555,
+      0.97
+     ],
+     "box_page": [
+      0.3851,
+      0.4224,
+      0.6022,
+      0.4348
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Creative Writing",
+     "target": "创意写作",
+     "box": [
+      0.565,
+      0.945,
+      0.675,
+      0.97
+     ],
+     "box_page": [
+      0.5624,
+      0.421,
+      0.6044,
+      0.4356
+     ],
+     "snap": "ocr-zoom",
+     "snap_ratio": 0.72,
+     "box_fit": "zoom",
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Math",
+     "target": "Math",
+     "box": [
+      0.745,
+      0.945,
+      0.785,
+      0.97
+     ],
+     "box_page": [
+      0.648,
+      0.422,
+      0.6787,
+      0.4345
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "Coding",
+     "target": "编程",
+     "box": [
+      0.895,
+      0.945,
+      0.945,
+      0.97
+     ],
+     "box_page": [
+      0.7449,
+      0.421,
+      0.7854,
+      0.4352
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.166,
+    "y0": 0.1234,
+    "x1": 0.8279,
+    "y1": 0.4458
+   },
+   "crop_dpi": 200,
+   "crop_sha": "f859ba9915e4cdd0",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "acronym_case_fixed": 3,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 242,
+    "texts": 83,
+    "snapped": 0,
+    "precise": 66,
+    "ocr": 71,
+    "pixels": 0,
+    "vlm": 0,
+    "ocr_boxes": 64,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "fit_sliced": 4,
+    "fit_estimate": 17,
+    "fit_zoom": 1,
+    "extra": 0,
+    "deduped": 3,
+    "line_merged": 2,
+    "extra_translated": 60,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "term": 3,
+    "symbol": 77,
+    "prose": 2
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 82,
+  "translated": 82,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "garbage": 9,
+  "renderable": 9
+ },
+ "terms_sig": "36738bb738a0",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.166,
+    "y0": 0.1234,
+    "x1": 0.8279,
+    "y1": 0.4458
+   },
+   "binding_missing": false,
+   "texts_total": 82,
+   "texts_renderable": 9,
+   "reason": "vector",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 8,
+   "texts_translatable": 2,
+   "texts_kept_as_is": 74,
+   "texts_missing_zh": 0,
+   "texts_acronym": 1,
+   "texts_axis_title": 0
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

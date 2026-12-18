@@ -1,0 +1,660 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 27,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.333,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.333,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 0,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1592,
+    "y0": 0.107,
+    "x1": 0.8408009144261428,
+    "y1": 0.313
+   },
+   "size": 10.0,
+   "source": "Benchmark (Metric) | # Shots | Small MoE Aux-Loss-Based | Small MoE Aux-Loss-Free | Large MoE Aux-Loss-Based | Large MoE Aux-Loss-Free\n# Activated Params | - | 2.4B | 2.4B | 20.9B | 20.9B\n# Total Params | - | 15.7B | 15.7B | 228.7B | 228.7B\n# Training Tokens | - | 1.33T | 1.33T | 578B | 578B\nPile-test (BPB) | - | 0.727 | 0.724 | 0.656 | 0.652\nBBH (EM) | 3-shot | 37.3 | 39.3 | 66.7 | 67.9\nMMLU (EM) | 5-shot | 51.0 | 51.8 | 68.3 | 67.2\nDROP (F1) | 1-shot | 38.1 | 39.0 | 67.1 | 67.1\nTriviaQA (EM) | 5-shot | 58.3 | 58.5 | 66.7 | 67.7\nNaturalQuestions (EM) | 5-shot | 23.2 | 23.4 | 27.1 | 28.1\nHumanEval (Pass@1) | 0-shot | 22.0 | 22.6 | 40.2 | 46.3\nMBPP (Pass@1) | 3-shot | 36.6 | 35.8 | 59.2 | 61.2\nGSM8K (EM) | 8-shot | 27.1 | 29.6 | 70.7 | 74.5\nMATH (EM) | 4-shot | 10.9 | 11.1 | 37.2 | 39.6",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b2",
+   "role": "caption",
+   "col": -1,
+   "order": 1,
+   "line_from": 88,
+   "line_to": 90,
+   "char_start": 657,
+   "char_end": 903,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.3293,
+    "x1": 0.8813,
+    "y1": 0.3761
+   },
+   "size": 10.9,
+   "source": "Table 5 | Ablation results for the auxiliary-loss-free balancing strategy. Compared with the purely auxiliary-loss-based method, the auxiliary-loss-free strategy consistently achieves better model performance on most of the evaluation benchmarks.",
+   "target": "表 5 | 无辅助损失平衡策略的消融结果。\n与纯基于辅助损失的方法相比，无辅助损失策略在大多数评估基准测试上始终取得更好的模型性能。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 5 | Ablation results for the auxiliary-loss-free balancing strategy.",
+     "target": "表 5 | 无辅助损失平衡策略的消融结果。",
+     "from": 0,
+     "to": 74,
+     "line_from": 88,
+     "line_to": 88,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.3293,
+       "x1": 0.7318,
+       "y1": 0.3439
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Compared with the purely auxiliary-loss-based method, the auxiliary-loss-free strategy consistently achieves better model performance on most of the evaluation benchmarks.",
+     "target": "与纯基于辅助损失的方法相比，无辅助损失策略在大多数评估基准测试上始终取得更好的模型性能。",
+     "from": 75,
+     "to": 246,
+     "line_from": 88,
+     "line_to": 90,
+     "rects": [
+      {
+       "x0": 0.7401,
+       "y0": 0.3293,
+       "x1": 0.881,
+       "y1": 0.3439
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3471,
+       "x1": 0.8813,
+       "y1": 0.36
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3632,
+       "x1": 0.5974,
+       "y1": 0.3761
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 91,
+   "line_to": 97,
+   "char_start": 904,
+   "char_end": 1547,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4047,
+    "x1": 0.8842,
+    "y1": 0.5142
+   },
+   "size": 10.9,
+   "source": "Both of the baseline models purely use auxiliary losses to encourage load balance, and use the sigmoid gating function with top-K affinity normalization. Their hyper-parameters to control the strength of auxiliary losses are the same as DeepSeek-V2-Lite and DeepSeek-V2, respectively. On top of these two baseline models, keeping the training data and the other architectures the same, we remove all auxiliary losses and introduce the auxiliary-loss-free balancing strategy for comparison. From the table, we can observe that the auxiliary-loss-free strategy consistently achieves better model performance on most of the evaluation benchmarks.",
+   "target": "两个基线模型均纯粹使用辅助损失来鼓励负载均衡，并使用带有 top-K 亲和度归一化的 sigmoid 门控函数。\n它们用于控制辅助损失强度的超参数分别与 DeepSeek-V2-Lite 和 DeepSeek-V2 相同。\n在这两个基线模型之上，保持训练数据和其他架构不变，我们移除所有辅助损失并引入无辅助损失平衡策略进行比较。\n从表中我们可以观察到，无辅助损失策略在大多数评估基准测试上始终取得更好的模型性能。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Both of the baseline models purely use auxiliary losses to encourage load balance, and use the sigmoid gating function with top-K affinity normalization.",
+     "target": "两个基线模型均纯粹使用辅助损失来鼓励负载均衡，并使用带有 top-K 亲和度归一化的 sigmoid 门控函数。",
+     "from": 0,
+     "to": 153,
+     "line_from": 91,
+     "line_to": 92,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4047,
+       "x1": 0.881,
+       "y1": 0.4176
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4208,
+       "x1": 0.5993,
+       "y1": 0.4337
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Their hyper-parameters to control the strength of auxiliary losses are the same as DeepSeek-V2-Lite and DeepSeek-V2, respectively.",
+     "target": "它们用于控制辅助损失强度的超参数分别与 DeepSeek-V2-Lite 和 DeepSeek-V2 相同。",
+     "from": 154,
+     "to": 284,
+     "line_from": 92,
+     "line_to": 93,
+     "rects": [
+      {
+       "x0": 0.6076,
+       "y0": 0.4208,
+       "x1": 0.8809,
+       "y1": 0.4337
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4369,
+       "x1": 0.8842,
+       "y1": 0.4498
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "On top of these two baseline models, keeping the training data and the other architectures the same, we remove all auxiliary losses and introduce the auxiliary-loss-free balancing strategy for comparison.",
+     "target": "在这两个基线模型之上，保持训练数据和其他架构不变，我们移除所有辅助损失并引入无辅助损失平衡策略进行比较。",
+     "from": 285,
+     "to": 489,
+     "line_from": 94,
+     "line_to": 96,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.453,
+       "x1": 0.881,
+       "y1": 0.4659
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4691,
+       "x1": 0.8813,
+       "y1": 0.482
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4851,
+       "x1": 0.2092,
+       "y1": 0.4981
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "From the table, we can observe that the auxiliary-loss-free strategy consistently achieves better model performance on most of the evaluation benchmarks.",
+     "target": "从表中我们可以观察到，无辅助损失策略在大多数评估基准测试上始终取得更好的模型性能。",
+     "from": 490,
+     "to": 643,
+     "line_from": 96,
+     "line_to": 97,
+     "rects": [
+      {
+       "x0": 0.2174,
+       "y0": 0.4851,
+       "x1": 0.8817,
+       "y1": 0.4981
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5012,
+       "x1": 0.7224,
+       "y1": 0.5142
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 98,
+   "line_to": 98,
+   "char_start": 1548,
+   "char_end": 1609,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5372,
+    "x1": 0.6532,
+    "y1": 0.5502
+   },
+   "size": 10.9,
+   "source": "4.5.3. Batch-Wise Load Balance VS. Sequence-Wise Load Balance",
+   "target": "4.5.3.\n批级负载均衡 VS. 序列级负载均衡",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.5.3.",
+     "target": "4.5.3.",
+     "from": 0,
+     "to": 6,
+     "line_from": 98,
+     "line_to": 98,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5372,
+       "x1": 0.1715,
+       "y1": 0.5502
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Batch-Wise Load Balance VS. Sequence-Wise Load Balance",
+     "target": "批级负载均衡 VS. 序列级负载均衡",
+     "from": 7,
+     "to": 61,
+     "line_from": 98,
+     "line_to": 98,
+     "rects": [
+      {
+       "x0": 0.1803,
+       "y0": 0.5372,
+       "x1": 0.6532,
+       "y1": 0.5502
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 99,
+   "line_to": 106,
+   "char_start": 1610,
+   "char_end": 2317,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.564,
+    "x1": 0.8842,
+    "y1": 0.6897
+   },
+   "size": 10.9,
+   "source": "The key distinction between auxiliary-loss-free balancing and sequence-wise auxiliary loss lies in their balancing scope: batch-wise versus sequence-wise. Compared with the sequence-wise auxiliary loss, batch-wise balancing imposes a more flexible constraint, as it does not enforce in-domain balance on each sequence. This flexibility allows experts to better specialize in different domains. To validate this, we record and analyze the expert load of a 16B auxiliaryloss-based baseline and a 16B auxiliary-loss-free model on different domains in the Pile test set. As illustrated in Figure 9, we observe that the auxiliary-loss-free model demonstrates greater expert specialization patterns as expected.",
+   "target": "无辅助损失平衡与序列级辅助损失的关键区别在于它们的平衡范围：批级与序列级。\n与序列级辅助损失相比，批级平衡施加了更灵活的约束，因为它不在每个序列上强制域内平衡。\n这种灵活性使专家能够更好地专精于不同领域。\n为验证这一点，我们记录并分析了 16B 基于辅助损失的基线和 16B 无辅助损失模型在 Pile 测试集不同领域上的专家负载。\n如图 9 所示，我们观察到无辅助损失模型如预期般展现出更强的专家专精模式。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The key distinction between auxiliary-loss-free balancing and sequence-wise auxiliary loss lies in their balancing scope: batch-wise versus sequence-wise.",
+     "target": "无辅助损失平衡与序列级辅助损失的关键区别在于它们的平衡范围：批级与序列级。",
+     "from": 0,
+     "to": 154,
+     "line_from": 99,
+     "line_to": 100,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.564,
+       "x1": 0.8809,
+       "y1": 0.577
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5801,
+       "x1": 0.61,
+       "y1": 0.5931
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Compared with the sequence-wise auxiliary loss, batch-wise balancing imposes a more flexible constraint, as it does not enforce in-domain balance on each sequence.",
+     "target": "与序列级辅助损失相比，批级平衡施加了更灵活的约束，因为它不在每个序列上强制域内平衡。",
+     "from": 155,
+     "to": 318,
+     "line_from": 100,
+     "line_to": 102,
+     "rects": [
+      {
+       "x0": 0.6185,
+       "y0": 0.5801,
+       "x1": 0.8809,
+       "y1": 0.5931
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5962,
+       "x1": 0.881,
+       "y1": 0.6092
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6123,
+       "x1": 0.4121,
+       "y1": 0.6253
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This flexibility allows experts to better specialize in different domains.",
+     "target": "这种灵活性使专家能够更好地专精于不同领域。",
+     "from": 319,
+     "to": 393,
+     "line_from": 102,
+     "line_to": 103,
+     "rects": [
+      {
+       "x0": 0.4205,
+       "y0": 0.6123,
+       "x1": 0.881,
+       "y1": 0.6253
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6284,
+       "x1": 0.2655,
+       "y1": 0.6414
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "To validate this, we record and analyze the expert load of a 16B auxiliaryloss-based baseline and a 16B auxiliary-loss-free model on different domains in the Pile test set.",
+     "target": "为验证这一点，我们记录并分析了 16B 基于辅助损失的基线和 16B 无辅助损失模型在 Pile 测试集不同领域上的专家负载。",
+     "from": 394,
+     "to": 566,
+     "line_from": 103,
+     "line_to": 104,
+     "rects": [
+      {
+       "x0": 0.2736,
+       "y0": 0.6284,
+       "x1": 0.884,
+       "y1": 0.6414
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6445,
+       "x1": 0.8842,
+       "y1": 0.6575
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "As illustrated in Figure 9, we observe that the auxiliary-loss-free model demonstrates greater expert specialization patterns as expected.",
+     "target": "如图 9 所示，我们观察到无辅助损失模型如预期般展现出更强的专家专精模式。",
+     "from": 567,
+     "to": 705,
+     "line_from": 105,
+     "line_to": 106,
+     "rects": [
+      {
+       "x0": 0.1183,
+       "y0": 0.6606,
+       "x1": 0.8813,
+       "y1": 0.6736
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6767,
+       "x1": 0.46,
+       "y1": 0.6897
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 107,
+   "line_to": 116,
+   "char_start": 2318,
+   "char_end": 3252,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.7008,
+    "x1": 0.884,
+    "y1": 0.8586
+   },
+   "size": 10.9,
+   "source": "To further investigate the correlation between this flexibility and the advantage in model performance, we additionally design and validate a batch-wise auxiliary loss that encourages load balance on each training batch instead of on each sequence. The experimental results show that, when achieving a similar level of batch-wise load balance, the batch-wise auxiliary loss can also achieve similar model performance to the auxiliary-loss-free method. To be specific, in our experiments with 1B MoE models, the validation losses are: 2.258 (using a sequencewise auxiliary loss), 2.253 (using the auxiliary-loss-free method), and 2.253 (using a batch-wise auxiliary loss). We also observe similar results on 3B MoE models: the model using a sequencewise auxiliary loss achieves a validation loss of 2.085, and the models using the auxiliary-loss-free method or a batch-wise auxiliary loss achieve the same validation loss of 2.080.",
+   "target": "为进一步探究这种灵活性与模型性能优势之间的相关性，我们额外设计并验证了一种批级辅助损失，它在每个训练批次而非每个序列上鼓励负载均衡。\n实验结果表明，当达到相近水平的批级负载均衡时，批级辅助损失也能取得与无辅助损失方法相似的模型性能。\n具体而言，在我们使用 1B MoE 模型的实验中，验证损失分别为：2.258（使用序列级辅助损失）、2.253（使用无辅助损失方法）和 2.253（使用批级辅助损失）。\n我们还在 3B MoE 模型上观察到类似结果：使用序列级辅助损失的模型达到 2.085 的验证损失，而使用无辅助损失方法或批级辅助损失的模型则达到相同的 2.080 验证损失。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To further investigate the correlation between this flexibility and the advantage in model performance, we additionally design and validate a batch-wise auxiliary loss that encourages load balance on each training batch instead of on each sequence.",
+     "target": "为进一步探究这种灵活性与模型性能优势之间的相关性，我们额外设计并验证了一种批级辅助损失，它在每个训练批次而非每个序列上鼓励负载均衡。",
+     "from": 0,
+     "to": 248,
+     "line_from": 107,
+     "line_to": 109,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.7008,
+       "x1": 0.881,
+       "y1": 0.7138
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.7169,
+       "x1": 0.881,
+       "y1": 0.7299
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.733,
+       "x1": 0.6383,
+       "y1": 0.746
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The experimental results show that, when achieving a similar level of batch-wise load balance, the batch-wise auxiliary loss can also achieve similar model performance to the auxiliary-loss-free method.",
+     "target": "实验结果表明，当达到相近水平的批级负载均衡时，批级辅助损失也能取得与无辅助损失方法相似的模型性能。",
+     "from": 249,
+     "to": 451,
+     "line_from": 109,
+     "line_to": 111,
+     "rects": [
+      {
+       "x0": 0.6464,
+       "y0": 0.733,
+       "x1": 0.8817,
+       "y1": 0.746
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7491,
+       "x1": 0.881,
+       "y1": 0.7621
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7652,
+       "x1": 0.7517,
+       "y1": 0.7782
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "To be specific, in our experiments with 1B MoE models, the validation losses are: 2.258 (using a sequencewise auxiliary loss), 2.253 (using the auxiliary-loss-free method), and 2.253 (using a batch-wise auxiliary loss).",
+     "target": "具体而言，在我们使用 1B MoE 模型的实验中，验证损失分别为：2.258（使用序列级辅助损失）、2.253（使用无辅助损失方法）和 2.253（使用批级辅助损失）。",
+     "from": 452,
+     "to": 671,
+     "line_from": 111,
+     "line_to": 114,
+     "rects": [
+      {
+       "x0": 0.7599,
+       "y0": 0.7652,
+       "x1": 0.8832,
+       "y1": 0.7782
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7813,
+       "x1": 0.884,
+       "y1": 0.7943
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.7974,
+       "x1": 0.881,
+       "y1": 0.8104
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8135,
+       "x1": 0.2492,
+       "y1": 0.8265
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "We also observe similar results on 3B MoE models: the model using a sequencewise auxiliary loss achieves a validation loss of 2.085, and the models using the auxiliary-loss-free method or a batch-wise auxiliary loss achieve the same validation loss of 2.080.",
+     "target": "我们还在 3B MoE 模型上观察到类似结果：使用序列级辅助损失的模型达到 2.085 的验证损失，而使用无辅助损失方法或批级辅助损失的模型则达到相同的 2.080 验证损失。",
+     "from": 672,
+     "to": 930,
+     "line_from": 114,
+     "line_to": 116,
+     "rects": [
+      {
+       "x0": 0.2574,
+       "y0": 0.8135,
+       "x1": 0.884,
+       "y1": 0.8265
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.8296,
+       "x1": 0.881,
+       "y1": 0.8426
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8457,
+       "x1": 0.7576,
+       "y1": 0.8586
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 117,
+   "line_to": 118,
+   "char_start": 3253,
+   "char_end": 3433,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8698,
+    "x1": 0.881,
+    "y1": 0.8989
+   },
+   "size": 10.9,
+   "source": "In addition, although the batch-wise load balancing methods show consistent performance advantages, they also face two potential challenges in efficiency: (1) load imbalance within",
+   "target": "此外，尽管批级负载均衡方法表现出持续的性能优势，它们在效率上也面临两个潜在挑战：（1）内部负载不均衡",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In addition, although the batch-wise load balancing methods show consistent performance advantages, they also face two potential challenges in efficiency: (1) load imbalance within",
+     "target": "此外，尽管批级负载均衡方法表现出持续的性能优势，它们在效率上也面临两个潜在挑战：（1）内部负载不均衡",
+     "from": 0,
+     "to": 180,
+     "line_from": 117,
+     "line_to": 118,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.8698,
+       "x1": 0.8809,
+       "y1": 0.8828
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8859,
+       "x1": 0.881,
+       "y1": 0.8989
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 6,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 18,
+  "sentences_translated": 18,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,1196 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 32,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.981,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.981,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "contact",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 19,
+   "char_start": 0,
+   "char_end": 238,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8256,
+    "y1": 0.3792
+   },
+   "size": 10.0,
+   "source": "Rohan Taori, Ishaan Gulrajani, Tianyi Zhang, Yann Dubois, Xuechen Li, Carlos Guestrin, Percy Liang, and Tatsunori B. Hashimoto. Stanford Alpaca: An instruction-following LLaMA model, 2023. URL https://github.com/tatsu-lab/stanford_alpaca.\nURL https://arxiv.org/abs/2201.08239.",
+   "target": "Rohan Taori, Ishaan Gulrajani, Tianyi Zhang, Yann Dubois, Xuechen Li, Carlos Guestrin, Percy Liang, and Tatsunori B. Hashimoto。\nStanford Alpaca：一个指令遵循的LLaMA模型，2023。\nURL https://github.com/tatsu-lab/stanford_alpaca。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Rohan Taori, Ishaan Gulrajani, Tianyi Zhang, Yann Dubois, Xuechen Li, Carlos Guestrin, Percy Liang, and Tatsunori B. Hashimoto.",
+     "target": "Rohan Taori, Ishaan Gulrajani, Tianyi Zhang, Yann Dubois, Xuechen Li, Carlos Guestrin, Percy Liang, and Tatsunori B. Hashimoto。",
+     "from": 0,
+     "to": 127,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.8241,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1199,
+       "x1": 0.4345,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Stanford Alpaca: An instruction-following LLaMA model, 2023.",
+     "target": "Stanford Alpaca：一个指令遵循的LLaMA模型，2023。",
+     "from": 128,
+     "to": 188,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.4416,
+       "y0": 0.1199,
+       "x1": 0.8256,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1329,
+       "x1": 0.2394,
+       "y1": 0.1463
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://github.com/tatsu-lab/stanford_alpaca.",
+     "target": "URL https://github.com/tatsu-lab/stanford_alpaca。",
+     "from": 189,
+     "to": 238,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.2488,
+       "y0": 0.1329,
+       "x1": 0.7065,
+       "y1": 0.1463
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 3,
+   "line_to": 5,
+   "char_start": 239,
+   "char_end": 438,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1602,
+    "x1": 0.8256,
+    "y1": 0.2005
+   },
+   "size": 10.0,
+   "source": "Ross Taylor, Marcin Kardas, Guillem Cucurull, Thomas Scialom, Anthony Hartshorn, Elvis Saravia, Andrew Poulton, Viktor Kerkez, and Robert Stojnic. Galactica: A large language model for science, 2022.",
+   "target": "Ross Taylor, Marcin Kardas, Guillem Cucurull, Thomas Scialom, Anthony Hartshorn, Elvis Saravia, Andrew Poulton, Viktor Kerkez, and Robert Stojnic。\nGalactica：面向科学的大语言模型，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Ross Taylor, Marcin Kardas, Guillem Cucurull, Thomas Scialom, Anthony Hartshorn, Elvis Saravia, Andrew Poulton, Viktor Kerkez, and Robert Stojnic.",
+     "target": "Ross Taylor, Marcin Kardas, Guillem Cucurull, Thomas Scialom, Anthony Hartshorn, Elvis Saravia, Andrew Poulton, Viktor Kerkez, and Robert Stojnic。",
+     "from": 0,
+     "to": 146,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1602,
+       "x1": 0.8256,
+       "y1": 0.1728
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.1741,
+       "x1": 0.5187,
+       "y1": 0.1866
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Galactica: A large language model for science, 2022.",
+     "target": "Galactica：面向科学的大语言模型，2022。",
+     "from": 147,
+     "to": 199,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.5252,
+       "y0": 0.1741,
+       "x1": 0.8256,
+       "y1": 0.1866
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1879,
+       "x1": 0.2294,
+       "y1": 0.2005
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 6,
+   "line_to": 15,
+   "char_start": 439,
+   "char_end": 1317,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2144,
+    "x1": 0.8264,
+    "y1": 0.3515
+   },
+   "size": 10.0,
+   "source": "Romal Thoppilan, Daniel De Freitas, Jamie Hall, Noam Shazeer, Apoorv Kulshreshtha, Heng-Tze Cheng, Alicia Jin, Taylor Bos, Leslie Baker, Yu Du, YaGuang Li, Hongrae Lee, Huaixiu Steven Zheng, Amin Ghafouri, Marcelo Menegali, Yanping Huang, Maxim Krikun, Dmitry Lepikhin, James Qin, Dehao Chen, Yuanzhong Xu, Zhifeng Chen, Adam Roberts, Maarten Bosma, Yanqi Zhou, Chung-Ching Chang, Igor Krivokon, Will Rusch, Marc Pickett, Kathleen S. Meier- Hellstern, Meredith Ringel Morris, Tulsee Doshi, Renelito Delos Santos, Toju Duke, Johnny Soraker, Ben Zevenbergen, Vinodkumar Prabhakaran, Mark Diaz, Ben Hutchinson, Kristen Olson, Alejandra Molina, Erin Hoffman-John, Josh Lee, Lora Aroyo, Ravi Rajakumar, Alena Butryna, Matthew Lamm, Viktoriya Kuzmina, Joe Fenton, Aaron Cohen, Rachel Bernstein, Ray Kurzweil, Blaise Agu¨era y Arcas, Claire Cui, Marian Croak, Ed H. Chi, and Quoc Le.",
+   "target": "Romal Thoppilan, Daniel De Freitas, Jamie Hall, Noam Shazeer, Apoorv Kulshreshtha, Heng-Tze Cheng, Alicia Jin, Taylor Bos, Leslie Baker, Yu Du, YaGuang Li, Hongrae Lee, Huaixiu Steven Zheng, Amin Ghafouri, Marcelo Menegali, Yanping Huang, Maxim Krikun, Dmitry Lepikhin, James Qin, Dehao Chen, Yuanzhong Xu, Zhifeng Chen, Adam Roberts, Maarten Bosma, Yanqi Zhou, Chung-Ching Chang, Igor Krivokon, Will Rusch, Marc Pickett, Kathleen S. Meier-Hellstern, Meredith Ringel Morris, Tulsee Doshi, Renelito Delos Santos, Toju Duke, Johnny Soraker, Ben Zevenbergen, Vinodkumar Prabhakaran, Mark Diaz, Ben Hutchinson, Kristen Olson, Alejandra Molina, Erin Hoffman-John, Josh Lee, Lora Aroyo, Ravi Rajakumar, Alena Butryna, Matthew Lamm, Viktoriya Kuzmina, Joe Fenton, Aaron Cohen, Rachel Bernstein, Ray Kurzweil, Blaise Agüera y Arcas, Claire Cui, Marian Croak, Ed H. Chi, and Quoc Le。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Romal Thoppilan, Daniel De Freitas, Jamie Hall, Noam Shazeer, Apoorv Kulshreshtha, Heng-Tze Cheng, Alicia Jin, Taylor Bos, Leslie Baker, Yu Du, YaGuang Li, Hongrae Lee, Huaixiu Steven Zheng, Amin Ghafouri, Marcelo Menegali, Yanping Huang, Maxim Krikun, Dmitry Lepikhin, James Qin, Dehao Chen, Yuanzhong Xu, Zhifeng Chen, Adam Roberts, Maarten Bosma, Yanqi Zhou, Chung-Ching Chang, Igor Krivokon, Will Rusch, Marc Pickett, Kathleen S. Meier- Hellstern, Meredith Ringel Morris, Tulsee Doshi, Renelito Delos Santos, Toju Duke, Johnny Soraker, Ben Zevenbergen, Vinodkumar Prabhakaran, Mark Diaz, Ben Hutchinson, Kristen Olson, Alejandra Molina, Erin Hoffman-John, Josh Lee, Lora Aroyo, Ravi Rajakumar, Alena Butryna, Matthew Lamm, Viktoriya Kuzmina, Joe Fenton, Aaron Cohen, Rachel Bernstein, Ray Kurzweil, Blaise Agu¨era y Arcas, Claire Cui, Marian Croak, Ed H. Chi, and Quoc Le.",
+     "target": "Romal Thoppilan, Daniel De Freitas, Jamie Hall, Noam Shazeer, Apoorv Kulshreshtha, Heng-Tze Cheng, Alicia Jin, Taylor Bos, Leslie Baker, Yu Du, YaGuang Li, Hongrae Lee, Huaixiu Steven Zheng, Amin Ghafouri, Marcelo Menegali, Yanping Huang, Maxim Krikun, Dmitry Lepikhin, James Qin, Dehao Chen, Yuanzhong Xu, Zhifeng Chen, Adam Roberts, Maarten Bosma, Yanqi Zhou, Chung-Ching Chang, Igor Krivokon, Will Rusch, Marc Pickett, Kathleen S. Meier-Hellstern, Meredith Ringel Morris, Tulsee Doshi, Renelito Delos Santos, Toju Duke, Johnny Soraker, Ben Zevenbergen, Vinodkumar Prabhakaran, Mark Diaz, Ben Hutchinson, Kristen Olson, Alejandra Molina, Erin Hoffman-John, Josh Lee, Lora Aroyo, Ravi Rajakumar, Alena Butryna, Matthew Lamm, Viktoriya Kuzmina, Joe Fenton, Aaron Cohen, Rachel Bernstein, Ray Kurzweil, Blaise Agüera y Arcas, Claire Cui, Marian Croak, Ed H. Chi, and Quoc Le。",
+     "from": 0,
+     "to": 876,
+     "line_from": 6,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2144,
+       "x1": 0.8235,
+       "y1": 0.227
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2282,
+       "x1": 0.8235,
+       "y1": 0.2408
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2421,
+       "x1": 0.8256,
+       "y1": 0.2546
+      },
+      {
+       "x0": 0.1924,
+       "y0": 0.2559,
+       "x1": 0.8235,
+       "y1": 0.2685
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2697,
+       "x1": 0.8262,
+       "y1": 0.2823
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2836,
+       "x1": 0.8241,
+       "y1": 0.2961
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2974,
+       "x1": 0.8262,
+       "y1": 0.31
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3112,
+       "x1": 0.8235,
+       "y1": 0.3238
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3251,
+       "x1": 0.8256,
+       "y1": 0.3377
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3388,
+       "x1": 0.8264,
+       "y1": 0.3515
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 16,
+   "line_to": 16,
+   "char_start": 1318,
+   "char_end": 1365,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.3527,
+    "x1": 0.5497,
+    "y1": 0.3653
+   },
+   "size": 10.0,
+   "source": "LaMDA: Language models for dialog applications.",
+   "target": "LaMDA：面向对话应用的语言模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "LaMDA: Language models for dialog applications.",
+     "target": "LaMDA：面向对话应用的语言模型。",
+     "from": 0,
+     "to": 47,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.3527,
+       "x1": 0.5497,
+       "y1": 0.3653
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 17,
+   "line_to": 17,
+   "char_start": 1366,
+   "char_end": 1393,
+   "rect": {
+    "x0": 0.5669,
+    "y0": 0.3525,
+    "x1": 0.7739,
+    "y1": 0.3653
+   },
+   "size": 10.0,
+   "source": "CoRR, abs/2201.08239, 2022.",
+   "target": "CoRR, abs/2201.08239, 2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "CoRR, abs/2201.08239, 2022.",
+     "target": "CoRR, abs/2201.08239, 2022。",
+     "from": 0,
+     "to": 27,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.5669,
+       "y0": 0.3525,
+       "x1": 0.7739,
+       "y1": 0.3653
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 20,
+   "line_to": 22,
+   "char_start": 1432,
+   "char_end": 1699,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.393,
+    "x1": 0.8235,
+    "y1": 0.4333
+   },
+   "size": 10.0,
+   "source": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timoth ee ´ Lacroix, Baptiste Rozi ere, ` Naman Goyal, Eric Hambro, Faisal Azhar, et al. LLaMA: Open and efficient foundation language models. arXiv preprint arXiv:2302.13971 , 2023a.",
+   "target": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, et al. LLaMA：开放且高效的基础语言模型。\narXiv preprint arXiv:2302.13971, 2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timoth ee ´ Lacroix, Baptiste Rozi ere, ` Naman Goyal, Eric Hambro, Faisal Azhar, et al. LLaMA: Open and efficient foundation language models.",
+     "target": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, et al. LLaMA：开放且高效的基础语言模型。",
+     "from": 0,
+     "to": 226,
+     "line_from": 20,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.393,
+       "x1": 0.8235,
+       "y1": 0.4056
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4068,
+       "x1": 0.8235,
+       "y1": 0.4195
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4204,
+       "x1": 0.4391,
+       "y1": 0.4333
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2302.13971 , 2023a.",
+     "target": "arXiv preprint arXiv:2302.13971, 2023a。",
+     "from": 227,
+     "to": 267,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.4457,
+       "y0": 0.4204,
+       "x1": 0.7121,
+       "y1": 0.4333
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 23,
+   "line_to": 34,
+   "char_start": 1700,
+   "char_end": 2788,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4472,
+    "x1": 0.8264,
+    "y1": 0.612
+   },
+   "size": 10.0,
+   "source": "Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, Dan Bikel, Lukas Blecher, Cristian Canton-Ferrer, Moya Chen, Guillem Cucurull, David Esiobu, Jude Fernandes, Jeremy Fu, Wenyin Fu, Brian Fuller, Cynthia Gao, Vedanuj Goswami, Naman Goyal, Anthony Hartshorn, Saghar Hosseini, Rui Hou, Hakan Inan, Marcin Kardas, Viktor Kerkez, Madian Khabsa, Isabel Kloumann, Artem Korenev, Punit Singh Koura, Marie-Anne Lachaux, Thibaut Lavril, Jenya Lee, Diana Liskovich, Yinghai Lu, Yuning Mao, Xavier Martinet, Todor Mihaylov, Pushkar Mishra, Igor Molybog, Yixin Nie, Andrew Poulton, Jeremy Reizenstein, Rashi Rungta, Kalyan Saladi, Alan Schelten, Ruan Silva, Eric Michael Smith, Ranjan Subramanian, Xiaoqing Ellen Tan, Binh Tang, Ross Taylor, Adina Williams, Jian Xiang Kuan, Puxin Xu, Zheng Yan, Iliyan Zarov, Yuchen Zhang, Angela Fan, Melanie Kambadur, Sharan Narang, Aur elien ´ Rodriguez, Robert Stojnic, Sergey Edunov, and Thomas Scialom. Llama 2: Open foundation and fine-tuned chat models.",
+   "target": "Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, Dan Bikel, Lukas Blecher, Cristian Canton-Ferrer, Moya Chen, Guillem Cucurull, David Esiobu, Jude Fernandes, Jeremy Fu, Wenyin Fu, Brian Fuller, Cynthia Gao, Vedanuj Goswami, Naman Goyal, Anthony Hartshorn, Saghar Hosseini, Rui Hou, Hakan Inan, Marcin Kardas, Viktor Kerkez, Madian Khabsa, Isabel Kloumann, Artem Korenev, Punit Singh Koura, Marie-Anne Lachaux, Thibaut Lavril, Jenya Lee, Diana Liskovich, Yinghai Lu, Yuning Mao, Xavier Martinet, Todor Mihaylov, Pushkar Mishra, Igor Molybog, Yixin Nie, Andrew Poulton, Jeremy Reizenstein, Rashi Rungta, Kalyan Saladi, Alan Schelten, Ruan Silva, Eric Michael Smith, Ranjan Subramanian, Xiaoqing Ellen Tan, Binh Tang, Ross Taylor, Adina Williams, Jian Xiang Kuan, Puxin Xu, Zheng Yan, Iliyan Zarov, Yuchen Zhang, Angela Fan, Melanie Kambadur, Sharan Narang, Aurélien Rodriguez, Robert Stojnic, Sergey Edunov, and Thomas Scialom。\nLlama 2：开放基础模型与微调对话模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, Dan Bikel, Lukas Blecher, Cristian Canton-Ferrer, Moya Chen, Guillem Cucurull, David Esiobu, Jude Fernandes, Jeremy Fu, Wenyin Fu, Brian Fuller, Cynthia Gao, Vedanuj Goswami, Naman Goyal, Anthony Hartshorn, Saghar Hosseini, Rui Hou, Hakan Inan, Marcin Kardas, Viktor Kerkez, Madian Khabsa, Isabel Kloumann, Artem Korenev, Punit Singh Koura, Marie-Anne Lachaux, Thibaut Lavril, Jenya Lee, Diana Liskovich, Yinghai Lu, Yuning Mao, Xavier Martinet, Todor Mihaylov, Pushkar Mishra, Igor Molybog, Yixin Nie, Andrew Poulton, Jeremy Reizenstein, Rashi Rungta, Kalyan Saladi, Alan Schelten, Ruan Silva, Eric Michael Smith, Ranjan Subramanian, Xiaoqing Ellen Tan, Binh Tang, Ross Taylor, Adina Williams, Jian Xiang Kuan, Puxin Xu, Zheng Yan, Iliyan Zarov, Yuchen Zhang, Angela Fan, Melanie Kambadur, Sharan Narang, Aur elien ´ Rodriguez, Robert Stojnic, Sergey Edunov, and Thomas Scialom.",
+     "target": "Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, Dan Bikel, Lukas Blecher, Cristian Canton-Ferrer, Moya Chen, Guillem Cucurull, David Esiobu, Jude Fernandes, Jeremy Fu, Wenyin Fu, Brian Fuller, Cynthia Gao, Vedanuj Goswami, Naman Goyal, Anthony Hartshorn, Saghar Hosseini, Rui Hou, Hakan Inan, Marcin Kardas, Viktor Kerkez, Madian Khabsa, Isabel Kloumann, Artem Korenev, Punit Singh Koura, Marie-Anne Lachaux, Thibaut Lavril, Jenya Lee, Diana Liskovich, Yinghai Lu, Yuning Mao, Xavier Martinet, Todor Mihaylov, Pushkar Mishra, Igor Molybog, Yixin Nie, Andrew Poulton, Jeremy Reizenstein, Rashi Rungta, Kalyan Saladi, Alan Schelten, Ruan Silva, Eric Michael Smith, Ranjan Subramanian, Xiaoqing Ellen Tan, Binh Tang, Ross Taylor, Adina Williams, Jian Xiang Kuan, Puxin Xu, Zheng Yan, Iliyan Zarov, Yuchen Zhang, Angela Fan, Melanie Kambadur, Sharan Narang, Aurélien Rodriguez, Robert Stojnic, Sergey Edunov, and Thomas Scialom。",
+     "from": 0,
+     "to": 1035,
+     "line_from": 23,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4472,
+       "x1": 0.8241,
+       "y1": 0.4598
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.461,
+       "x1": 0.8235,
+       "y1": 0.4736
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4749,
+       "x1": 0.8235,
+       "y1": 0.4875
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4887,
+       "x1": 0.8238,
+       "y1": 0.5013
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5026,
+       "x1": 0.8256,
+       "y1": 0.5151
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.5164,
+       "x1": 0.8235,
+       "y1": 0.529
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5302,
+       "x1": 0.8238,
+       "y1": 0.5428
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5441,
+       "x1": 0.8235,
+       "y1": 0.5567
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5579,
+       "x1": 0.8256,
+       "y1": 0.5705
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5717,
+       "x1": 0.8235,
+       "y1": 0.5843
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5855,
+       "x1": 0.8256,
+       "y1": 0.5982
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5994,
+       "x1": 0.4404,
+       "y1": 0.612
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Llama 2: Open foundation and fine-tuned chat models.",
+     "target": "Llama 2：开放基础模型与微调对话模型。",
+     "from": 1036,
+     "to": 1088,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.4476,
+       "y0": 0.5994,
+       "x1": 0.8264,
+       "y1": 0.612
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "contact",
+   "col": -1,
+   "order": 7,
+   "line_from": 35,
+   "line_to": 36,
+   "char_start": 2789,
+   "char_end": 2898,
+   "rect": {
+    "x0": 0.1922,
+    "y0": 0.6124,
+    "x1": 0.8255,
+    "y1": 0.6397
+   },
+   "size": 10.0,
+   "source": "CoRR , abs/2307.09288, 2023b. doi: 10.48550/arXiv.2307.09288. URL https://doi.org/ 10.48550/arXiv.2307.09288.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "CoRR , abs/2307.09288, 2023b.",
+     "target": "CoRR , abs/2307.09288, 2023b.",
+     "from": 0,
+     "to": 29,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1922,
+       "y0": 0.6124,
+       "x1": 0.4162,
+       "y1": 0.6258
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "doi: 10.48550/arXiv.",
+     "target": "doi: 10.48550/arXiv.",
+     "from": 30,
+     "to": 50,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.4239,
+       "y0": 0.6124,
+       "x1": 0.5784,
+       "y1": 0.6258
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "2307.09288.",
+     "target": "2307.09288.",
+     "from": 50,
+     "to": 61,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.5784,
+       "y0": 0.6124,
+       "x1": 0.6633,
+       "y1": 0.6258
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "URL https://doi.org/ 10.48550/arXiv.",
+     "target": "URL https://doi.org/ 10.48550/arXiv.",
+     "from": 62,
+     "to": 98,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.671,
+       "y0": 0.6124,
+       "x1": 0.8255,
+       "y1": 0.6258
+      },
+      {
+       "x0": 0.1923,
+       "y0": 0.6262,
+       "x1": 0.3355,
+       "y1": 0.6397
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "2307.09288.",
+     "target": "2307.09288.",
+     "from": 98,
+     "to": 109,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.3355,
+       "y0": 0.6262,
+       "x1": 0.4405,
+       "y1": 0.6397
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 37,
+   "line_to": 39,
+   "char_start": 2899,
+   "char_end": 3112,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6536,
+    "x1": 0.8235,
+    "y1": 0.6938
+   },
+   "size": 10.0,
+   "source": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. Attention is all you need. Advances in neural information processing systems , 30, 2017.",
+   "target": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin。\nAttention is all you need。\nAdvances in neural information processing systems, 30, 2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin.",
+     "target": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin。",
+     "from": 0,
+     "to": 124,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6536,
+       "x1": 0.8235,
+       "y1": 0.6661
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6671,
+       "x1": 0.3794,
+       "y1": 0.68
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Attention is all you need.",
+     "target": "Attention is all you need。",
+     "from": 125,
+     "to": 151,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.3858,
+       "y0": 0.6671,
+       "x1": 0.5532,
+       "y1": 0.68
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Advances in neural information processing systems , 30, 2017.",
+     "target": "Advances in neural information processing systems, 30, 2017。",
+     "from": 152,
+     "to": 213,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.5596,
+       "y0": 0.6671,
+       "x1": 0.8235,
+       "y1": 0.68
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.681,
+       "x1": 0.3117,
+       "y1": 0.6938
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 40,
+   "line_to": 42,
+   "char_start": 3113,
+   "char_end": 3330,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7077,
+    "x1": 0.8235,
+    "y1": 0.748
+   },
+   "size": 10.0,
+   "source": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, and Anima Anandkumar. Voyager: An open-ended embodied agent with large language models. arXiv preprint arXiv:2305.16291 , 2023a.",
+   "target": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, and Anima Anandkumar。\nVoyager：一种基于大语言模型的开放式具身智能体。\narXiv preprint arXiv:2305.16291, 2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, and Anima Anandkumar.",
+     "target": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, and Anima Anandkumar。",
+     "from": 0,
+     "to": 110,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7077,
+       "x1": 0.8235,
+       "y1": 0.7203
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.7213,
+       "x1": 0.3128,
+       "y1": 0.7341
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Voyager: An open-ended embodied agent with large language models.",
+     "target": "Voyager：一种基于大语言模型的开放式具身智能体。",
+     "from": 111,
+     "to": 176,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.3199,
+       "y0": 0.7213,
+       "x1": 0.7809,
+       "y1": 0.7341
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2305.16291 , 2023a.",
+     "target": "arXiv preprint arXiv:2305.16291, 2023a。",
+     "from": 177,
+     "to": 217,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.788,
+       "y0": 0.7213,
+       "x1": 0.8235,
+       "y1": 0.7341
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7351,
+       "x1": 0.4205,
+       "y1": 0.748
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 43,
+   "line_to": 45,
+   "char_start": 3331,
+   "char_end": 3518,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7619,
+    "x1": 0.8262,
+    "y1": 0.8021
+   },
+   "size": 10.0,
+   "source": "Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Huai hsin Chi, and Denny Zhou. Selfconsistency improves chain of thought reasoning in language models. ArXiv , abs/2203.11171, 2022.",
+   "target": "Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Huai hsin Chi, and Denny Zhou。\n自一致性（self-consistency）提升了语言模型中的思维链推理能力。\nArXiv，abs/2203.11171，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Huai hsin Chi, and Denny Zhou.",
+     "target": "Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Huai hsin Chi, and Denny Zhou。",
+     "from": 0,
+     "to": 83,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7619,
+       "x1": 0.7824,
+       "y1": 0.7744
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Selfconsistency improves chain of thought reasoning in language models.",
+     "target": "自一致性（self-consistency）提升了语言模型中的思维链推理能力。",
+     "from": 84,
+     "to": 155,
+     "line_from": 43,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.7897,
+       "y0": 0.7619,
+       "x1": 0.8262,
+       "y1": 0.7744
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7754,
+       "x1": 0.6587,
+       "y1": 0.7883
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "ArXiv , abs/2203.11171, 2022.",
+     "target": "ArXiv，abs/2203.11171，2022。",
+     "from": 156,
+     "to": 185,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.6656,
+       "y0": 0.7754,
+       "x1": 0.8256,
+       "y1": 0.7883
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7895,
+       "x1": 0.2294,
+       "y1": 0.8021
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "contact",
+   "col": -1,
+   "order": 11,
+   "line_from": 46,
+   "line_to": 47,
+   "char_start": 3519,
+   "char_end": 3694,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.816,
+    "x1": 0.8304,
+    "y1": 0.8424
+   },
+   "size": 10.0,
+   "source": "Yan Wang, Xiaojiang Liu, and Shuming Shi. Deep neural solver for math word problems. In Conference on Empirical Methods in Natural Language Processing , 2017. URL https://api.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yan Wang, Xiaojiang Liu, and Shuming Shi.",
+     "target": "Yan Wang, Xiaojiang Liu, and Shuming Shi.",
+     "from": 0,
+     "to": 41,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.816,
+       "x1": 0.4814,
+       "y1": 0.8286
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Deep neural solver for math word problems.",
+     "target": "Deep neural solver for math word problems.",
+     "from": 42,
+     "to": 84,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.4888,
+       "y0": 0.816,
+       "x1": 0.8012,
+       "y1": 0.8286
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Conference on Empirical Methods in Natural Language Processing , 2017.",
+     "target": "In Conference on Empirical Methods in Natural Language Processing , 2017.",
+     "from": 85,
+     "to": 158,
+     "line_from": 46,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.8086,
+       "y0": 0.816,
+       "x1": 0.8235,
+       "y1": 0.8286
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.829,
+       "x1": 0.7057,
+       "y1": 0.8424
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "URL https://api.",
+     "target": "URL https://api.",
+     "from": 159,
+     "to": 175,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.713,
+       "y0": 0.829,
+       "x1": 0.8304,
+       "y1": 0.8424
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 12,
+   "line_from": 48,
+   "line_to": 48,
+   "char_start": 3695,
+   "char_end": 3731,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.8428,
+    "x1": 0.5387,
+    "y1": 0.8563
+   },
+   "size": 10.0,
+   "source": "semanticscholar.org/CorpusID:910689.",
+   "target": "semanticscholar.org/CorpusID:910689。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "semanticscholar.org/CorpusID:910689.",
+     "target": "semanticscholar.org/CorpusID:910689。",
+     "from": 0,
+     "to": 36,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.8428,
+       "x1": 0.5387,
+       "y1": 0.8563
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 49,
+   "line_to": 50,
+   "char_start": 3732,
+   "char_end": 3914,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8702,
+    "x1": 0.8256,
+    "y1": 0.8966
+   },
+   "size": 10.0,
+   "source": "Yizhong Wang, Hamish Ivison, Pradeep Dasigi, Jack Hessel, Tushar Khot, Khyathi Raghavi Chandu, David Wadden, Kelsey MacMillan, Noah A Smith, Iz Beltagy, et al. How far can camels go?",
+   "target": "Yizhong Wang、Hamish Ivison、Pradeep Dasigi、Jack Hessel、Tushar Khot、Khyathi Raghavi Chandu、David Wadden、Kelsey MacMillan、Noah A Smith、Iz Beltagy 等。骆驼能走多远？",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yizhong Wang, Hamish Ivison, Pradeep Dasigi, Jack Hessel, Tushar Khot, Khyathi Raghavi Chandu, David Wadden, Kelsey MacMillan, Noah A Smith, Iz Beltagy, et al. How far can camels go?",
+     "target": "Yizhong Wang、Hamish Ivison、Pradeep Dasigi、Jack Hessel、Tushar Khot、Khyathi Raghavi Chandu、David Wadden、Kelsey MacMillan、Noah A Smith、Iz Beltagy 等。骆驼能走多远？",
+     "from": 0,
+     "to": 182,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8702,
+       "x1": 0.8256,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.884,
+       "x1": 0.8242,
+       "y1": 0.8966
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 51,
+   "line_to": 52,
+   "char_start": 3915,
+   "char_end": 4015,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.8976,
+    "x1": 0.8256,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "Exploring the state of instruction tuning on open resources. arXiv preprint arXiv:2306.04751, 2023b.",
+   "target": "探索开放资源上指令微调（instruction tuning）的现状。\narXiv 预印本 arXiv:2306.04751，2023b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Exploring the state of instruction tuning on open resources.",
+     "target": "探索开放资源上指令微调（instruction tuning）的现状。",
+     "from": 0,
+     "to": 60,
+     "line_from": 51,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.8976,
+       "x1": 0.601,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2306.04751, 2023b.",
+     "target": "arXiv 预印本 arXiv:2306.04751，2023b。",
+     "from": 61,
+     "to": 100,
+     "line_from": 51,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.6078,
+       "y0": 0.8976,
+       "x1": 0.8256,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.9117,
+       "x1": 0.2375,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 15,
+  "translated": 13,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 0,
+  "sentences": 34,
+  "sentences_translated": 34,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

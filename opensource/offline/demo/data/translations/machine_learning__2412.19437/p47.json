@@ -1,0 +1,692 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 47,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.281,
+  "gutter_score": 0.312,
+  "signals": {
+   "seg_ratio": 1.281,
+   "scan": 0.312,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.3,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 8,
+   "char_start": 0,
+   "char_end": 180,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.1047,
+    "x1": 0.6208,
+    "y1": 0.2464
+   },
+   "size": 10.9,
+   "source": "Jian Liang W.L. Xiao Jin Chen Wei An Leyi Xia Xianzu Wang Miaojun Wang Xinxia Shan Mingming Li Ying Tang Peng Zhang Yukun Zha Shaoqing Wu Yuting Yan Shengfeng Ye Zhen Zhang T. Wang",
+   "target": "Jian Liang W.L.\nXiao Jin Chen Wei An Leyi Xia Xianzu Wang Miaojun Wang Xinxia Shan Mingming Li Ying Tang Peng Zhang Yukun Zha Shaoqing Wu Yuting Yan Shengfeng Ye Zhen Zhang T. Wang",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jian Liang W.L.",
+     "target": "Jian Liang W.L.",
+     "from": 0,
+     "to": 15,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1187,
+       "y0": 0.1047,
+       "x1": 0.4721,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Xiao Jin Chen Wei An Leyi Xia Xianzu Wang Miaojun Wang Xinxia Shan Mingming Li Ying Tang Peng Zhang Yukun Zha Shaoqing Wu Yuting Yan Shengfeng Ye Zhen Zhang T. Wang",
+     "target": "Xiao Jin Chen Wei An Leyi Xia Xianzu Wang Miaojun Wang Xinxia Shan Mingming Li Ying Tang Peng Zhang Yukun Zha Shaoqing Wu Yuting Yan Shengfeng Ye Zhen Zhang T. Wang",
+     "from": 16,
+     "to": 180,
+     "line_from": 0,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.4957,
+       "y0": 0.1047,
+       "x1": 0.5899,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1187,
+       "y0": 0.1208,
+       "x1": 0.5719,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1369,
+       "x1": 0.6208,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.6088,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1691,
+       "x1": 0.5935,
+       "y1": 0.1821
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1852,
+       "x1": 0.6021,
+       "y1": 0.1981
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2013,
+       "x1": 0.6007,
+       "y1": 0.2142
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2174,
+       "x1": 0.6124,
+       "y1": 0.2303
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.2335,
+       "x1": 0.1842,
+       "y1": 0.2464
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 9,
+   "line_to": 10,
+   "char_start": 181,
+   "char_end": 323,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2718,
+    "x1": 0.8824,
+    "y1": 0.3009
+   },
+   "size": 10.9,
+   "source": "Within each role, authors are listed alphabetically by the first name. Names marked with * denote individuals who have departed from our team.",
+   "target": "在每个角色内，作者按名字的字母顺序排列。\n标有 * 的名字表示已离开我们团队的人员。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Within each role, authors are listed alphabetically by the first name.",
+     "target": "在每个角色内，作者按名字的字母顺序排列。",
+     "from": 0,
+     "to": 70,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.2718,
+       "x1": 0.7191,
+       "y1": 0.2848
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Names marked with * denote individuals who have departed from our team.",
+     "target": "标有 * 的名字表示已离开我们团队的人员。",
+     "from": 71,
+     "to": 142,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.7273,
+       "y0": 0.2718,
+       "x1": 0.8824,
+       "y1": 0.2848
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2879,
+       "x1": 0.5597,
+       "y1": 0.3009
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "heading",
+   "col": -1,
+   "order": 2,
+   "line_from": 11,
+   "line_to": 11,
+   "char_start": 324,
+   "char_end": 370,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3288,
+    "x1": 0.591,
+    "y1": 0.3441
+   },
+   "size": 13.0,
+   "source": "B. Ablation Studies for Low-Precision Training",
+   "target": "B. 低精度训练的消融实验",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "B. Ablation Studies for Low-Precision Training",
+     "target": "B. 低精度训练的消融实验",
+     "from": 0,
+     "to": 46,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3288,
+       "x1": 0.591,
+       "y1": 0.3441
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "caption",
+   "col": -1,
+   "order": 3,
+   "line_from": 12,
+   "line_to": 13,
+   "char_start": 371,
+   "char_end": 520,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5197,
+    "x1": 0.8817,
+    "y1": 0.5504
+   },
+   "size": 10.9,
+   "source": "Figure 10 | Loss curves comparison between BF16 and FP8 training. Results are smoothed by Exponential Moving Average (EMA) with a coefficient of 0.9.",
+   "target": "图 10 | BF16 与 FP8 训练的损失曲线对比。\n结果使用系数为 0.9 的指数移动平均（EMA）进行平滑。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 10 | Loss curves comparison between BF16 and FP8 training.",
+     "target": "图 10 | BF16 与 FP8 训练的损失曲线对比。",
+     "from": 0,
+     "to": 65,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5197,
+       "x1": 0.676,
+       "y1": 0.5343
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Results are smoothed by Exponential Moving Average (EMA) with a coefficient of 0.9.",
+     "target": "结果使用系数为 0.9 的指数移动平均（EMA）进行平滑。",
+     "from": 66,
+     "to": 149,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.6846,
+       "y0": 0.5197,
+       "x1": 0.8817,
+       "y1": 0.5343
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5374,
+       "x1": 0.6119,
+       "y1": 0.5504
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 14,
+   "line_to": 20,
+   "char_start": 521,
+   "char_end": 1097,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.5839,
+    "x1": 0.8842,
+    "y1": 0.7041
+   },
+   "size": 10.9,
+   "source": "B.1. FP8 v.s. BF16 Training We validate our FP8 mixed precision framework with a comparison to BF16 training on top of two baseline models across different scales. At the small scale, we train a baseline MoE model comprising approximately 16B total parameters on 1.33T tokens. At the large scale, we train a baseline MoE model comprising approximately 230B total parameters on around 0.9T tokens. We show the training curves in Figure 10 and demonstrate that the relative error remains below 0.25% with our high-precision accumulation and fine-grained quantization strategies.",
+   "target": "B.1.\nFP8 与\nBF16 训练 我们在两个不同规模的基线模型上，通过与 BF16 训练进行对比，验证了我们的 FP8 混合精度框架。\n在小规模上，我们在 1.33T 个 token 上训练了一个总参数量约为 16B 的基线 MoE 模型。\n在大规模上，我们在约 0.9T 个 token 上训练了一个总参数量约为 230B 的基线 MoE 模型。\n我们在图 10 中展示了训练曲线，并证明借助我们的高精度累加和细粒度量化策略，相对误差保持在 0.25% 以下。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "B.1.",
+     "target": "B.1.",
+     "from": 0,
+     "to": 4,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5839,
+       "x1": 0.152,
+       "y1": 0.5969
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "FP8 v.s.",
+     "target": "FP8 与",
+     "from": 5,
+     "to": 13,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.1602,
+       "y0": 0.5839,
+       "x1": 0.2262,
+       "y1": 0.5969
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "BF16 Training We validate our FP8 mixed precision framework with a comparison to BF16 training on top of two baseline models across different scales.",
+     "target": "BF16 训练 我们在两个不同规模的基线模型上，通过与 BF16 训练进行对比，验证了我们的 FP8 混合精度框架。",
+     "from": 14,
+     "to": 163,
+     "line_from": 14,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.2344,
+       "y0": 0.5839,
+       "x1": 0.3416,
+       "y1": 0.5969
+      },
+      {
+       "x0": 0.1181,
+       "y0": 0.6106,
+       "x1": 0.881,
+       "y1": 0.6236
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6267,
+       "x1": 0.4757,
+       "y1": 0.6397
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "At the small scale, we train a baseline MoE model comprising approximately 16B total parameters on 1.33T tokens.",
+     "target": "在小规模上，我们在 1.33T 个 token 上训练了一个总参数量约为 16B 的基线 MoE 模型。",
+     "from": 164,
+     "to": 276,
+     "line_from": 16,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.4838,
+       "y0": 0.6267,
+       "x1": 0.881,
+       "y1": 0.6397
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6428,
+       "x1": 0.627,
+       "y1": 0.6558
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "At the large scale, we train a baseline MoE model comprising approximately 230B total parameters on around 0.9T tokens.",
+     "target": "在大规模上，我们在约 0.9T 个 token 上训练了一个总参数量约为 230B 的基线 MoE 模型。",
+     "from": 277,
+     "to": 396,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.6352,
+       "y0": 0.6428,
+       "x1": 0.881,
+       "y1": 0.6558
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6589,
+       "x1": 0.8842,
+       "y1": 0.6719
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "We show the training curves in Figure 10 and demonstrate that the relative error remains below 0.25% with our high-precision accumulation and fine-grained quantization strategies.",
+     "target": "我们在图 10 中展示了训练曲线，并证明借助我们的高精度累加和细粒度量化策略，相对误差保持在 0.25% 以下。",
+     "from": 397,
+     "to": 576,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.1181,
+       "y0": 0.675,
+       "x1": 0.8817,
+       "y1": 0.688
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6911,
+       "x1": 0.8103,
+       "y1": 0.7041
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 21,
+   "line_to": 30,
+   "char_start": 1098,
+   "char_end": 1988,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.7302,
+    "x1": 0.8817,
+    "y1": 0.8986
+   },
+   "size": 10.9,
+   "source": "B.2. Discussion About Block-Wise Quantization Although our tile-wise fine-grained quantization effectively mitigates the error introduced by feature outliers, it requires different groupings for activation quantization, i.e., 1x128 in forward pass and 128x1 for backward pass. A similar process is also required for the activation gradient. A straightforward strategy is to apply block-wise quantization per 128x128 elements like the way we quantize the model weights. In this way, only transposition is required for backward. Therefore, we conduct an experiment where all tensors associated with Dgrad are quantized on a block-wise basis. The results reveal that the Dgrad operation which computes the activation gradients and back-propagates to shallow layers in a chain-like manner, is highly sensitive to precision. Specifically, block-wise quantization of activation gradients leads to",
+   "target": "B.2.\n关于块级量化的讨论 尽管我们的分块细粒度量化有效缓解了特征离群值引入的误差，但它需要为激活量化采用不同的分组方式，即前向传播中为 1x128，反向传播中为 128x1。\n激活梯度也需要类似的处理过程。\n一种直接的策略是像量化模型权重那样，对每 128x128 个元素进行逐块量化。\n这样一来，反向传播只需要转置操作。\n因此，我们开展了一项实验，其中所有与 Dgrad 相关的张量都按块进行量化。\n结果表明，Dgrad 操作对精度高度敏感，该操作计算激活梯度并以链式方式反向传播到浅层。\n具体而言，对激活梯度进行逐块量化会导致",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "B.2.",
+     "target": "B.2.",
+     "from": 0,
+     "to": 4,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7302,
+       "x1": 0.155,
+       "y1": 0.7432
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Discussion About Block-Wise Quantization Although our tile-wise fine-grained quantization effectively mitigates the error introduced by feature outliers, it requires different groupings for activation quantization, i.e., 1x128 in forward pass and 128x1 for backward pass.",
+     "target": "关于块级量化的讨论 尽管我们的分块细粒度量化有效缓解了特征离群值引入的误差，但它需要为激活量化采用不同的分组方式，即前向传播中为 1x128，反向传播中为 128x1。",
+     "from": 5,
+     "to": 276,
+     "line_from": 21,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.164,
+       "y0": 0.7302,
+       "x1": 0.524,
+       "y1": 0.7432
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.7569,
+       "x1": 0.881,
+       "y1": 0.7699
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7712,
+       "x1": 0.881,
+       "y1": 0.786
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7873,
+       "x1": 0.4479,
+       "y1": 0.8021
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "A similar process is also required for the activation gradient.",
+     "target": "激活梯度也需要类似的处理过程。",
+     "from": 277,
+     "to": 340,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.4559,
+       "y0": 0.7873,
+       "x1": 0.881,
+       "y1": 0.8021
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8034,
+       "x1": 0.1927,
+       "y1": 0.8182
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "A straightforward strategy is to apply block-wise quantization per 128x128 elements like the way we quantize the model weights.",
+     "target": "一种直接的策略是像量化模型权重那样，对每 128x128 个元素进行逐块量化。",
+     "from": 341,
+     "to": 468,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2009,
+       "y0": 0.8034,
+       "x1": 0.881,
+       "y1": 0.8182
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8213,
+       "x1": 0.4792,
+       "y1": 0.8343
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "In this way, only transposition is required for backward.",
+     "target": "这样一来，反向传播只需要转置操作。",
+     "from": 469,
+     "to": 526,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.4876,
+       "y0": 0.8213,
+       "x1": 0.8813,
+       "y1": 0.8343
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8356,
+       "x1": 0.196,
+       "y1": 0.8504
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Therefore, we conduct an experiment where all tensors associated with Dgrad are quantized on a block-wise basis.",
+     "target": "因此，我们开展了一项实验，其中所有与 Dgrad 相关的张量都按块进行量化。",
+     "from": 527,
+     "to": 639,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.2046,
+       "y0": 0.8356,
+       "x1": 0.8809,
+       "y1": 0.8504
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.8517,
+       "x1": 0.3866,
+       "y1": 0.8665
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "The results reveal that the Dgrad operation which computes the activation gradients and back-propagates to shallow layers in a chain-like manner, is highly sensitive to precision.",
+     "target": "结果表明，Dgrad 操作对精度高度敏感，该操作计算激活梯度并以链式方式反向传播到浅层。",
+     "from": 640,
+     "to": 819,
+     "line_from": 28,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.395,
+       "y0": 0.8517,
+       "x1": 0.881,
+       "y1": 0.8665
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8696,
+       "x1": 0.8817,
+       "y1": 0.8826
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8857,
+       "x1": 0.3054,
+       "y1": 0.8986
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Specifically, block-wise quantization of activation gradients leads to",
+     "target": "具体而言，对激活梯度进行逐块量化会导致",
+     "from": 820,
+     "to": 890,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.3136,
+       "y0": 0.8857,
+       "x1": 0.881,
+       "y1": 0.8986
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 6,
+  "translated": 6,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 21,
+  "sentences_translated": 21,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

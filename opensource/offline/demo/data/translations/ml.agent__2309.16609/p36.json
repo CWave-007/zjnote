@@ -1,0 +1,1135 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 36,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.25,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.25,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "affiliation",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 10,
+   "rect": {
+    "x0": 0.177,
+    "y0": 0.1041,
+    "x1": 0.2984,
+    "y1": 0.1192
+   },
+   "size": 12.0,
+   "source": "A APPENDIX",
+   "target": "A 附录",
+   "sentences": [],
+   "cached": false,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b0-hd0",
+   "role": "heading",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.1374,
+    "x1": 0.403,
+    "y1": 0.15
+   },
+   "size": 12.0,
+   "source": "A.1 MORE TRAINING DETAILS",
+   "target": "A.1 更多训练细节",
+   "sentences": [],
+   "cached": false,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b1",
+   "line_from": 2,
+   "line_to": 2,
+   "char_start": 37,
+   "char_end": 69,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.1643,
+    "x1": 0.4608,
+    "y1": 0.1768
+   },
+   "role": "junk",
+   "source": "A.1.1 DATA FORMAT FOR QWEN -CHAT",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 3,
+   "line_to": 10,
+   "char_start": 70,
+   "char_end": 839,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.1894,
+    "x1": 0.8243,
+    "y1": 0.2989
+   },
+   "size": 10.0,
+   "source": "Different from conventional pretraining based on autoregressive next-token prediction, despite using a similar training task, there should be a specially design data format for SFT and RLHF to build a conversational AI assistant model. Common formats include “human-assistant” and ChatML formats. As to our knowledge, one of the earliest examples of the human-assistant format comes from Anthropic (Bai et al., 2022b), which adds a special phrase “ \\n\\nhuman: ” in front of the user input and “ \\n\\nassistant: ” in front of the assistant response. It is easy for the base language model to transfer to the pattern of conversational AI. However, as the specific phrases are common words, it might be hard for the model to disambiguate from these words in other contexts.",
+   "target": "与基于自回归下一词预测的传统预训练不同，尽管使用类似的训练任务，但应为监督微调和基于人类反馈的强化学习专门设计数据格式，以构建对话式AI助手模型。\n常见格式包括“human-assistant”格式和ChatML格式。\n据我们所知，human-assistant格式最早的例子之一来自Anthropic（Bai et al., 2022b），该格式在用户输入前添加特殊短语“ \\n\\nhuman: ”，在助手回复前添加“ \\n\\nassistant: ”。\n基础语言模型很容易迁移到对话式AI的模式。\n然而，由于这些特定短语是常见词汇，模型可能难以将其与其他上下文中的这些词区分开。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Different from conventional pretraining based on autoregressive next-token prediction, despite using a similar training task, there should be a specially design data format for SFT and RLHF to build a conversational AI assistant model.",
+     "target": "与基于自回归下一词预测的传统预训练不同，尽管使用类似的训练任务，但应为监督微调和基于人类反馈的强化学习专门设计数据格式，以构建对话式AI助手模型。",
+     "from": 0,
+     "to": 235,
+     "line_from": 3,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1894,
+       "x1": 0.8235,
+       "y1": 0.202
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2033,
+       "x1": 0.8235,
+       "y1": 0.2159
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2171,
+       "x1": 0.4415,
+       "y1": 0.2297
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Common formats include “human-assistant” and ChatML formats.",
+     "target": "常见格式包括“human-assistant”格式和ChatML格式。",
+     "from": 236,
+     "to": 296,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.4489,
+       "y0": 0.2171,
+       "x1": 0.8243,
+       "y1": 0.2297
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.231,
+       "x1": 0.2288,
+       "y1": 0.2435
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "As to our knowledge, one of the earliest examples of the human-assistant format comes from Anthropic (Bai et al., 2022b), which adds a special phrase “ \\n\\nhuman: ” in front of the user input and “ \\n\\nassistant: ” in front of the assistant response.",
+     "target": "据我们所知，human-assistant格式最早的例子之一来自Anthropic（Bai et al., 2022b），该格式在用户输入前添加特殊短语“ \\n\\nhuman: ”，在助手回复前添加“ \\n\\nassistant: ”。",
+     "from": 297,
+     "to": 547,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.2353,
+       "y0": 0.231,
+       "x1": 0.8235,
+       "y1": 0.2435
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.2439,
+       "x1": 0.8238,
+       "y1": 0.2574
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2578,
+       "x1": 0.6034,
+       "y1": 0.2712
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "It is easy for the base language model to transfer to the pattern of conversational AI.",
+     "target": "基础语言模型很容易迁移到对话式AI的模式。",
+     "from": 548,
+     "to": 635,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.6101,
+       "y0": 0.2578,
+       "x1": 0.8235,
+       "y1": 0.2712
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2725,
+       "x1": 0.533,
+       "y1": 0.285
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "However, as the specific phrases are common words, it might be hard for the model to disambiguate from these words in other contexts.",
+     "target": "然而，由于这些特定短语是常见词汇，模型可能难以将其与其他上下文中的这些词区分开。",
+     "from": 636,
+     "to": 769,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.5396,
+       "y0": 0.2725,
+       "x1": 0.8235,
+       "y1": 0.285
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.2863,
+       "x1": 0.7599,
+       "y1": 0.2989
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 11,
+   "line_to": 13,
+   "char_start": 840,
+   "char_end": 1112,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3061,
+    "x1": 0.8235,
+    "y1": 0.3479
+   },
+   "size": 10.0,
+   "source": "Instead, we turned to the ChatML format proposed by OpenAI. 5 This format allows the use of special tokens, i.e., “ <im_start> ” and “ <im_end> ”, that do not appear in pretraining, and thus resolve the aforementioned problem. We demonstrate an example of the format below.",
+   "target": "因此，我们转向了OpenAI提出的ChatML格式。\n5 该格式允许使用特殊词元（token），即“ <im_start> ”和“ <im_end> ”，这些词元不会出现在预训练中，从而解决了上述问题。\n我们在下面展示该格式的一个示例。",
+   "sentences": [
+    {
+     "i": 5,
+     "source": "Instead, we turned to the ChatML format proposed by OpenAI.",
+     "target": "因此，我们转向了OpenAI提出的ChatML格式。",
+     "from": 770,
+     "to": 829,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3061,
+       "x1": 0.566,
+       "y1": 0.3203
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "5 This format allows the use of special tokens, i.e., “ <im_start> ” and “ <im_end> ”, that do not appear in pretraining, and thus resolve the aforementioned problem.",
+     "target": "5 该格式允许使用特殊词元（token），即“ <im_start> ”和“ <im_end> ”，这些词元不会出现在预训练中，从而解决了上述问题。",
+     "from": 829,
+     "to": 995,
+     "line_from": 11,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.566,
+       "y0": 0.3061,
+       "x1": 0.8235,
+       "y1": 0.3203
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3207,
+       "x1": 0.8235,
+       "y1": 0.3341
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3354,
+       "x1": 0.3635,
+       "y1": 0.3479
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "We demonstrate an example of the format below.",
+     "target": "我们在下面展示该格式的一个示例。",
+     "from": 996,
+     "to": 1042,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.3704,
+       "y0": 0.3354,
+       "x1": 0.6889,
+       "y1": 0.3479
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 14,
+   "line_to": 19,
+   "char_start": 1113,
+   "char_end": 1214,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.3623,
+    "x1": 0.5264,
+    "y1": 0.4148
+   },
+   "size": 12.0,
+   "source": "ChatML Format < | i m s t a r t | > system You are h e l p f u l a s s i s t a n t . < | im end | >",
+   "target": "ChatML格式 < | i m s t a r t | > system You are h e l p f u l a s s i s t a n t 。\n< | im end | >",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "ChatML Format < | i m s t a r t | > system You are h e l p f u l a s s i s t a n t .",
+     "target": "ChatML格式 < | i m s t a r t | > system You are h e l p f u l a s s i s t a n t 。",
+     "from": 0,
+     "to": 84,
+     "line_from": 14,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.3623,
+       "x1": 0.3328,
+       "y1": 0.3774
+      },
+      {
+       "x0": 0.1936,
+       "y0": 0.3907,
+       "x1": 0.3493,
+       "y1": 0.4022
+      },
+      {
+       "x0": 0.193,
+       "y0": 0.4035,
+       "x1": 0.2522,
+       "y1": 0.4148
+      },
+      {
+       "x0": 0.2832,
+       "y0": 0.4035,
+       "x1": 0.3397,
+       "y1": 0.4148
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.4032,
+       "x1": 0.4503,
+       "y1": 0.4148
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "< | im end | >",
+     "target": "< | im end | >",
+     "from": 85,
+     "to": 99,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.4554,
+       "y0": 0.4032,
+       "x1": 0.5264,
+       "y1": 0.4148
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 20,
+   "line_to": 26,
+   "char_start": 1215,
+   "char_end": 1361,
+   "rect": {
+    "x0": 0.1936,
+    "y0": 0.4158,
+    "x1": 0.5791,
+    "y1": 0.4651
+   },
+   "size": 9.0,
+   "source": "< | i m s t a r t | > user Hello ! < | im end | > < | i m s t a r t | > a s s i s t a n t Hello ! How can a s s i s t you today ? < | im end | >",
+   "target": "< | i m s t a r t | > user Hello !\n< | im end | > < | i m s t a r t | > a s s i s t a n t Hello !\nHow can a s s i s t you today ?\n< | im end | >",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "< | i m s t a r t | > user Hello !",
+     "target": "< | i m s t a r t | > user Hello !",
+     "from": 0,
+     "to": 34,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1936,
+       "y0": 0.4158,
+       "x1": 0.3312,
+       "y1": 0.4274
+      },
+      {
+       "x0": 0.1946,
+       "y0": 0.4284,
+       "x1": 0.2386,
+       "y1": 0.44
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "< | im end | > < | i m s t a r t | > a s s i s t a n t Hello !",
+     "target": "< | im end | > < | i m s t a r t | > a s s i s t a n t Hello !",
+     "from": 35,
+     "to": 97,
+     "line_from": 21,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.2449,
+       "y0": 0.4284,
+       "x1": 0.333,
+       "y1": 0.44
+      },
+      {
+       "x0": 0.1936,
+       "y0": 0.441,
+       "x1": 0.3744,
+       "y1": 0.4525
+      },
+      {
+       "x0": 0.1946,
+       "y0": 0.4538,
+       "x1": 0.2505,
+       "y1": 0.4651
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "How can a s s i s t you today ?",
+     "target": "How can a s s i s t you today ?",
+     "from": 98,
+     "to": 129,
+     "line_from": 23,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2584,
+       "y0": 0.4538,
+       "x1": 0.3143,
+       "y1": 0.4651
+      },
+      {
+       "x0": 0.3452,
+       "y0": 0.4538,
+       "x1": 0.3919,
+       "y1": 0.4651
+      },
+      {
+       "x0": 0.4048,
+       "y0": 0.4536,
+       "x1": 0.4785,
+       "y1": 0.4651
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "< | im end | >",
+     "target": "< | im end | >",
+     "from": 130,
+     "to": 144,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.4852,
+       "y0": 0.4536,
+       "x1": 0.5791,
+       "y1": 0.4651
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "line_from": 27,
+   "line_to": 27,
+   "char_start": 1362,
+   "char_end": 1376,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.4993,
+    "x1": 0.3097,
+    "y1": 0.5119
+   },
+   "role": "junk",
+   "source": "A.2 EVALUATION",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b7",
+   "line_from": 28,
+   "line_to": 28,
+   "char_start": 1377,
+   "char_end": 1403,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.5262,
+    "x1": 0.4128,
+    "y1": 0.5388
+   },
+   "role": "junk",
+   "source": "A.2.1 AUTOMATIC EVALUATION",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 29,
+   "line_to": 34,
+   "char_start": 1404,
+   "char_end": 1950,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.5514,
+    "x1": 0.8256,
+    "y1": 0.6331
+   },
+   "size": 10.0,
+   "source": "To provide a whole picture of the performance of our model series QWEN, here in this section we illustrate the detailed performance of our models as well as the baselines in the comprehensive benchmark evaluation proposed by OpenCompass Team (2023). We report the results in multiple tables based on the officially provided categories, including examination, language, knowledge, understanding, and reasoning. In terms of the performance of the baseline models, we report the higher results between the reported ones and those on the leaderboard.",
+   "target": "为全面展示我们QWEN模型系列的性能，本节将展示我们的模型以及基线模型在OpenCompass Team（2023）提出的综合基准评测中的详细性能。\n我们根据官方提供的类别，在多个表格中报告结果，包括考试、语言、知识、理解和推理。\n在基线模型的性能方面，我们报告所报告结果与排行榜结果中较高的那个。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To provide a whole picture of the performance of our model series QWEN, here in this section we illustrate the detailed performance of our models as well as the baselines in the comprehensive benchmark evaluation proposed by OpenCompass Team (2023).",
+     "target": "为全面展示我们QWEN模型系列的性能，本节将展示我们的模型以及基线模型在OpenCompass Team（2023）提出的综合基准评测中的详细性能。",
+     "from": 0,
+     "to": 249,
+     "line_from": 29,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.5514,
+       "x1": 0.8235,
+       "y1": 0.564
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5652,
+       "x1": 0.8235,
+       "y1": 0.5778
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5791,
+       "x1": 0.5818,
+       "y1": 0.5916
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We report the results in multiple tables based on the officially provided categories, including examination, language, knowledge, understanding, and reasoning.",
+     "target": "我们根据官方提供的类别，在多个表格中报告结果，包括考试、语言、知识、理解和推理。",
+     "from": 250,
+     "to": 409,
+     "line_from": 31,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.5889,
+       "y0": 0.5791,
+       "x1": 0.8235,
+       "y1": 0.5916
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5929,
+       "x1": 0.8256,
+       "y1": 0.6055
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6067,
+       "x1": 0.374,
+       "y1": 0.6193
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In terms of the performance of the baseline models, we report the higher results between the reported ones and those on the leaderboard.",
+     "target": "在基线模型的性能方面，我们报告所报告结果与排行榜结果中较高的那个。",
+     "from": 410,
+     "to": 546,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.3808,
+       "y0": 0.6067,
+       "x1": 0.8235,
+       "y1": 0.6193
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6206,
+       "x1": 0.6344,
+       "y1": 0.6331
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 35,
+   "line_to": 38,
+   "char_start": 1951,
+   "char_end": 2228,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6528,
+    "x1": 0.8235,
+    "y1": 0.7224
+   },
+   "size": 10.0,
+   "source": "Examination Here we evaluate the models on a series of datasets relevant to the examination. The datasets include: • MMLU (Hendrycks et al., 2020) Massive Multi-task Language Understanding is designed for measuring language understanding capabilities. We report 5-shot results.",
+   "target": "考试 在此我们在一系列与考试相关的数据集上评估模型。\n数据集包括：• MMLU（Hendrycks et al., 2020）大规模多任务语言理解（Massive Multi-task Language Understanding）旨在衡量语言理解能力。\n我们报告 5-shot 结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Examination Here we evaluate the models on a series of datasets relevant to the examination.",
+     "target": "考试 在此我们在一系列与考试相关的数据集上评估模型。",
+     "from": 0,
+     "to": 92,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6528,
+       "x1": 0.7965,
+       "y1": 0.6654
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The datasets include: • MMLU (Hendrycks et al., 2020) Massive Multi-task Language Understanding is designed for measuring language understanding capabilities.",
+     "target": "数据集包括：• MMLU（Hendrycks et al., 2020）大规模多任务语言理解（Massive Multi-task Language Understanding）旨在衡量语言理解能力。",
+     "from": 93,
+     "to": 251,
+     "line_from": 35,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.8033,
+       "y0": 0.6528,
+       "x1": 0.8235,
+       "y1": 0.6654
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6667,
+       "x1": 0.2845,
+       "y1": 0.6793
+      },
+      {
+       "x0": 0.2212,
+       "y0": 0.6959,
+       "x1": 0.8235,
+       "y1": 0.7085
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.7098,
+       "x1": 0.5621,
+       "y1": 0.7224
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We report 5-shot results.",
+     "target": "我们报告 5-shot 结果。",
+     "from": 252,
+     "to": 277,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.5686,
+       "y0": 0.7098,
+       "x1": 0.7321,
+       "y1": 0.7224
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 39,
+   "line_to": 40,
+   "char_start": 2229,
+   "char_end": 2356,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.7305,
+    "x1": 0.8235,
+    "y1": 0.7572
+   },
+   "size": 10.0,
+   "source": "• C-Eval (Huang et al., 2023) C-Eval is a Chinese evaluation dataset spanning 52 diverse disciplines. We report 5-shot results.",
+   "target": "• C-Eval（Huang et al., 2023）C-Eval 是一个涵盖 52 个不同学科的中文评估数据集。\n我们报告 5-shot 结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• C-Eval (Huang et al., 2023) C-Eval is a Chinese evaluation dataset spanning 52 diverse disciplines.",
+     "target": "• C-Eval（Huang et al., 2023）C-Eval 是一个涵盖 52 个不同学科的中文评估数据集。",
+     "from": 0,
+     "to": 101,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.7305,
+       "x1": 0.8235,
+       "y1": 0.7434
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.7446,
+       "x1": 0.3104,
+       "y1": 0.7572
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We report 5-shot results.",
+     "target": "我们报告 5-shot 结果。",
+     "from": 102,
+     "to": 127,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.3167,
+       "y0": 0.7446,
+       "x1": 0.4735,
+       "y1": 0.7572
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 41,
+   "line_to": 42,
+   "char_start": 2357,
+   "char_end": 2489,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.7656,
+    "x1": 0.8235,
+    "y1": 0.7921
+   },
+   "size": 10.0,
+   "source": "• CMMLU (Li et al., 2023c) CMMLU is designed for assessing language understanding capabilities in Chinese. We report 5-shot results.",
+   "target": "• CMMLU（Li et al., 2023c）CMMLU 旨在评估中文语言理解能力。\n我们报告 5-shot 结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• CMMLU (Li et al., 2023c) CMMLU is designed for assessing language understanding capabilities in Chinese.",
+     "target": "• CMMLU（Li et al., 2023c）CMMLU 旨在评估中文语言理解能力。",
+     "from": 0,
+     "to": 106,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.7656,
+       "x1": 0.8235,
+       "y1": 0.7782
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.7795,
+       "x1": 0.3868,
+       "y1": 0.7921
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We report 5-shot results.",
+     "target": "我们报告 5-shot 结果。",
+     "from": 107,
+     "to": 132,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.3931,
+       "y0": 0.7795,
+       "x1": 0.5512,
+       "y1": 0.7921
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "affiliation",
+   "col": -1,
+   "order": 12,
+   "line_from": 43,
+   "line_to": 45,
+   "char_start": 2490,
+   "char_end": 2727,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.8004,
+    "x1": 0.8262,
+    "y1": 0.8407
+   },
+   "size": 10.0,
+   "source": "• AGIEval (Zhong et al., 2023a) This is a benchmark consisting of human-centric examinations, including college entrance exams, law school admission tests, math competitions, and lawyer qualification tests. We report zero-shot results.",
+   "target": "• AGIEval（Zhong et al., 2023a）这是一个由以人为中心的考试组成的基准，包括高考、法学院入学考试、数学竞赛和律师资格考试。\n我们报告 zero-shot 结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• AGIEval (Zhong et al., 2023a) This is a benchmark consisting of human-centric examinations, including college entrance exams, law school admission tests, math competitions, and lawyer qualification tests.",
+     "target": "• AGIEval（Zhong et al., 2023a）这是一个由以人为中心的考试组成的基准，包括高考、法学院入学考试、数学竞赛和律师资格考试。",
+     "from": 0,
+     "to": 206,
+     "line_from": 43,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.8004,
+       "x1": 0.8262,
+       "y1": 0.8131
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.8143,
+       "x1": 0.8235,
+       "y1": 0.8269
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.8282,
+       "x1": 0.4044,
+       "y1": 0.8407
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We report zero-shot results.",
+     "target": "我们报告 zero-shot 结果。",
+     "from": 207,
+     "to": 235,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.4107,
+       "y0": 0.8282,
+       "x1": 0.5862,
+       "y1": 0.8407
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 46,
+   "line_to": 47,
+   "char_start": 2728,
+   "char_end": 2876,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.8491,
+    "x1": 0.8262,
+    "y1": 0.8756
+   },
+   "size": 10.0,
+   "source": "• Gaokao-Bench (Zhang et al., 2023b) This is a benchmark with Gaokao (Chinese collegeentrance examination) questions. We report zero-shot results.",
+   "target": "• Gaokao-Bench（Zhang et al., 2023b）这是一个包含高考（中国大学入学考试）题目的基准。\n我们报告 zero-shot 结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Gaokao-Bench (Zhang et al., 2023b) This is a benchmark with Gaokao (Chinese collegeentrance examination) questions.",
+     "target": "• Gaokao-Bench（Zhang et al., 2023b）这是一个包含高考（中国大学入学考试）题目的基准。",
+     "from": 0,
+     "to": 117,
+     "line_from": 46,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.8491,
+       "x1": 0.8262,
+       "y1": 0.8617
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.863,
+       "x1": 0.4444,
+       "y1": 0.8756
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We report zero-shot results.",
+     "target": "我们报告 zero-shot 结果。",
+     "from": 118,
+     "to": 146,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.451,
+       "y0": 0.863,
+       "x1": 0.6341,
+       "y1": 0.8756
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "affiliation",
+   "col": -1,
+   "order": 14,
+   "line_from": 48,
+   "line_to": 50,
+   "char_start": 2877,
+   "char_end": 3102,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.8839,
+    "x1": 0.8235,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "• ARC (Clark et al., 2018) ARC is a dataset consisting of grade-school level, multiple-choice science questions. It includes an easy set and a challenge set, which are referred by ARC-e and ARC-c. We report zero-shot results.",
+   "target": "• ARC（Clark et al., 2018）ARC 是一个由小学水平的多项选择科学问题组成的数据集。\n它包含一个简单集和一个挑战集，分别称为 ARC-e 和 ARC-c。\n我们报告 zero-shot 结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• ARC (Clark et al., 2018) ARC is a dataset consisting of grade-school level, multiple-choice science questions.",
+     "target": "• ARC（Clark et al., 2018）ARC 是一个由小学水平的多项选择科学问题组成的数据集。",
+     "from": 0,
+     "to": 112,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.8839,
+       "x1": 0.8235,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.8978,
+       "x1": 0.3515,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "It includes an easy set and a challenge set, which are referred by ARC-e and ARC-c.",
+     "target": "它包含一个简单集和一个挑战集，分别称为 ARC-e 和 ARC-c。",
+     "from": 113,
+     "to": 196,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.358,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.9117,
+       "x1": 0.3024,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We report zero-shot results.",
+     "target": "我们报告 zero-shot 结果。",
+     "from": 197,
+     "to": 225,
+     "line_from": 50,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.3091,
+       "y0": 0.9117,
+       "x1": 0.4974,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 16,
+  "translated": 13,
+  "cached": 3,
+  "failed": 0,
+  "override": 0,
+  "skipped": 3,
+  "skipped_zh": 0,
+  "sentences": 31,
+  "sentences_translated": 31,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

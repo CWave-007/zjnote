@@ -1,0 +1,17 @@
+{
+ "schema": "zjnote-seed-collections/1",
+ "note": "离线包 demo 库的种子分类（v1.53.9）：让 3 篇 demo 论文组成一个可直接写综述的 col--demo 切片。读侧只在 DB collections 为空且本文件存在时导入一次（幂等）；替换/删除本文件即可停用。",
+ "collections": [
+  {
+   "slug": "demo",
+   "name": "演示综述 · 3 篇",
+   "note": "离线 demo 的三篇代表性论文：Attention Is All You Need（Transformer 架构）、Qwen Technical Report（通义千问技术报告）、DeepSeek-V3 Technical Report（MoE 大模型技术报告）。用于在无用户数据时体验「生成大纲 → 按大纲成文 → 版本/对比 → 候选/提案」全链路。",
+   "prompt": "请围绕「大语言模型架构与训练/推理系统的演进」这一主题，对三篇论文做横向比较：先说明各自要解决的问题与核心贡献，再比较架构与工程取舍（注意力机制、MoE 路由与负载均衡、训练稳定性、推理与部署），最后指出三条路线的共性与差异。引用必须使用大纲中给出的论文引用键（ckey），不要编造论文或结论。",
+   "doc_ids": [
+    "ml.attention/1706.03762",
+    "ml.agent/2309.16609",
+    "machine_learning/2412.19437"
+   ]
+  }
+ ]
+}

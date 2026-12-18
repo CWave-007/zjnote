@@ -1,0 +1,314 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 40,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.109,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.109,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 34,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.1061,
+    "x1": 0.3915,
+    "y1": 0.1187
+   },
+   "size": 10.0,
+   "source": "We report the results in Table 17.",
+   "target": "我们在表17中报告了结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We report the results in Table 17.",
+     "target": "我们在表17中报告了结果。",
+     "from": 0,
+     "to": 34,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.1061,
+       "x1": 0.3915,
+       "y1": 0.1187
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 7,
+   "char_start": 58,
+   "char_end": 558,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1716,
+    "x1": 0.8264,
+    "y1": 0.2609
+   },
+   "size": 10.0,
+   "source": "In this section, we demonstrate the cases of human analysis. In our self-constructed evaluation dataset, the instructions are either manually written data or manual revised from public datasets, such as CLiB6, C-Eval (Huang et al., 2023), FacTool (Chern et al., 2023b), LeetCode 7), etc. In terms of each case, we demonstrate the responses and Elo ratings 8 of all models for comparison. Specifically, as the data in our human evaluation are in Chinese, we also provide their translations in English.",
+   "target": "在本节中，我们展示人工分析的案例。\n在我们自建的评估数据集中，指令要么是人工编写的数据，要么是从公开数据集人工修订而来，例如CLiB6、C-Eval（Huang et al., 2023）、FacTool（Chern et al., 2023b）、LeetCode 7）等。对于每个案例，我们展示所有模型的回复和Elo评分8以作比较。\n具体而言，由于我们人工评估中的数据为中文，我们也提供了它们的英文翻译。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In this section, we demonstrate the cases of human analysis.",
+     "target": "在本节中，我们展示人工分析的案例。",
+     "from": 0,
+     "to": 60,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1716,
+       "x1": 0.551,
+       "y1": 0.1842
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In our self-constructed evaluation dataset, the instructions are either manually written data or manual revised from public datasets, such as CLiB6, C-Eval (Huang et al., 2023), FacTool (Chern et al., 2023b), LeetCode 7), etc. In terms of each case, we demonstrate the responses and Elo ratings 8 of all models for comparison.",
+     "target": "在我们自建的评估数据集中，指令要么是人工编写的数据，要么是从公开数据集人工修订而来，例如CLiB6、C-Eval（Huang et al., 2023）、FacTool（Chern et al., 2023b）、LeetCode 7）等。对于每个案例，我们展示所有模型的回复和Elo评分8以作比较。",
+     "from": 61,
+     "to": 387,
+     "line_from": 2,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.5572,
+       "y0": 0.1716,
+       "x1": 0.8256,
+       "y1": 0.1842
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1854,
+       "x1": 0.8235,
+       "y1": 0.198
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1976,
+       "x1": 0.7224,
+       "y1": 0.2118
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.219,
+       "x1": 0.8264,
+       "y1": 0.2332
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Specifically, as the data in our human evaluation are in Chinese, we also provide their translations in English.",
+     "target": "具体而言，由于我们人工评估中的数据为中文，我们也提供了它们的英文翻译。",
+     "from": 388,
+     "to": 500,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2345,
+       "x1": 0.8235,
+       "y1": 0.2471
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2483,
+       "x1": 0.2303,
+       "y1": 0.2609
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "affiliation",
+   "col": -1,
+   "order": 2,
+   "line_from": 1,
+   "line_to": 11,
+   "char_start": 559,
+   "char_end": 640,
+   "rect": {
+    "x0": 0.1921,
+    "y0": 0.2801,
+    "x1": 0.4761,
+    "y1": 0.3519
+   },
+   "size": 12.0,
+   "source": "Knowledge\n北 京 大 学 的 前 身 是 什么 学 校 ？\nWhat was the predecessor of Peking University?\nResponses",
+   "target": "知识\n北京大学的前身是什么学校？\n北京大学的前身是什么学校？\n回答",
+   "sentences": [],
+   "cached": false,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b2-hd0",
+   "role": "heading",
+   "col": null,
+   "order": 3,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.1441,
+    "x1": 0.3832,
+    "y1": 0.1567
+   },
+   "size": 12.0,
+   "source": "A.2.2 HUMAN EVALUATION",
+   "target": "A.2.2 人工评估",
+   "sentences": [],
+   "cached": false,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "tr0",
+   "role": "table",
+   "col": -1,
+   "order": 4,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.19321242189095691,
+    "y0": 0.3646,
+    "x1": 0.7907125435623468,
+    "y1": 0.8714999999999999
+   },
+   "size": 10.0,
+   "source": "Model Response Elo\nQwen-7B-Chat (SFT) 北京大学的前身是京师大学堂，它创建于1898年，是中国近代 1037\n第一所国立大学，也是最早以“大学” 命名的高等学府。\nThe predecessor of Peking University was the Imperial University\nof Peking, established in 1898. It was the first national university in\nmodern China and also the earliest higher education institution to be\nnamed a “university”.\nQwen-14B-Chat (SFT) 北京大学的前身是京师大学堂，创建于1898年，是中国近代第 1011\n一所国立大学。\nThe predecessor of Peking University is the Imperial University of\nPeking, founded in 1898 and the first national university in modern\nChina.\nQwen-14B-Chat (RLHF)北京大学的前身是京师大学堂，创建于1898年，是中国近代第 1090\n一所国立综合性大学。京师大学堂最初设立的学科有经学、文\n学、史学、哲学、法律、教育、农学、工学、商学、医学等，\n后来逐渐扩大到社会科学、自然科学、工程技术、艺术等多个\n领域。1912年，京师大学堂改名为北京大学，成为中国最高学\n府之一，也是中国现代高等教育的发源地之一。\nPeking University, originally known as the Imperial University of\nPeking, was founded in 1898 and is the first comprehensive national\nuniversity in modern China. The initial disciplines established at\nthe Imperial University of Peking included classics, literature, his-\ntory, philosophy, law, education, agriculture, engineering, business,\nmedicine, etc., gradually expanding to encompass social sciences,\nnatural sciences, engineering and technology, arts, and other fields. In\n1912, the Imperial University of Peking changed its name to Peking\nUniversity, becoming one of the top universities in China and also\none of the birthplaces of modern higher education in China.\nGPT-3.5 北京大学的前身是国立北京大学，建于1898年，是中国近代第 910\n一所国立大学。其成立初衷是为了培养国家的政治、经济、军\n事和外交人才，为中国的现代化进程做出贡献。",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b13",
+   "role": "contact",
+   "col": -1,
+   "order": 5,
+   "line_from": 51,
+   "line_to": 53,
+   "char_start": 2434,
+   "char_end": 2561,
+   "rect": {
+    "x0": 0.1971,
+    "y0": 0.8835,
+    "x1": 0.5242,
+    "y1": 0.924
+   },
+   "size": 9.0,
+   "source": "6 https://github.com/jeinlee1991/chinese-llm-benchmark 7 https://leetcode.cn/ 8 https://en.wikipedia.org/wiki/Elo rating system",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6 https://github.com/jeinlee1991/chinese-llm-benchmark 7 https://leetcode.cn/ 8 https://en.wikipedia.org/wiki/Elo rating system",
+     "target": "6 https://github.com/jeinlee1991/chinese-llm-benchmark 7 https://leetcode.cn/ 8 https://en.wikipedia.org/wiki/Elo rating system",
+     "from": 0,
+     "to": 127,
+     "line_from": 51,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.1971,
+       "y0": 0.8835,
+       "x1": 0.5242,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1971,
+       "y0": 0.8971,
+       "x1": 0.3139,
+       "y1": 0.9103
+      },
+      {
+       "x0": 0.1971,
+       "y0": 0.9108,
+       "x1": 0.4817,
+       "y1": 0.924
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  }
+ ],
+ "stats": {
+  "blocks": 6,
+  "translated": 4,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 0,
+  "sentences": 5,
+  "sentences_translated": 5,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

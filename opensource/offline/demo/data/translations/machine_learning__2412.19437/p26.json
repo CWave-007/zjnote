@@ -1,0 +1,830 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 26,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.314,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.314,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": 321.44903999999997,
+  "body_gutter_band": [
+   0.285,
+   0.535
+  ],
+  "split_gutter": 0.54
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 6,
+   "char_start": 0,
+   "char_end": 608,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1047,
+    "x1": 0.8832,
+    "y1": 0.2142
+   },
+   "size": 10.9,
+   "source": "especially on English, multilingual, code, and math benchmarks. As for Chinese benchmarks, except for CMMLU, a Chinese multi-subject multiple-choice task, DeepSeek-V3-Base also shows better performance than Qwen2.5 72B. (3) Compared with LLaMA-3.1 405B Base, the largest open-source model with 11 times the activated parameters, DeepSeek-V3-Base also exhibits much better performance on multilingual, code, and math benchmarks. As for English and Chinese language benchmarks, DeepSeek-V3-Base shows competitive or better performance, and is especially good on BBH, MMLU-series, DROP, C-Eval, CMMLU, and CCPM.",
+   "target": "尤其是在英语、多语言、代码和数学基准测试上。\n在中文基准测试方面，除了CMMLU这一中文多学科多项选择任务外，DeepSeek-V3-Base也表现出优于Qwen2.5 72B的性能。\n(3) 与LLaMA-3.1 405B Base（激活参数为其11倍的最大开源模型）相比，DeepSeek-V3-Base在多语言、代码和数学基准测试上也表现出明显更好的性能。\n在英文和中文语言基准测试方面，DeepSeek-V3-Base表现出有竞争力或更好的性能，尤其在BBH、MMLU系列、DROP、C-Eval、CMMLU和CCPM上表现优异。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "especially on English, multilingual, code, and math benchmarks.",
+     "target": "尤其是在英语、多语言、代码和数学基准测试上。",
+     "from": 0,
+     "to": 63,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.6539,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "As for Chinese benchmarks, except for CMMLU, a Chinese multi-subject multiple-choice task, DeepSeek-V3-Base also shows better performance than Qwen2.5 72B.",
+     "target": "在中文基准测试方面，除了CMMLU这一中文多学科多项选择任务外，DeepSeek-V3-Base也表现出优于Qwen2.5 72B的性能。",
+     "from": 64,
+     "to": 219,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.6624,
+       "y0": 0.1047,
+       "x1": 0.8832,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1208,
+       "x1": 0.8809,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1369,
+       "x1": 0.4343,
+       "y1": 0.1499
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "(3) Compared with LLaMA-3.1 405B Base, the largest open-source model with 11 times the activated parameters, DeepSeek-V3-Base also exhibits much better performance on multilingual, code, and math benchmarks.",
+     "target": "(3) 与LLaMA-3.1 405B Base（激活参数为其11倍的最大开源模型）相比，DeepSeek-V3-Base在多语言、代码和数学基准测试上也表现出明显更好的性能。",
+     "from": 220,
+     "to": 427,
+     "line_from": 2,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.4431,
+       "y0": 0.1369,
+       "x1": 0.881,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.881,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1691,
+       "x1": 0.7127,
+       "y1": 0.1821
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "As for English and Chinese language benchmarks, DeepSeek-V3-Base shows competitive or better performance, and is especially good on BBH, MMLU-series, DROP, C-Eval, CMMLU, and CCPM.",
+     "target": "在英文和中文语言基准测试方面，DeepSeek-V3-Base表现出有竞争力或更好的性能，尤其在BBH、MMLU系列、DROP、C-Eval、CMMLU和CCPM上表现优异。",
+     "from": 428,
+     "to": 608,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.7215,
+       "y0": 0.1691,
+       "x1": 0.881,
+       "y1": 0.1821
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1852,
+       "x1": 0.8832,
+       "y1": 0.1981
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2013,
+       "x1": 0.7957,
+       "y1": 0.2142
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 7,
+   "line_to": 10,
+   "char_start": 609,
+   "char_end": 940,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.2254,
+    "x1": 0.884,
+    "y1": 0.2867
+   },
+   "size": 10.9,
+   "source": "Due to our efficient architectures and comprehensive engineering optimizations, DeepSeek- V3 achieves extremely high training efficiency. Under our training framework and infrastructures, training DeepSeek-V3 on each trillion tokens requires only 180K H800 GPU hours, which is much cheaper than training 72B or 405B dense models.",
+   "target": "得益于我们高效的架构和全面的工程优化，DeepSeek-V3实现了极高的训练效率。\n在我们的训练框架和基础设施下，每万亿token训练DeepSeek-V3仅需180K H800 GPU小时，这比训练72B或405B稠密模型便宜得多。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Due to our efficient architectures and comprehensive engineering optimizations, DeepSeek- V3 achieves extremely high training efficiency.",
+     "target": "得益于我们高效的架构和全面的工程优化，DeepSeek-V3实现了极高的训练效率。",
+     "from": 0,
+     "to": 137,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.2254,
+       "x1": 0.884,
+       "y1": 0.2384
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.2415,
+       "x1": 0.5095,
+       "y1": 0.2545
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Under our training framework and infrastructures, training DeepSeek-V3 on each trillion tokens requires only 180K H800 GPU hours, which is much cheaper than training 72B or 405B dense models.",
+     "target": "在我们的训练框架和基础设施下，每万亿token训练DeepSeek-V3仅需180K H800 GPU小时，这比训练72B或405B稠密模型便宜得多。",
+     "from": 138,
+     "to": 329,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.5178,
+       "y0": 0.2415,
+       "x1": 0.884,
+       "y1": 0.2545
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2576,
+       "x1": 0.8809,
+       "y1": 0.2706
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2737,
+       "x1": 0.5807,
+       "y1": 0.2867
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 2,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.16529136362322083,
+    "y0": 0.3068,
+    "x1": 0.8347137630034321,
+    "y1": 0.5129
+   },
+   "size": 10.0,
+   "source": "Benchmark (Metric) | # Shots | Small MoE Baseline | Small MoE w/ MTP | Large MoE Baseline | Large MoE w/ MTP\n# Activated Params (Inference) | - | 2.4B | 2.4B | 20.9B | 20.9B\n# Total Params (Inference) | - | 15.7B | 15.7B | 228.7B | 228.7B\n# Training Tokens | - | 1.33T | 1.33T | 540B | 540B\nPile-test (BPB) | - | 0.729 | 0.729 | 0.658 | 0.657\nBBH (EM) | 3-shot | 39.0 | 41.4 | 70.0 | 70.7\nMMLU (EM) | 5-shot | 50.0 | 53.3 | 67.5 | 66.6\nDROP (F1) | 1-shot | 39.2 | 41.3 | 68.5 | 70.6\nTriviaQA (EM) | 5-shot | 56.9 | 57.7 | 67.0 | 67.3\nNaturalQuestions (EM) | 5-shot | 22.7 | 22.3 | 27.2 | 28.5\nHumanEval (Pass@1) | 0-shot | 20.7 | 26.8 | 44.5 | 53.7\nMBPP (Pass@1) | 3-shot | 35.8 | 36.8 | 61.6 | 62.2\nGSM8K (EM) | 8-shot | 25.4 | 31.4 | 72.3 | 74.0\nMATH (EM) | 4-shot | 10.7 | 12.6 | 38.6 | 39.8",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b2",
+   "role": "caption",
+   "col": -1,
+   "order": 3,
+   "line_from": 43,
+   "line_to": 43,
+   "char_start": 1596,
+   "char_end": 1687,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.5292,
+    "x1": 0.881,
+    "y1": 0.5438
+   },
+   "size": 10.9,
+   "source": "Table 4 | Ablation results for the MTP strategy. The MTP strategy consistently enhances the",
+   "target": "表4 | MTP策略的消融结果。\nMTP策略持续增强了",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 4 | Ablation results for the MTP strategy.",
+     "target": "表4 | MTP策略的消融结果。",
+     "from": 0,
+     "to": 48,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.5292,
+       "x1": 0.5207,
+       "y1": 0.5438
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The MTP strategy consistently enhances the",
+     "target": "MTP策略持续增强了",
+     "from": 49,
+     "to": 91,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.5291,
+       "y0": 0.5292,
+       "x1": 0.881,
+       "y1": 0.5438
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "line_from": 44,
+   "line_to": 44,
+   "char_start": 1688,
+   "char_end": 1743,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5469,
+    "x1": 0.5974,
+    "y1": 0.5599
+   },
+   "role": "junk",
+   "source": "model performance on most of the evaluation benchmarks.",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b6",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 45,
+   "line_to": 45,
+   "char_start": 1744,
+   "char_end": 1759,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5934,
+    "x1": 0.2483,
+    "y1": 0.6063
+   },
+   "size": 10.9,
+   "source": "4.5. Discussion",
+   "target": "4.5.\n讨论",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.5.",
+     "target": "4.5.",
+     "from": 0,
+     "to": 4,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5934,
+       "x1": 0.1535,
+       "y1": 0.6063
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Discussion",
+     "target": "讨论",
+     "from": 5,
+     "to": 15,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1621,
+       "y0": 0.5934,
+       "x1": 0.2483,
+       "y1": 0.6063
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "heading",
+   "col": -1,
+   "order": 6,
+   "line_from": 46,
+   "line_to": 46,
+   "char_start": 1760,
+   "char_end": 1810,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6198,
+    "x1": 0.5313,
+    "y1": 0.6327
+   },
+   "size": 10.9,
+   "source": "4.5.1. Ablation Studies for Multi-Token Prediction",
+   "target": "4.5.1.\n多token预测的消融实验",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.5.1.",
+     "target": "4.5.1.",
+     "from": 0,
+     "to": 6,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6198,
+       "x1": 0.1685,
+       "y1": 0.6327
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Ablation Studies for Multi-Token Prediction",
+     "target": "多token预测的消融实验",
+     "from": 7,
+     "to": 50,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.1767,
+       "y0": 0.6198,
+       "x1": 0.5313,
+       "y1": 0.6327
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 47,
+   "line_to": 55,
+   "char_start": 1811,
+   "char_end": 2622,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.6466,
+    "x1": 0.8832,
+    "y1": 0.7883
+   },
+   "size": 10.9,
+   "source": "In Table 4, we show the ablation results for the MTP strategy. To be specific, we validate the MTP strategy on top of two baseline models across different scales. At the small scale, we train a baseline MoE model comprising 15.7B total parameters on 1.33T tokens. At the large scale, we train a baseline MoE model comprising 228.7B total parameters on 540B tokens. On top of them, keeping the training data and the other architectures the same, we append a 1-depth MTP module onto them and train two models with the MTP strategy for comparison. Note that during inference, we directly discard the MTP module, so the inference costs of the compared models are exactly the same. From the table, we can observe that the MTP strategy consistently enhances the model performance on most of the evaluation benchmarks.",
+   "target": "在表4中，我们展示了MTP策略的消融结果。\n具体而言，我们在不同规模的两个基线模型上验证了MTP策略。\n在小规模上，我们在1.33T token上训练了一个总参数为15.7B的基线MoE模型。\n在大规模上，我们在540B token上训练了一个总参数为228.7B的基线MoE模型。\n在此基础上，保持训练数据和其他架构不变，我们在它们之上附加一个1层深的MTP模块，并用MTP策略训练两个模型以作比较。\n注意，在推理时我们直接丢弃MTP模块，因此所比较模型的推理开销完全相同。\n从表中我们可以观察到，MTP策略在大多数评估基准测试上持续提升模型性能。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In Table 4, we show the ablation results for the MTP strategy.",
+     "target": "在表4中，我们展示了MTP策略的消融结果。",
+     "from": 0,
+     "to": 62,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6466,
+       "x1": 0.6216,
+       "y1": 0.6596
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To be specific, we validate the MTP strategy on top of two baseline models across different scales.",
+     "target": "具体而言，我们在不同规模的两个基线模型上验证了MTP策略。",
+     "from": 63,
+     "to": 162,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.6297,
+       "y0": 0.6466,
+       "x1": 0.881,
+       "y1": 0.6596
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6627,
+       "x1": 0.6508,
+       "y1": 0.6757
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "At the small scale, we train a baseline MoE model comprising 15.7B total parameters on 1.33T tokens.",
+     "target": "在小规模上，我们在1.33T token上训练了一个总参数为15.7B的基线MoE模型。",
+     "from": 163,
+     "to": 263,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.6588,
+       "y0": 0.6627,
+       "x1": 0.881,
+       "y1": 0.6757
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6788,
+       "x1": 0.7152,
+       "y1": 0.6918
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "At the large scale, we train a baseline MoE model comprising 228.7B total parameters on 540B tokens.",
+     "target": "在大规模上，我们在540B token上训练了一个总参数为228.7B的基线MoE模型。",
+     "from": 264,
+     "to": 364,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.7236,
+       "y0": 0.6788,
+       "x1": 0.8832,
+       "y1": 0.6918
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.6949,
+       "x1": 0.8201,
+       "y1": 0.7078
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "On top of them, keeping the training data and the other architectures the same, we append a 1-depth MTP module onto them and train two models with the MTP strategy for comparison.",
+     "target": "在此基础上，保持训练数据和其他架构不变，我们在它们之上附加一个1层深的MTP模块，并用MTP策略训练两个模型以作比较。",
+     "from": 365,
+     "to": 544,
+     "line_from": 50,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.8289,
+       "y0": 0.6949,
+       "x1": 0.8815,
+       "y1": 0.7078
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.711,
+       "x1": 0.881,
+       "y1": 0.7239
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7271,
+       "x1": 0.7954,
+       "y1": 0.74
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Note that during inference, we directly discard the MTP module, so the inference costs of the compared models are exactly the same.",
+     "target": "注意，在推理时我们直接丢弃MTP模块，因此所比较模型的推理开销完全相同。",
+     "from": 545,
+     "to": 676,
+     "line_from": 52,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.8039,
+       "y0": 0.7271,
+       "x1": 0.881,
+       "y1": 0.74
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7432,
+       "x1": 0.881,
+       "y1": 0.7561
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7593,
+       "x1": 0.3462,
+       "y1": 0.7722
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "From the table, we can observe that the MTP strategy consistently enhances the model performance on most of the evaluation benchmarks.",
+     "target": "从表中我们可以观察到，MTP策略在大多数评估基准测试上持续提升模型性能。",
+     "from": 677,
+     "to": 811,
+     "line_from": 54,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.3543,
+       "y0": 0.7593,
+       "x1": 0.8817,
+       "y1": 0.7722
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7754,
+       "x1": 0.7066,
+       "y1": 0.7883
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "heading",
+   "col": -1,
+   "order": 8,
+   "line_from": 56,
+   "line_to": 56,
+   "char_start": 2623,
+   "char_end": 2693,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8113,
+    "x1": 0.6942,
+    "y1": 0.8243
+   },
+   "size": 10.9,
+   "source": "4.5.2. Ablation Studies for the Auxiliary-Loss-Free Balancing Strategy",
+   "target": "4.5.2.\n无辅助损失平衡策略的消融实验",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.5.2.",
+     "target": "4.5.2.",
+     "from": 0,
+     "to": 6,
+     "line_from": 56,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8113,
+       "x1": 0.1683,
+       "y1": 0.8243
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Ablation Studies for the Auxiliary-Loss-Free Balancing Strategy",
+     "target": "无辅助损失平衡策略的消融实验",
+     "from": 7,
+     "to": 70,
+     "line_from": 56,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8113,
+       "x1": 0.6942,
+       "y1": 0.8243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 57,
+   "line_to": 60,
+   "char_start": 2694,
+   "char_end": 3065,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.8382,
+    "x1": 0.8842,
+    "y1": 0.8994
+   },
+   "size": 10.9,
+   "source": "In Table 5, we show the ablation results for the auxiliary-loss-free balancing strategy. We validate this strategy on top of two baseline models across different scales. At the small scale, we train a baseline MoE model comprising 15.7B total parameters on 1.33T tokens. At the large scale, we train a baseline MoE model comprising 228.7B total parameters on 578B tokens.",
+   "target": "在表5中，我们展示了无辅助损失平衡策略的消融实验结果。\n我们在不同规模的两个基线模型之上验证了该策略。\n在小规模上，我们训练了一个基线MoE模型，总参数量为15.7B，训练token数为1.33T。\n在大规模上，我们训练了一个基线MoE模型，总参数量为228.7B，训练token数为578B。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In Table 5, we show the ablation results for the auxiliary-loss-free balancing strategy.",
+     "target": "在表5中，我们展示了无辅助损失平衡策略的消融实验结果。",
+     "from": 0,
+     "to": 88,
+     "line_from": 57,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8382,
+       "x1": 0.8559,
+       "y1": 0.8511
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We validate this strategy on top of two baseline models across different scales.",
+     "target": "我们在不同规模的两个基线模型之上验证了该策略。",
+     "from": 89,
+     "to": 169,
+     "line_from": 57,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.8643,
+       "y0": 0.8382,
+       "x1": 0.881,
+       "y1": 0.8511
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.8543,
+       "x1": 0.7255,
+       "y1": 0.8672
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "At the small scale, we train a baseline MoE model comprising 15.7B total parameters on 1.33T tokens.",
+     "target": "在小规模上，我们训练了一个基线MoE模型，总参数量为15.7B，训练token数为1.33T。",
+     "from": 170,
+     "to": 270,
+     "line_from": 58,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.7334,
+       "y0": 0.8543,
+       "x1": 0.8832,
+       "y1": 0.8672
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.8703,
+       "x1": 0.8196,
+       "y1": 0.8833
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "At the large scale, we train a baseline MoE model comprising 228.7B total parameters on 578B tokens.",
+     "target": "在大规模上，我们训练了一个基线MoE模型，总参数量为228.7B，训练token数为578B。",
+     "from": 271,
+     "to": 371,
+     "line_from": 59,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.8284,
+       "y0": 0.8703,
+       "x1": 0.881,
+       "y1": 0.8833
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8864,
+       "x1": 0.8842,
+       "y1": 0.8994
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 10,
+  "translated": 8,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 0,
+  "sentences": 25,
+  "sentences_translated": 25,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

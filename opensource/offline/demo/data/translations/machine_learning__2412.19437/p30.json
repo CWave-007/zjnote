@@ -1,0 +1,673 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 30,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.081,
+  "gutter_score": 0.684,
+  "signals": {
+   "seg_ratio": 1.081,
+   "scan": 0.684,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.41,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "heading",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 16,
+   "char_start": 0,
+   "char_end": 41,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1044,
+    "x1": 0.47,
+    "y1": 0.1173
+   },
+   "size": 10.9,
+   "source": "5.2.2. Group Relative Policy Optimization",
+   "target": "5.2.2. 组相对策略优化",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 18,
+   "char_start": 42,
+   "char_end": 631,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1312,
+    "x1": 0.884,
+    "y1": 0.2086
+   },
+   "size": 10.9,
+   "source": "Similar to DeepSeek-V2 (DeepSeek-AI, 2024c), we adopt Group Relative Policy Optimization (GRPO) (Shao et al., 2024), which foregoes the critic model that is typically with the same size as the policy model, and estimates the baseline from group scores instead. Specifically, for each question 𝑞 , GRPO samples a group of outputs {𝑜1, 𝑜2, · · · , 𝑜 𝐺} from the old policy model 𝜋 𝜃 𝑜𝑙𝑑 and then optimizes the policy model 𝜋 𝜃 by maximizing the following objective:",
+   "target": "与DeepSeek-V2（DeepSeek-AI，2024c）类似，我们采用组相对策略优化（GRPO）（Shao等，2024），该方法舍弃了通常与策略模型规模相同的评论家模型，转而从组得分中估计基线。具体而言，对于每个问题𝑞，GRPO从旧策略模型𝜋 𝜃 𝑜𝑙𝑑中采样一组输出{𝑜1, 𝑜2, · · · , 𝑜 𝐺}，然后通过最大化以下目标来优化策略模型𝜋 𝜃：",
+   "sentences": [],
+   "cached": false,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b2-fg0",
+   "role": "figure",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.218,
+    "x1": 0.8828,
+    "y1": 0.4036
+   },
+   "size": 10.9,
+   "source": "",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "empty",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1-fx",
+   "role": "figure_text",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.3548,
+    "y0": 0.2528,
+    "x1": 0.4518,
+    "y1": 0.2755
+   },
+   "size": 10.9,
+   "source": "(𝑜 |𝑞 ) 𝐴𝑖, clip",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 49,
+   "line_to": 52,
+   "char_start": 1065,
+   "char_end": 1384,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4228,
+    "x1": 0.8832,
+    "y1": 0.4841
+   },
+   "size": 10.9,
+   "source": "We incorporate prompts from diverse domains, such as coding, math, writing, role-playing, and question answering, during the RL process. This approach not only aligns the model more closely with human preferences but also enhances performance on benchmarks, especially in scenarios where available SFT data are limited.",
+   "target": "在强化学习过程中，我们引入了来自不同领域的提示词，例如编程、数学、写作、角色扮演和问答。\n这种方法不仅使模型更贴近人类偏好，还提升了在基准测试上的表现，尤其是在可用SFT数据有限的情况下。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We incorporate prompts from diverse domains, such as coding, math, writing, role-playing, and question answering, during the RL process.",
+     "target": "在强化学习过程中，我们引入了来自不同领域的提示词，例如编程、数学、写作、角色扮演和问答。",
+     "from": 0,
+     "to": 136,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.4228,
+       "x1": 0.8832,
+       "y1": 0.4358
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4389,
+       "x1": 0.5042,
+       "y1": 0.4519
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This approach not only aligns the model more closely with human preferences but also enhances performance on benchmarks, especially in scenarios where available SFT data are limited.",
+     "target": "这种方法不仅使模型更贴近人类偏好，还提升了在基准测试上的表现，尤其是在可用SFT数据有限的情况下。",
+     "from": 137,
+     "to": 319,
+     "line_from": 50,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.5126,
+       "y0": 0.4389,
+       "x1": 0.881,
+       "y1": 0.4519
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.455,
+       "x1": 0.881,
+       "y1": 0.468
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4711,
+       "x1": 0.4987,
+       "y1": 0.4841
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "heading",
+   "col": -1,
+   "order": 15,
+   "line_from": 53,
+   "line_to": 53,
+   "char_start": 1385,
+   "char_end": 1401,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5096,
+    "x1": 0.2544,
+    "y1": 0.5225
+   },
+   "size": 10.9,
+   "source": "5.3. Evaluations",
+   "target": "5.3.\n评估",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.3.",
+     "target": "5.3.",
+     "from": 0,
+     "to": 4,
+     "line_from": 53,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5096,
+       "x1": 0.1528,
+       "y1": 0.5225
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Evaluations",
+     "target": "评估",
+     "from": 5,
+     "to": 16,
+     "line_from": 53,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.1613,
+       "y0": 0.5096,
+       "x1": 0.2544,
+       "y1": 0.5225
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "heading",
+   "col": -1,
+   "order": 16,
+   "line_from": 54,
+   "line_to": 54,
+   "char_start": 1402,
+   "char_end": 1428,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.536,
+    "x1": 0.3319,
+    "y1": 0.5489
+   },
+   "size": 10.9,
+   "source": "5.3.1. Evaluation Settings",
+   "target": "5.3.1.\n评估设置",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.3.1.",
+     "target": "5.3.1.",
+     "from": 0,
+     "to": 6,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.536,
+       "x1": 0.1681,
+       "y1": 0.5489
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Evaluation Settings",
+     "target": "评估设置",
+     "from": 7,
+     "to": 26,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.1763,
+       "y0": 0.536,
+       "x1": 0.3319,
+       "y1": 0.5489
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b17",
+   "role": "body",
+   "col": -1,
+   "order": 17,
+   "line_from": 55,
+   "line_to": 61,
+   "char_start": 1429,
+   "char_end": 2009,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5626,
+    "x1": 0.884,
+    "y1": 0.6723
+   },
+   "size": 10.9,
+   "source": "Evaluation Benchmarks. Apart from the benchmark we used for base model testing, we further evaluate instructed models on IFEval (Zhou et al., 2023), FRAMES (Krishna et al., 2024), LongBench v2 (Bai et al., 2024), GPQA (Rein et al., 2023), SimpleQA (OpenAI, 2024c), C- SimpleQA (He et al., 2024), SWE-Bench Verified (OpenAI, 2024d), Aider 1, LiveCodeBench (Jain et al., 2024) (questions from August 2024 to November 2024), Codeforces 2, Chinese National High School Mathematics Olympiad (CNMO 2024) 3, and American Invitational Mathematics Examination 2024 (AIME 2024) (MAA, 2024).",
+   "target": "评估基准测试。\n除了用于基座模型测试的基准测试外，我们还在 IFEval（Zhou 等，2023）、FRAMES（Krishna 等，2024）、LongBench v2（Bai 等，2024）、GPQA（Rein 等，2023）、SimpleQA（OpenAI，2024c）、C-SimpleQA（He 等，2024）、SWE-bench Verified（真实软件工程问题修复的验证集基准）（OpenAI，2024d）、Aider 1、LiveCodeBench（Jain 等，2024）（2024 年 8 月至 2024 年 11 月的题目）、Codeforces 2、中国全国高中数学奥林匹克竞赛（CNMO 2024）3 以及 2024 年美国数学邀请赛（AIME 2024）（MAA，2024）上进一步评估了指令模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Evaluation Benchmarks.",
+     "target": "评估基准测试。",
+     "from": 0,
+     "to": 22,
+     "line_from": 55,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5626,
+       "x1": 0.3234,
+       "y1": 0.5758
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Apart from the benchmark we used for base model testing, we further evaluate instructed models on IFEval (Zhou et al., 2023), FRAMES (Krishna et al., 2024), LongBench v2 (Bai et al., 2024), GPQA (Rein et al., 2023), SimpleQA (OpenAI, 2024c), C- SimpleQA (He et al., 2024), SWE-Bench Verified (OpenAI, 2024d), Aider 1, LiveCodeBench (Jain et al., 2024) (questions from August 2024 to November 2024), Codeforces 2, Chinese National High School Mathematics Olympiad (CNMO 2024) 3, and American Invitational Mathematics Examination 2024 (AIME 2024) (MAA, 2024).",
+     "target": "除了用于基座模型测试的基准测试外，我们还在 IFEval（Zhou 等，2023）、FRAMES（Krishna 等，2024）、LongBench v2（Bai 等，2024）、GPQA（Rein 等，2023）、SimpleQA（OpenAI，2024c）、C-SimpleQA（He 等，2024）、SWE-bench Verified（真实软件工程问题修复的验证集基准）（OpenAI，2024d）、Aider 1、LiveCodeBench（Jain 等，2024）（2024 年 8 月至 2024 年 11 月的题目）、Codeforces 2、中国全国高中数学奥林匹克竞赛（CNMO 2024）3 以及 2024 年美国数学邀请赛（AIME 2024）（MAA，2024）上进一步评估了指令模型。",
+     "from": 23,
+     "to": 580,
+     "line_from": 55,
+     "line_to": 61,
+     "rects": [
+      {
+       "x0": 0.3327,
+       "y0": 0.5626,
+       "x1": 0.881,
+       "y1": 0.5758
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5789,
+       "x1": 0.8832,
+       "y1": 0.5919
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.595,
+       "x1": 0.884,
+       "y1": 0.6079
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6089,
+       "x1": 0.8809,
+       "y1": 0.624
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.625,
+       "x1": 0.8809,
+       "y1": 0.6401
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6411,
+       "x1": 0.881,
+       "y1": 0.6562
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6594,
+       "x1": 0.4834,
+       "y1": 0.6723
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "SWE-bench Verified",
+     "zh": "SWE-bench Verified"
+    }
+   ]
+  },
+  {
+   "block_id": "b18",
+   "role": "body",
+   "col": -1,
+   "order": 18,
+   "line_from": 62,
+   "line_to": 66,
+   "char_start": 2010,
+   "char_end": 2432,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7011,
+    "x1": 0.884,
+    "y1": 0.7787
+   },
+   "size": 10.9,
+   "source": "Compared Baselines. We conduct comprehensive evaluations of our chat model against several strong baselines, including DeepSeek-V2-0506, DeepSeek-V2.5-0905, Qwen2.5 72B Instruct, LLaMA-3.1 405B Instruct, Claude-Sonnet-3.5-1022, and GPT-4o-0513. For the DeepSeek-V2 model series, we select the most representative variants for comparison. For closed-source models, evaluations are performed through their respective APIs.",
+   "target": "对比基线。\n我们将我们的聊天模型与多个强基线进行了全面评估，包括DeepSeek-V2-0506、DeepSeek-V2.5-0905、Qwen2.5 72B Instruct、LLaMA-3.1 405B Instruct、Claude-Sonnet-3.5-1022和GPT-4o-0513。\n对于DeepSeek-V2模型系列，我们选择最具代表性的变体进行比较。\n对于闭源模型，评估通过各自的API进行。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Compared Baselines.",
+     "target": "对比基线。",
+     "from": 0,
+     "to": 19,
+     "line_from": 62,
+     "line_to": 62,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7011,
+       "x1": 0.2861,
+       "y1": 0.7143
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We conduct comprehensive evaluations of our chat model against several strong baselines, including DeepSeek-V2-0506, DeepSeek-V2.5-0905, Qwen2.5 72B Instruct, LLaMA-3.1 405B Instruct, Claude-Sonnet-3.5-1022, and GPT-4o-0513.",
+     "target": "我们将我们的聊天模型与多个强基线进行了全面评估，包括DeepSeek-V2-0506、DeepSeek-V2.5-0905、Qwen2.5 72B Instruct、LLaMA-3.1 405B Instruct、Claude-Sonnet-3.5-1022和GPT-4o-0513。",
+     "from": 20,
+     "to": 244,
+     "line_from": 62,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.2949,
+       "y0": 0.7011,
+       "x1": 0.884,
+       "y1": 0.7143
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7174,
+       "x1": 0.8832,
+       "y1": 0.7304
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7335,
+       "x1": 0.7017,
+       "y1": 0.7465
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "For the DeepSeek-V2 model series, we select the most representative variants for comparison.",
+     "target": "对于DeepSeek-V2模型系列，我们选择最具代表性的变体进行比较。",
+     "from": 245,
+     "to": 337,
+     "line_from": 64,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.7107,
+       "y0": 0.7335,
+       "x1": 0.881,
+       "y1": 0.7465
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7496,
+       "x1": 0.7286,
+       "y1": 0.7626
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "For closed-source models, evaluations are performed through their respective APIs.",
+     "target": "对于闭源模型，评估通过各自的API进行。",
+     "from": 338,
+     "to": 420,
+     "line_from": 65,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.7371,
+       "y0": 0.7496,
+       "x1": 0.881,
+       "y1": 0.7626
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7657,
+       "x1": 0.6491,
+       "y1": 0.7787
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b19",
+   "role": "body",
+   "col": -1,
+   "order": 19,
+   "line_from": 67,
+   "line_to": 68,
+   "char_start": 2433,
+   "char_end": 2600,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8074,
+    "x1": 0.8842,
+    "y1": 0.8367
+   },
+   "size": 10.9,
+   "source": "Detailed Evaluation Configurations. For standard benchmarks including MMLU, DROP, GPQA, and SimpleQA, we adopt the evaluation prompts from the simple-evals framework4.",
+   "target": "详细评估配置。\n对于包括MMLU、DROP、GPQA和SimpleQA在内的标准基准测试，我们采用simple-evals框架4中的评估提示词。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Detailed Evaluation Configurations.",
+     "target": "详细评估配置。",
+     "from": 0,
+     "to": 35,
+     "line_from": 67,
+     "line_to": 67,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8074,
+       "x1": 0.4492,
+       "y1": 0.8206
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "For standard benchmarks including MMLU, DROP, GPQA, and SimpleQA, we adopt the evaluation prompts from the simple-evals framework4.",
+     "target": "对于包括MMLU、DROP、GPQA和SimpleQA在内的标准基准测试，我们采用simple-evals框架4中的评估提示词。",
+     "from": 36,
+     "to": 167,
+     "line_from": 67,
+     "line_to": 68,
+     "rects": [
+      {
+       "x0": 0.4586,
+       "y0": 0.8074,
+       "x1": 0.8832,
+       "y1": 0.8206
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8215,
+       "x1": 0.8842,
+       "y1": 0.8367
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b20",
+   "role": "contact",
+   "col": -1,
+   "order": 20,
+   "line_from": 69,
+   "line_to": 72,
+   "char_start": 2601,
+   "char_end": 2739,
+   "rect": {
+    "x0": 0.1449,
+    "y0": 0.8476,
+    "x1": 0.5781,
+    "y1": 0.9016
+   },
+   "size": 7.3,
+   "source": "1 https://aider.chat 2 https://codeforces.com 3 https://www.cms.org.cn/Home/comp/comp/cid/12.html 4 https://github.com/openai/simple-evals",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "1 https://aider.chat 2 https://codeforces.com 3 https://www.cms.org.cn/Home/comp/comp/cid/12.html 4 https://github.com/openai/simple-evals",
+     "target": "1 https://aider.chat 2 https://codeforces.com 3 https://www.cms.org.cn/Home/comp/comp/cid/12.html 4 https://github.com/openai/simple-evals",
+     "from": 0,
+     "to": 138,
+     "line_from": 69,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.1449,
+       "y0": 0.8476,
+       "x1": 0.3084,
+       "y1": 0.8603
+      },
+      {
+       "x0": 0.1449,
+       "y0": 0.8614,
+       "x1": 0.3432,
+       "y1": 0.8741
+      },
+      {
+       "x0": 0.1449,
+       "y0": 0.8752,
+       "x1": 0.5781,
+       "y1": 0.8878
+      },
+      {
+       "x0": 0.1449,
+       "y0": 0.8889,
+       "x1": 0.4832,
+       "y1": 0.9016
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  }
+ ],
+ "stats": {
+  "blocks": 11,
+  "translated": 8,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 3,
+  "skipped_zh": 0,
+  "sentences": 15,
+  "sentences_translated": 15,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

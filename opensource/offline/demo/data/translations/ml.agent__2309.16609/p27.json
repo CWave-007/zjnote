@@ -1,0 +1,1615 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 27,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.132,
+  "gutter_score": 0.236,
+  "signals": {
+   "seg_ratio": 1.132,
+   "scan": 0.236,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.45,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "reference",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 287,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8256,
+    "y1": 0.1705
+   },
+   "size": 10.0,
+   "source": "Chenxu Hu, Jie Fu, Chenzhuang Du, Simian Luo, Junbo Zhao, and Hang Zhao. Chatdb: Augmenting llms with databases as their symbolic memory. arXiv preprint arXiv:2306.03901 , 2023. Edward J Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen.",
+   "target": "Chenxu Hu, Jie Fu, Chenzhuang Du, Simian Luo, Junbo Zhao, and Hang Zhao。\nChatdb：用数据库作为大语言模型的符号记忆来增强大语言模型。\narXiv预印本 arXiv:2306.03901，2023。\nEdward J Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Chenxu Hu, Jie Fu, Chenzhuang Du, Simian Luo, Junbo Zhao, and Hang Zhao.",
+     "target": "Chenxu Hu, Jie Fu, Chenzhuang Du, Simian Luo, Junbo Zhao, and Hang Zhao。",
+     "from": 0,
+     "to": 72,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.6884,
+       "y1": 0.1187
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Chatdb: Augmenting llms with databases as their symbolic memory.",
+     "target": "Chatdb：用数据库作为大语言模型的符号记忆来增强大语言模型。",
+     "from": 73,
+     "to": 137,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.6955,
+       "y0": 0.1061,
+       "x1": 0.8235,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1196,
+       "x1": 0.4949,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2306.03901 , 2023.",
+     "target": "arXiv预印本 arXiv:2306.03901，2023。",
+     "from": 138,
+     "to": 177,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.5016,
+       "y0": 0.1196,
+       "x1": 0.7635,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Edward J Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen.",
+     "target": "Edward J Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen。",
+     "from": 178,
+     "to": 287,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1441,
+       "x1": 0.8256,
+       "y1": 0.1567
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1579,
+       "x1": 0.3195,
+       "y1": 0.1705
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 4,
+   "char_start": 288,
+   "char_end": 339,
+   "rect": {
+    "x0": 0.3335,
+    "y0": 0.1579,
+    "x1": 0.7122,
+    "y1": 0.1705
+   },
+   "size": 10.0,
+   "source": "LoRA: Low-rank adaptation of large language models.",
+   "target": "LoRA：大语言模型的低秩适配。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "LoRA: Low-rank adaptation of large language models.",
+     "target": "LoRA：大语言模型的低秩适配。",
+     "from": 0,
+     "to": 51,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.3335,
+       "y0": 0.1579,
+       "x1": 0.7122,
+       "y1": 0.1705
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 5,
+   "line_to": 7,
+   "char_start": 340,
+   "char_end": 466,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1577,
+    "x1": 0.8258,
+    "y1": 0.2085
+   },
+   "size": 10.0,
+   "source": "arXiv preprint arXiv:2106.09685 , 2021. Hai Hu, Kyle Richardson, Liang Xu, Lu Li, Sandra Ku¨bler, and Lawrence S. Moss. OCNLI:",
+   "target": "arXiv预印本 arXiv:2106.09685，2021。\nHai Hu, Kyle Richardson, Liang Xu, Lu Li, Sandra Ku¨bler, and Lawrence S. Moss。\nOCNLI：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:2106.09685 , 2021.",
+     "target": "arXiv预印本 arXiv:2106.09685，2021。",
+     "from": 0,
+     "to": 39,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.7262,
+       "y0": 0.1577,
+       "x1": 0.8235,
+       "y1": 0.1702
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1715,
+       "x1": 0.3564,
+       "y1": 0.1844
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Hai Hu, Kyle Richardson, Liang Xu, Lu Li, Sandra Ku¨bler, and Lawrence S. Moss.",
+     "target": "Hai Hu, Kyle Richardson, Liang Xu, Lu Li, Sandra Ku¨bler, and Lawrence S. Moss。",
+     "from": 40,
+     "to": 119,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1959,
+       "x1": 0.7729,
+       "y1": 0.2085
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "OCNLI:",
+     "target": "OCNLI：",
+     "from": 120,
+     "to": 126,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.7805,
+       "y0": 0.1959,
+       "x1": 0.8258,
+       "y1": 0.2085
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "reference",
+   "col": -1,
+   "order": 3,
+   "line_from": 8,
+   "line_to": 11,
+   "char_start": 467,
+   "char_end": 820,
+   "rect": {
+    "x0": 0.1918,
+    "y0": 0.2098,
+    "x1": 0.8284,
+    "y1": 0.2639
+   },
+   "size": 10.0,
+   "source": "original chinese natural language inference. In Trevor Cohn, Yulan He, and Yang Liu (eds.), Findings of the Association for Computational Linguistics: EMNLP 2020, Online Event, 16-20 November 2020, volume EMNLP 2020 of Findings of ACL , pp. 3512–3526. Association for Computational Linguistics, 2020. doi: 10.18653/v1/2020.findings-emnlp.314. URL https:",
+   "target": "原始中文自然语言推理。\nIn Trevor Cohn, Yulan He, and Yang Liu (eds.)\n，Findings of the Association for Computational Linguistics: EMNLP 2020, Online Event, 16-20 November 2020, volume EMNLP 2020 of Findings of ACL，第3512–3526页。\nAssociation for Computational Linguistics，2020。\ndoi: 10.18653/v1/2020.findings-emnlp。\n314。\nURL https:",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "original chinese natural language inference.",
+     "target": "原始中文自然语言推理。",
+     "from": 0,
+     "to": 44,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.2098,
+       "x1": 0.4987,
+       "y1": 0.2224
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In Trevor Cohn, Yulan He, and Yang Liu (eds.)",
+     "target": "In Trevor Cohn, Yulan He, and Yang Liu (eds.)",
+     "from": 45,
+     "to": 90,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.5057,
+       "y0": 0.2098,
+       "x1": 0.8186,
+       "y1": 0.2224
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": ", Findings of the Association for Computational Linguistics: EMNLP 2020, Online Event, 16-20 November 2020, volume EMNLP 2020 of Findings of ACL , pp. 3512–3526.",
+     "target": "，Findings of the Association for Computational Linguistics: EMNLP 2020, Online Event, 16-20 November 2020, volume EMNLP 2020 of Findings of ACL，第3512–3526页。",
+     "from": 90,
+     "to": 251,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.8186,
+       "y0": 0.2098,
+       "x1": 0.8256,
+       "y1": 0.2224
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.2233,
+       "x1": 0.8235,
+       "y1": 0.2359
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.2372,
+       "x1": 0.7035,
+       "y1": 0.2501
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Association for Computational Linguistics, 2020.",
+     "target": "Association for Computational Linguistics，2020。",
+     "from": 252,
+     "to": 300,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.711,
+       "y0": 0.2372,
+       "x1": 0.8238,
+       "y1": 0.2501
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2504,
+       "x1": 0.432,
+       "y1": 0.2639
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "doi: 10.18653/v1/2020.findings-emnlp.",
+     "target": "doi: 10.18653/v1/2020.findings-emnlp。",
+     "from": 301,
+     "to": 338,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.4395,
+       "y0": 0.2504,
+       "x1": 0.7162,
+       "y1": 0.2639
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "314.",
+     "target": "314。",
+     "from": 338,
+     "to": 342,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.7162,
+       "y0": 0.2504,
+       "x1": 0.7461,
+       "y1": 0.2639
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "URL https:",
+     "target": "URL https:",
+     "from": 343,
+     "to": 353,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.7536,
+       "y0": 0.2504,
+       "x1": 0.8284,
+       "y1": 0.2639
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "reference",
+   "col": -1,
+   "order": 4,
+   "line_from": 12,
+   "line_to": 16,
+   "char_start": 821,
+   "char_end": 1146,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2643,
+    "x1": 0.8256,
+    "y1": 0.3538
+   },
+   "size": 10.0,
+   "source": "//doi.org/10.18653/v1/2020.findings-emnlp.314. Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, et al. C-Eval: A multi-level multi-discipline chinese evaluation suite for foundation models. arXiv preprint arXiv:2305.08322 , 2023. Hugging Face.",
+   "target": "//doi.org/10.18653/v1/2020.findings-emnlp。\n314.\nYuzhen Huang、Yuzhuo Bai、Zhihao Zhu、Junlei Zhang、Jinghan Zhang、Tangjun Su、Junteng Liu、Chuancheng Lv、Yikai Zhang、Jiayi Lei 等。C-Eval：面向基础模型的多层级多学科中文评测套件。\narXiv 预印本 arXiv:2305.08322，2023。\nHugging Face。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "//doi.org/10.18653/v1/2020.findings-emnlp.",
+     "target": "//doi.org/10.18653/v1/2020.findings-emnlp。",
+     "from": 0,
+     "to": 42,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.1918,
+       "y0": 0.2643,
+       "x1": 0.5976,
+       "y1": 0.2777
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "314.",
+     "target": "314.",
+     "from": 42,
+     "to": 46,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.5976,
+       "y0": 0.2643,
+       "x1": 0.6362,
+       "y1": 0.2777
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, et al. C-Eval: A multi-level multi-discipline chinese evaluation suite for foundation models.",
+     "target": "Yuzhen Huang、Yuzhuo Bai、Zhihao Zhu、Junlei Zhang、Jinghan Zhang、Tangjun Su、Junteng Liu、Chuancheng Lv、Yikai Zhang、Jiayi Lei 等。C-Eval：面向基础模型的多层级多学科中文评测套件。",
+     "from": 47,
+     "to": 271,
+     "line_from": 13,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2893,
+       "x1": 0.8256,
+       "y1": 0.3019
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3032,
+       "x1": 0.8235,
+       "y1": 0.3158
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3167,
+       "x1": 0.4501,
+       "y1": 0.3296
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "arXiv preprint arXiv:2305.08322 , 2023.",
+     "target": "arXiv 预印本 arXiv:2305.08322，2023。",
+     "from": 272,
+     "to": 311,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.4566,
+       "y0": 0.3167,
+       "x1": 0.714,
+       "y1": 0.3296
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Hugging Face.",
+     "target": "Hugging Face。",
+     "from": 312,
+     "to": 325,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3412,
+       "x1": 0.2784,
+       "y1": 0.3538
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 17,
+   "line_to": 17,
+   "char_start": 1147,
+   "char_end": 1173,
+   "rect": {
+    "x0": 0.2988,
+    "y0": 0.3412,
+    "x1": 0.4899,
+    "y1": 0.3538
+   },
+   "size": 10.0,
+   "source": "Transformers agents, 2023.",
+   "target": "Transformers 智能体，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Transformers agents, 2023.",
+     "target": "Transformers 智能体，2023。",
+     "from": 0,
+     "to": 26,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.2988,
+       "y0": 0.3412,
+       "x1": 0.4899,
+       "y1": 0.3538
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 18,
+   "line_to": 21,
+   "char_start": 1174,
+   "char_end": 1395,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3403,
+    "x1": 0.8262,
+    "y1": 0.4056
+   },
+   "size": 10.0,
+   "source": "URL https://huggingface.co/docs/ transformers/transformers_agents. Baichuan Inc. Baichuan-7B: A large-scale 7B pretraining language model developed by BaiChuan- Inc, 2023a. URL https://github.com/baichuan-inc/Baichuan-7B.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://huggingface.co/docs/ transformers/transformers_agents.",
+     "target": "URL https://huggingface.co/docs/ transformers/transformers_agents.",
+     "from": 0,
+     "to": 66,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.5102,
+       "y0": 0.3403,
+       "x1": 0.8255,
+       "y1": 0.3538
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3542,
+       "x1": 0.5094,
+       "y1": 0.3676
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Baichuan Inc. Baichuan-7B: A large-scale 7B pretraining language model developed by BaiChuan- Inc, 2023a.",
+     "target": "Baichuan Inc. Baichuan-7B: A large-scale 7B pretraining language model developed by BaiChuan- Inc, 2023a.",
+     "from": 67,
+     "to": 172,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3792,
+       "x1": 0.8262,
+       "y1": 0.3918
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3922,
+       "x1": 0.2919,
+       "y1": 0.4056
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://github.com/baichuan-inc/Baichuan-7B.",
+     "target": "URL https://github.com/baichuan-inc/Baichuan-7B.",
+     "from": 173,
+     "to": 221,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.3009,
+       "y0": 0.3922,
+       "x1": 0.7337,
+       "y1": 0.4056
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 22,
+   "line_to": 24,
+   "char_start": 1396,
+   "char_end": 1556,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4172,
+    "x1": 0.8262,
+    "y1": 0.4575
+   },
+   "size": 10.0,
+   "source": "XVERSE Technology Inc. XVERSE-13B: A multilingual large language model developed by XVERSE Technology Inc., 2023b. URL https://github.com/xverse-ai/ XVERSE-13B.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 3,
+     "source": "XVERSE Technology Inc. XVERSE-13B: A multilingual large language model developed by XVERSE Technology Inc., 2023b.",
+     "target": "XVERSE Technology Inc. XVERSE-13B: A multilingual large language model developed by XVERSE Technology Inc., 2023b.",
+     "from": 222,
+     "to": 336,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4172,
+       "x1": 0.8262,
+       "y1": 0.4298
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4302,
+       "x1": 0.5267,
+       "y1": 0.4437
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "URL https://github.com/xverse-ai/ XVERSE-13B.",
+     "target": "URL https://github.com/xverse-ai/ XVERSE-13B.",
+     "from": 337,
+     "to": 382,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.5355,
+       "y0": 0.4302,
+       "x1": 0.8255,
+       "y1": 0.4437
+      },
+      {
+       "x0": 0.1923,
+       "y0": 0.4441,
+       "x1": 0.2948,
+       "y1": 0.4575
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 25,
+   "line_to": 27,
+   "char_start": 1557,
+   "char_end": 1794,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4691,
+    "x1": 0.8284,
+    "y1": 0.5197
+   },
+   "size": 10.0,
+   "source": "InternLM Team. InternLM: A multilingual language model with progressively enhanced capabilities, 2023. URL https://github.com/InternLM/InternLM. Shantanu Jain. tiktoken: A fast BPE tokeniser for use with OpenAI’s models, 2022. URL https:",
+   "target": "",
+   "sentences": [
+    {
+     "i": 5,
+     "source": "InternLM Team.",
+     "target": "InternLM Team.",
+     "from": 383,
+     "to": 397,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4691,
+       "x1": 0.2712,
+       "y1": 0.4817
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "InternLM: A multilingual language model with progressively enhanced capabilities, 2023.",
+     "target": "InternLM: A multilingual language model with progressively enhanced capabilities, 2023.",
+     "from": 398,
+     "to": 485,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2779,
+       "y0": 0.4691,
+       "x1": 0.8256,
+       "y1": 0.4817
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4821,
+       "x1": 0.239,
+       "y1": 0.4955
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "URL https://github.com/InternLM/InternLM.",
+     "target": "URL https://github.com/InternLM/InternLM.",
+     "from": 486,
+     "to": 527,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2482,
+       "y0": 0.4821,
+       "x1": 0.6276,
+       "y1": 0.4955
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "Shantanu Jain.",
+     "target": "Shantanu Jain.",
+     "from": 528,
+     "to": 542,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5063,
+       "x1": 0.2757,
+       "y1": 0.5197
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "tiktoken: A fast BPE tokeniser for use with OpenAI’s models, 2022.",
+     "target": "tiktoken: A fast BPE tokeniser for use with OpenAI’s models, 2022.",
+     "from": 543,
+     "to": 609,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.2828,
+       "y0": 0.5063,
+       "x1": 0.7505,
+       "y1": 0.5197
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "URL https:",
+     "target": "URL https:",
+     "from": 610,
+     "to": 620,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.7575,
+       "y0": 0.5063,
+       "x1": 0.8284,
+       "y1": 0.5197
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b9",
+   "role": "reference",
+   "col": -1,
+   "order": 9,
+   "line_from": 28,
+   "line_to": 33,
+   "char_start": 1797,
+   "char_end": 2261,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5201,
+    "x1": 0.8258,
+    "y1": 0.6234
+   },
+   "size": 10.0,
+   "source": "//github.com/openai/tiktoken/. Yunjie Ji, Yong Deng, Yan Gong, Yiping Peng, Qiang Niu, Lei Zhang, Baochang Ma, and Xiangang Li. Exploring the impact of instruction data scaling on large language models: An empirical study on real-world use cases. arXiv preprint arXiv:2303.14742 , 2023. Zixuan Jiang, Jiaqi Gu, Hanqing Zhu, and David Z. Pan. Pre-RMSNorm and Pre-CRMSNorm transformers: Equivalent and efficient pre-LN transformers. CoRR , abs/2305.14858, 2023. doi:",
+   "target": "//github.com/openai/tiktoken/。\nYunjie Ji、Yong Deng、Yan Gong、Yiping Peng、Qiang Niu、Lei Zhang、Baochang Ma 和 Xiangang Li。\n探究指令数据规模对大语言模型的影响：面向真实用例的实证研究。\narXiv 预印本 arXiv:2303.14742，2023。\nZixuan Jiang、Jiaqi Gu、Hanqing Zhu 和 David Z. Pan。\nPre-RMSNorm 与 Pre-CRMSNorm transformer：等价且高效的 pre-LN transformer。\nCoRR，abs/2305.14858，2023。\ndoi：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "//github.com/openai/tiktoken/.",
+     "target": "//github.com/openai/tiktoken/。",
+     "from": 0,
+     "to": 30,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.1918,
+       "y0": 0.5201,
+       "x1": 0.4791,
+       "y1": 0.5336
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Yunjie Ji, Yong Deng, Yan Gong, Yiping Peng, Qiang Niu, Lei Zhang, Baochang Ma, and Xiangang Li.",
+     "target": "Yunjie Ji、Yong Deng、Yan Gong、Yiping Peng、Qiang Niu、Lei Zhang、Baochang Ma 和 Xiangang Li。",
+     "from": 31,
+     "to": 127,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5452,
+       "x1": 0.8235,
+       "y1": 0.5577
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.559,
+       "x1": 0.2122,
+       "y1": 0.5716
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Exploring the impact of instruction data scaling on large language models: An empirical study on real-world use cases.",
+     "target": "探究指令数据规模对大语言模型的影响：面向真实用例的实证研究。",
+     "from": 128,
+     "to": 246,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.2187,
+       "y0": 0.559,
+       "x1": 0.8241,
+       "y1": 0.5716
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5725,
+       "x1": 0.3513,
+       "y1": 0.5854
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "arXiv preprint arXiv:2303.14742 , 2023.",
+     "target": "arXiv 预印本 arXiv:2303.14742，2023。",
+     "from": 247,
+     "to": 286,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.3579,
+       "y0": 0.5725,
+       "x1": 0.6156,
+       "y1": 0.5854
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Zixuan Jiang, Jiaqi Gu, Hanqing Zhu, and David Z. Pan.",
+     "target": "Zixuan Jiang、Jiaqi Gu、Hanqing Zhu 和 David Z. Pan。",
+     "from": 287,
+     "to": 341,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.597,
+       "x1": 0.5974,
+       "y1": 0.6096
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Pre-RMSNorm and Pre-CRMSNorm transformers: Equivalent and efficient pre-LN transformers.",
+     "target": "Pre-RMSNorm 与 Pre-CRMSNorm transformer：等价且高效的 pre-LN transformer。",
+     "from": 342,
+     "to": 430,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.6052,
+       "y0": 0.597,
+       "x1": 0.8235,
+       "y1": 0.6096
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6106,
+       "x1": 0.5943,
+       "y1": 0.6234
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "CoRR , abs/2305.14858, 2023.",
+     "target": "CoRR，abs/2305.14858，2023。",
+     "from": 431,
+     "to": 459,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.6012,
+       "y0": 0.6106,
+       "x1": 0.7918,
+       "y1": 0.6234
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "doi:",
+     "target": "doi：",
+     "from": 460,
+     "to": 464,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.7986,
+       "y0": 0.6106,
+       "x1": 0.8258,
+       "y1": 0.6234
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "reference",
+   "col": -1,
+   "order": 10,
+   "line_from": 34,
+   "line_to": 40,
+   "char_start": 2262,
+   "char_end": 2825,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6238,
+    "x1": 0.8264,
+    "y1": 0.741
+   },
+   "size": 10.0,
+   "source": "10.48550/arXiv.2305.14858. URL https://doi.org/10.48550/arXiv.2305.14858. Diederik P Kingma and Jimmy Ba. Adam: A method for stochastic optimization. arXiv preprint arXiv:1412.6980 , 2014. Tom Kwiatkowski, Jennimaria Palomaki, Olivia Redfield, Michael Collins, Ankur P. Parikh, Chris Alberti, Danielle Epstein, Illia Polosukhin, Jacob Devlin, Kenton Lee, Kristina Toutanova, Llion Jones, Matthew Kelcey, Ming-Wei Chang, Andrew M. Dai, Jakob Uszkoreit, Quoc Le, and Slav Petrov. Natural questions: a benchmark for question answering research. Trans. Assoc. Comput.",
+   "target": "10.48550/arXiv。\n2305.14858。\nURL https://doi.org/10.48550/arXiv。\n2305.14858。\nDiederik P Kingma 和 Jimmy Ba。\nAdam：一种随机优化方法。\narXiv 预印本 arXiv:1412.6980，2014。\nTom Kwiatkowski、Jennimaria Palomaki、Olivia Redfield、Michael Collins、Ankur P. Parikh、Chris Alberti、Danielle Epstein、Illia Polosukhin、Jacob Devlin、Kenton Lee、Kristina Toutanova、Llion Jones、Matthew Kelcey、Ming-Wei Chang、Andrew M. Dai、Jakob Uszkoreit、Quoc Le 和 Slav Petrov。\nNatural questions：一个问答研究基准。\nTrans.\nAssoc.\nComput.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "10.48550/arXiv.",
+     "target": "10.48550/arXiv。",
+     "from": 0,
+     "to": 15,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1915,
+       "y0": 0.6238,
+       "x1": 0.3217,
+       "y1": 0.6373
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "2305.14858.",
+     "target": "2305.14858。",
+     "from": 15,
+     "to": 26,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.3217,
+       "y0": 0.6238,
+       "x1": 0.4172,
+       "y1": 0.6373
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv。",
+     "from": 27,
+     "to": 62,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.4259,
+       "y0": 0.6238,
+       "x1": 0.7297,
+       "y1": 0.6373
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "2305.14858.",
+     "target": "2305.14858。",
+     "from": 62,
+     "to": 73,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.7297,
+       "y0": 0.6238,
+       "x1": 0.8252,
+       "y1": 0.6373
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Diederik P Kingma and Jimmy Ba.",
+     "target": "Diederik P Kingma 和 Jimmy Ba。",
+     "from": 74,
+     "to": 105,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6486,
+       "x1": 0.3994,
+       "y1": 0.6615
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Adam: A method for stochastic optimization.",
+     "target": "Adam：一种随机优化方法。",
+     "from": 106,
+     "to": 149,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.4065,
+       "y0": 0.6486,
+       "x1": 0.7157,
+       "y1": 0.6615
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "arXiv preprint arXiv:1412.6980 , 2014.",
+     "target": "arXiv 预印本 arXiv:1412.6980，2014。",
+     "from": 150,
+     "to": 188,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.7229,
+       "y0": 0.6486,
+       "x1": 0.8235,
+       "y1": 0.6615
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6624,
+       "x1": 0.3483,
+       "y1": 0.6753
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Tom Kwiatkowski, Jennimaria Palomaki, Olivia Redfield, Michael Collins, Ankur P. Parikh, Chris Alberti, Danielle Epstein, Illia Polosukhin, Jacob Devlin, Kenton Lee, Kristina Toutanova, Llion Jones, Matthew Kelcey, Ming-Wei Chang, Andrew M. Dai, Jakob Uszkoreit, Quoc Le, and Slav Petrov.",
+     "target": "Tom Kwiatkowski、Jennimaria Palomaki、Olivia Redfield、Michael Collins、Ankur P. Parikh、Chris Alberti、Danielle Epstein、Illia Polosukhin、Jacob Devlin、Kenton Lee、Kristina Toutanova、Llion Jones、Matthew Kelcey、Ming-Wei Chang、Andrew M. Dai、Jakob Uszkoreit、Quoc Le 和 Slav Petrov。",
+     "from": 189,
+     "to": 477,
+     "line_from": 37,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6869,
+       "x1": 0.8235,
+       "y1": 0.6995
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.7007,
+       "x1": 0.8235,
+       "y1": 0.7133
+      },
+      {
+       "x0": 0.1924,
+       "y0": 0.7146,
+       "x1": 0.8239,
+       "y1": 0.7272
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7281,
+       "x1": 0.2404,
+       "y1": 0.741
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "Natural questions: a benchmark for question answering research.",
+     "target": "Natural questions：一个问答研究基准。",
+     "from": 478,
+     "to": 541,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.2472,
+       "y0": 0.7281,
+       "x1": 0.6765,
+       "y1": 0.741
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "Trans.",
+     "target": "Trans.",
+     "from": 542,
+     "to": 548,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.6833,
+       "y0": 0.7281,
+       "x1": 0.7242,
+       "y1": 0.741
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "Assoc.",
+     "target": "Assoc.",
+     "from": 549,
+     "to": 555,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.731,
+       "y0": 0.7281,
+       "x1": 0.7719,
+       "y1": 0.741
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "Comput.",
+     "target": "Comput.",
+     "from": 556,
+     "to": 563,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.7787,
+       "y0": 0.7281,
+       "x1": 0.8264,
+       "y1": 0.741
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 41,
+   "line_to": 43,
+   "char_start": 2826,
+   "char_end": 3020,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7414,
+    "x1": 0.8304,
+    "y1": 0.7929
+   },
+   "size": 10.0,
+   "source": "Linguistics , 7:452–466, 2019. doi: 10.1162/tacl \\ a \\ 00276. URL https://doi.org/10. 1162/tacl_a_00276. Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Linguistics , 7:452–466, 2019.",
+     "target": "Linguistics , 7:452–466, 2019.",
+     "from": 0,
+     "to": 30,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1923,
+       "y0": 0.7414,
+       "x1": 0.4175,
+       "y1": 0.7548
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "doi: 10.1162/tacl \\ a \\ 00276.",
+     "target": "doi: 10.1162/tacl \\ a \\ 00276.",
+     "from": 31,
+     "to": 61,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.425,
+       "y0": 0.7414,
+       "x1": 0.6502,
+       "y1": 0.7548
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://doi.org/10.",
+     "target": "URL https://doi.org/10.",
+     "from": 62,
+     "to": 85,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.6577,
+       "y0": 0.7414,
+       "x1": 0.8304,
+       "y1": 0.7548
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "1162/tacl_a_00276.",
+     "target": "1162/tacl_a_00276.",
+     "from": 86,
+     "to": 104,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.1923,
+       "y0": 0.7552,
+       "x1": 0.3624,
+       "y1": 0.7687
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E.",
+     "target": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E.",
+     "from": 105,
+     "to": 194,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7803,
+       "x1": 0.8264,
+       "y1": 0.7929
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 12,
+   "line_from": 44,
+   "line_to": 51,
+   "char_start": 3021,
+   "char_end": 3605,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7941,
+    "x1": 0.8256,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "Gonzalez, Hao Zhang, and Ion Stoica. Efficient memory management for large language model serving with PagedAttention. In Proceedings of the ACM SIGOPS 29th Symposium on Operating Systems Principles , 2023. LangChain, Inc. LangChain: Building applications with LLMs through composability, 2023. URL https://python.langchain.com/. Dmitry Lepikhin, HyoukJoong Lee, Yuanzhong Xu, Dehao Chen, Orhan Firat, Yanping Huang, Maxim Krikun, Noam Shazeer, and Zhifeng Chen. GShard: Scaling giant models with conditional computation and automatic sharding. arXiv preprint arXiv:2006.16668 , 2020.",
+   "target": "Gonzalez、Hao Zhang 和 Ion Stoica。\n基于 PagedAttention 的大语言模型服务高效内存管理。\n载于《ACM SIGOPS 第 29 届操作系统原理研讨会论文集》，2023。\nLangChain 公司。LangChain：通过可组合性用大语言模型构建应用，2023。\nURL https://python.langchain.com/。\nDmitry Lepikhin、HyoukJoong Lee、Yuanzhong Xu、Dehao Chen、Orhan Firat、Yanping Huang、Maxim Krikun、Noam Shazeer 和 Zhifeng Chen。\nGShard：用条件计算和自动分片扩展巨型模型。\narXiv 预印本 arXiv:2006.16668，2020。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Gonzalez, Hao Zhang, and Ion Stoica.",
+     "target": "Gonzalez、Hao Zhang 和 Ion Stoica。",
+     "from": 0,
+     "to": 36,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.7941,
+       "x1": 0.4479,
+       "y1": 0.8067
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Efficient memory management for large language model serving with PagedAttention.",
+     "target": "基于 PagedAttention 的大语言模型服务高效内存管理。",
+     "from": 37,
+     "to": 118,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.4549,
+       "y0": 0.7941,
+       "x1": 0.8235,
+       "y1": 0.8067
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8077,
+       "x1": 0.3912,
+       "y1": 0.8205
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proceedings of the ACM SIGOPS 29th Symposium on Operating Systems Principles , 2023.",
+     "target": "载于《ACM SIGOPS 第 29 届操作系统原理研讨会论文集》，2023。",
+     "from": 119,
+     "to": 206,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.3982,
+       "y0": 0.8077,
+       "x1": 0.8235,
+       "y1": 0.8205
+      },
+      {
+       "x0": 0.1923,
+       "y0": 0.8215,
+       "x1": 0.3596,
+       "y1": 0.8344
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "LangChain, Inc. LangChain: Building applications with LLMs through composability, 2023.",
+     "target": "LangChain 公司。LangChain：通过可组合性用大语言模型构建应用，2023。",
+     "from": 207,
+     "to": 294,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.846,
+       "x1": 0.7958,
+       "y1": 0.8586
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "URL https://python.langchain.com/.",
+     "target": "URL https://python.langchain.com/。",
+     "from": 295,
+     "to": 329,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.8029,
+       "y0": 0.846,
+       "x1": 0.8243,
+       "y1": 0.8586
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.859,
+       "x1": 0.4801,
+       "y1": 0.8724
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Dmitry Lepikhin, HyoukJoong Lee, Yuanzhong Xu, Dehao Chen, Orhan Firat, Yanping Huang, Maxim Krikun, Noam Shazeer, and Zhifeng Chen.",
+     "target": "Dmitry Lepikhin、HyoukJoong Lee、Yuanzhong Xu、Dehao Chen、Orhan Firat、Yanping Huang、Maxim Krikun、Noam Shazeer 和 Zhifeng Chen。",
+     "from": 330,
+     "to": 462,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.8256,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8978,
+       "x1": 0.5046,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "GShard: Scaling giant models with conditional computation and automatic sharding.",
+     "target": "GShard：用条件计算和自动分片扩展巨型模型。",
+     "from": 463,
+     "to": 544,
+     "line_from": 50,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.5116,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.9114,
+       "x1": 0.4298,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "arXiv preprint arXiv:2006.16668 , 2020.",
+     "target": "arXiv 预印本 arXiv:2006.16668，2020。",
+     "from": 545,
+     "to": 584,
+     "line_from": 51,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.4366,
+       "y0": 0.9114,
+       "x1": 0.7008,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 13,
+  "translated": 9,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 4,
+  "skipped_zh": 0,
+  "sentences": 65,
+  "sentences_translated": 65,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,86 @@
+# ============================================================================
+# zjnote · 数据防火墙 v1（v0.1 冻结，2026-10-29）
+# ----------------------------------------------------------------------------
+# 收录判据（唯一判据，新增规则前先问这一句）：
+#   「换一台机器 clone 之后，缺了它就跑不起来 / 产品能力受损」→ 入库
+#   「它是跑出来的产物，或属于我的个人语料 / 偏好」        → 不入库
+# 详见 notes/plans/2026-10-29-M0-1-仓库初始化与许可-设计.md §2 K2
+# ============================================================================
+
+# --- D 层：语料（3.8 GB，绝不可入库）-----------------------------------------
+papers/
+new/
+code/
+*.pdf
+*.zip
+
+# --- D 层：派生与运行时（可由 meta.json + 脚本重建）--------------------------
+# R48-P1-0（发布阻断）：这里必须用**根锚定** `/data/`。旧的非锚定 `data/` 会连
+# `zjnote/data/taxonomy.yaml`（产品必需的门类数据，随包分发）一起吞掉 →
+# `git check-ignore -v` 命中、`git ls-files` 为空 → 干净 clone / pip install 后
+# `taxonomy.load()` 直接 FileNotFoundError（分类/推荐/切片/W19 全废）。
+/data/
+index/
+bib/
+notes/surveys/
+notes/reports/
+notes/*.html
+.work/
+.jspace/
+archive/
+*.sqlite
+*.sqlite-*
+*.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.pylibs/
+web/vendor/
+*.egg-info/
+
+# --- S 层：个人知识正文（domains/registry.md 是契约，单独放行）----------------
+domains/*
+!domains/registry.md
+
+# --- S 层：本地配置与密钥 ----------------------------------------------------
+zjnote.yaml
+secrets.json
+.env
+zotero/
+
+# --- 杂件 --------------------------------------------------------------------
+PLACEHOLDER
+.DS_Store
+Thumbs.db
+
+# --- v1.34.0（第 33 轮·P5）：开源前新增的"不入库"清单 ------------------------
+# 个人笔记 / 规划 / 记忆 / 协作状态：属于开发过程，不适合随产品一起发布
+memory/
+notes/plans/
+.jspace/
+.work/
+.pw-browsers/
+# 启动器自检与基线快照的临时产物
+data/qa/shots/
+
+# 运行时配置（服务启动时会重写；可能含用户的 provider/路由选择）
+zjnote.json
+data/diag/
+
+# --- R48-P1-0：包内数据文件的备份/临时件（不随发布）-------------------------
+# 门类树是产品数据（zjnote/data/taxonomy.yaml 必须入库），但它的 .bak 快照是
+# 开发过程产物：J-06「发布面杂物」要求离线包里 0 个 *.bak*。
+# 备份文件保留在本地工作树（不删，便于回退），只是不跟踪、不打包。
+zjnote/data/*.bak
+zjnote/data/*.bak-*
+
+
+# --- 构建产物（pkg 门 pip wheel 会生成；绝不入库）---
+/build/
+
+# v1.51.0：demo 发布数据必须进仓库（否则干净 clone 构建器拒绝）
+!opensource/offline/demo/papers/
+!opensource/offline/demo/papers/**
+!opensource/offline/demo/**/*.pdf

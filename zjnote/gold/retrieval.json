@@ -1,0 +1,357 @@
+{
+ "version": 1,
+ "created": "2026-11-24",
+ "note": "title 型=用标题反查自身；summary 型=用 TL;DR 首句反查自身",
+ "cases": [
+  {
+   "id": "r01",
+   "kind": "title",
+   "query": "High-Resolution Trans-Oceanic Distributed Acoustic Sensing Enabled by a Bi-Directional Sensor Implementation",
+   "expect_doc": "optics.sensing/th4c.7",
+   "domain": "optics.sensing"
+  },
+  {
+   "id": "r02",
+   "kind": "title",
+   "query": "Submarine Communication Cable Networking for High- Precision Earthquake Location",
+   "expect_doc": "optics.sensing/m1i.4",
+   "domain": "optics.sensing"
+  },
+  {
+   "id": "r03",
+   "kind": "title",
+   "query": "A Linear MRM-based Coherent Optical Link Architecture with Integrated Closed-loop Carrier Phase Recovery",
+   "expect_doc": "photonics/th3j.2",
+   "domain": "photonics"
+  },
+  {
+   "id": "r04",
+   "kind": "title",
+   "query": "One-Sided Expert-Parallel All-to-All for Mixture-of-Experts Inference over NVLink",
+   "expect_doc": "unclassified/2611.13188",
+   "domain": "unclassified"
+  },
+  {
+   "id": "r05",
+   "kind": "title",
+   "query": "Detent: Batch-Invariant LLM Serving and RL Rollouts at Near-Stock Speed",
+   "expect_doc": "ml.serving/2611.10611",
+   "domain": "ml.serving"
+  },
+  {
+   "id": "r06",
+   "kind": "title",
+   "query": "Online Joint and Precise Estimation of Transmitter and Receiver IQ-Skew for Ultra-High Baud-Rate Digital Subcarrier Mult",
+   "expect_doc": "optics.coherent/w1d.3",
+   "domain": "optics.coherent"
+  },
+  {
+   "id": "r07",
+   "kind": "title",
+   "query": "Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures",
+   "expect_doc": "ml.efficiency/19-insights-into-deepseek-v3-scaling-challenges-and-reflections-on-hardware-for-ai-architectures",
+   "domain": "ml.efficiency"
+  },
+  {
+   "id": "r08",
+   "kind": "title",
+   "query": "Automatic telecommunication facility position mapping on DAS traces using vibration coupling factor analysis",
+   "expect_doc": "optics.sensing/m4j.1",
+   "domain": "optics.sensing"
+  },
+  {
+   "id": "r09",
+   "kind": "title",
+   "query": "Lisbon Underground Multicore Fiber Ring",
+   "expect_doc": "optics.fiber/w1f.7",
+   "domain": "optics.fiber"
+  },
+  {
+   "id": "r10",
+   "kind": "title",
+   "query": "Agnostic QoT Probing via Receiver-Side ASE Loading in a Production Metro for Transparent Datacenter Exchange",
+   "expect_doc": "optics.transmission/m4a.2",
+   "domain": "optics.transmission"
+  },
+  {
+   "id": "r11",
+   "kind": "title",
+   "query": "HDA-MoE: Hybrid Parallelism and Dynamic, Adaptive Scheduling for Mixture-of-Experts with 3D Near-Memory Processing",
+   "expect_doc": "machine_learning/2609.08682",
+   "domain": "machine_learning"
+  },
+  {
+   "id": "r12",
+   "kind": "title",
+   "query": "Training Parallel Speculative Draft Models by Directly Minimizing Expected Decoding Rounds",
+   "expect_doc": "ml.training/2610.10411",
+   "domain": "ml.training"
+  },
+  {
+   "id": "r13",
+   "kind": "title",
+   "query": "Functional Metasurface Devices for High-Speed Communication",
+   "expect_doc": "optics.silicon-photonics/m3d.4",
+   "domain": "optics.silicon-photonics"
+  },
+  {
+   "id": "r14",
+   "kind": "title",
+   "query": "Programmable Quantum Key Distribution Network for Dynamic and Multi-Granular Key Allocation",
+   "expect_doc": "optics.quantum/tu3k.1",
+   "domain": "optics.quantum"
+  },
+  {
+   "id": "r15",
+   "kind": "title",
+   "query": "EStream: Fast and Memory-Efficient MoE Prefill through Expert Virtualization on Mobile NPUs",
+   "expect_doc": "ml.moe/2609.06551",
+   "domain": "ml.moe"
+  },
+  {
+   "id": "r16",
+   "kind": "title",
+   "query": "MoE-Hub:TamingSoftwareComplexityfor SeamlessMoEOverlapwithHardware-Accelerated CommunicationonMulti-GPUSystems",
+   "expect_doc": "ml.efficiency/moe-hub-tamingsoftwarecomplexityfor-seamlessmoeoverlapwithhardware-accelerated-communicationonmulti-gpusystems",
+   "domain": "ml.efficiency"
+  },
+  {
+   "id": "r17",
+   "kind": "title",
+   "query": "Robust Brownfield Topology Design for Data Centre Interconnection",
+   "expect_doc": "net.dc-network/th3b.3",
+   "domain": "net.dc-network"
+  },
+  {
+   "id": "r18",
+   "kind": "title",
+   "query": "A Unified Siamese Learning Framework for Zero-Day Anomaly Detection and Classification in Optical Networks",
+   "expect_doc": "optics.switching/m3a.2",
+   "domain": "optics.switching"
+  },
+  {
+   "id": "r19",
+   "kind": "title",
+   "query": "Equal-Budget Monte Carlo Tree Search versus Randomized-Restart List Scheduling for DAG Workflows: A Controlled Equal-Bud",
+   "expect_doc": "ml.agent/2610.12542",
+   "domain": "ml.agent"
+  },
+  {
+   "id": "r20",
+   "kind": "title",
+   "query": "Quantum key distribution network deployed over 100 km in a real-world environment",
+   "expect_doc": "optics.quantum/m2k.7",
+   "domain": "optics.quantum"
+  },
+  {
+   "id": "r21",
+   "kind": "title",
+   "query": "Trillion-Parameter MoE in a Box: Decoupling Memory Provisioning with High-Bandwidth Flash",
+   "expect_doc": "machine_learning/2609.15636",
+   "domain": "machine_learning"
+  },
+  {
+   "id": "r22",
+   "kind": "title",
+   "query": "Improved Performance of Seamlessly Converged Fiber- mmWave Transmission Systems by Iterative SSBI Mitigation-Enabled Glo",
+   "expect_doc": "optics.transmission/m2i.6",
+   "domain": "optics.transmission"
+  },
+  {
+   "id": "r23",
+   "kind": "title",
+   "query": "Analysis and Demonstration of Future Coherent Metro-PON Converged Networks",
+   "expect_doc": "photonics/th3e.1",
+   "domain": "photonics"
+  },
+  {
+   "id": "r24",
+   "kind": "title",
+   "query": "Structure-augmented LLMs for High-Level Synthesis Pragma Optimization",
+   "expect_doc": "ml.agent/2609.38601",
+   "domain": "ml.agent"
+  },
+  {
+   "id": "r25",
+   "kind": "title",
+   "query": "AI in performance optimization of short reach optical interconnects",
+   "expect_doc": "optics.cpo/w1e.1",
+   "domain": "optics.cpo"
+  },
+  {
+   "id": "s01",
+   "kind": "summary",
+   "query": "本文提出一种基于数字孪生的星间全光网络传输质量（QoT）估计方法，利用空闲收发器进行“光探测”测量实际传输特性并构建数字孪生模型",
+   "expect_doc": "optics.switching/m4a.7",
+   "domain": "optics.switching"
+  },
+  {
+   "id": "s02",
+   "kind": "summary",
+   "query": "本文综述了集成微波光子技术在雷达系统中的应用潜力与当前问题，重点介绍了作者团队开发的三种基于光子集成电路（PIC）的雷达收发器方案（SOI多频段方案、SOI+转",
+   "expect_doc": "optics.silicon-photonics/th3d.6",
+   "domain": "optics.silicon-photonics"
+  },
+  {
+   "id": "s03",
+   "kind": "summary",
+   "query": "本文在硅光平台上实现了一种基于双层二维光栅耦合器（2DGC）的空间与偏振模式复用器，用于少模光纤的八个正交 LP 模式的选择性激发",
+   "expect_doc": "optics.silicon-photonics/w4b.5",
+   "domain": "optics.silicon-photonics"
+  },
+  {
+   "id": "s04",
+   "kind": "summary",
+   "query": "本文首次演示了基于色散管理锁模架构的自启动光子集成飞秒锁模激光器，由 Er:Si₃N₄ 波导、啁啾布拉格光栅（CBG）和 SESAM 构成",
+   "expect_doc": "photonics/th1f.6",
+   "domain": "photonics"
+  },
+  {
+   "id": "s05",
+   "kind": "summary",
+   "query": "EPS-MoE 针对 MoE 模型推理中 GEMM 计算效率低与通信开销大的吞吐瓶颈，提出一种专家流水线调度器，通过动态选择 GroupGemm/DenseGe",
+   "expect_doc": "ml.efficiency/2410.12247",
+   "domain": "ml.efficiency"
+  },
+  {
+   "id": "s06",
+   "kind": "summary",
+   "query": "本文针对发布/订阅式 IoT 通信系统，用 M/M/1 马尔可夫排队模型对自研的 MMQP 协议 broker 的消息投递过程建模，推导平均等待时间、系统利用率",
+   "expect_doc": "ml.efficiency/queuing-theory-based-modeling-and-optimization-of-a-publish-subscribe-iot-communication-system",
+   "domain": "ml.efficiency"
+  },
+  {
+   "id": "s07",
+   "kind": "summary",
+   "query": "本文在 S+C+L 三波段（18.4 THz）上实现了 92 通道 192-GBaud WDM 传输，采用提出的低噪声前向拉曼泵浦 DRA 技术，在 2000 ",
+   "expect_doc": "optics.transmission/w1c.2",
+   "domain": "optics.transmission"
+  },
+  {
+   "id": "s08",
+   "kind": "summary",
+   "query": "本文是 OFC 2026 的一篇教程（Tutorial）论文，主题是家庭内网络从铜线向“光纤到房间”（FTTR）演进，以支撑沉浸式应用时代的需求",
+   "expect_doc": "optics.transmission/m2f.4",
+   "domain": "optics.transmission"
+  },
+  {
+   "id": "s09",
+   "kind": "summary",
+   "query": "论文提出“规范并行形式”（CPF）：一种设备无关的程序状态，通过保输出规范化、语义提升（如归约、扫描、einsum 收缩）以及按可判定性排序的三级并行性推导（语",
+   "expect_doc": "ml.agent/2609.28724",
+   "domain": "ml.agent"
+  },
+  {
+   "id": "s10",
+   "kind": "summary",
+   "query": "BestServe 是一个用于对 LLM 服务策略进行排序的框架，通过估计不同运行场景下的 goodput 来选出最优架构与配置",
+   "expect_doc": "ml.serving/bestserve",
+   "domain": "ml.serving"
+  },
+  {
+   "id": "s11",
+   "kind": "summary",
+   "query": "本文在 82 mm 长的 SiN 波导上，用微转印（MTP）集成 III-V 膜型直接调制激光器（DML）与光电探测器（PD），构成电-光-电光链路",
+   "expect_doc": "optics.silicon-photonics/m4d.5",
+   "domain": "optics.silicon-photonics"
+  },
+  {
+   "id": "s12",
+   "kind": "summary",
+   "query": "本文梳理了量子密钥分发网络（QKDN）组网技术的关键议题，并评估了相关标准化进展",
+   "expect_doc": "optics.quantum/w3k.7",
+   "domain": "optics.quantum"
+  },
+  {
+   "id": "s13",
+   "kind": "summary",
+   "query": "论文诊断了掩码扩散语言模型（MDLM）在推理任务中的纠错瓶颈：隐藏状态能读出错误，但仅重预测错误 token 无法修复",
+   "expect_doc": "ml.agent/2611.17320",
+   "domain": "ml.agent"
+  },
+  {
+   "id": "s14",
+   "kind": "summary",
+   "query": "本文实验表征了无标记、60°旋转对称的7芯多芯光纤（MCF）在熔接时，不同纤芯排列（core permutation）对熔接损耗的影响",
+   "expect_doc": "optics.fiber/th2a.18",
+   "domain": "optics.fiber"
+  },
+  {
+   "id": "s15",
+   "kind": "summary",
+   "query": "本文提出 TerraceMoE，一个面向分层 MoE all-to-all 通信的成本模型，用于在通信调用层面筛选“两跳分层分发”是否划算",
+   "expect_doc": "ml.efficiency/2608.27874",
+   "domain": "ml.efficiency"
+  },
+  {
+   "id": "s16",
+   "kind": "summary",
+   "query": "本文提出 MD-NAF（Massively-Decentralized Network Automation Framework），将 SDN 控制功能下沉为部",
+   "expect_doc": "machine_learning/tu2c.1",
+   "domain": "machine_learning"
+  },
+  {
+   "id": "s17",
+   "kind": "summary",
+   "query": "本文是一篇 OFC 2026 的邀请综述，阐述 AI 与光子学之间的双向促进关系：一方面光子互连与模分复用支撑 AI 算力扩展，另一方面 AI（逆向设计、深度学",
+   "expect_doc": "net.dc-network/m1g.6",
+   "domain": "net.dc-network"
+  },
+  {
+   "id": "s18",
+   "kind": "summary",
+   "query": "本文提出并实验演示了一款基于模拟神经网络的均衡器 ASIC，将符号判决也放在模拟域完成，用于补偿 IM/DD 链路中直接调制激光器（DML）在大驱动电流下由频率",
+   "expect_doc": "optics.transmission/w2a.44",
+   "domain": "optics.transmission"
+  },
+  {
+   "id": "s19",
+   "kind": "summary",
+   "query": "JustFit 是一个面向本地 LLM 服务的 MLX 运行时，通过协调 KV 缓存执行、模型组件换入换出与请求状态迁移，让压缩后的长历史在统一内存预算下持续可",
+   "expect_doc": "ml.serving/2609.17475",
+   "domain": "ml.serving"
+  },
+  {
+   "id": "s20",
+   "kind": "summary",
+   "query": "PRISM 是一个面向大规模分布式训练的概率化性能建模框架，把训练执行视为随机过程，通过组合算子级延迟分布并沿依赖图做蒙特卡洛模拟来估计执行时间分布",
+   "expect_doc": "ml.training/2510.15596",
+   "domain": "ml.training"
+  },
+  {
+   "id": "s21",
+   "kind": "summary",
+   "query": "本文提出并实验演示了一种基于相变材料（GST 超晶格）辅助的可编程光学非线性激活函数器件（GST-SL₃-MRR），通过在硅微环谐振器上集成三层 Ge₂Sb₂T",
+   "expect_doc": "ml.efficiency/th2a.3",
+   "domain": "ml.efficiency"
+  },
+  {
+   "id": "s22",
+   "kind": "summary",
+   "query": "ETH 提出一种面向异构加速器集群的“数据均衡异构流水线并行”（HPP）训练范式，用不等本地批大小而非不等层数来均衡负载",
+   "expect_doc": "ml.training/2610.22035",
+   "domain": "ml.training"
+  },
+  {
+   "id": "s23",
+   "kind": "summary",
+   "query": "OD-MoE 提出一种面向边缘分布式环境的 MoE 推理框架，通过“按需加载专家”彻底取消 GPU 上的专家缓存",
+   "expect_doc": "ml.moe/2512.03927",
+   "domain": "ml.moe"
+  },
+  {
+   "id": "s24",
+   "kind": "summary",
+   "query": "SwapMoE 是一个面向内存受限设备、可在可调内存预算下高效服务现成 MoE 大语言模型的推理框架",
+   "expect_doc": "ml.moe/2308.15030",
+   "domain": "ml.moe"
+  },
+  {
+   "id": "s25",
+   "kind": "summary",
+   "query": "论文提出 DeepSeekMoE 架构，通过“细粒度专家分割”和“共享专家隔离”两项策略提升 MoE 语言模型的专家专业化程度",
+   "expect_doc": "ml.moe/18-deepseekmoe-towards-ultimate-expert-specialization-in-mixture-of-experts-language-models",
+   "domain": "ml.moe"
+  }
+ ]
+}

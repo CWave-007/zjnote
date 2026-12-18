@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use zjnote in a paper, report, or teaching material, please cite it as below."
+title: "zjnote: a local-first research reading and writing workbench"
+type: software
+version: 1.54.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/CWave-007/zjnote"
+url: "https://github.com/CWave-007/zjnote"
+abstract: >-
+  zjnote turns a local PDF library into a searchable, verifiable, and versioned
+  research reading and writing pipeline. PDFs remain the source of truth;
+  translation, figure-text hover, formula/table cards, citation-grounded Q&A,
+  notes, classification, and outline-based surveys are layered on top, with
+  offline-packaged runtimes for Linux, WSL, and Windows.
+keywords:
+  - research reading
+  - literature survey
+  - local-first
+  - PDF
+  - citation verification
+  - offline
+authors:
+  - name: "zjnote contributors"

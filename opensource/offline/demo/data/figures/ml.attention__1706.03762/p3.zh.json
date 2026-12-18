@@ -1,0 +1,705 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 3,
+ "target": "zh",
+ "regions_sig": "a888252321c6ccd4",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.3132,
+    "y0": 0.0759,
+    "x1": 0.6868,
+    "y1": 0.5087,
+    "reason": "ink:region",
+    "crop_meta": {
+     "mode": "asis",
+     "reason": "fig_rect",
+     "ink_keep": null,
+     "fig_rect_layout": null
+    }
+   },
+   "reason": "ink:region",
+   "crop_meta": {
+    "mode": "asis",
+    "reason": "fig_rect",
+    "ink_keep": null,
+    "fig_rect_layout": null
+   },
+   "texts": [
+    {
+     "source": "Output Probabilities",
+     "target": "输出概率",
+     "box": [
+      0.56,
+      0.04,
+      0.78,
+      0.09
+     ],
+     "box_page": [
+      0.5235,
+      0.0906,
+      0.6022,
+      0.1175
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Softmax",
+     "target": "Softmax",
+     "box": [
+      0.61,
+      0.12,
+      0.72,
+      0.15
+     ],
+     "box_page": [
+      0.5382,
+      0.1291,
+      0.5881,
+      0.1424
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Linear",
+     "target": "线性",
+     "box": [
+      0.62,
+      0.18,
+      0.71,
+      0.21
+     ],
+     "box_page": [
+      0.5434,
+      0.1555,
+      0.5823,
+      0.1678
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Add & Norm",
+     "target": "加 & 归一",
+     "box": [
+      0.58,
+      0.25,
+      0.75,
+      0.28
+     ],
+     "box_page": [
+      0.5276,
+      0.1836,
+      0.5981,
+      0.1951
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Feed Forward",
+     "target": "前馈",
+     "box": [
+      0.6,
+      0.29,
+      0.73,
+      0.34
+     ],
+     "box_page": [
+      0.5393,
+      0.1995,
+      0.587,
+      0.2241
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Add & Norm",
+     "target": "加 & 归一",
+     "box": [
+      0.58,
+      0.38,
+      0.75,
+      0.41
+     ],
+     "box_page": [
+      0.5276,
+      0.2398,
+      0.5987,
+      0.2527
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Multi-Head Attention",
+     "target": "多头注意力",
+     "box": [
+      0.58,
+      0.42,
+      0.75,
+      0.47
+     ],
+     "box_page": [
+      0.5317,
+      0.2566,
+      0.594,
+      0.2699
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "Add & Norm",
+     "target": "加 & 归一",
+     "box": [
+      0.58,
+      0.54,
+      0.75,
+      0.57
+     ],
+     "box_page": [
+      0.527,
+      0.3056,
+      0.5987,
+      0.3198
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Masked Multi-Head Attention",
+     "target": "掩码多头注意力",
+     "box": [
+      0.58,
+      0.58,
+      0.75,
+      0.65
+     ],
+     "box_page": [
+      0.5323,
+      0.3347,
+      0.5946,
+      0.3466
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Positional Encoding",
+     "target": "位置编码",
+     "box": [
+      0.02,
+      0.73,
+      0.17,
+      0.79
+     ],
+     "box_page": [
+      0.3185,
+      0.4032,
+      0.382,
+      0.4183
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Input Embedding",
+     "target": "输入嵌入",
+     "box": [
+      0.25,
+      0.8,
+      0.41,
+      0.85
+     ],
+     "box_page": [
+      0.4195,
+      0.4218,
+      0.453,
+      0.435
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Inputs",
+     "target": "输入",
+     "box": [
+      0.28,
+      0.92,
+      0.38,
+      0.95
+     ],
+     "box_page": [
+      0.4142,
+      0.4698,
+      0.4577,
+      0.4849
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Output Embedding",
+     "target": "输出嵌入",
+     "box": [
+      0.58,
+      0.8,
+      0.75,
+      0.85
+     ],
+     "box_page": [
+      0.5293,
+      0.4322,
+      0.5964,
+      0.4477
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Positional Encoding",
+     "target": "位置编码",
+     "box": [
+      0.81,
+      0.73,
+      0.96,
+      0.79
+     ],
+     "box_page": [
+      0.6163,
+      0.3923,
+      0.6798,
+      0.406
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Outputs (shifted right)",
+     "target": "输出（右移）",
+     "box": [
+      0.58,
+      0.92,
+      0.76,
+      0.97
+     ],
+     "box_page": [
+      0.5223,
+      0.4839,
+      0.604,
+      0.4986
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Add & Norm",
+     "target": "加 & 归一",
+     "box": [
+      0.23,
+      0.4,
+      0.4,
+      0.43
+     ],
+     "box_page": [
+      0.4007,
+      0.2503,
+      0.4724,
+      0.2631
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Feed Forward",
+     "target": "前馈",
+     "box": [
+      0.25,
+      0.44,
+      0.38,
+      0.49
+     ],
+     "box_page": [
+      0.4201,
+      0.2671,
+      0.4519,
+      0.2794
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Add & Norm",
+     "target": "加 & 归一",
+     "box": [
+      0.23,
+      0.56,
+      0.4,
+      0.59
+     ],
+     "box_page": [
+      0.4007,
+      0.3174,
+      0.473,
+      0.3302
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Multi-Head Attention",
+     "target": "多头注意力",
+     "box": [
+      0.23,
+      0.6,
+      0.4,
+      0.65
+     ],
+     "box_page": [
+      0.4101,
+      0.3451,
+      0.4624,
+      0.3584
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "Attention",
+     "target": "注意力",
+     "box_page": [
+      0.5376,
+      0.2698,
+      0.5893,
+      0.2817
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Forward",
+     "target": "前馈",
+     "box_page": [
+      0.4113,
+      0.2775,
+      0.4601,
+      0.2912
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Zx",
+     "target": "Zx",
+     "box_page": [
+      0.6439,
+      0.2784,
+      0.6674,
+      0.2917
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Zx",
+     "target": "Zx",
+     "box_page": [
+      0.3284,
+      0.3129,
+      0.3526,
+      0.3262
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Masked",
+     "target": "掩码",
+     "box_page": [
+      0.5393,
+      0.3229,
+      0.5864,
+      0.3361
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Multi-Head",
+     "target": "多头",
+     "box_page": [
+      0.4054,
+      0.3342,
+      0.4671,
+      0.3461
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "Attention",
+     "target": "注意力",
+     "box_page": [
+      0.5393,
+      0.3469,
+      0.5917,
+      0.3588
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Positional",
+     "target": "位置",
+     "box_page": [
+      0.3196,
+      0.3905,
+      0.3837,
+      0.4037
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Encoding",
+     "target": "编码",
+     "box_page": [
+      0.6157,
+      0.4041,
+      0.6798,
+      0.4214
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "ndno",
+     "target": "ndno",
+     "box_page": [
+      0.5423,
+      0.4218,
+      0.5846,
+      0.435
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Embedding",
+     "target": "嵌入",
+     "box_page": [
+      0.4031,
+      0.4326,
+      0.4689,
+      0.4473
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Outputs",
+     "target": "输出",
+     "box_page": [
+      0.5352,
+      0.4694,
+      0.5905,
+      0.4854
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.3132,
+    "y0": 0.0759,
+    "x1": 0.6868,
+    "y1": 0.5087
+   },
+   "crop_dpi": 200,
+   "crop_sha": "2b0e1d423a6845e8",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 7,
+    "texts": 31,
+    "snapped": 0,
+    "precise": 31,
+    "ocr": 19,
+    "pixels": 0,
+    "vlm": 0,
+    "ocr_boxes": 33,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "fit_estimate": 2,
+    "extra": 12,
+    "extra_added": 12,
+    "dropped_fragments": 2,
+    "extra_translated": 22,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "prose": 9,
+    "symbol": 20,
+    "term": 2
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 31,
+  "translated": 31,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "renderable": 31
+ },
+ "terms_sig": "6b93ebf98b74",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.3132,
+    "y0": 0.0759,
+    "x1": 0.6868,
+    "y1": 0.5087
+   },
+   "binding_missing": false,
+   "texts_total": 31,
+   "texts_renderable": 31,
+   "reason": "ink:region",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 27,
+   "texts_translatable": 9,
+   "texts_kept_as_is": 4,
+   "texts_missing_zh": 0,
+   "texts_acronym": 1,
+   "texts_axis_title": 0
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

@@ -1,0 +1,23 @@
+# zjnote 运行依赖（安装到本地目录：pip install --target .pylibs -r requirements.txt）
+# v1.53.0（L1-B）：核心依赖加入 PyMuPDF（AGPL-3.0-or-later）；zjnote 组合分发按 AGPL-3.0-or-later，
+# 不再宣称 MIT-only（原始代码仍可按 MIT 获取；见 LICENSE / LICENSE-AGPL-3.0-or-later.txt / NOTICE）。
+#
+# v1.50.0（F06）：这份清单必须覆盖 pyproject `[project].dependencies`（核心依赖），
+# 双向一致性由 tests/test_v150_install.py 断言。`numpy` 不是可选增强——
+# `zjnote/reading/figfind.py:27` 是模块级 `import numpy`，`figbind.py:25` 无条件导入它。
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pdfplumber>=0.11            # MIT —— 版面/字符级 bbox（替代 AGPL 的 PyMuPDF）
+pypdfium2>=4.30             # BSD-3/Apache-2.0 —— 页面与图区渲染
+pypdf>=5.0                  # BSD —— 纯文本兜底
+numpy>=1.26                 # BSD-3 —— figfind 顶层 import（图区提议层像素运算）
+pillow>=10.0                # MIT-CMU —— render/pdfsrc/figures 的位图转换与量测
+# PyMuPDF（AGPL-3.0-or-later，或 Artifex 商业许可）：图区真值层/高保真读取（L1-B）
+PyMuPDF>=1.24
+
+# 可选：桌面窗口壳
+# pywebview>=5.0            # BSD-3 —— zjnote desktop
+# 可选：内置 OCR（`pip install .[ocr]`）—— labels.py 缺它时降级为 words→pixels→vlm 估算框
+# opencv-python / rapidocr-onnxruntime / onnxruntime
+# 可选：联网增强（`pip install .[network]`）—— requests（bibverify 连接池）/ PyYAML（taxonomy）
+# requests / PyYAML

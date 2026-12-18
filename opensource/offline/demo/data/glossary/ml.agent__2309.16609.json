@@ -1,0 +1,157 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "terms": {
+  "QWEN": {
+   "zh": "QWEN",
+   "note": "本文提出的大语言模型系列名称"
+  },
+  "QWEN-CHAT": {
+   "zh": "QWEN-CHAT",
+   "note": "经人类对齐微调的对话模型"
+  },
+  "CODE-QWEN": {
+   "zh": "CODE-QWEN",
+   "note": "面向编程的专用模型"
+  },
+  "CODE-QWEN-CHAT": {
+   "zh": "CODE-QWEN-CHAT",
+   "note": "编程专用对话模型"
+  },
+  "MATH-QWEN-CHAT": {
+   "zh": "MATH-QWEN-CHAT",
+   "note": "面向数学推理的对话模型"
+  },
+  "Large Language Model": {
+   "zh": "大语言模型",
+   "note": "参数规模巨大的预训练语言模型"
+  },
+  "LLM": {
+   "zh": "大语言模型",
+   "note": "Large Language Model 的缩写"
+  },
+  "pretrained language model": {
+   "zh": "预训练语言模型",
+   "note": "在大规模语料上预先训练的模型"
+  },
+  "chat model": {
+   "zh": "对话模型",
+   "note": "面向多轮对话优化的模型"
+  },
+  "finetuning": {
+   "zh": "微调",
+   "note": "在预训练模型上继续训练以适配任务"
+  },
+  "supervised finetuning": {
+   "zh": "监督微调",
+   "note": "用标注数据对模型进行有监督训练"
+  },
+  "SFT": {
+   "zh": "监督微调",
+   "note": "Supervised Finetuning 的缩写"
+  },
+  "human alignment": {
+   "zh": "人类对齐",
+   "note": "使模型输出符合人类偏好与价值观"
+  },
+  "alignment": {
+   "zh": "对齐",
+   "note": "让模型行为符合人类意图的技术"
+  },
+  "Reinforcement Learning from Human Feedback": {
+   "zh": "基于人类反馈的强化学习",
+   "note": "用人类偏好信号指导强化学习训练"
+  },
+  "RLHF": {
+   "zh": "基于人类反馈的强化学习",
+   "note": "RLHF 全称的缩写形式"
+  },
+  "reward model": {
+   "zh": "奖励模型",
+   "note": "为模型输出打分以指导强化学习"
+  },
+  "reinforcement learning": {
+   "zh": "强化学习",
+   "note": "通过奖励信号优化策略的机器学习方法"
+  },
+  "downstream task": {
+   "zh": "下游任务",
+   "note": "预训练后实际应用的具体任务"
+  },
+  "tool use": {
+   "zh": "工具使用",
+   "note": "模型调用外部工具完成任务的能力"
+  },
+  "code interpreter": {
+   "zh": "代码解释器",
+   "note": "执行代码以辅助推理的工具"
+  },
+  "agent": {
+   "zh": "智能体",
+   "note": "能自主规划并调用工具的系统"
+  },
+  "planning": {
+   "zh": "规划",
+   "note": "模型分解并安排任务步骤的能力"
+  },
+  "tokenization": {
+   "zh": "分词",
+   "note": "将文本切分为模型输入单元的过程"
+  },
+  "context length": {
+   "zh": "上下文长度",
+   "note": "模型单次可处理的 token 数量上限"
+  },
+  "context length extension": {
+   "zh": "上下文长度扩展",
+   "note": "提升模型可处理序列长度的技术"
+  },
+  "architecture": {
+   "zh": "模型架构",
+   "note": "网络结构与组件组织方式"
+  },
+  "pretraining data": {
+   "zh": "预训练数据",
+   "note": "用于预训练模型的大规模语料"
+  },
+  "code pretraining": {
+   "zh": "代码预训练",
+   "note": "在代码语料上进行的预训练"
+  },
+  "mathematics reasoning": {
+   "zh": "数学推理",
+   "note": "求解数学问题所需的推理能力"
+  },
+  "proprietary model": {
+   "zh": "闭源模型",
+   "note": "未公开权重、需授权使用的模型"
+  },
+  "open-source model": {
+   "zh": "开源模型",
+   "note": "公开权重可供使用的模型"
+  },
+  "automatic evaluation": {
+   "zh": "自动评估",
+   "note": "用程序化指标评测模型表现"
+  },
+  "human evaluation": {
+   "zh": "人工评估",
+   "note": "由人类评审员打分评测模型"
+  },
+  "parameter count": {
+   "zh": "参数量",
+   "note": "模型中可训练参数的总数"
+  },
+  "base model": {
+   "zh": "基座模型",
+   "note": "未经对齐微调的基础预训练模型"
+  },
+  "prompt": {
+   "zh": "提示词",
+   "note": "输入模型以引导其输出的文本"
+  }
+ },
+ "model": "DeepSeek-V4.1-Flash",
+ "at": "2026-12-14T15:09:12",
+ "prompt_version": "docterms.v1",
+ "updated_at": "2026-12-14T15:09:12"
+}

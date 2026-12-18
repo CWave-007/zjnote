@@ -1,0 +1,1098 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 44,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.156,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.156,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 1,
+   "line_to": 3,
+   "char_start": 6,
+   "char_end": 57,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.107,
+    "x1": 0.5438,
+    "y1": 0.1341
+   },
+   "size": 9.0,
+   "source": "儿 子 的 大 学 计 划 和 打 算 包 括 ：",
+   "target": "儿 子 的 大 学 计 划 和 打 算 包 括 ：",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b0-li0",
+   "role": "body",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.107,
+    "x1": 0.5438,
+    "y1": 0.1341
+   },
+   "size": 9.0,
+   "source": "1. 尽 早 适 应 大 学 生 活 。",
+   "target": "尽早适应大学生活。",
+   "sentences": [],
+   "cached": false,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 5,
+   "char_start": 58,
+   "char_end": 149,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.1337,
+    "x1": 0.7351,
+    "y1": 0.1609
+   },
+   "size": 9.0,
+   "source": "2. 参 加 各 种社 团 和 课 外 活 动 ， 以 拓 宽 自 己 的 视 野 和 人 际 圈 。 3. 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 。",
+   "target": "2. 参 加 各 种社 团 和 课 外 活 动 ， 以 拓 宽 自 己 的 视 野 和 人 际 圈 。 3. 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.",
+     "target": "2.",
+     "from": 0,
+     "to": 2,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1337,
+       "x1": 0.3683,
+       "y1": 0.1475
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "参 加 各 种社 团 和 课 外 活 动 ， 以 拓 宽 自 己 的 视 野 和 人 际 圈 。",
+     "target": "参 加 各 种社 团 和 课 外 活 动 ， 以 拓 宽 自 己 的 视 野 和 人 际 圈 。",
+     "from": 3,
+     "to": 51,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.3758,
+       "y0": 0.1337,
+       "x1": 0.7351,
+       "y1": 0.1475
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "3.",
+     "target": "3.",
+     "from": 52,
+     "to": 54,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1471,
+       "x1": 0.3691,
+       "y1": 0.1609
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 。",
+     "target": "认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 。",
+     "from": 55,
+     "to": 91,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.377,
+       "y0": 0.1471,
+       "x1": 0.6619,
+       "y1": 0.1609
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 6,
+   "line_to": 7,
+   "char_start": 150,
+   "char_end": 202,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.1605,
+    "x1": 0.5593,
+    "y1": 0.1877
+   },
+   "size": 9.0,
+   "source": "4. 争 取 获 得 奖 学 金 和 其 他 荣 誉 。 5. 为 未来 打 下 坚 实 的 基 础 。",
+   "target": "4. 争 取 获 得 奖 学 金 和 其 他 荣 誉 。 5. 为 未来 打 下 坚 实 的 基 础 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.",
+     "target": "4.",
+     "from": 0,
+     "to": 2,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1605,
+       "x1": 0.368,
+       "y1": 0.1743
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "target": "争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "from": 3,
+     "to": 28,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.3754,
+       "y0": 0.1605,
+       "x1": 0.5593,
+       "y1": 0.1743
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "5.",
+     "target": "5.",
+     "from": 29,
+     "to": 31,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1739,
+       "x1": 0.3687,
+       "y1": 0.1877
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "为 未来 打 下 坚 实 的 基 础 。",
+     "target": "为 未来 打 下 坚 实 的 基 础 。",
+     "from": 32,
+     "to": 52,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.3763,
+       "y0": 0.1739,
+       "x1": 0.53,
+       "y1": 0.1877
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b3",
+   "role": "affiliation",
+   "col": -1,
+   "order": 3,
+   "line_from": 0,
+   "line_to": 11,
+   "char_start": 203,
+   "char_end": 254,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.1094,
+    "x1": 0.7388,
+    "y1": 0.2506
+   },
+   "size": 9.0,
+   "source": "The son’s university plans and aspirations include:\nGPT-4",
+   "target": "儿子的大学计划和志向包括：\nGPT-4",
+   "sentences": [],
+   "cached": false,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b3-li0",
+   "role": "body",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.1094,
+    "x1": 0.7388,
+    "y1": 0.2506
+   },
+   "size": 9.0,
+   "source": "1. Adjusting to university life as soon as possible.",
+   "target": "尽快适应大学生活。",
+   "sentences": [],
+   "cached": false,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b3-li1",
+   "role": "body",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.1094,
+    "x1": 0.7388,
+    "y1": 0.2506
+   },
+   "size": 9.0,
+   "source": "2. Joining various clubs and extracurricular activities to broaden his horizons and social circle.",
+   "target": "参加各类社团和课外活动，以拓宽视野和社交圈。",
+   "sentences": [],
+   "cached": false,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 12,
+   "line_to": 13,
+   "char_start": 407,
+   "char_end": 499,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.2519,
+    "x1": 0.7413,
+    "y1": 0.2758
+   },
+   "size": 9.0,
+   "source": "3. Studying professional knowledge and skills seriously and striving for excellent grades.",
+   "target": "3.\n认真学习专业知识与技能，努力取得优异成绩。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.",
+     "target": "3.",
+     "from": 0,
+     "to": 2,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.2519,
+       "x1": 0.3651,
+       "y1": 0.2632
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Studying professional knowledge and skills seriously and striving for excellent grades.",
+     "target": "认真学习专业知识与技能，努力取得优异成绩。",
+     "from": 3,
+     "to": 90,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.3709,
+       "y0": 0.2519,
+       "x1": 0.7413,
+       "y1": 0.2632
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2644,
+       "x1": 0.4947,
+       "y1": 0.2758
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 14,
+   "line_to": 15,
+   "char_start": 500,
+   "char_end": 599,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.277,
+    "x1": 0.6529,
+    "y1": 0.3009
+   },
+   "size": 9.0,
+   "source": "4. Striving to obtain scholarships and other honors. 5. Building a solid foundation for the future.",
+   "target": "4.\n努力争取奖学金及其他荣誉。\n5.\n为未来打下坚实基础。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.",
+     "target": "4.",
+     "from": 0,
+     "to": 2,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.277,
+       "x1": 0.3648,
+       "y1": 0.2883
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Striving to obtain scholarships and other honors.",
+     "target": "努力争取奖学金及其他荣誉。",
+     "from": 3,
+     "to": 52,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.3706,
+       "y0": 0.277,
+       "x1": 0.6529,
+       "y1": 0.2883
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "5.",
+     "target": "5.",
+     "from": 53,
+     "to": 55,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.2896,
+       "x1": 0.3646,
+       "y1": 0.3009
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Building a solid foundation for the future.",
+     "target": "为未来打下坚实基础。",
+     "from": 56,
+     "to": 99,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.3703,
+       "y0": 0.2896,
+       "x1": 0.6142,
+       "y1": 0.3009
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 16,
+   "line_to": 19,
+   "char_start": 600,
+   "char_end": 753,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.5507,
+    "x1": 0.6335,
+    "y1": 0.6225
+   },
+   "size": 12.0,
+   "source": "Creative Writing 请 编 写 一个以 超 市 为 背 景 的 ， 内 容 涉 及 到 水 果 误 会 的 笑 话 。 Please write a joke set in a supermarket involving a fruit misunderstanding. Responses",
+   "target": "创意写作 请编写一个以超市为背景的、内容涉及到水果误会的笑话。\n请写一个以超市为背景、涉及水果误会的笑话。\n回答",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Creative Writing 请 编 写 一个以 超 市 为 背 景 的 ， 内 容 涉 及 到 水 果 误 会 的 笑 话 。",
+     "target": "创意写作 请编写一个以超市为背景的、内容涉及到水果误会的笑话。",
+     "from": 0,
+     "to": 66,
+     "line_from": 16,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.5507,
+       "x1": 0.3347,
+       "y1": 0.5658
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.573,
+       "x1": 0.5737,
+       "y1": 0.5853
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Please write a joke set in a supermarket involving a fruit misunderstanding.",
+     "target": "请写一个以超市为背景、涉及水果误会的笑话。",
+     "from": 67,
+     "to": 143,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1928,
+       "y0": 0.588,
+       "x1": 0.6335,
+       "y1": 0.5993
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Responses",
+     "target": "回答",
+     "from": 144,
+     "to": 153,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.6074,
+       "x1": 0.2785,
+       "y1": 0.6225
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 20,
+   "line_to": 21,
+   "char_start": 754,
+   "char_end": 768,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.6473,
+    "x1": 0.4119,
+    "y1": 0.6586
+   },
+   "size": 9.0,
+   "source": "Model Response",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Model Response",
+     "target": "Model Response",
+     "from": 0,
+     "to": 14,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.6473,
+       "x1": 0.2349,
+       "y1": 0.6586
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6473,
+       "x1": 0.4119,
+       "y1": 0.6586
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b8",
+   "line_from": 22,
+   "line_to": 22,
+   "char_start": 769,
+   "char_end": 772,
+   "rect": {
+    "x0": 0.7636,
+    "y0": 0.6473,
+    "x1": 0.7848,
+    "y1": 0.6586
+   },
+   "role": "junk",
+   "source": "Elo",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 23,
+   "line_to": 26,
+   "char_start": 773,
+   "char_end": 896,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.6583,
+    "x1": 0.7388,
+    "y1": 0.6832
+   },
+   "size": 9.0,
+   "source": "Qwen-7B-Chat (SFT) 有 一 天 ， 小 明 去 超 市 买 水 果 ， 他买了一 篮 子 苹 果 。 当 他 回 到 家 ， 他 发 现 苹 果 都 是 红 色 的 ， 他 想 ： 这 些 苹 果 一 定 很 好 吃 。",
+   "target": "Qwen-7B-Chat (SFT) 有 一 天 ， 小 明 去 超 市 买 水 果 ， 他买了一 篮 子 苹 果 。 当 他 回 到 家 ， 他 发 现 苹 果 都 是 红 色 的 ， 他 想 ： 这 些 苹 果 一 定 很 好 吃 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-7B-Chat (SFT) 有 一 天 ， 小 明 去 超 市 买 水 果 ， 他买了一 篮 子 苹 果 。",
+     "target": "Qwen-7B-Chat (SFT) 有 一 天 ， 小 明 去 超 市 买 水 果 ， 他买了一 篮 子 苹 果 。",
+     "from": 0,
+     "to": 59,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.6607,
+       "x1": 0.3298,
+       "y1": 0.672
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6583,
+       "x1": 0.6745,
+       "y1": 0.6706
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "当 他 回 到 家 ， 他 发 现 苹 果 都 是 红 色 的 ， 他 想 ： 这 些 苹 果 一 定 很 好 吃 。",
+     "target": "当 他 回 到 家 ， 他 发 现 苹 果 都 是 红 色 的 ， 他 想 ： 这 些 苹 果 一 定 很 好 吃 。",
+     "from": 60,
+     "to": 119,
+     "line_from": 24,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.6826,
+       "y0": 0.6583,
+       "x1": 0.7388,
+       "y1": 0.6706
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6709,
+       "x1": 0.7388,
+       "y1": 0.6832
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 27,
+   "line_to": 43,
+   "char_start": 897,
+   "char_end": 1916,
+   "rect": {
+    "x0": 0.3514,
+    "y0": 0.6835,
+    "x1": 0.7407,
+    "y1": 0.8985
+   },
+   "size": 9.0,
+   "source": "但 是 ， 当 他 开 始 吃 的 时 候 ， 他 发 现 这 些 苹 果 都 是 酸 的 。 他 很 惊 讶 ， 因 为他买 的 是 甜 苹 果 。 他 去 超 市 问 ， 店 员 说 ： “ 对 不 起 ， 我 们 没 有 甜 苹 果 ， 只 有 红 色 的 苹 果 。 ” 小 明 很 生 气 ， 他 想 ： 我 买 的 是 甜 苹 果 ， 为什么 给 我 红 色 的 苹 果 呢 ？ 他 回 去 告 诉 了 妈妈 ， 妈妈 笑 着 说 ： “ 你 买 的 是 红 苹 果... [[The original content is long and the follow up is truncated]] One day, Xiaoming went to the supermarket to buy fruits. He bought a basket of apples. When he got home, he found that all the apples were red. He thought to himself: These apples must be very delicious. However, when he started eating them, he found that these apples were sour. He was surprised because he bought sweet apples. He went to the supermarket to ask, and the shopkeeper said, “I’m sorry, we don’t have sweet apples, only red apples.” Xiaoming was angry and thought to himself: I bought sweet apples, why did they give me red apples? He went back and told his mother, and his mother smiled and said, “You bought red delicious apples.... [[The original content is long and the follow up is truncated]]",
+   "target": "但是，当他开始吃的时候，他发现这些苹果都是酸的。\n他很惊讶，因为他买的是甜苹果。\n他去超市问，店员说：“对不起，我们没有甜苹果，只有红色的苹果。\n”小明很生气，他想：我买的是甜苹果，为什么给我红色的苹果呢？\n他回去告诉了妈妈，妈妈笑着说：“你买的是红苹果..\n[[原文内容较长，后续内容被截断]] 一天，小明去超市买水果。\n他买了一篮苹果。\n他到家后发现所有苹果都是红的。\n他心里想：这些苹果一定很好吃。\n然而，当他开始吃的时候，发现这些苹果是酸的。\n他很惊讶，因为他买的是甜苹果。\n他去超市询问，店主说：“对不起，我们没有甜苹果，只有红苹果。\n”小明很生气，心里想：我买的是甜苹果，为什么给我红苹果？\n他回去告诉母亲，母亲笑着说：“你买的是红富士苹果。\n[[原文内容较长，后续内容被截断]]",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "但 是 ， 当 他 开 始 吃 的 时 候 ， 他 发 现 这 些 苹 果 都 是 酸 的 。",
+     "target": "但是，当他开始吃的时候，他发现这些苹果都是酸的。",
+     "from": 0,
+     "to": 47,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.6835,
+       "x1": 0.7086,
+       "y1": 0.6958
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "他 很 惊 讶 ， 因 为他买 的 是 甜 苹 果 。",
+     "target": "他很惊讶，因为他买的是甜苹果。",
+     "from": 48,
+     "to": 75,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.7161,
+       "y0": 0.6835,
+       "x1": 0.7388,
+       "y1": 0.6958
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.696,
+       "x1": 0.5342,
+       "y1": 0.7098
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "他 去 超 市 问 ， 店 员 说 ： “ 对 不 起 ， 我 们 没 有 甜 苹 果 ， 只 有 红 色 的 苹 果 。",
+     "target": "他去超市问，店员说：“对不起，我们没有甜苹果，只有红色的苹果。",
+     "from": 76,
+     "to": 137,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.5421,
+       "y0": 0.696,
+       "x1": 0.7388,
+       "y1": 0.7098
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7086,
+       "x1": 0.6179,
+       "y1": 0.7224
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "” 小 明 很 生 气 ， 他 想 ： 我 买 的 是 甜 苹 果 ， 为什么 给 我 红 色 的 苹 果 呢 ？",
+     "target": "”小明很生气，他想：我买的是甜苹果，为什么给我红色的苹果呢？",
+     "from": 138,
+     "to": 195,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.6254,
+       "y0": 0.7086,
+       "x1": 0.7388,
+       "y1": 0.7224
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7212,
+       "x1": 0.6759,
+       "y1": 0.7335
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "他 回 去 告 诉 了 妈妈 ， 妈妈 笑 着 说 ： “ 你 买 的 是 红 苹 果..",
+     "target": "他回去告诉了妈妈，妈妈笑着说：“你买的是红苹果..",
+     "from": 196,
+     "to": 241,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.6837,
+       "y0": 0.7212,
+       "x1": 0.7388,
+       "y1": 0.7335
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7338,
+       "x1": 0.6224,
+       "y1": 0.7475
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "[[The original content is long and the follow up is truncated]] One day, Xiaoming went to the supermarket to buy fruits.",
+     "target": "[[原文内容较长，后续内容被截断]] 一天，小明去超市买水果。",
+     "from": 243,
+     "to": 363,
+     "line_from": 31,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.637,
+       "y0": 0.7338,
+       "x1": 0.7388,
+       "y1": 0.7475
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7488,
+       "x1": 0.6272,
+       "y1": 0.7601
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7614,
+       "x1": 0.7192,
+       "y1": 0.7727
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "He bought a basket of apples.",
+     "target": "他买了一篮苹果。",
+     "from": 364,
+     "to": 393,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.7257,
+       "y0": 0.7614,
+       "x1": 0.7388,
+       "y1": 0.7727
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.774,
+       "x1": 0.5052,
+       "y1": 0.7853
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "When he got home, he found that all the apples were red.",
+     "target": "他到家后发现所有苹果都是红的。",
+     "from": 394,
+     "to": 450,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.511,
+       "y0": 0.774,
+       "x1": 0.7388,
+       "y1": 0.7853
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7865,
+       "x1": 0.4483,
+       "y1": 0.7979
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "He thought to himself: These apples must be very delicious.",
+     "target": "他心里想：这些苹果一定很好吃。",
+     "from": 451,
+     "to": 510,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4543,
+       "y0": 0.7865,
+       "x1": 0.7394,
+       "y1": 0.7979
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7991,
+       "x1": 0.4155,
+       "y1": 0.8104
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "However, when he started eating them, he found that these apples were sour.",
+     "target": "然而，当他开始吃的时候，发现这些苹果是酸的。",
+     "from": 511,
+     "to": 586,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.4217,
+       "y0": 0.7991,
+       "x1": 0.7388,
+       "y1": 0.8104
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8117,
+       "x1": 0.4919,
+       "y1": 0.823
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "He was surprised because he bought sweet apples.",
+     "target": "他很惊讶，因为他买的是甜苹果。",
+     "from": 587,
+     "to": 635,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.4979,
+       "y0": 0.8117,
+       "x1": 0.7389,
+       "y1": 0.823
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8243,
+       "x1": 0.3938,
+       "y1": 0.8356
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "He went to the supermarket to ask, and the shopkeeper said, “I’m sorry, we don’t have sweet apples, only red apples.",
+     "target": "他去超市询问，店主说：“对不起，我们没有甜苹果，只有红苹果。",
+     "from": 636,
+     "to": 752,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.3996,
+       "y0": 0.8243,
+       "x1": 0.7407,
+       "y1": 0.8356
+      },
+      {
+       "x0": 0.3514,
+       "y0": 0.8369,
+       "x1": 0.6802,
+       "y1": 0.8482
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "source": "” Xiaoming was angry and thought to himself: I bought sweet apples, why did they give me red apples?",
+     "target": "”小明很生气，心里想：我买的是甜苹果，为什么给我红苹果？",
+     "from": 752,
+     "to": 852,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.6802,
+       "y0": 0.8369,
+       "x1": 0.7389,
+       "y1": 0.8482
+      },
+      {
+       "x0": 0.3528,
+       "y0": 0.8494,
+       "x1": 0.7388,
+       "y1": 0.8608
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.862,
+       "x1": 0.4935,
+       "y1": 0.8733
+      }
+     ]
+    },
+    {
+     "i": 13,
+     "source": "He went back and told his mother, and his mother smiled and said, “You bought red delicious apples.",
+     "target": "他回去告诉母亲，母亲笑着说：“你买的是红富士苹果。",
+     "from": 853,
+     "to": 952,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.4993,
+       "y0": 0.862,
+       "x1": 0.7388,
+       "y1": 0.8733
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8746,
+       "x1": 0.6863,
+       "y1": 0.8859
+      }
+     ]
+    },
+    {
+     "i": 14,
+     "source": "[[The original content is long and the follow up is truncated]]",
+     "target": "[[原文内容较长，后续内容被截断]]",
+     "from": 956,
+     "to": 1019,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.7097,
+       "y0": 0.8746,
+       "x1": 0.7389,
+       "y1": 0.8859
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8872,
+       "x1": 0.6765,
+       "y1": 0.8985
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 14,
+  "translated": 12,
+  "cached": 6,
+  "failed": 0,
+  "override": 0,
+  "skipped": 6,
+  "skipped_zh": 4,
+  "sentences": 35,
+  "sentences_translated": 35,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,1427 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 41,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.744,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.744,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "reference",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 146,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1047,
+    "x1": 0.8809,
+    "y1": 0.1338
+   },
+   "size": 10.9,
+   "source": "B. Noune, P. Jones, D. Justus, D. Masters, and C. Luschi. 8-bit numerical formats for deep neural networks. arXiv preprint arXiv:2206.02915, 2022.",
+   "target": "B. Noune、P. Jones、D. Justus、D. Masters 和 C. Luschi。\n深度神经网络的 8 位数值格式。\narXiv 预印本 arXiv:2206.02915，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "B. Noune, P. Jones, D. Justus, D. Masters, and C. Luschi.",
+     "target": "B. Noune、P. Jones、D. Justus、D. Masters 和 C. Luschi。",
+     "from": 0,
+     "to": 57,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.5667,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "8-bit numerical formats for deep neural networks.",
+     "target": "深度神经网络的 8 位数值格式。",
+     "from": 58,
+     "to": 107,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.5746,
+       "y0": 0.1047,
+       "x1": 0.8809,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1208,
+       "x1": 0.2111,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2206.02915, 2022.",
+     "target": "arXiv 预印本 arXiv:2206.02915，2022。",
+     "from": 108,
+     "to": 146,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.2193,
+       "y0": 0.1208,
+       "x1": 0.5311,
+       "y1": 0.1338
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 5,
+   "char_start": 147,
+   "char_end": 393,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1476,
+    "x1": 0.884,
+    "y1": 0.2088
+   },
+   "size": 12.0,
+   "source": "NVIDIA. Improving network performance of HPC systems using NVIDIA Magnum IO NVSH- MEM and GPUDirect Async. https://developer.nvidia.com/blog/improving-net work-performance-of-hpc-systems-using-nvidia-magnum-io-nvshmem-and-g pudirect-async , 2022.",
+   "target": "NVIDIA。\n使用 NVIDIA Magnum IO NVSHMEM 和 GPUDirect Async 提升 HPC 系统的网络性能。\nhttps://developer.nvidia.com/blog/improving-net work-performance-of-hpc-systems-using-nvidia-magnum-io-nvshmem-and-g pudirect-async，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "NVIDIA.",
+     "target": "NVIDIA。",
+     "from": 0,
+     "to": 7,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1476,
+       "x1": 0.1851,
+       "y1": 0.1605
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Improving network performance of HPC systems using NVIDIA Magnum IO NVSH- MEM and GPUDirect Async.",
+     "target": "使用 NVIDIA Magnum IO NVSHMEM 和 GPUDirect Async 提升 HPC 系统的网络性能。",
+     "from": 8,
+     "to": 106,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1946,
+       "y0": 0.1476,
+       "x1": 0.884,
+       "y1": 0.1605
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1619,
+       "x1": 0.3852,
+       "y1": 0.1766
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "https://developer.nvidia.com/blog/improving-net work-performance-of-hpc-systems-using-nvidia-magnum-io-nvshmem-and-g pudirect-async , 2022.",
+     "target": "https://developer.nvidia.com/blog/improving-net work-performance-of-hpc-systems-using-nvidia-magnum-io-nvshmem-and-g pudirect-async，2022。",
+     "from": 107,
+     "to": 246,
+     "line_from": 3,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.3955,
+       "y0": 0.1619,
+       "x1": 0.8809,
+       "y1": 0.1766
+      },
+      {
+       "x0": 0.1367,
+       "y0": 0.178,
+       "x1": 0.8809,
+       "y1": 0.1922
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1941,
+       "x1": 0.3367,
+       "y1": 0.2088
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 6,
+   "line_to": 7,
+   "char_start": 394,
+   "char_end": 512,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2208,
+    "x1": 0.8809,
+    "y1": 0.2516
+   },
+   "size": 12.0,
+   "source": "NVIDIA. Blackwell architecture. https://www.nvidia.com/en-us/data-center/tech nologies/blackwell-architecture/, 2024a.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 3,
+     "source": "NVIDIA.",
+     "target": "NVIDIA.",
+     "from": 247,
+     "to": 254,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2208,
+       "x1": 0.1883,
+       "y1": 0.2355
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Blackwell architecture.",
+     "target": "Blackwell architecture.",
+     "from": 255,
+     "to": 278,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.1982,
+       "y0": 0.2208,
+       "x1": 0.4257,
+       "y1": 0.2355
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "https://www.nvidia.com/en-us/data-center/tech nologies/blackwell-architecture/, 2024a.",
+     "target": "https://www.nvidia.com/en-us/data-center/tech nologies/blackwell-architecture/, 2024a.",
+     "from": 279,
+     "to": 365,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.4356,
+       "y0": 0.2208,
+       "x1": 0.8809,
+       "y1": 0.2355
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2369,
+       "x1": 0.5363,
+       "y1": 0.2516
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 8,
+   "line_to": 10,
+   "char_start": 513,
+   "char_end": 693,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2636,
+    "x1": 0.8809,
+    "y1": 0.3212
+   },
+   "size": 12.0,
+   "source": "NVIDIA. TransformerEngine, 2024b. URL https://github.com/NVIDIA/TransformerE ngine . Accessed: 2024-11-19. OpenAI. Hello GPT-4o, 2024a. URL https://openai.com/index/hello-gpt-4o/ .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 6,
+     "source": "NVIDIA.",
+     "target": "NVIDIA.",
+     "from": 366,
+     "to": 373,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2636,
+       "x1": 0.1892,
+       "y1": 0.2784
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "TransformerEngine, 2024b.",
+     "target": "TransformerEngine, 2024b.",
+     "from": 374,
+     "to": 399,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1992,
+       "y0": 0.2636,
+       "x1": 0.4498,
+       "y1": 0.2784
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "URL https://github.com/NVIDIA/TransformerE ngine .",
+     "target": "URL https://github.com/NVIDIA/TransformerE ngine .",
+     "from": 400,
+     "to": 450,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.4598,
+       "y0": 0.2636,
+       "x1": 0.8809,
+       "y1": 0.2784
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2797,
+       "x1": 0.195,
+       "y1": 0.2945
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "Accessed: 2024-11-19.",
+     "target": "Accessed: 2024-11-19.",
+     "from": 451,
+     "to": 472,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.2033,
+       "y0": 0.2797,
+       "x1": 0.3765,
+       "y1": 0.2945
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "OpenAI.",
+     "target": "OpenAI.",
+     "from": 473,
+     "to": 480,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3065,
+       "x1": 0.1864,
+       "y1": 0.3212
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "Hello GPT-4o, 2024a.",
+     "target": "Hello GPT-4o, 2024a.",
+     "from": 481,
+     "to": 501,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.1961,
+       "y0": 0.3065,
+       "x1": 0.3887,
+       "y1": 0.3212
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "source": "URL https://openai.com/index/hello-gpt-4o/ .",
+     "target": "URL https://openai.com/index/hello-gpt-4o/ .",
+     "from": 502,
+     "to": 546,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.3984,
+       "y0": 0.3065,
+       "x1": 0.8222,
+       "y1": 0.3212
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b4",
+   "role": "affiliation",
+   "col": -1,
+   "order": 4,
+   "line_from": 11,
+   "line_to": 16,
+   "char_start": 694,
+   "char_end": 701,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.335,
+    "x1": 0.8815,
+    "y1": 0.4069
+   },
+   "size": 10.9,
+   "source": "OpenAI.\nURL https://huggingface.co/datasets/openai/MMMLU . OpenAI. Introducing SimpleQA, 2024c. URL https://openai.com/index/introducing -simpleqa/ .",
+   "target": "OpenAI。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "OpenAI.",
+     "target": "OpenAI。",
+     "from": 0,
+     "to": 7,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.335,
+       "x1": 0.1903,
+       "y1": 0.348
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 12,
+   "line_to": 12,
+   "char_start": 702,
+   "char_end": 771,
+   "rect": {
+    "x0": 0.2042,
+    "y0": 0.335,
+    "x1": 0.8292,
+    "y1": 0.348
+   },
+   "size": 10.9,
+   "source": "Multilingual massive multitask language understanding (mmmlu), 2024b.",
+   "target": "多语言大规模多任务语言理解（mmmlu），2024b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Multilingual massive multitask language understanding (mmmlu), 2024b.",
+     "target": "多语言大规模多任务语言理解（mmmlu），2024b。",
+     "from": 0,
+     "to": 69,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.2042,
+       "y0": 0.335,
+       "x1": 0.8292,
+       "y1": 0.348
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "contact",
+   "col": -1,
+   "order": 6,
+   "line_from": 17,
+   "line_to": 19,
+   "char_start": 914,
+   "char_end": 1089,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4207,
+    "x1": 0.884,
+    "y1": 0.4658
+   },
+   "size": 10.9,
+   "source": "OpenAI. Introducing SWE-bench verified we’re releasing a human-validated subset of swebench that more, 2024d. URL https://openai.com/index/introducing-swe-bench -verified/ .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "OpenAI.",
+     "target": "OpenAI.",
+     "from": 0,
+     "to": 7,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4207,
+       "x1": 0.1806,
+       "y1": 0.4336
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Introducing SWE-bench verified we’re releasing a human-validated subset of swebench that more, 2024d.",
+     "target": "Introducing SWE-bench verified we’re releasing a human-validated subset of swebench that more, 2024d.",
+     "from": 8,
+     "to": 109,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1893,
+       "y0": 0.4207,
+       "x1": 0.884,
+       "y1": 0.4336
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.435,
+       "x1": 0.3684,
+       "y1": 0.4497
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://openai.com/index/introducing-swe-bench -verified/ .",
+     "target": "URL https://openai.com/index/introducing-swe-bench -verified/ .",
+     "from": 110,
+     "to": 173,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.3785,
+       "y0": 0.435,
+       "x1": 0.8809,
+       "y1": 0.4497
+      },
+      {
+       "x0": 0.132,
+       "y0": 0.4511,
+       "x1": 0.2432,
+       "y1": 0.4658
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 20,
+   "line_to": 21,
+   "char_start": 1090,
+   "char_end": 1244,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4796,
+    "x1": 0.8809,
+    "y1": 0.5087
+   },
+   "size": 10.9,
+   "source": "B. Peng, J. Quesnelle, H. Fan, and E. Shippole. Yarn: Efficient context window extension of large language models. arXiv preprint arXiv:2309.00071, 2023a.",
+   "target": "B. Peng、J. Quesnelle、H. Fan 和 E. Shippole。\nYarn：大语言模型的高效上下文窗口扩展。\narXiv 预印本 arXiv:2309.00071，2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "B. Peng, J. Quesnelle, H. Fan, and E. Shippole.",
+     "target": "B. Peng、J. Quesnelle、H. Fan 和 E. Shippole。",
+     "from": 0,
+     "to": 47,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4796,
+       "x1": 0.4882,
+       "y1": 0.4926
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Yarn: Efficient context window extension of large language models.",
+     "target": "Yarn：大语言模型的高效上下文窗口扩展。",
+     "from": 48,
+     "to": 114,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.496,
+       "y0": 0.4796,
+       "x1": 0.8809,
+       "y1": 0.4926
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.4957,
+       "x1": 0.2703,
+       "y1": 0.5087
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2309.00071, 2023a.",
+     "target": "arXiv 预印本 arXiv:2309.00071，2023a。",
+     "from": 115,
+     "to": 154,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.2786,
+       "y0": 0.4957,
+       "x1": 0.6027,
+       "y1": 0.5087
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 22,
+   "line_to": 23,
+   "char_start": 1245,
+   "char_end": 1418,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5225,
+    "x1": 0.8832,
+    "y1": 0.5515
+   },
+   "size": 10.9,
+   "source": "H. Peng, K. Wu, Y. Wei, G. Zhao, Y. Yang, Z. Liu, Y. Xiong, Z. Yang, B. Ni, J. Hu, et al. FP8-LM: Training FP8 large language models. arXiv preprint arXiv:2310.18313, 2023b.",
+   "target": "H. Peng、K. Wu、Y. Wei、G. Zhao、Y. Yang、Z. Liu、Y. Xiong、Z. Yang、B. Ni、J. Hu 等。FP8-LM：训练 FP8 大语言模型。\narXiv 预印本 arXiv:2310.18313，2023b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "H. Peng, K. Wu, Y. Wei, G. Zhao, Y. Yang, Z. Liu, Y. Xiong, Z. Yang, B. Ni, J. Hu, et al. FP8-LM: Training FP8 large language models.",
+     "target": "H. Peng、K. Wu、Y. Wei、G. Zhao、Y. Yang、Z. Liu、Y. Xiong、Z. Yang、B. Ni、J. Hu 等。FP8-LM：训练 FP8 大语言模型。",
+     "from": 0,
+     "to": 133,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5225,
+       "x1": 0.8832,
+       "y1": 0.5354
+      },
+      {
+       "x0": 0.1367,
+       "y0": 0.5385,
+       "x1": 0.4256,
+       "y1": 0.5515
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2310.18313, 2023b.",
+     "target": "arXiv 预印本 arXiv:2310.18313，2023b。",
+     "from": 134,
+     "to": 173,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.4339,
+       "y0": 0.5385,
+       "x1": 0.7558,
+       "y1": 0.5515
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 24,
+   "line_to": 24,
+   "char_start": 1419,
+   "char_end": 1455,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5653,
+    "x1": 0.4469,
+    "y1": 0.5782
+   },
+   "size": 10.9,
+   "source": "P. Qi, X. Wan, G. Huang, and M. Lin.",
+   "target": "P. Qi、X. Wan、G. Huang 和 M. Lin。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "P. Qi, X. Wan, G. Huang, and M. Lin.",
+     "target": "P. Qi、X. Wan、G. Huang 和 M. Lin。",
+     "from": 0,
+     "to": 36,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5653,
+       "x1": 0.4469,
+       "y1": 0.5782
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 25,
+   "line_to": 25,
+   "char_start": 1456,
+   "char_end": 1489,
+   "rect": {
+    "x0": 0.4631,
+    "y0": 0.5653,
+    "x1": 0.7459,
+    "y1": 0.5782
+   },
+   "size": 10.9,
+   "source": "Zero bubble pipeline parallelism.",
+   "target": "零气泡流水线并行。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Zero bubble pipeline parallelism.",
+     "target": "零气泡流水线并行。",
+     "from": 0,
+     "to": 33,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.4631,
+       "y0": 0.5653,
+       "x1": 0.7459,
+       "y1": 0.5782
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 26,
+   "line_to": 27,
+   "char_start": 1490,
+   "char_end": 1529,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.5653,
+    "x1": 0.881,
+    "y1": 0.5943
+   },
+   "size": 10.9,
+   "source": "arXiv preprint arXiv:2401.10241, 2023a.",
+   "target": "arXiv 预印本 arXiv:2401.10241，2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:2401.10241, 2023a.",
+     "target": "arXiv 预印本 arXiv:2401.10241，2023a。",
+     "from": 0,
+     "to": 39,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.7621,
+       "y0": 0.5653,
+       "x1": 0.881,
+       "y1": 0.5782
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5814,
+       "x1": 0.3328,
+       "y1": 0.5943
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 12,
+   "line_from": 28,
+   "line_to": 29,
+   "char_start": 1530,
+   "char_end": 1647,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6063,
+    "x1": 0.8862,
+    "y1": 0.6372
+   },
+   "size": 10.9,
+   "source": "P. Qi, X. Wan, G. Huang, and M. Lin. Zero bubble pipeline parallelism, 2023b. URL https: //arxiv.org/abs/2401.10241 .",
+   "target": "P. Qi、X. Wan、G. Huang 和 M. Lin。\n零气泡流水线并行，2023b。\nURL https: //arxiv.org/abs/2401.10241 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "P. Qi, X. Wan, G. Huang, and M. Lin.",
+     "target": "P. Qi、X. Wan、G. Huang 和 M. Lin。",
+     "from": 0,
+     "to": 36,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6063,
+       "x1": 0.4329,
+       "y1": 0.6211
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Zero bubble pipeline parallelism, 2023b.",
+     "target": "零气泡流水线并行，2023b。",
+     "from": 37,
+     "to": 77,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.4416,
+       "y0": 0.6063,
+       "x1": 0.7903,
+       "y1": 0.6211
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https: //arxiv.org/abs/2401.10241 .",
+     "target": "URL https: //arxiv.org/abs/2401.10241 。",
+     "from": 78,
+     "to": 117,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.799,
+       "y0": 0.6063,
+       "x1": 0.8862,
+       "y1": 0.6211
+      },
+      {
+       "x0": 0.1362,
+       "y0": 0.6224,
+       "x1": 0.416,
+       "y1": 0.6372
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "reference",
+   "col": -1,
+   "order": 13,
+   "line_from": 30,
+   "line_to": 30,
+   "char_start": 1648,
+   "char_end": 1715,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.651,
+    "x1": 0.6777,
+    "y1": 0.6639
+   },
+   "size": 10.9,
+   "source": "Qwen. Qwen technical report. arXiv preprint arXiv:2309.16609, 2023.",
+   "target": "Qwen。\nQwen 技术报告。\narXiv 预印本 arXiv:2309.16609，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen.",
+     "target": "Qwen。",
+     "from": 0,
+     "to": 5,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.651,
+       "x1": 0.1607,
+       "y1": 0.6639
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Qwen technical report.",
+     "target": "Qwen 技术报告。",
+     "from": 6,
+     "to": 28,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.169,
+       "y0": 0.651,
+       "x1": 0.3525,
+       "y1": 0.6639
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2309.16609, 2023.",
+     "target": "arXiv 预印本 arXiv:2309.16609，2023。",
+     "from": 29,
+     "to": 67,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.3608,
+       "y0": 0.651,
+       "x1": 0.6777,
+       "y1": 0.6639
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 31,
+   "line_to": 33,
+   "char_start": 1716,
+   "char_end": 1890,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6759,
+    "x1": 0.8809,
+    "y1": 0.7335
+   },
+   "size": 10.9,
+   "source": "Qwen. Introducing Qwen1.5, 2024a. URL https://qwenlm.github.io/blog/qwen1.5 . Qwen. Qwen2.5: A party of foundation models, 2024b. URL https://qwenlm.github.io/b log/qwen2.5 .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen.",
+     "target": "Qwen.",
+     "from": 0,
+     "to": 5,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6759,
+       "x1": 0.1669,
+       "y1": 0.6907
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Introducing Qwen1.5, 2024a.",
+     "target": "Introducing Qwen1.5, 2024a.",
+     "from": 6,
+     "to": 33,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6759,
+       "x1": 0.4352,
+       "y1": 0.6907
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://qwenlm.github.io/blog/qwen1.5 .",
+     "target": "URL https://qwenlm.github.io/blog/qwen1.5 .",
+     "from": 34,
+     "to": 77,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.4448,
+       "y0": 0.6759,
+       "x1": 0.8569,
+       "y1": 0.6907
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Qwen.",
+     "target": "Qwen.",
+     "from": 78,
+     "to": 83,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7027,
+       "x1": 0.1655,
+       "y1": 0.7174
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Qwen2.5: A party of foundation models, 2024b.",
+     "target": "Qwen2.5: A party of foundation models, 2024b.",
+     "from": 84,
+     "to": 129,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1747,
+       "y0": 0.7027,
+       "x1": 0.5929,
+       "y1": 0.7174
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://qwenlm.github.io/b log/qwen2.5 .",
+     "target": "URL https://qwenlm.github.io/b log/qwen2.5 .",
+     "from": 130,
+     "to": 174,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.6022,
+       "y0": 0.7027,
+       "x1": 0.8809,
+       "y1": 0.7174
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7188,
+       "x1": 0.2583,
+       "y1": 0.7335
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 15,
+   "line_from": 34,
+   "line_to": 36,
+   "char_start": 1891,
+   "char_end": 2135,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7473,
+    "x1": 0.884,
+    "y1": 0.7924
+   },
+   "size": 10.9,
+   "source": "S. Rajbhandari, J. Rasley, O. Ruwase, and Y. He. Zero: Memory optimizations toward training trillion parameter models. In SC20: International Conference for High Performance Computing, Networking, Storage and Analysis, pages 1–16. IEEE, 2020.",
+   "target": "S. Rajbhandari、J. Rasley、O. Ruwase 和 Y. He。\nZero：面向训练万亿参数模型的内存优化。\n载于 SC20：国际高性能计算、网络、存储与分析会议，第 1–16 页。\nIEEE，2020。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "S. Rajbhandari, J. Rasley, O. Ruwase, and Y. He.",
+     "target": "S. Rajbhandari、J. Rasley、O. Ruwase 和 Y. He。",
+     "from": 0,
+     "to": 48,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7473,
+       "x1": 0.4976,
+       "y1": 0.7602
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Zero: Memory optimizations toward training trillion parameter models.",
+     "target": "Zero：面向训练万亿参数模型的内存优化。",
+     "from": 49,
+     "to": 118,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.5054,
+       "y0": 0.7473,
+       "x1": 0.884,
+       "y1": 0.7602
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7634,
+       "x1": 0.3238,
+       "y1": 0.7763
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In SC20: International Conference for High Performance Computing, Networking, Storage and Analysis, pages 1–16.",
+     "target": "载于 SC20：国际高性能计算、网络、存储与分析会议，第 1–16 页。",
+     "from": 119,
+     "to": 230,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.3323,
+       "y0": 0.7634,
+       "x1": 0.8832,
+       "y1": 0.7763
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7795,
+       "x1": 0.5133,
+       "y1": 0.7924
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "IEEE, 2020.",
+     "target": "IEEE，2020。",
+     "from": 231,
+     "to": 242,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.5217,
+       "y0": 0.7795,
+       "x1": 0.6136,
+       "y1": 0.7924
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "reference",
+   "col": -1,
+   "order": 16,
+   "line_from": 37,
+   "line_to": 38,
+   "char_start": 2136,
+   "char_end": 2325,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8062,
+    "x1": 0.8842,
+    "y1": 0.8353
+   },
+   "size": 10.9,
+   "source": "D. Rein, B. L. Hou, A. C. Stickland, J. Petty, R. Y. Pang, J. Dirani, J. Michael, and S. R. Bowman. GPQA: A graduate-level google-proof q&a benchmark. arXiv preprint arXiv:2311.12022, 2023.",
+   "target": "D. Rein、B. L. Hou、A. C. Stickland、J. Petty、R. Y. Pang、J. Dirani、J. Michael 和 S. R. Bowman。\nGPQA：研究生水平的谷歌无法检索问答基准测试（benchmark）。\narXiv 预印本 arXiv:2311.12022，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "D. Rein, B. L. Hou, A. C. Stickland, J. Petty, R. Y. Pang, J. Dirani, J. Michael, and S. R. Bowman.",
+     "target": "D. Rein、B. L. Hou、A. C. Stickland、J. Petty、R. Y. Pang、J. Dirani、J. Michael 和 S. R. Bowman。",
+     "from": 0,
+     "to": 99,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8062,
+       "x1": 0.8842,
+       "y1": 0.8192
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "GPQA: A graduate-level google-proof q&a benchmark.",
+     "target": "GPQA：研究生水平的谷歌无法检索问答基准测试（benchmark）。",
+     "from": 100,
+     "to": 150,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.8223,
+       "x1": 0.5569,
+       "y1": 0.8353
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2311.12022, 2023.",
+     "target": "arXiv 预印本 arXiv:2311.12022，2023。",
+     "from": 151,
+     "to": 189,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.5653,
+       "y0": 0.8223,
+       "x1": 0.8842,
+       "y1": 0.8353
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b17",
+   "role": "body",
+   "col": -1,
+   "order": 17,
+   "line_from": 39,
+   "line_to": 41,
+   "char_start": 2326,
+   "char_end": 2534,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8491,
+    "x1": 0.8832,
+    "y1": 0.8942
+   },
+   "size": 10.9,
+   "source": "B. D. Rouhani, R. Zhao, A. More, M. Hall, A. Khodamoradi, S. Deng, D. Choudhary, M. Cornea, E. Dellinger, K. Denolf, et al. Microscaling data formats for deep learning. arXiv preprint arXiv:2310.10537, 2023a.",
+   "target": "B. D. Rouhani、R. Zhao、A. More、M. Hall、A. Khodamoradi、S. Deng、D. Choudhary、M. Cornea、E. Dellinger、K. Denolf 等。面向深度学习的微缩放数据格式。\narXiv 预印本 arXiv:2310.10537，2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "B. D. Rouhani, R. Zhao, A. More, M. Hall, A. Khodamoradi, S. Deng, D. Choudhary, M. Cornea, E. Dellinger, K. Denolf, et al. Microscaling data formats for deep learning.",
+     "target": "B. D. Rouhani、R. Zhao、A. More、M. Hall、A. Khodamoradi、S. Deng、D. Choudhary、M. Cornea、E. Dellinger、K. Denolf 等。面向深度学习的微缩放数据格式。",
+     "from": 0,
+     "to": 168,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8491,
+       "x1": 0.8832,
+       "y1": 0.862
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8652,
+       "x1": 0.7584,
+       "y1": 0.8781
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2310.10537, 2023a.",
+     "target": "arXiv 预印本 arXiv:2310.10537，2023a。",
+     "from": 169,
+     "to": 208,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.7666,
+       "y0": 0.8652,
+       "x1": 0.881,
+       "y1": 0.8781
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8812,
+       "x1": 0.3328,
+       "y1": 0.8942
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 18,
+  "translated": 14,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 4,
+  "skipped_zh": 0,
+  "sentences": 50,
+  "sentences_translated": 50,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

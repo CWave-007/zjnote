@@ -1,0 +1,698 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 54,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.984,
+  "gutter_score": 0.364,
+  "signals": {
+   "seg_ratio": 0.984,
+   "scan": 0.364,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.42,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 5,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.1094,
+    "x1": 0.236,
+    "y1": 0.1207
+   },
+   "role": "junk",
+   "source": "GPT-4",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 15,
+   "char_start": 6,
+   "char_end": 573,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.107,
+    "x1": 0.7388,
+    "y1": 0.3393
+   },
+   "size": 9.0,
+   "source": "下 面 是 你 需 要 的 python 代 码 ， 这 段 代 码 中 使 用 了 python 的 re 模 pattern = ”ˆ139d600$” return re.match(pattern , string ) is not None # 测 试 print (match phone number(”13912345600”)) # 输 出 : True print (match phone number(”15912345600”)) # 输 出 : False print (match phone number(”13912345601”)) # 输 出 : False print (match phone number(”139123456000”)) # 输 出 : False 在 这 里 ， ”ˆ139d600$” 是 正 则 表 达 式 。 ”ˆ” 表 示 匹 配 字 符 串 的 开 始 ， ”139” 匹 配 字 符 串中 的 ”139” ， ”d6” 匹 配 任 意 六 个 数 字 ， ”00” 匹 配 字 符 串中 的 ”00” ， “$” 表 示 匹 配 字 符 串 的 结 束 。",
+   "target": "下 面 是 你 需 要 的 python 代 码 ， 这 段 代 码 中 使 用 了 python 的 re 模 pattern = ”ˆ139d600$” return re.match(pattern , string ) is not None # 测 试 print (match phone number(”13912345600”)) # 输 出 : True print (match phone number(”15912345600”)) # 输 出 : False print (match phone number(”13912345601”)) # 输 出 : False print (match phone number(”139123456000”)) # 输 出 : False 在 这 里 ， ”ˆ139d600$” 是 正 则 表 达 式 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "下 面 是 你 需 要 的 python 代 码 ， 这 段 代 码 中 使 用 了 python 的 re 模 pattern = ”ˆ139d600$” return re.match(pattern , string ) is not None # 测 试 print (match phone number(”13912345600”)) # 输 出 : True print (match phone number(”15912345600”)) # 输 出 : False print (match phone number(”13912345601”)) # 输 出 : False print (match phone number(”139123456000”)) # 输 出 : False 在 这 里 ， ”ˆ139d600$” 是 正 则 表 达 式 。",
+     "target": "下 面 是 你 需 要 的 python 代 码 ， 这 段 代 码 中 使 用 了 python 的 re 模 pattern = ”ˆ139d600$” return re.match(pattern , string ) is not None # 测 试 print (match phone number(”13912345600”)) # 输 出 : True print (match phone number(”15912345600”)) # 输 出 : False print (match phone number(”13912345601”)) # 输 出 : False print (match phone number(”139123456000”)) # 输 出 : False 在 这 里 ， ”ˆ139d600$” 是 正 则 表 达 式 。",
+     "from": 0,
+     "to": 389,
+     "line_from": 1,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.107,
+       "x1": 0.7388,
+       "y1": 0.1208
+      },
+      {
+       "x0": 0.3854,
+       "y0": 0.1849,
+       "x1": 0.5251,
+       "y1": 0.1962
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.1974,
+       "x1": 0.6781,
+       "y1": 0.2088
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.221,
+       "x1": 0.3936,
+       "y1": 0.2348
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.2351,
+       "x1": 0.7077,
+       "y1": 0.2481
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.2485,
+       "x1": 0.7113,
+       "y1": 0.2615
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.2618,
+       "x1": 0.7113,
+       "y1": 0.2748
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.2752,
+       "x1": 0.7186,
+       "y1": 0.2881
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3004,
+       "x1": 0.7388,
+       "y1": 0.3141
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3129,
+       "x1": 0.7388,
+       "y1": 0.3267
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3255,
+       "x1": 0.7317,
+       "y1": 0.3393
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 4,
+   "line_to": 5,
+   "char_start": 72,
+   "char_end": 113,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.1471,
+    "x1": 0.5564,
+    "y1": 0.1837
+   },
+   "size": 9.0,
+   "source": "import re def match phone number(string):",
+   "target": "import re def match phone number(string):",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "import re def match phone number(string):",
+     "target": "import re def match phone number(string):",
+     "from": 0,
+     "to": 41,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1471,
+       "x1": 0.4121,
+       "y1": 0.1585
+      },
+      {
+       "x0": 0.3534,
+       "y0": 0.1723,
+       "x1": 0.5564,
+       "y1": 0.1837
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 16,
+   "line_to": 17,
+   "char_start": 574,
+   "char_end": 641,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.3381,
+    "x1": 0.7388,
+    "y1": 0.3644
+   },
+   "size": 9.0,
+   "source": "因 此 ， 这 个 正 则 表 达 式 可 以 匹 配 到 所 有 以 139 开 头 ， 以 00 结 尾 的 11 位 数 字 。",
+   "target": "因 此 ， 这 个 正 则 表 达 式 可 以 匹 配 到 所 有 以 139 开 头 ， 以 00 结 尾 的 11 位 数 字 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "因 此 ， 这 个 正 则 表 达 式 可 以 匹 配 到 所 有 以 139 开 头 ， 以 00 结 尾 的 11 位 数 字 。",
+     "target": "因 此 ， 这 个 正 则 表 达 式 可 以 匹 配 到 所 有 以 139 开 头 ， 以 00 结 尾 的 11 位 数 字 。",
+     "from": 0,
+     "to": 67,
+     "line_from": 16,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.3381,
+       "x1": 0.7388,
+       "y1": 0.3519
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3507,
+       "x1": 0.4559,
+       "y1": 0.3644
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 18,
+   "line_to": 19,
+   "char_start": 642,
+   "char_end": 713,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.3657,
+    "x1": 0.7389,
+    "y1": 0.3896
+   },
+   "size": 9.0,
+   "source": "Below is the python code you need. This code uses the python re module.",
+   "target": "下面是你需要的 python 代码。\n这段代码使用了 python 的 re 模块。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Below is the python code you need.",
+     "target": "下面是你需要的 python 代码。",
+     "from": 0,
+     "to": 34,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.3657,
+       "x1": 0.5614,
+       "y1": 0.377
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This code uses the python re module.",
+     "target": "这段代码使用了 python 的 re 模块。",
+     "from": 35,
+     "to": 71,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.5675,
+       "y0": 0.3657,
+       "x1": 0.7389,
+       "y1": 0.377
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3783,
+       "x1": 0.4009,
+       "y1": 0.3896
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 20,
+   "line_to": 21,
+   "char_start": 714,
+   "char_end": 755,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.4034,
+    "x1": 0.5564,
+    "y1": 0.4399
+   },
+   "size": 9.0,
+   "source": "import re def match phone number(string):",
+   "target": "import re def match phone number(string):",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 22,
+   "line_to": 51,
+   "char_start": 756,
+   "char_end": 1633,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.4412,
+    "x1": 0.7415,
+    "y1": 0.8243
+   },
+   "size": 9.0,
+   "source": "pattern = ”ˆ139d600$” return re.match(pattern , string ) is not None # Test print (match phone number(”13912345600”)) # Output: True print (match phone number(”15912345600”)) # Output: False print (match phone number(”13912345601”)) # Output: False print (match phone number(”139123456000”)) # Output: False In here, ”ˆ139d600$” is a regular expression. ”ˆ” represents the beginning of the string, ”139” matches the ”139” in the string, ”d6” matches any six digits, ”00” matches the ”00” in the string, and ”$” represents the end of the string. Therefore, this regular expression can match any 11-digit number that starts with 139 and ends with Code 我 用 下 面 代 码 求 二 叉 树 的 最 大 深 度 ， 但 是 答 案 不 对 ， 怎 么 回 事 呢 ？ def maxDepth ( self , root : TreeNode ) − > int : node . l e f t :",
+   "target": "pattern = ”ˆ139d600$” return re.match(pattern , string ) is not None # 测 试 print (match phone number(”13912345600”)) # 输 出 : True print (match phone number(”15912345600”)) # 输 出 : False print (match phone number(”13912345601”)) # 输 出 : False print (match phone number(”139123456000”)) # 输 出 : False 在 这 里 ， ”ˆ139d600$” 是 正 则 表 达 式 。\n”ˆ” 表示字符串的开头， ”139” 匹配字符串中的 ”139” ， ”d6” 匹配任意六位数字， ”00” 匹配字符串中的 ”00” ， ”$” 表示字符串的结尾。因此，这个正则表达式可以匹配任何以 139 开头并以 Code 结尾的 11 位数字 我 用 下 面 代 码 求 二 叉 树 的 最 大 深 度 ， 但 是 答 案 不 对 ， 怎 么 回 事 呢 ？",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "pattern = ”ˆ139d600$” return re.match(pattern , string ) is not None # Test print (match phone number(”13912345600”)) # Output: True print (match phone number(”15912345600”)) # Output: False print (match phone number(”13912345601”)) # Output: False print (match phone number(”139123456000”)) # Output: False In here, ”ˆ139d600$” is a regular expression.",
+     "target": "pattern = ”ˆ139d600$” return re.match(pattern , string ) is not None # 测 试 print (match phone number(”13912345600”)) # 输 出 : True print (match phone number(”15912345600”)) # 输 出 : False print (match phone number(”13912345601”)) # 输 出 : False print (match phone number(”139123456000”)) # 输 出 : False 在 这 里 ， ”ˆ139d600$” 是 正 则 表 达 式 。",
+     "from": 0,
+     "to": 353,
+     "line_from": 22,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.3854,
+       "y0": 0.4412,
+       "x1": 0.5251,
+       "y1": 0.4525
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.4537,
+       "x1": 0.6781,
+       "y1": 0.4651
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4789,
+       "x1": 0.3885,
+       "y1": 0.4902
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.4914,
+       "x1": 0.7191,
+       "y1": 0.5028
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.504,
+       "x1": 0.7227,
+       "y1": 0.5154
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.5166,
+       "x1": 0.7227,
+       "y1": 0.528
+      },
+      {
+       "x0": 0.3539,
+       "y0": 0.5292,
+       "x1": 0.73,
+       "y1": 0.5406
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5544,
+       "x1": 0.7389,
+       "y1": 0.5657
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.567,
+       "x1": 0.633,
+       "y1": 0.5783
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.693,
+       "x1": 0.2362,
+       "y1": 0.7081
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7125,
+       "x1": 0.6176,
+       "y1": 0.7248
+      },
+      {
+       "x0": 0.1945,
+       "y0": 0.7375,
+       "x1": 0.3484,
+       "y1": 0.7489
+      },
+      {
+       "x0": 0.3621,
+       "y0": 0.7375,
+       "x1": 0.4014,
+       "y1": 0.7489
+      },
+      {
+       "x0": 0.4138,
+       "y0": 0.7373,
+       "x1": 0.5596,
+       "y1": 0.7489
+      },
+      {
+       "x0": 0.3259,
+       "y0": 0.813,
+       "x1": 0.4102,
+       "y1": 0.8243
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "”ˆ” represents the beginning of the string, ”139” matches the ”139” in the string, ”d6” matches any six digits, ”00” matches the ”00” in the string, and ”$” represents the end of the string. Therefore, this regular expression can match any 11-digit number that starts with 139 and ends with Code 我 用 下 面 代 码 求 二 叉 树 的 最 大 深 度 ， 但 是 答 案 不 对 ， 怎 么 回 事 呢 ？",
+     "target": "”ˆ” 表示字符串的开头， ”139” 匹配字符串中的 ”139” ， ”d6” 匹配任意六位数字， ”00” 匹配字符串中的 ”00” ， ”$” 表示字符串的结尾。因此，这个正则表达式可以匹配任何以 139 开头并以 Code 结尾的 11 位数字 我 用 下 面 代 码 求 二 叉 树 的 最 大 深 度 ， 但 是 答 案 不 对 ， 怎 么 回 事 呢 ？",
+     "from": 354,
+     "to": 707,
+     "line_from": 30,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.6387,
+       "y0": 0.567,
+       "x1": 0.7415,
+       "y1": 0.5783
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5795,
+       "x1": 0.7415,
+       "y1": 0.5909
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5921,
+       "x1": 0.7388,
+       "y1": 0.6034
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6047,
+       "x1": 0.7388,
+       "y1": 0.616
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 41,
+   "line_to": 58,
+   "char_start": 1522,
+   "char_end": 1752,
+   "rect": {
+    "x0": 0.2292,
+    "y0": 0.75,
+    "x1": 0.6127,
+    "y1": 0.8747
+   },
+   "size": 9.0,
+   "source": "not root : return 0 queue , res = [ root ] , 0 while queue : tmp = [ ] for node in queue : tmp . append ( node . l e f t ) node . r i g h t : tmp . append ( node . l e f t ) queue = tmp res += 1 return res",
+   "target": "not root : return 0 queue , res = [ root ] , 0 while queue : tmp = [ ] for node in queue : tmp .",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "not root : return 0 queue , res = [ root ] , 0 while queue : tmp = [ ] for node in queue : tmp .",
+     "target": "not root : return 0 queue , res = [ root ] , 0 while queue : tmp = [ ] for node in queue : tmp .",
+     "from": 0,
+     "to": 96,
+     "line_from": 41,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.2558,
+       "y0": 0.75,
+       "x1": 0.2792,
+       "y1": 0.7614
+      },
+      {
+       "x0": 0.2918,
+       "y0": 0.7501,
+       "x1": 0.331,
+       "y1": 0.7614
+      },
+      {
+       "x0": 0.3439,
+       "y0": 0.75,
+       "x1": 0.4118,
+       "y1": 0.7614
+      },
+      {
+       "x0": 0.2292,
+       "y0": 0.7627,
+       "x1": 0.4206,
+       "y1": 0.774
+      },
+      {
+       "x0": 0.2297,
+       "y0": 0.7752,
+       "x1": 0.331,
+       "y1": 0.7866
+      },
+      {
+       "x0": 0.264,
+       "y0": 0.7879,
+       "x1": 0.3308,
+       "y1": 0.7992
+      },
+      {
+       "x0": 0.265,
+       "y0": 0.8004,
+       "x1": 0.2875,
+       "y1": 0.8117
+      },
+      {
+       "x0": 0.2996,
+       "y0": 0.8004,
+       "x1": 0.358,
+       "y1": 0.8118
+      },
+      {
+       "x0": 0.3701,
+       "y0": 0.8004,
+       "x1": 0.4189,
+       "y1": 0.8118
+      },
+      {
+       "x0": 0.4222,
+       "y0": 0.813,
+       "x1": 0.6039,
+       "y1": 0.8243
+      },
+      {
+       "x0": 0.3259,
+       "y0": 0.8256,
+       "x1": 0.419,
+       "y1": 0.8369
+      },
+      {
+       "x0": 0.431,
+       "y0": 0.8256,
+       "x1": 0.6127,
+       "y1": 0.8369
+      },
+      {
+       "x0": 0.2646,
+       "y0": 0.8382,
+       "x1": 0.3589,
+       "y1": 0.8495
+      },
+      {
+       "x0": 0.2654,
+       "y0": 0.8508,
+       "x1": 0.3327,
+       "y1": 0.8621
+      },
+      {
+       "x0": 0.2296,
+       "y0": 0.8633,
+       "x1": 0.3135,
+       "y1": 0.8747
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 59,
+   "line_to": 60,
+   "char_start": 1753,
+   "char_end": 1877,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.8923,
+    "x1": 0.8072,
+    "y1": 0.9162
+   },
+   "size": 9.0,
+   "source": "I use the following code to find the maximum depth of a binary tree, but the answer is incorrect. What could be the problem?",
+   "target": "我使用以下代码求二叉树的最大深度，但答案不正确。\n可能是什么问题？",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "I use the following code to find the maximum depth of a binary tree, but the answer is incorrect.",
+     "target": "我使用以下代码求二叉树的最大深度，但答案不正确。",
+     "from": 0,
+     "to": 97,
+     "line_from": 59,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.8923,
+       "x1": 0.7771,
+       "y1": 0.9036
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "What could be the problem?",
+     "target": "可能是什么问题？",
+     "from": 98,
+     "to": 124,
+     "line_from": 59,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.7831,
+       "y0": 0.8923,
+       "x1": 0.8072,
+       "y1": 0.9036
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.9048,
+       "x1": 0.3234,
+       "y1": 0.9162
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 9,
+  "translated": 8,
+  "cached": 3,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 1,
+  "sentences": 10,
+  "sentences_translated": 10,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

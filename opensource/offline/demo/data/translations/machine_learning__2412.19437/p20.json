@@ -1,0 +1,962 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 20,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.209,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.209,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 9,
+   "char_start": 0,
+   "char_end": 880,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.1047,
+    "x1": 0.8832,
+    "y1": 0.2625
+   },
+   "size": 10.9,
+   "source": "Additionally, to enhance throughput and hide the overhead of all-to-all communication, we are also exploring processing two micro-batches with similar computational workloads simultaneously in the decoding stage. Unlike prefilling, attention consumes a larger portion of time in the decoding stage. Therefore, we overlap the attention of one micro-batch with the dispatch+MoE+combine of another. In the decoding stage, the batch size per expert is relatively small (usually within 256 tokens), and the bottleneck is memory access rather than computation. Since the MoE part only needs to load the parameters of one expert, the memory access overhead is minimal, so using fewer SMs will not significantly affect the overall performance. Therefore, to avoid impacting the computation speed of the attention part, we can allocate only a small portion of SMs to dispatch+MoE+combine .",
+   "target": "此外，为提升吞吐量并隐藏全对全通信的开销，我们还在探索在解码阶段同时处理两个计算负载相近的微批次。\n与预填充不同，注意力在解码阶段占据更大比例的时间。\n因此，我们将一个微批次的注意力与另一个微批次的分发+MoE+合并进行重叠。\n在解码阶段，每个专家的批大小相对较小（通常在256个token以内），瓶颈在于内存访问而非计算。\n由于MoE部分只需加载一个专家的参数，内存访问开销极小，因此使用较少的SM不会显著影响整体性能。\n因此，为避免影响注意力部分的计算速度，我们可以只分配一小部分SM用于分发+MoE+合并。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Additionally, to enhance throughput and hide the overhead of all-to-all communication, we are also exploring processing two micro-batches with similar computational workloads simultaneously in the decoding stage.",
+     "target": "此外，为提升吞吐量并隐藏全对全通信的开销，我们还在探索在解码阶段同时处理两个计算负载相近的微批次。",
+     "from": 0,
+     "to": 212,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.1047,
+       "x1": 0.8832,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.1208,
+       "x1": 0.881,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1351,
+       "x1": 0.4254,
+       "y1": 0.1499
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Unlike prefilling, attention consumes a larger portion of time in the decoding stage.",
+     "target": "与预填充不同，注意力在解码阶段占据更大比例的时间。",
+     "from": 213,
+     "to": 298,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.4337,
+       "y0": 0.1351,
+       "x1": 0.8809,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1512,
+       "x1": 0.373,
+       "y1": 0.166
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Therefore, we overlap the attention of one micro-batch with the dispatch+MoE+combine of another.",
+     "target": "因此，我们将一个微批次的注意力与另一个微批次的分发+MoE+合并进行重叠。",
+     "from": 299,
+     "to": 395,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.3814,
+       "y0": 0.1512,
+       "x1": 0.8809,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1673,
+       "x1": 0.4417,
+       "y1": 0.1821
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In the decoding stage, the batch size per expert is relatively small (usually within 256 tokens), and the bottleneck is memory access rather than computation.",
+     "target": "在解码阶段，每个专家的批大小相对较小（通常在256个token以内），瓶颈在于内存访问而非计算。",
+     "from": 396,
+     "to": 554,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.4507,
+       "y0": 0.1673,
+       "x1": 0.881,
+       "y1": 0.1821
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1852,
+       "x1": 0.8813,
+       "y1": 0.1981
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1995,
+       "x1": 0.2646,
+       "y1": 0.2142
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Since the MoE part only needs to load the parameters of one expert, the memory access overhead is minimal, so using fewer SMs will not significantly affect the overall performance.",
+     "target": "由于MoE部分只需加载一个专家的参数，内存访问开销极小，因此使用较少的SM不会显著影响整体性能。",
+     "from": 555,
+     "to": 735,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.2731,
+       "y0": 0.1995,
+       "x1": 0.881,
+       "y1": 0.2142
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2174,
+       "x1": 0.8809,
+       "y1": 0.2303
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.2317,
+       "x1": 0.2202,
+       "y1": 0.2464
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Therefore, to avoid impacting the computation speed of the attention part, we can allocate only a small portion of SMs to dispatch+MoE+combine .",
+     "target": "因此，为避免影响注意力部分的计算速度，我们可以只分配一小部分SM用于分发+MoE+合并。",
+     "from": 736,
+     "to": 880,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.2286,
+       "y0": 0.2317,
+       "x1": 0.8809,
+       "y1": 0.2464
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2478,
+       "x1": 0.6826,
+       "y1": 0.2625
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "heading",
+   "col": -1,
+   "order": 1,
+   "line_from": 10,
+   "line_to": 10,
+   "char_start": 881,
+   "char_end": 916,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2887,
+    "x1": 0.4362,
+    "y1": 0.3017
+   },
+   "size": 10.9,
+   "source": "3.5. Suggestions on Hardware Design",
+   "target": "3.5.\n硬件设计建议",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.5.",
+     "target": "3.5.",
+     "from": 0,
+     "to": 4,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2887,
+       "x1": 0.1553,
+       "y1": 0.3017
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Suggestions on Hardware Design",
+     "target": "硬件设计建议",
+     "from": 5,
+     "to": 35,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.1643,
+       "y0": 0.2887,
+       "x1": 0.4362,
+       "y1": 0.3017
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 11,
+   "line_to": 12,
+   "char_start": 917,
+   "char_end": 1077,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.3154,
+    "x1": 0.881,
+    "y1": 0.3445
+   },
+   "size": 10.9,
+   "source": "Based on our implementation of the all-to-all communication and FP8 training scheme, we propose the following suggestions on chip design to AI hardware vendors.",
+   "target": "基于我们对全对全通信和FP8训练方案的实现，我们向AI硬件厂商提出以下芯片设计建议。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Based on our implementation of the all-to-all communication and FP8 training scheme, we propose the following suggestions on chip design to AI hardware vendors.",
+     "target": "基于我们对全对全通信和FP8训练方案的实现，我们向AI硬件厂商提出以下芯片设计建议。",
+     "from": 0,
+     "to": 160,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3154,
+       "x1": 0.881,
+       "y1": 0.3284
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3315,
+       "x1": 0.7238,
+       "y1": 0.3445
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 13,
+   "line_to": 13,
+   "char_start": 1078,
+   "char_end": 1107,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3675,
+    "x1": 0.3879,
+    "y1": 0.3804
+   },
+   "size": 10.9,
+   "source": "3.5.1. Communication Hardware",
+   "target": "3.5.1.\n通信硬件",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.5.1.",
+     "target": "3.5.1.",
+     "from": 0,
+     "to": 6,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3675,
+       "x1": 0.1746,
+       "y1": 0.3804
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Communication Hardware",
+     "target": "通信硬件",
+     "from": 7,
+     "to": 29,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1839,
+       "y0": 0.3675,
+       "x1": 0.3879,
+       "y1": 0.3804
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 14,
+   "line_to": 20,
+   "char_start": 1108,
+   "char_end": 1691,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3943,
+    "x1": 0.8832,
+    "y1": 0.5038
+   },
+   "size": 10.9,
+   "source": "In DeepSeek-V3, we implement the overlap between computation and communication to hide the communication latency during computation. This significantly reduces the dependency on communication bandwidth compared to serial computation and communication. However, the current communication implementation relies on expensive SMs (e.g., we allocate 20 out of the 132 SMs available in the H800 GPU for this purpose), which will limit the computational throughput. Moreover, using SMs for communication results in significant inefficiencies, as tensor cores remain entirely under-utilized.",
+   "target": "在DeepSeek-V3中，我们实现了计算与通信的重叠，以在计算过程中隐藏通信延迟。\n与串行计算和通信相比，这显著降低了对通信带宽的依赖。\n然而，当前的通信实现依赖于昂贵的SM（例如\n，我们从H800 GPU可用的132个SM中分配20个用于此目的），这将限制计算吞吐量。\n此外，使用SM进行通信会导致显著的效率低下，因为张量核心（tensor core）始终完全未被充分利用。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In DeepSeek-V3, we implement the overlap between computation and communication to hide the communication latency during computation.",
+     "target": "在DeepSeek-V3中，我们实现了计算与通信的重叠，以在计算过程中隐藏通信延迟。",
+     "from": 0,
+     "to": 132,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3943,
+       "x1": 0.881,
+       "y1": 0.4073
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4104,
+       "x1": 0.5135,
+       "y1": 0.4234
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This significantly reduces the dependency on communication bandwidth compared to serial computation and communication.",
+     "target": "与串行计算和通信相比，这显著降低了对通信带宽的依赖。",
+     "from": 133,
+     "to": 251,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.5223,
+       "y0": 0.4104,
+       "x1": 0.8817,
+       "y1": 0.4234
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4265,
+       "x1": 0.8023,
+       "y1": 0.4394
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "However, the current communication implementation relies on expensive SMs (e.g.",
+     "target": "然而，当前的通信实现依赖于昂贵的SM（例如",
+     "from": 252,
+     "to": 331,
+     "line_from": 16,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.8113,
+       "y0": 0.4265,
+       "x1": 0.8832,
+       "y1": 0.4394
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4426,
+       "x1": 0.6925,
+       "y1": 0.4555
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", we allocate 20 out of the 132 SMs available in the H800 GPU for this purpose), which will limit the computational throughput.",
+     "target": "，我们从H800 GPU可用的132个SM中分配20个用于此目的），这将限制计算吞吐量。",
+     "from": 331,
+     "to": 458,
+     "line_from": 17,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.6925,
+       "y0": 0.4426,
+       "x1": 0.881,
+       "y1": 0.4555
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4587,
+       "x1": 0.881,
+       "y1": 0.4716
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4748,
+       "x1": 0.2111,
+       "y1": 0.4877
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Moreover, using SMs for communication results in significant inefficiencies, as tensor cores remain entirely under-utilized.",
+     "target": "此外，使用SM进行通信会导致显著的效率低下，因为张量核心（tensor core）始终完全未被充分利用。",
+     "from": 459,
+     "to": 583,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.2195,
+       "y0": 0.4748,
+       "x1": 0.881,
+       "y1": 0.4877
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4909,
+       "x1": 0.4698,
+       "y1": 0.5038
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 21,
+   "line_to": 23,
+   "char_start": 1692,
+   "char_end": 1938,
+   "rect": {
+    "x0": 0.1446,
+    "y0": 0.515,
+    "x1": 0.881,
+    "y1": 0.5682
+   },
+   "size": 10.9,
+   "source": "Currently, the SMs primarily perform the following tasks for all-to-all communication: • Forwarding data between the IB (InfiniBand) and NVLink domain while aggregating IB traffic destined for multiple GPUs within the same node from a single GPU.",
+   "target": "目前，SM 主要为全对全通信执行以下任务：• 在 IB（InfiniBand）与 NVLink 域之间转发数据，同时将来自单个 GPU、目的地为同一节点内多个 GPU 的 IB 流量进行聚合。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Currently, the SMs primarily perform the following tasks for all-to-all communication: • Forwarding data between the IB (InfiniBand) and NVLink domain while aggregating IB traffic destined for multiple GPUs within the same node from a single GPU.",
+     "target": "目前，SM 主要为全对全通信执行以下任务：• 在 IB（InfiniBand）与 NVLink 域之间转发数据，同时将来自单个 GPU、目的地为同一节点内多个 GPU 的 IB 流量进行聚合。",
+     "from": 0,
+     "to": 246,
+     "line_from": 21,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.515,
+       "x1": 0.8459,
+       "y1": 0.528
+      },
+      {
+       "x0": 0.1446,
+       "y0": 0.5389,
+       "x1": 0.881,
+       "y1": 0.5521
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.5552,
+       "x1": 0.7779,
+       "y1": 0.5682
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 24,
+   "line_to": 25,
+   "char_start": 1939,
+   "char_end": 2039,
+   "rect": {
+    "x0": 0.1446,
+    "y0": 0.5711,
+    "x1": 0.884,
+    "y1": 0.6004
+   },
+   "size": 10.9,
+   "source": "• Transporting data between RDMA buffers (registered GPU memory regions) and input/output buffers.",
+   "target": "• 在 RDMA 缓冲区（已注册的 GPU 内存区域）与输入/输出缓冲区之间传输数据。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Transporting data between RDMA buffers (registered GPU memory regions) and input/output buffers.",
+     "target": "• 在 RDMA 缓冲区（已注册的 GPU 内存区域）与输入/输出缓冲区之间传输数据。",
+     "from": 0,
+     "to": 98,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.5711,
+       "x1": 0.884,
+       "y1": 0.5843
+      },
+      {
+       "x0": 0.1643,
+       "y0": 0.5874,
+       "x1": 0.3245,
+       "y1": 0.6004
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 26,
+   "line_to": 28,
+   "char_start": 2040,
+   "char_end": 2217,
+   "rect": {
+    "x0": 0.1446,
+    "y0": 0.6017,
+    "x1": 0.8809,
+    "y1": 0.6487
+   },
+   "size": 10.9,
+   "source": "• Executing reduce operations for all-to-all combine. • Managing fine-grained memory layout during chunked data transferring to multiple experts across the IB and NVLink domain.",
+   "target": "• 为全对全组合（all-to-all combine）执行归约操作。\n• 在跨 IB 与 NVLink 域向多个专家分块传输数据的过程中，管理细粒度内存布局。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Executing reduce operations for all-to-all combine.",
+     "target": "• 为全对全组合（all-to-all combine）执行归约操作。",
+     "from": 0,
+     "to": 53,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.6017,
+       "x1": 0.6301,
+       "y1": 0.6165
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "• Managing fine-grained memory layout during chunked data transferring to multiple experts across the IB and NVLink domain.",
+     "target": "• 在跨 IB 与 NVLink 域向多个专家分块传输数据的过程中，管理细粒度内存布局。",
+     "from": 54,
+     "to": 177,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.6194,
+       "x1": 0.8809,
+       "y1": 0.6326
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.6357,
+       "x1": 0.5079,
+       "y1": 0.6487
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 29,
+   "line_to": 36,
+   "char_start": 2218,
+   "char_end": 2869,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.6599,
+    "x1": 0.8832,
+    "y1": 0.7855
+   },
+   "size": 10.9,
+   "source": "We aspire to see future vendors developing hardware that offloads these communication tasks from the valuable computation unit SM, serving as a GPU co-processor or a network co-processor like NVIDIA SHARP Graham et al. (2016). Furthermore, to reduce application programming complexity, we aim for this hardware to unify the IB (scale-out) and NVLink (scale-up) networks from the perspective of the computation units. With this unified interface, computation units can easily accomplish operations such as read , write , multicast , and reduce across the entire IB-NVLink-unified domain via submitting communication requests based on simple primitives.",
+   "target": "我们希望未来厂商能开发出将上述通信任务从宝贵的计算单元 SM 上卸载的硬件，作为 GPU 协处理器或类似 NVIDIA SHARP 的网络协处理器（Graham et al. (2016)）。\n此外，为降低应用编程复杂度，我们希望该硬件能从计算单元的视角统一 IB（横向扩展）与 NVLink（纵向扩展）网络。\n借助这一统一接口，计算单元只需基于简单原语提交通信请求，即可轻松在整个 IB-NVLink 统一域内完成读、写、组播和归约等操作。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We aspire to see future vendors developing hardware that offloads these communication tasks from the valuable computation unit SM, serving as a GPU co-processor or a network co-processor like NVIDIA SHARP Graham et al. (2016).",
+     "target": "我们希望未来厂商能开发出将上述通信任务从宝贵的计算单元 SM 上卸载的硬件，作为 GPU 协处理器或类似 NVIDIA SHARP 的网络协处理器（Graham et al. (2016)）。",
+     "from": 0,
+     "to": 226,
+     "line_from": 29,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.6599,
+       "x1": 0.881,
+       "y1": 0.6728
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6759,
+       "x1": 0.8815,
+       "y1": 0.6889
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.692,
+       "x1": 0.5744,
+       "y1": 0.705
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Furthermore, to reduce application programming complexity, we aim for this hardware to unify the IB (scale-out) and NVLink (scale-up) networks from the perspective of the computation units.",
+     "target": "此外，为降低应用编程复杂度，我们希望该硬件能从计算单元的视角统一 IB（横向扩展）与 NVLink（纵向扩展）网络。",
+     "from": 227,
+     "to": 416,
+     "line_from": 31,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.5832,
+       "y0": 0.692,
+       "x1": 0.881,
+       "y1": 0.705
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.7081,
+       "x1": 0.8815,
+       "y1": 0.7211
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.7242,
+       "x1": 0.6497,
+       "y1": 0.7372
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "With this unified interface, computation units can easily accomplish operations such as read , write , multicast , and reduce across the entire IB-NVLink-unified domain via submitting communication requests based on simple primitives.",
+     "target": "借助这一统一接口，计算单元只需基于简单原语提交通信请求，即可轻松在整个 IB-NVLink 统一域内完成读、写、组播和归约等操作。",
+     "from": 417,
+     "to": 651,
+     "line_from": 33,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.6578,
+       "y0": 0.7242,
+       "x1": 0.8832,
+       "y1": 0.7372
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7385,
+       "x1": 0.881,
+       "y1": 0.7533
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7546,
+       "x1": 0.881,
+       "y1": 0.7694
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7725,
+       "x1": 0.3428,
+       "y1": 0.7855
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "heading",
+   "col": -1,
+   "order": 9,
+   "line_from": 37,
+   "line_to": 37,
+   "char_start": 2870,
+   "char_end": 2893,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8085,
+    "x1": 0.3298,
+    "y1": 0.8214
+   },
+   "size": 10.9,
+   "source": "3.5.2. Compute Hardware",
+   "target": "3.5.2.\n计算硬件",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.5.2.",
+     "target": "3.5.2.",
+     "from": 0,
+     "to": 6,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8085,
+       "x1": 0.174,
+       "y1": 0.8214
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Compute Hardware",
+     "target": "计算硬件",
+     "from": 7,
+     "to": 23,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1832,
+       "y0": 0.8085,
+       "x1": 0.3298,
+       "y1": 0.8214
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 38,
+   "line_to": 41,
+   "char_start": 2894,
+   "char_end": 3252,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8351,
+    "x1": 0.884,
+    "y1": 0.8965
+   },
+   "size": 10.9,
+   "source": "Higher FP8 GEMM Accumulation Precision in Tensor Cores. In the current Tensor Core implementation of the NVIDIA Hopper architecture, FP8 GEMM suffers from limited accumulation precision. After aligning 32 mantissa products by right-shifting based on the maximum exponent, the Tensor Core only uses the highest 14 bits of each mantissa product for addition,",
+   "target": "Tensor Core 中更高的 FP8 GEMM 累加精度。\n在 NVIDIA Hopper 架构当前的 Tensor Core 实现中，FP8 GEMM 受限于有限的累加精度。\n在根据最大指数对 32 个尾数乘积进行右移对齐后，Tensor Core 仅使用每个尾数乘积的最高 14 位进行加法运算，",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Higher FP8 GEMM Accumulation Precision in Tensor Cores.",
+     "target": "Tensor Core 中更高的 FP8 GEMM 累加精度。",
+     "from": 0,
+     "to": 55,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8351,
+       "x1": 0.6301,
+       "y1": 0.8483
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In the current Tensor Core implementation of the NVIDIA Hopper architecture, FP8 GEMM suffers from limited accumulation precision.",
+     "target": "在 NVIDIA Hopper 架构当前的 Tensor Core 实现中，FP8 GEMM 受限于有限的累加精度。",
+     "from": 56,
+     "to": 186,
+     "line_from": 38,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.6394,
+       "y0": 0.8351,
+       "x1": 0.881,
+       "y1": 0.8483
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8514,
+       "x1": 0.884,
+       "y1": 0.8644
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8675,
+       "x1": 0.246,
+       "y1": 0.8805
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "After aligning 32 mantissa products by right-shifting based on the maximum exponent, the Tensor Core only uses the highest 14 bits of each mantissa product for addition,",
+     "target": "在根据最大指数对 32 个尾数乘积进行右移对齐后，Tensor Core 仅使用每个尾数乘积的最高 14 位进行加法运算，",
+     "from": 187,
+     "to": 356,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.2545,
+       "y0": 0.8675,
+       "x1": 0.881,
+       "y1": 0.8805
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8836,
+       "x1": 0.8832,
+       "y1": 0.8965
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 11,
+  "translated": 11,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 28,
+  "sentences_translated": 28,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zjnote 是什么：总体架构与数据流</title>
+<style>
+  :root{
+    --pri:#2563eb; --pri-d:#1d4ed8; --pri-l:#eff6ff;
+    --ok:#0f766e; --ok-l:#ecfdf5;
+    --warn:#b45309; --warn-l:#fffbeb;
+    --ink:#1f2937; --ink2:#374151; --muted:#6b7280; --faint:#9ca3af;
+    --line:#e5e7eb; --line2:#d1d5db;
+    --bg:#fff; --panel:#f8fafc; --panel2:#f3f4f6;
+    --mono:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,"Liberation Mono",monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    --shadow:0 1px 2px rgba(15,23,42,.06),0 4px 16px rgba(15,23,42,.05);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:var(--sans); font-size:16px; line-height:1.75;
+    -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  }
+  a{color:var(--pri); text-decoration:none}
+  a:hover{text-decoration:underline}
+  code{font-family:var(--mono); font-size:.86em}
+  :not(pre)>code{
+    background:var(--panel2); border:1px solid var(--line);
+    border-radius:4px; padding:.1em .38em; color:#0f172a; word-break:break-word;
+  }
+  pre{
+    background:var(--panel); border:1px solid var(--line); border-radius:8px;
+    padding:14px 16px; overflow-x:auto; font-family:var(--mono); font-size:13px; line-height:1.6;
+  }
+  /* ---------- 骨架 ---------- */
+  .wrap{max-width:1180px; margin:0 auto; padding:0 20px}
+  header.hero{
+    background:linear-gradient(160deg,#f8fbff 0%,#eef4ff 55%,#ecfdf5 100%);
+    border-bottom:1px solid var(--line); padding:44px 0 34px;
+  }
+  .hero h1{font-size:34px; line-height:1.3; margin:0 0 10px; letter-spacing:.2px}
+  .hero .sub{color:var(--ink2); font-size:17px; max-width:52em; margin:0}
+  .badges{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
+  .badge{
+    font-size:12.5px; padding:4px 10px; border-radius:999px;
+    background:#fff; border:1px solid var(--line2); color:var(--ink2);
+  }
+  .badge.b{background:var(--pri-l); border-color:#bfdbfe; color:var(--pri-d)}
+  .badge.g{background:var(--ok-l); border-color:#99f6e4; color:var(--ok)}
+  .badge.o{background:var(--warn-l); border-color:#fde68a; color:var(--warn)}
+  nav.toc{
+    position:sticky; top:0; z-index:40; background:rgba(255,255,255,.95);
+    backdrop-filter:saturate(1.3) blur(8px); border-bottom:1px solid var(--line);
+  }
+  nav.toc ol{display:flex; flex-wrap:wrap; gap:4px 16px; margin:0; padding:10px 20px;
+    max-width:1180px; margin:0 auto; list-style:none; font-size:13.5px}
+  nav.toc a{color:var(--ink2)}
+  nav.toc a:hover{color:var(--pri-d)}
+  main{padding:34px 0 70px}
+  section{margin:0 0 46px; scroll-margin-top:64px}
+  h2{font-size:24px; margin:0 0 14px; padding-bottom:8px; border-bottom:2px solid var(--panel2)}
+  h2 .num{color:var(--pri); font-family:var(--mono); font-size:18px; margin-right:8px}
+  h3{font-size:17.5px; margin:24px 0 8px; color:#111827}
+  p{margin:10px 0}
+  .lead{font-size:16.5px; color:var(--ink2)}
+  ul,ol{padding-left:1.35em; margin:10px 0}
+  li{margin:5px 0}
+  /* ---------- 组件 ---------- */
+  .card{background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; box-shadow:var(--shadow)}
+  .grid{display:grid; gap:14px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .kv{margin:8px 0}
+  .kv b{display:inline-block; min-width:6.2em}
+  .tblwrap{overflow-x:auto; border:1px solid var(--line); border-radius:10px; margin:14px 0}
+  table{border-collapse:collapse; width:100%; min-width:560px; font-size:14.5px}
+  th,td{padding:9px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+  thead th{background:var(--panel); font-weight:600; color:var(--ink); white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  td code{white-space:nowrap}
+  .tag{display:inline-block; font-size:11.5px; padding:1px 7px; border-radius:5px; margin-right:4px;
+       border:1px solid var(--line2); color:var(--muted); background:#fff}
+  .tag.g{background:var(--ok-l); border-color:#99f6e4; color:var(--ok)}
+  .tag.o{background:var(--warn-l); border-color:#fde68a; color:var(--warn)}
+  .tag.r{background:#fef2f2; border-color:#fecaca; color:#b91c1c}
+  .note{border-left:4px solid var(--pri); background:var(--pri-l); border-radius:0 8px 8px 0; padding:12px 16px; margin:14px 0}
+  .warnbox{border-left:4px solid var(--warn); background:var(--warn-l); border-radius:0 8px 8px 0; padding:12px 16px; margin:14px 0}
+  .okbox{border-left:4px solid var(--ok); background:var(--ok-l); border-radius:0 8px 8px 0; padding:12px 16px; margin:14px 0}
+  .fig{margin:18px 0; border:1px solid var(--line); border-radius:10px; background:var(--panel); padding:10px}
+  .fig svg{display:block; width:100%; height:auto}
+  .fig figcaption{font-size:12.8px; color:var(--muted); padding:6px 6px 2px}
+  .two{display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  footer{border-top:1px solid var(--line); background:var(--panel); padding:22px 0; color:var(--muted); font-size:13px}
+  @media (max-width:520px){
+    body{font-size:15.5px}
+    .hero h1{font-size:26px}
+    nav.toc ol{font-size:12.5px; gap:2px 12px}
+    h2{font-size:21px}
+    .lead{font-size:15.5px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>zjnote 是什么：总体架构与数据流</h1>
+    <p class="sub">
+      一个<b>本地优先</b>的科研阅读与问答工作台。它把硬盘上的一堆 PDF，变成一条可检索、可核验、可版本化的
+      科研写作流水线；数据不离开你的机器，文件是唯一真源。
+    </p>
+    <div class="badges">
+      <span class="badge b">Python + FastAPI，单机单进程</span>
+      <span class="badge b">前端原生 ESM，无构建链</span>
+      <span class="badge g">AGPL-3.0-or-later（组合分发；原代码 MIT）</span>
+      <span class="badge b">v1.53.11 · 127 页 · 25 图页 · 1,437 条图内文字</span>
+      <span class="badge o">质量与验收：全量 pytest / 离线全链路 42/42 / Windows PASS / 全库 A/B（见 docs/ 验收记录）</span>
+      <span class="badge g">只监听 127.0.0.1</span>
+      <span class="badge o">版本以 <code>zjnote/__init__.py</code> 为准</span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc">
+  <ol>
+    <li><a href="#what">1 是什么 / 不是什么</a></li>
+    <li><a href="#flow">2 六条链路</a></li>
+    <li><a href="#layers">3 分层架构</a></li>
+    <li><a href="#truth">4 真源与派生</a></li>
+    <li><a href="#repos">5 子仓与主仓</a></li>
+    <li><a href="#privacy">6 隐私与数据主权</a></li>
+    <li><a href="#limits">7 性能与限制</a></li>
+    <li><a href="#market">8 定位摘要</a></li>
+    <li><a href="#mech">9 机制优势（六个差异）</a></li>
+    <li><a href="#start">10 第一次打开：15 分钟</a></li>
+    <li><a href="#figtext">11 图内文字与表格边界</a></li>
+    <li><a href="#license">12 许可与源码提供（L1-B）</a></li>
+    <li><a href="#more">13 继续读什么</a></li>
+  </ol>
+</nav>
+
+<main class="wrap">
+
+<!-- ============================================================ 1 -->
+<section id="what">
+  <h2><span class="num">1</span>它是什么 / 不是什么</h2>
+
+  <p class="lead">
+    一句话：<b>给"手上已有几百到几千篇 PDF、要写综述或标书、且不能把库传到别人机器上"的人，
+    一条从 PDF 到可交稿产出的本地流水线。</b>
+  </p>
+
+  <div class="two">
+    <div class="card">
+      <h3 style="margin-top:4px">它是</h3>
+      <ul>
+        <li><b>文献工作台</b>：导入、检索、阅读与翻译、笔记、问答、综述、推荐与分类，都在同一个本地库里。</li>
+        <li><b>带坐标的 RAG</b>：每条论断挂证据，证据带着 <code>(doc, page, char_start, char_end)</code>，能点回原文并框出那一段。</li>
+        <li><b>版本化的写作实体</b>：综述不是一次生成物，而是有历史版本、可 pin、可增量提案的实体。</li>
+        <li><b>文件系统优先的数据形态</b>：一切用通用格式落盘（PDF / JSON / Markdown / BibTeX）。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:4px">它不是</h3>
+      <ul>
+        <li><b>不是文献管理器</b>：文件柜的事（重命名、去重、文件夹）已经有产品做得很好，这里只是够用。</li>
+        <li><b>不是文献获取工具</b>：不内置知网/万方抓取——那是合规问题，不是功能缺口。你把它拖进来，它负责剩下的事。</li>
+        <li><b>不是云服务</b>：没有账号、没有协作、没有移动端、没有遥测。</li>
+        <li><b>不是通用聊天机器人</b>：它的价值在"一批论文之间的关系"，单篇速读是它的过剩配置。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>设计上的一个前提假设：</b>这类用户最痛的不是"生成一段漂亮的话"，而是<b>生成的每句话都能被审</b>
+    （NSFC 立项依据、系统综述、专利背景技术都要逐句核）。所以整个架构围绕"证据可定位"展开，
+    而不是围绕"回答更像人"展开。
+  </div>
+</section>
+
+<!-- ============================================================ 2 -->
+<section id="flow">
+  <h2><span class="num">2</span>六条链路：数据是怎么流起来的</h2>
+  <p class="lead">所有能力都由同一条管线派生：<b>PDF → 版面与锚点 → 检索与核验 → 阅读/问答/综述</b>。
+  下图是六条主链路与它们共享的中间产物（侧车）。</p>
+
+  <figure class="fig">
+    <svg viewBox="0 0 1140 470" role="img" aria-label="zjnote 六条链路数据流图">
+      <defs>
+        <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+        </marker>
+        <style>
+          .box{fill:#fff;stroke:#cbd5e1;stroke-width:1.4;rx:8}
+          .box2{fill:#eff6ff;stroke:#93c5fd;stroke-width:1.4;rx:8}
+          .box3{fill:#ecfdf5;stroke:#5eead4;stroke-width:1.4;rx:8}
+          .box4{fill:#fffbeb;stroke:#fcd34d;stroke-width:1.4;rx:8}
+          .t{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#1f2937}
+          .t-b{font-weight:700}
+          .t-s{fill:#6b7280}
+          .ln{stroke:#94a3b8;stroke-width:1.5;fill:none;marker-end:url(#a)}
+          .ln2{stroke:#cbd5e1;stroke-width:1.3;fill:none;stroke-dasharray:5 4;marker-end:url(#a)}
+        </style>
+      </defs>
+
+      <!-- 第一列：入口与真源 -->
+      <rect class="box2" x="14" y="26" width="178" height="66"/>
+      <text class="t t-b" x="26" y="52" font-size="14">PDF / zip / arXiv / Zotero</text>
+      <text class="t t-s" x="26" y="74" font-size="12">唯一的输入</text>
+
+      <rect class="box3" x="14" y="140" width="178" height="96"/>
+      <text class="t t-b" x="26" y="166" font-size="14">papers/ 四件套</text>
+      <text class="t" x="26" y="188" font-size="12">paper.pdf</text>
+      <text class="t" x="26" y="206" font-size="12">meta.json · note.md · ref.bib</text>
+      <text class="t t-s" x="26" y="226" font-size="12">← 唯一真源</text>
+
+      <rect class="box4" x="14" y="290" width="178" height="126"/>
+      <text class="t t-b" x="26" y="316" font-size="14">data/ 侧车</text>
+      <text class="t" x="26" y="338" font-size="12">版面块 · 译文</text>
+      <text class="t" x="26" y="356" font-size="12">图内文字 · 术语表</text>
+      <text class="t" x="26" y="374" font-size="12">推荐期次 · 缓存</text>
+      <text class="t t-s" x="26" y="396" font-size="12">可重建（花电费/模型费）</text>
+
+      <!-- 中间：核心处理层 -->
+      <rect class="box" x="248" y="26" width="200" height="80"/>
+      <text class="t t-b" x="260" y="52" font-size="14">① 导入 ingest</text>
+      <text class="t t-s" x="260" y="74" font-size="12">元数据 / 分类 / 落盘 / 建索引</text>
+
+      <rect class="box" x="248" y="132" width="200" height="80"/>
+      <text class="t t-b" x="260" y="158" font-size="14">版面 reading.layout</text>
+      <text class="t t-s" x="260" y="180" font-size="12">行 + bbox + 页内偏移 → 块</text>
+
+      <rect class="box" x="248" y="238" width="200" height="80"/>
+      <text class="t t-b" x="260" y="264" font-size="14">索引 rag.index</text>
+      <text class="t t-s" x="260" y="286" font-size="12">chunks + FTS5 + 页级锚点</text>
+
+      <rect class="box2" x="248" y="344" width="200" height="72"/>
+      <text class="t t-b" x="260" y="370" font-size="14">SQLite index.sqlite</text>
+      <text class="t t-s" x="260" y="392" font-size="12">可整体删除后重建</text>
+
+      <!-- 第三列：六条链路 -->
+      <rect class="box" x="504" y="18" width="216" height="52"/>
+      <text class="t t-b" x="516" y="40" font-size="13.5">② 检索 search</text>
+      <text class="t t-s" x="516" y="59" font-size="11.5">命中带页锚点</text>
+
+      <rect class="box" x="504" y="84" width="216" height="52"/>
+      <text class="t t-b" x="516" y="106" font-size="13.5">③ 阅读 / 翻译 / 图内文字</text>
+      <text class="t t-s" x="516" y="125" font-size="11.5">段落对照 · 图卡热区</text>
+
+      <rect class="box" x="504" y="150" width="216" height="52"/>
+      <text class="t t-b" x="516" y="172" font-size="13.5">④ 笔记 notes</text>
+      <text class="t t-s" x="516" y="191" font-size="11.5">Markdown 即正文</text>
+
+      <rect class="box" x="504" y="216" width="216" height="52"/>
+      <text class="t t-b" x="516" y="238" font-size="13.5">⑤ 问答 ask + verify</text>
+      <text class="t t-s" x="516" y="257" font-size="11.5">claim + 证据编号 + 三级置信</text>
+
+      <rect class="box" x="504" y="282" width="216" height="52"/>
+      <text class="t t-b" x="516" y="304" font-size="13.5">⑥ 综述 survey</text>
+      <text class="t t-s" x="516" y="323" font-size="11.5">切片 → 版本 → 增量提案</text>
+
+      <rect class="box" x="504" y="348" width="216" height="52"/>
+      <text class="t t-b" x="516" y="370" font-size="13.5">侧链：推荐 / 分类</text>
+      <text class="t t-s" x="516" y="389" font-size="11.5">arXiv 每日 · 学科分类</text>
+
+      <!-- 第四列：产出 -->
+      <rect class="box3" x="784" y="150" width="180" height="72"/>
+      <text class="t t-b" x="796" y="176" font-size="13.5">你的产出</text>
+      <text class="t" x="796" y="196" font-size="11.5">BibTeX / GB/T / IEEE</text>
+      <text class="t" x="796" y="212" font-size="11.5">笔记 · 综述版本 · 问答记录</text>
+
+      <rect class="box4" x="784" y="282" width="180" height="72"/>
+      <text class="t t-b" x="796" y="308" font-size="13.5">门禁与证据</text>
+      <text class="t" x="796" y="328" font-size="11.5">检索/核验/翻译/综述质量</text>
+      <text class="t" x="796" y="344" font-size="11.5">发布面 + 可复现 + 隔离</text>
+
+      <!-- 连线 -->
+      <path class="ln" d="M192,59 L244,59"/>
+      <path class="ln" d="M192,158 L244,158"/>
+      <path class="ln" d="M192,300 C214,300 214,110 244,90"/>
+      <path class="ln" d="M348,106 L348,128"/>
+      <path class="ln" d="M348,212 L348,234"/>
+      <path class="ln" d="M448,278 C470,278 470,60 500,46"/>
+      <path class="ln" d="M448,158 C486,158 470,112 500,108"/>
+      <path class="ln" d="M448,170 C486,170 470,180 500,176"/>
+      <path class="ln" d="M448,286 C486,286 470,244 500,240"/>
+      <path class="ln" d="M448,300 C486,300 470,306 500,306"/>
+      <path class="ln" d="M448,320 C486,320 470,372 500,372"/>
+      <path class="ln2" d="M448,344 L500,226"/>
+      <path class="ln" d="M720,174 C756,174 748,180 780,184"/>
+      <path class="ln" d="M720,308 C756,308 748,312 780,316"/>
+      <text class="t t-s" x="806" y="410" font-size="11.5">注：papers/ 是唯一真源；</text>
+      <text class="t t-s" x="806" y="428" font-size="11.5">SQLite 与侧车都能重建。</text>
+      <text class="t t-s" x="806" y="446" font-size="11.5">虚线 = 索引回填真源元数据。</text>
+    </svg>
+    <figcaption>图 1　六条主链路与一条侧链。共享的中间产物是「版面块（带页内偏移）」——
+      检索锚点、翻译对齐、图内文字热区、引用框选，全都基于同一份坐标。</figcaption>
+  </figure>
+
+  <h3>2.1 为什么必须"先有坐标，再谈智能"</h3>
+  <p>PDF 抽出来的是<b>行</b>，而用户要的是<b>能框住的证据</b>。所以版面层除了文字，还逐行记录归一化 bbox 与页内字符偏移，
+  再合并成块矩形：</p>
+  <pre>chunk 锚点(doc, page, char_start, char_end)
+  → 页内行区间 → 合并成矩形 → 前端按 canvas 像素换算 → 在原图上画框</pre>
+  <p>引用落地时给三级置信度：<span class="tag g">exact</span>偏移精确解出（实线框）、
+  <span class="tag o">matched</span>引文回搜命中（虚线框）、<span class="tag">page_only</span>只到页。
+  <b>"框得准不准"本身就是引用可信度的一部分</b>——这也是为什么本项目的检索走字面+锚点，而不是纯语义向量。</p>
+
+  <h3>2.2 六条链路各自的一句话</h3>
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th style="width:120px">链路</th><th>做什么</th><th style="width:250px">落盘 / 可复跑证据</th></tr></thead>
+    <tbody>
+      <tr><td>① 导入</td><td>PDF / zip / arXiv / Zotero → 元数据 → 自动学科分类 → 落 <code>papers/</code> → 建索引；坏 PDF 与缺失字段被显式登记（含 provenance 与"还缺什么"）</td><td><code>papers/&lt;domain&gt;/&lt;pid&gt;/</code>；<code>zjnote ingest health</code></td></tr>
+      <tr><td>② 检索</td><td>FTS5(trigram) + 中文 2-gram + 短查询 LIKE 兜底；命中返回页级锚点与片段</td><td><code>chunks</code> / <code>chunks_fts</code>；<code>zjnote qa retrieval</code></td></tr>
+      <tr><td>③ 阅读 / 翻译 / 图内文字</td><td>段落级对照译文；图卡区域由内置 OCR 定位 + VLM 识别/翻译，<b>原图不动、悬停出中文</b>；术语表按篇/按领域两份；25/25 demo 图页有图卡与图内文字侧车</td><td><code>data/translations/</code>、<code>data/figures/</code>、<code>data/glossary/</code></td></tr>
+      <tr><td>④ 笔记</td><td>七段式精读笔记（TL;DR / 贡献 / 方法 / 结果 / 与我的方向 / 存疑 / 可复用点）+ 手写批注；Markdown 是真源，数据库是镜像</td><td><code>note.md</code>；<code>zjnote notes sync</code></td></tr>
+      <tr><td>⑤ 问答</td><td>结构化论断 + 证据编号；证据不支持就降级或剔除；点引用跳原文并框选</td><td><code>citation_audit</code> / <code>ask_*</code> 表；<code>zjnote qa grounding</code></td></tr>
+      <tr><td>⑥ 综述</td><td>切片 → 多版本（可 pin、可 A/B）→ 章节级增量提案 → 白名单硬门（库外引用整句删除并留痕）</td><td><code>notes/surveys/</code> + <code>survey_runs</code>；<code>zjnote qa survey</code></td></tr>
+      <tr><td>侧链：推荐 / 分类</td><td>arXiv 每日推荐与领域经典（带去重窗口与画像）；自动学科分类 + 手动分类</td><td><code>data/recommend/&lt;day&gt;.json</code>；<code>zjnote recommend today</code></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- ============================================================ 3 -->
+<section id="layers">
+  <h2><span class="num">3</span>分层架构：单向依赖，越靠下越稳</h2>
+  <p class="lead">包内分层是<b>单向</b>的（L0 最底层）：上层可以调下层，下层不许反向 import 上层。
+  这条纪律也是把代码切成 9 个可独立安装子仓的前提。</p>
+
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th style="width:130px">层</th><th style="width:150px">模块</th><th>职责</th></tr></thead>
+    <tbody>
+      <tr><td>L0 配置</td><td><code>config</code> / <code>settings_store</code> / <code>webdir</code></td><td>库根与数据目录解析、provider 与预算配置、密钥引用（环境变量优先）、前端目录定位</td></tr>
+      <tr><td>L0 地基</td><td><code>core</code></td><td>唯一写入口：原子写文件、SQLite 连接与迁移、可重建表清单、缓存登记表、引用渲染</td></tr>
+      <tr><td>L1 适配</td><td><code>llm</code></td><td>provider 路由、内容寻址缓存、预算守卫、熔断、惰性构造</td></tr>
+      <tr><td>L2 入库</td><td><code>ingest</code></td><td>PDF / arXiv / Zotero 导入、元数据、学科分类、目录迁移、笔记生成</td></tr>
+      <tr><td>L2 检索</td><td><code>rag</code></td><td>索引构建、检索、问答编排、引用核验</td></tr>
+      <tr><td>L3 阅读</td><td><code>reading</code></td><td>版面块、定位、翻译、图内文字、术语表、渲染——最厚的一层</td></tr>
+      <tr><td>L3 笔记</td><td><code>notes</code></td><td>摘录/笔记的读写与 Markdown 双向同步</td></tr>
+      <tr><td>L4 综述</td><td><code>survey</code></td><td>切片、大纲、编译、版本、增量提案、重构建议</td></tr>
+      <tr><td>L4 推荐</td><td><code>recommend</code></td><td>兴趣画像、抓取、排序、领域经典</td></tr>
+      <tr><td>L5 门禁</td><td><code>qa</code></td><td>结构门 + 活体门 + 发布门 + 一条命令编排（<code>qa accept</code>）</td></tr>
+      <tr><td>L5 接口</td><td><code>api</code></td><td>FastAPI 路由与后台任务系统——唯一的 HTTP 面</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="two">
+    <div class="card">
+      <h4 style="margin-top:2px">进程模型：一个进程，两种并发</h4>
+      <p>HTTP 侧是 uvicorn 单进程；长任务侧是进程内线程池（<b>同时只跑少量后台任务</b>，其余排队；上限见 <code>zjnote/api/jobs.py</code>）。
+      没有 Celery / Redis / 消息队列——因为只有一台机器、一个用户。</p>
+      <p>代价是"重启即失联"，所以任务状态必须落库；启动时把上次没跑完的标成中断，僵死判定按"多久没进度"来算。</p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:2px">前端：没有构建链</h4>
+      <p><code>web/</code> 是原生 ESM，直接由服务静态托管；PDF.js 本地 vendor，不走 CDN。
+      所以"装完就能离线打开"，也不需要 node 工具链。</p>
+      <p>代理安装（<code>pip install</code>）时前端资产会装到 <code>&lt;prefix&gt;/share/zjnote/web</code>，
+      由 <code>webdir</code> 按安装形态定位；找不到时服务仍然起得来（API 可用），只是界面提示前端缺失。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 4 -->
+<section id="truth">
+  <h2><span class="num">4</span>真源 vs 派生：什么能删，什么删了就没了</h2>
+  <p class="lead">三条铁律：<b>文件是唯一真源</b>；<b>SQLite 与侧车可重建</b>；<b>写路径收口</b>
+  （写文件只走 <code>core/files</code> 的原子写，写库只走 <code>core/store</code> 的连接）。</p>
+
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th style="width:190px">东西</th><th style="width:120px">性质</th><th>删了会怎样</th></tr></thead>
+    <tbody>
+      <tr><td><code>papers/&lt;domain&gt;/&lt;pid&gt;/</code> 的 PDF / <code>meta.json</code> / <code>note.md</code> / <code>ref.bib</code></td><td><span class="tag g">真源</span></td><td><b>真丢</b>。这是唯一必须备份的东西（把目录拷走即可，通用格式）。</td></tr>
+      <tr><td><code>data/index.sqlite</code></td><td><span class="tag o">可重建</span></td><td>重建索引即可恢复检索与版面；<b>但"综述当前选中哪一版"与"我的分类"只在这里</b>，需人工重选。</td></tr>
+      <tr><td><code>data/translations/</code>、<code>data/glossary/</code></td><td><span class="tag o">要重建</span></td><td>删了要重新调用模型（花电费），人工修订过的译文也在里面。</td></tr>
+      <tr><td><code>data/render/</code>、<code>data/figures/</code> 裁图、<code>data/cache/</code></td><td><span class="tag g">可删</span></td><td>纯缓存，删了下一次重新算，只损失时间。</td></tr>
+      <tr><td><code>notes/surveys/</code>（正文与历史版本）</td><td><span class="tag o">成稿</span></td><td>这是产出不是缓存，<b>要备份</b>。</td></tr>
+      <tr><td>手写笔记（<code>note.md</code> 锚点之外）</td><td><span class="tag g">真源</span></td><td>程序只重写锚点之间的内容，锚点外是人写的，没有第二份。</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>4.1 侧车为什么必须带签名或版本常量</h3>
+  <p>侧车是"预计算结果"，最大的风险不是算错，而是<b>算法改了还用旧结果</b>。所以每类侧车都带一个版本常量或签名
+  （版面块、索引页版面、图内文字、裁图规则、图卡评分、LLM 缓存键、译文 sidecar 各有自己的）。
+  纪律是：<b>改算法必须 +1</b>，否则全库会命中旧结果——界面上的表现就是"我明明改了，怎么还是老样子"。
+  具体常量与定义位置以源码为准（<code>zjnote/reading/layout.py</code>、<code>zjnote/rag/index.py</code>、
+  <code>zjnote/llm/cache.py</code> 等）。</p>
+
+  <div class="warnbox">
+    <b>一条容量提示：</b>占空间最多的是页面渲染缓存（PNG）和图卡裁图，它们<b>随时可删</b>；
+    真正需要备份的只有 <code>papers/</code> 与 <code>notes/surveys/</code>。
+    清理顺序建议（代价从低到高）：渲染缓存 → 旧门禁证据 → LLM 缓存 → 译文与术语表。
+  </div>
+</section>
+
+<!-- ============================================================ 5 -->
+<section id="repos">
+  <h2><span class="num">5</span>9 个可独立安装的子仓与主仓的关系</h2>
+  <p class="lead">主仓是<b>唯一真源</b>；<code>opensource/</code> 下的生成器按 <code>repos.yml</code>
+  把指定模块派生为 9 个可 <code>pip install</code> 的独立仓（<code>labs-*</code>），并保持主仓行为零变化。</p>
+
+  <figure class="fig">
+    <svg viewBox="0 0 1120 330" role="img" aria-label="主仓与 9 个子仓关系图">
+      <defs>
+        <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+        </marker>
+        <style>
+          .mb{fill:#eff6ff;stroke:#93c5fd;stroke-width:1.5;rx:9}
+          .sb{fill:#fff;stroke:#cbd5e1;stroke-width:1.4;rx:8}
+          .tb{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#1f2937}
+          .ts{fill:#6b7280}
+          .ml{stroke:#94a3b8;stroke-width:1.4;fill:none;marker-end:url(#b)}
+        </style>
+      </defs>
+      <rect class="mb" x="380" y="10" width="360" height="58"/>
+      <text class="tb" x="560" y="36" font-size="14.5" font-weight="700" text-anchor="middle">主仓 zjnote（唯一真源）</text>
+      <text class="tb ts" x="560" y="56" font-size="12" text-anchor="middle">zjnote/ 应用与库 · web/ 前端 · opensource/ 生成器</text>
+
+      <!-- 第二行 -->
+      <rect class="sb" x="16" y="132" width="176" height="48"/>
+      <text class="tb" x="104" y="155" font-size="13" text-anchor="middle">labs-core</text>
+      <text class="tb ts" x="104" y="171" font-size="11" text-anchor="middle">配置 / 存储 / 原子写</text>
+
+      <rect class="sb" x="214" y="132" width="176" height="48"/>
+      <text class="tb" x="302" y="155" font-size="13" text-anchor="middle">labs-llm</text>
+      <text class="tb ts" x="302" y="171" font-size="11" text-anchor="middle">provider / 缓存 / 预算</text>
+
+      <rect class="sb" x="412" y="132" width="176" height="48"/>
+      <text class="tb" x="500" y="155" font-size="13" text-anchor="middle">labs-taxonomy</text>
+      <text class="tb ts" x="500" y="171" font-size="11" text-anchor="middle">学科分类树</text>
+
+      <rect class="sb" x="610" y="132" width="176" height="48"/>
+      <text class="tb" x="698" y="155" font-size="13" text-anchor="middle">labs-bibverify</text>
+      <text class="tb ts" x="698" y="171" font-size="11" text-anchor="middle">元数据核验</text>
+
+      <rect class="sb" x="808" y="132" width="176" height="48"/>
+      <text class="tb" x="896" y="155" font-size="13" text-anchor="middle">labs-reading</text>
+      <text class="tb ts" x="896" y="171" font-size="11" text-anchor="middle">版面 / 翻译 / 图内文字</text>
+
+      <!-- 第三行 -->
+      <rect class="sb" x="16" y="232" width="176" height="48"/>
+      <text class="tb" x="104" y="255" font-size="13" text-anchor="middle">labs-rag</text>
+      <text class="tb ts" x="104" y="271" font-size="11" text-anchor="middle">索引 / 检索</text>
+
+      <rect class="sb" x="214" y="232" width="176" height="48"/>
+      <text class="tb" x="302" y="255" font-size="13" text-anchor="middle">labs-ingest</text>
+      <text class="tb ts" x="302" y="271" font-size="11" text-anchor="middle">导入 / 元数据</text>
+
+      <rect class="sb" x="412" y="232" width="176" height="48"/>
+      <text class="tb" x="500" y="255" font-size="13" text-anchor="middle">labs-survey</text>
+      <text class="tb ts" x="500" y="271" font-size="11" text-anchor="middle">切片 / 版本 / 提案</text>
+
+      <rect class="sb" x="610" y="232" width="176" height="48"/>
+      <text class="tb" x="698" y="255" font-size="13" text-anchor="middle">labs-recommend</text>
+      <text class="tb ts" x="698" y="271" font-size="11" text-anchor="middle">推荐 / 领域经典</text>
+
+      <rect class="sb" x="808" y="232" width="176" height="48"/>
+      <text class="tb" x="896" y="255" font-size="13" text-anchor="middle">主仓自己 = app</text>
+      <text class="tb ts" x="896" y="271" font-size="11" text-anchor="middle">api + web + qa（不派生）</text>
+
+      <!-- 连线 -->
+      <path class="ml" d="M470,68 L104,128"/>
+      <path class="ml" d="M510,68 L302,128"/>
+      <path class="ml" d="M545,68 L500,128"/>
+      <path class="ml" d="M580,68 L698,128"/>
+      <path class="ml" d="M640,68 L896,128"/>
+      <path class="ml" d="M430,68 L104,228"/>
+      <path class="ml" d="M470,68 L302,228"/>
+      <path class="ml" d="M520,68 L500,228"/>
+      <path class="ml" d="M600,68 L698,228"/>
+
+      <text class="tb ts" x="560" y="312" font-size="11.5" text-anchor="middle">每个子仓：独立 pyproject / LICENSE / NOTICE / 测试 / 契约文档 + .generated.json（记录源 commit 与逐文件 sha256）</text>
+    </svg>
+    <figcaption>图 2　主仓派生 9 个子仓。子仓是<b>派生物</b>，不是手写代码：改主仓 → 重跑生成器 → 校验无漂移。
+      门禁（<code>qa/*</code>）不随子仓发布；<code>api + web + qa</code> 就是主仓本身，不做第 10 个仓。</figcaption>
+  </figure>
+
+  <h3>5.1 为什么是这 9 个（而不是更多）</h3>
+  <p>拆分依据是实测的<b>强连通块</b>，不是"看起来该拆"。例如版面与图卡互相依赖、翻译与术语表互相依赖，
+  硬拆只能靠改代码（数千处 import），与本项目"主仓行为零变化"的约束冲突，收益也最低。
+  哪些拆得动、哪些拆不动，在 <code>opensource/README.md</code>（仓库内，不随离线包） 里有逐条实测理由。</p>
+
+  <h3>5.2 三道门证明"子仓真的独立"</h3>
+  <div class="grid">
+    <div class="card">
+      <b>① 生成期静态门</b>
+      <p style="margin:6px 0 0">依赖声明必须与真实 import 完全一致（多写=虚报，少写=漏包）；跨层引用必须写明理由；
+      不得残留任何主仓 import。</p>
+    </div>
+    <div class="card">
+      <b>② 独立环境验收</b>
+      <p style="margin:6px 0 0">每个仓在干净 venv 里离线安装 → 导入成功且主仓不可见 → 自检 → 跑契约测试。</p>
+    </div>
+    <div class="card">
+      <b>③ 主仓零改动证明</b>
+      <p style="margin:6px 0 0">生成器只读主仓；主仓测试、九类快照、行为指纹必须与基线逐字相同。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 6 -->
+<section id="privacy">
+  <h2><span class="num">6</span>隐私与数据主权</h2>
+
+  <div class="two">
+    <div class="card">
+      <h4 style="margin-top:2px">入口朝内，出口朝外</h4>
+      <ul>
+        <li>HTTP 只监听 <code>127.0.0.1</code>，<b>没有任何鉴权</b>——所以请不要把它暴露到公网；
+        需要远程访问请自建反向代理与鉴权。</li>
+        <li>没有账号体系、没有云端存储、没有遥测、没有埋点。</li>
+        <li>会主动联网的只有：<b>你配置的模型服务</b>，以及可选的 arXiv / Crossref / OpenAlex 元数据查询。</li>
+        <li>密钥只从环境变量或库根下的 <code>secrets.json</code>（已被 <code>.gitignore</code> 排除）读取，页面上只显示掩码。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:2px">数据主权意味着"能带走"</h4>
+      <ul>
+        <li>论文目录是通用格式（PDF + JSON + Markdown + BibTeX），拷到别的机器可以继续用，不依赖本软件。</li>
+        <li>引用可导出 BibTeX / GB/T 7714 / IEEE 等风格。</li>
+        <li>换模型不换数据：provider 是配置，不是代码里的硬绑定。</li>
+        <li>仓库本身<b>不包含</b>任何论文语料或用户笔记；数据目录一律被忽略。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>一句话总结：</b>这个软件默认假设"你的库是私密的、机器是可信的、网络是不可信的"。
+    它的安全边界不是防火墙，而是<b>不监听外部 + 不主动外传</b>。
+  </div>
+</section>
+
+<!-- ============================================================ 7 -->
+<section id="limits">
+  <h2><span class="num">7</span>性能特征与已知限制</h2>
+
+  <h3>7.1 性能特征（机制层面，数字请以本机实测为准）</h3>
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th style="width:180px">环节</th><th>机制</th><th style="width:230px">怎么看当前数字</th></tr></thead>
+    <tbody>
+      <tr><td>首次建索引</td><td>逐页抽版面 + 建 FTS；耗时与库规模线性相关，可断点续跑</td><td><code>zjnote index build --resume</code></td></tr>
+      <tr><td>翻页 / 阅读</td><td>页面 PNG + 版面块按页缓存；命中缓存后不再解析</td><td>阅读器诊断（<code>data/logs/reader_diag.jsonl</code>）</td></tr>
+      <tr><td>翻译</td><td>内容寻址缓存（键含 prompt 版本与术语表哈希）；翻译类任务关思考</td><td><code>zjnote cache stats</code></td></tr>
+      <tr><td>图内文字</td><td>识别与翻译两段式，逐区调用 VLM；热区先出、译文后到</td><td><code>zjnote figures</code> 子命令</td></tr>
+      <tr><td>长时间使用</td><td>缓存有上限登记表 + 任务边界内存卫生 + 诊断面（内存/任务/缓存）</td><td><code>GET /api/v1/doctor</code></td></tr>
+      <tr><td>退出门禁</td><td>A/A 噪声带以外的退化才算回归（防"测出来的抖动当成绩"）</td><td><code>scripts/r48_perf_baseline.py --aa</code></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>7.2 已知限制（诚实声明）</h3>
+  <ul>
+    <li><b>版式适配有边界</b>：双栏、跨栏续排、竖排标签、扫描件等复杂版式仍会有块划分误差；门禁抓的是已知类型，不等于全库完美。</li>
+    <li><b>图内文字依赖 VLM/OCR</b>：无 Key 时只能看<b>已落盘</b>译文（demo 25 页可看）；新页/重译需 Key；模型不可用或超预算时降级并说明，不伪造。</li>
+    <li><b>术语表每篇一次建模成本</b>：第一次打开一篇文档需要一次模型调用建术语表，冷启有等待。</li>
+    <li><b>模型密钥需自备</b>：无密钥时新翻译/问答/综述生成/图译重生成不可用；检索、阅读、已有译文与<b>预置图内文字（悬停）</b>、笔记不受影响；demo 127 页与 25 图页开箱可读。</li>
+    <li><b>无向量通道</b>：有术语的查询表现好，纯口语化提问的召回弱于向量方案。这是明确取舍，不打算藏。</li>
+    <li><b>单机单用户</b>：无协作、无云同步、无移动端。</li>
+    <li><b>中文文献只解决"到手之后"</b>：不内置中文数据库的获取链路。</li>
+    <li><b>许可（L1-B）</b>：PyMuPDF 随阅读器/离线包分发；<code>labs-reading</code> 与 zjnote 离线 zip/组合分发按 <b>AGPL-3.0-or-later</b>，不再宣称 MIT-only（原始代码另见 MIT）；其他独立 <code>labs-*</code> 可保持 MIT。详见第 12 节。</li>
+    <li><b>表格/公式/目录边界</b>：表格单元格/数值与公式/代码不译，错表降级为整表原样显示，公式区域保留原图，目录行成组；复杂合并表头/行跨度、公式边界、TOC 续页与少数图卡题注（OCR 占位）等仍有精度残余，逐项见验收报告的残余清单。</li>
+  </ul>
+</section>
+
+<!-- ============================================================ 8 -->
+<section id="market">
+  <h2><span class="num">8</span>定位摘要（调研时点 2026-11-21）</h2>
+  <p class="lead">
+    以下结论来自项目内一份独立调研报告（仓库内，不随离线包），
+    <b>数据时点为 2026-11-21</b>：竞品价格与产品形态以该时点为准，zjnote 自身能力以当前代码为准（已有演进）。
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <b>① 不在"通用 RAG"赛道</b>
+      <p style="margin:6px 0 0">与 AnythingLLM / RAGFlow 这类通用文档问答不是同一个用例；
+      真正的空位是「文献工作流 + AI」在<b>本地部署</b>场景下的那一块。</p>
+    </div>
+    <div class="card">
+      <b>② 补的是链路，不是文件柜</b>
+      <p style="margin:6px 0 0">文献管理器（Zotero / JabRef / Mendeley 等）把"文件管理"解决得很彻底，
+      但「检索—阅读—综述—核验」这条链几乎没人做。</p>
+    </div>
+    <div class="card">
+      <b>③ 无向量是取舍，不是致命伤</b>
+      <p style="margin:6px 0 0">"有术语"的论文检索可测指标很好；"纯口语化无术语"的中文提问明显弱于向量方案。
+      这条短板应该写在首页，而不是藏起来。</p>
+    </div>
+    <div class="card">
+      <b>④ 阻力是部署门槛与信任赤字</b>
+      <p style="margin:6px 0 0">调研时点的主要阻力不是功能，而是部署门槛与"没人用过"的信任成本。
+      其中"未开源"这一条，当前版本已经通过开源发布在解决。</p>
+    </div>
+  </div>
+
+  <h3>8.1 调研列出的五条真实劣势（节选）</h3>
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th style="width:190px">劣势</th><th>说明</th><th style="width:120px">严重度</th></tr></thead>
+    <tbody>
+      <tr><td>部署门槛</td><td>Windows 需要准备 Python 环境（离线包已在压缩这一步，但门槛仍在）</td><td><span class="tag r">阻断级</span></td></tr>
+      <tr><td>无向量通道</td><td>口语化中文提问的语义近邻召回弱</td><td><span class="tag o">功能级</span></td></tr>
+      <tr><td>生态断点</td><td>无 Zotero 双向同步、无协作、无云同步、无移动端</td><td><span class="tag o">功能级</span></td></tr>
+      <tr><td>中文文献链路</td><td>推荐与检索不覆盖中文数据库生态（合规问题，不是加个按钮）</td><td><span class="tag">场景级</span></td></tr>
+      <tr><td>信任赤字</td><td>调研时点社区为 0、无第三方审计记录；开源是唯一可行解法</td><td><span class="tag o">对陌生用户阻断</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="okbox">
+    <b>目标用户画像（调研结论）：</b>手上已有几百到几千篇 PDF、要写综述或标书、机器不能联网外传、
+    并且愿意忍受一次装环境——一个小众但极痛、且现有产品都刚好缺一块的人群。
+  </div>
+</section>
+
+<section id="mech">
+  <h2><span class="num">9</span>机制优势：六个差异（不是功能清单）</h2>
+  <p class="lead">每条都能本地复跑验证；与 README「机制优势」同源，数字由 <code>docs/facts.json</code> 校准（3 篇 / 127 页 / 25 图页 / 25 图卡 / 1,437 条图内文字（463 条中文译文 + 974 条 D70 保留，0 未译））。</p>
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th style="width:180px">机制</th><th>具体做法</th><th style="width:240px">用户可见结果</th></tr></thead>
+    <tbody>
+      <tr><td><b>坐标先行</b></td><td>块级 <code>(page, rect, char_start, char_end)</code> 贯穿版面、检索、问答、综述与点击定位</td><td>引用能打开原文并框出那一段；证据不支持就降级/剔除</td></tr>
+      <tr><td><b>图内文字 = 原图 + 悬停</b></td><td>图卡永远显示原图；VLM/OCR 只铺热区；默认不覆膜、不替换原图；纯数字刻度不进热区（D70）</td><td>静态看到原图，<b>鼠标悬停</b>看中文；图不被"翻译花"；识别不到明写未译</td></tr>
+      <tr><td><b>表格/公式/代码边界</b></td><td>公式/代码不译；纯数值/目录号不当公式；目录行成组；错表整表原样降级；公式区域保留原图</td><td>表格不再散成数字卡；真公式可回源；复杂合并表/TOC 续页/图注 OCR 有精度残余（见验收报告）</td></tr>
+      <tr><td><b>文件真源 + 签名侧车</b></td><td>论文/笔记/BibTeX 落文件；译文/图卡/术语/渲染带版本与几何签名；版本升即失效重算</td><td>删库可重建；换版不拿旧裁图配新题注；失配明确提示</td></tr>
+      <tr><td><b>版本化综述 + 白名单</b></td><td>切片多版本、增量提案、库外引用整句删除并留痕</td><td>综述可回退/对比；不编造不存在的文献</td></tr>
+      <tr><td><b>本地优先 + 显式降级</b></td><td>只监听 127.0.0.1；provider 是配置；无 Key/超预算/故障明确说明</td><td>不静默失败；无 Key 也能读 demo 译文与 25 页图内文字</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="start">
+  <h2><span class="num">10</span>第一次打开：15 分钟走通</h2>
+  <p class="lead">不装环境、不配 Key，先读、查、看悬停；再决定是否接模型。完整步骤与 README「第一次打开」一致。</p>
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th style="width:220px">你的情况</th><th>怎么启动</th><th>能用到什么</th></tr></thead>
+    <tbody>
+      <tr><td>Windows，只想看</td><td>解压离线 zip → 双击 <code>run.bat</code> → 浏览器自动打开</td><td>demo 3 篇：127 页译文、25/25 图页图内文字（悬停）、术语、检索、笔记；<b>无需 Key</b></td></tr>
+      <tr><td>WSL/Linux，想跑仓库</td><td><code>./start.sh</code> 或按 README 手动装 <code>.pylibs</code></td><td>同上 + 导入自己的 PDF；无 Key 时新翻译/问答/综述需配置</td></tr>
+      <tr><td>要 AI 新翻译/问答/综述/重生成图译</td><td>设置 → 模型来源填 Key 并测试连接（或环境变量 / <code>secrets.json</code>）</td><td>新翻译、带引用问答、综述、图卡重生成、术语建模</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>10.1 demo 看什么（每篇 3–5 分钟）</h3>
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th style="width:160px">论文</th><th>打开页</th><th>看什么 / 怎么验证</th></tr></thead>
+    <tbody>
+      <tr><td>Attention</td><td>p3、p4、p13–p15</td><td>p4 左右两个子图在同一图卡；p13–p15 词级注意力图保留原图、悬停按行成句中文；p8/p10 表格不再散成数字卡</td></tr>
+      <tr><td>Qwen</td><td>p3、p5、p59；p2；p18/p19/p37/p39</td><td>p3 根节点/图例完整；p5 雷达图/图例/轴名；p59 ReAct 图卡；目录成组；表格页可读</td></tr>
+      <tr><td>DeepSeek-V3</td><td>p1、p7、p13、p23/p28/p49–p53、p47</td><td>15 个图页全有卡；p49–p52 为 Figure 9(a)–(d) 续页、p53 为 (e)（原文误写 Figure 10，按原文保留并说明）；图内标签不再当正文/公式墙</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note"><b>看图内文字的正确方式：</b>默认只显示原图，中文在<b>悬停</b>时出现；这不是"没翻译"，而是设计初衷（D70）。无 Key 时 demo 预置图内译文首次点开即可悬停；有 Key 才做新页/重生成。<b>静态截图看不到中文不是缺陷。</b></div>
+</section>
+
+<section id="figtext">
+  <h2><span class="num">11</span>图内文字与表格边界：设计初衷与现状</h2>
+  <div class="two">
+    <div class="card">
+      <h3 style="margin-top:4px">图内文字：原图不动 + 悬停热区</h3>
+      <ul>
+        <li><b>历史决策 A（D70）</b>：图保留原图，悬停显示译文；不做默认中文覆膜/整图翻译；纯数字刻度不进热区。</li>
+        <li><b>两段式</b>：先识别/定位热区（内置 OCR 或 VLM），再翻译；失败明确标未译；不伪造。</li>
+        <li><b>25/25 demo 图页</b>：Attention 5 + Qwen 5 + DeepSeek 15；首次点击直接复用已译侧车；侧车/裁图/热区同源。</li>
+        <li><b>重生成</b>：走 zjnote 自身 <code>figure_ocr</code> 路由 + 配置 Key；不使用外部 agent 模型补数据。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:4px">表格 / 公式 / 代码：不译边界</h3>
+      <ul>
+        <li><b>表格</b>：真实表卡 + 题注/表头译文；单元格与数值保持原文；表内数值不再落成"公式（不译）"数字墙。</li>
+        <li><b>公式/代码</b>：真公式与代码不译；纯数字/表格数据/TOC 行号不算公式；不被当图卡/正文。</li>
+        <li><b>不完整表</b>：退回原样文本/明确提示（按历史 D44/D60 口径），不新增"图表裁切替代表格"的默认设计。</li>
+        <li><b>目录</b>：连续目录行成组，不再拆成几十张章节号/页码卡；阅读器保持对照/通读与全部可见块。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="note"><b>验收记录（v1.53.11）：</b>本版本在隔离验收库上重跑文献录入/索引（1,524 篇、18,295 页）、全量翻译侧车（3,594 页）与全量图内文字侧车（2,108 页）、全库分类（1,524 篇）、综述全链路与离线包全链路，并与 v1.52.0 做 18,295 页全库 A/B；视觉抽查由只读视觉子代理完成（P0=0；残余 P1 见图注题注占位项）。逐项证据、残余与结论见 <code>docs/2026-12-17-v1.53.11-全量重跑与最终验收报告.md</code> 与 <code>docs/2026-12-17-v1.53.11-设计初衷与改动要求核对表.md</code>（随包 <code>docs/</code>）。</div>
+</section>
+
+<section id="license">
+  <h2><span class="num">12</span>许可与源码提供（L1-B）</h2>
+  <p class="lead"><b>组合分发按 AGPL-3.0-or-later。</b> 不再宣称 MIT-only；原始代码仍可按 MIT 获取。</p>
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th style="width:230px">对象</th><th>许可</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>zjnote 原创代码</td><td>MIT（<code>LICENSE</code>）</td><td>可在 MIT 条款下获取；与阅读器/PyMuPDF 组合时按 AGPL 履行</td></tr>
+      <tr><td>阅读器 <code>zjnote/reading</code>、<code>labs-reading</code></td><td><b>AGPL-3.0-or-later</b></td><td>核心依赖 PyMuPDF；随仓 <code>LICENSE</code> 为 AGPL 全文</td></tr>
+      <tr><td>离线 zip / <code>pip install zjnote</code> / 含 labs-reading 的组合</td><td><b>AGPL-3.0-or-later</b></td><td>组合作品；随包附 AGPL 文本、PyMuPDF 许可、源码提供</td></tr>
+      <tr><td>其他独立 <code>labs-*</code></td><td>MIT（各自 <code>LICENSE</code>/<code>NOTICE</code>）</td><td>与 labs-reading/离线包组合时按 AGPL 组合使用</td></tr>
+      <tr><td>PyMuPDF / MuPDF</td><td>AGPL-3.0-or-later 或 Artifex 商业许可</td><td>未修改；源码见上游；商业/闭源分发需另购 Artifex 许可</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="okbox"><b>合规义务：</b>随附 AGPL 全文 + PyMuPDF 声明；提供完整对应源码（仓库/包内源码；AGPL §13 网络源码提供）；不附加额外限制。详见 <a href="../LICENSE-AGPL-3.0-or-later.txt">LICENSE-AGPL-3.0-or-later.txt</a>、<a href="../NOTICE">NOTICE</a>、<a href="../SOURCE-OFFER.md">SOURCE-OFFER.md</a>、<a href="../THIRD-PARTY-NOTICES.md">THIRD-PARTY-NOTICES.md</a>。正式公开发布前请法务复核。</div>
+</section>
+
+<section id="more">
+  <h2><span class="num">13</span>继续读什么</h2>
+  <div class="grid">
+    <div class="card">
+      <b>想上手</b>
+      <p style="margin:6px 0 0"><a href="../README.md">README.md</a> 的「第一次打开：15 分钟走通」；离线使用说明 <a href="manual/zjnote-使用说明.html">docs/manual/zjnote-使用说明.html</a>；包内 <a href="离线安装指南.md">离线安装指南</a>。</p>
+    </div>
+    <div class="card">
+      <b>想了解数据怎么流</b>
+      <p style="margin:6px 0 0">第 2–5 节即架构与数据流；仓库内另有 <code>docs/ARCHITECTURE.md</code>（内部一页纸，不随离线包）。</p>
+    </div>
+    <div class="card">
+      <b>想知道质量怎么保证</b>
+      <p style="margin:6px 0 0"><a href="../README.md">README.md</a> 的「质量门」小节；<code>zjnote qa accept --help</code>。</p>
+    </div>
+    <div class="card">
+      <b>想参与</b>
+      <p style="margin:6px 0 0">仓库根 <code>CONTRIBUTING.md</code>（分支/提交/门禁/子仓发布）与 <code>SECURITY.md</code>（不随离线包）；许可口径以本页第 12 节与 <a href="../NOTICE">NOTICE</a> 为准。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    zjnote v1.53.11 · 本地优先的科研阅读与问答工作台 ·
+    版本以 <code>zjnote/__init__.py</code> 为准 · 本页为单文件自包含（无 CDN、无外部字体、无外部脚本）·
+    机制/图内文字/许可：2026-12-17；定位调研时点：2026-11-21 · 事实单源：<code>docs/facts.json</code>
+  </div>
+</footer>
+
+</body>
+</html>

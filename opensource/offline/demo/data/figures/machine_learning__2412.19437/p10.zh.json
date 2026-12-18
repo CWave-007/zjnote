@@ -1,0 +1,1411 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 10,
+ "target": "zh",
+ "regions_sig": "54af7d8efac26899",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1151,
+    "y0": 0.083,
+    "x1": 0.8861,
+    "y1": 0.3813,
+    "reason": "caption_anchor:junk",
+    "crop_meta": {
+     "mode": "asis",
+     "reason": "caption_out",
+     "ink_keep": null,
+     "fig_rect_layout": null
+    }
+   },
+   "reason": "caption_anchor:junk",
+   "crop_meta": {
+    "mode": "asis",
+    "reason": "caption_out",
+    "ink_keep": null,
+    "fig_rect_layout": null
+   },
+   "texts": [
+    {
+     "source": "Target Tokens",
+     "target": "目标token",
+     "box": [
+      0.012,
+      0.058,
+      0.108,
+      0.086
+     ],
+     "box_page": [
+      0.1242,
+      0.1046,
+      0.1882,
+      0.1128
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "axis_title",
+     "kind": "prose"
+    },
+    {
+     "source": "t_2",
+     "target": "t_2",
+     "box": [
+      0.113,
+      0.058,
+      0.135,
+      0.086
+     ],
+     "box_page": [
+      0.2039,
+      0.103,
+      0.2185,
+      0.1147
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_3",
+     "target": "t_3",
+     "box": [
+      0.17,
+      0.058,
+      0.192,
+      0.086
+     ],
+     "box_page": [
+      0.2404,
+      0.103,
+      0.2555,
+      0.115
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_4",
+     "target": "t_4",
+     "box": [
+      0.227,
+      0.058,
+      0.249,
+      0.086
+     ],
+     "box_page": [
+      0.2774,
+      0.103,
+      0.2925,
+      0.1147
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_5",
+     "target": "t_5",
+     "box": [
+      0.284,
+      0.058,
+      0.306,
+      0.086
+     ],
+     "box_page": [
+      0.3341,
+      0.1003,
+      0.351,
+      0.1087
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "code",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "Cross-Entropy Loss",
+     "target": "交叉熵损失",
+     "box": [
+      0.108,
+      0.148,
+      0.287,
+      0.188
+     ],
+     "box_page": [
+      0.2188,
+      0.1314,
+      0.3169,
+      0.1405
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "L_{Main}",
+     "target": "L_{Main}",
+     "box": [
+      0.312,
+      0.148,
+      0.36,
+      0.188
+     ],
+     "box_page": [
+      0.3548,
+      0.1312,
+      0.3853,
+      0.1422
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "math"
+    },
+    {
+     "source": "t_3",
+     "target": "t_3",
+     "box": [
+      0.418,
+      0.058,
+      0.44,
+      0.086
+     ],
+     "box_page": [
+      0.4452,
+      0.103,
+      0.4598,
+      0.1147
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_4",
+     "target": "t_4",
+     "box": [
+      0.475,
+      0.058,
+      0.497,
+      0.086
+     ],
+     "box_page": [
+      0.4813,
+      0.103,
+      0.4963,
+      0.1147
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_5",
+     "target": "t_5",
+     "box": [
+      0.532,
+      0.058,
+      0.554,
+      0.086
+     ],
+     "box_page": [
+      0.7536,
+      0.3257,
+      0.7728,
+      0.3394
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_6",
+     "target": "t_6",
+     "box": [
+      0.589,
+      0.058,
+      0.611,
+      0.086
+     ],
+     "box_page": [
+      0.5549,
+      0.103,
+      0.5704,
+      0.1147
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "Cross-Entropy Loss",
+     "target": "交叉熵损失",
+     "box": [
+      0.418,
+      0.148,
+      0.597,
+      0.188
+     ],
+     "box_page": [
+      0.4569,
+      0.1285,
+      0.5596,
+      0.1415
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "L_{MTP}^1",
+     "target": "L_{MTP}^1",
+     "box": [
+      0.622,
+      0.148,
+      0.67,
+      0.188
+     ],
+     "box_page": [
+      0.5983,
+      0.1321,
+      0.6224,
+      0.1429
+     ],
+     "snap": "ocr-zoom",
+     "snap_ratio": 0.72,
+     "box_fit": "zoom",
+     "sentence": false,
+     "container": false,
+     "kind": "math"
+    },
+    {
+     "source": "t_4",
+     "target": "t_4",
+     "box": [
+      0.724,
+      0.058,
+      0.746,
+      0.086
+     ],
+     "box_page": [
+      0.6837,
+      0.1033,
+      0.6988,
+      0.1147
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_6",
+     "target": "t_6",
+     "box": [
+      0.838,
+      0.058,
+      0.86,
+      0.086
+     ],
+     "box_page": [
+      0.7564,
+      0.1027,
+      0.7728,
+      0.1154
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_7",
+     "target": "t_7",
+     "box": [
+      0.895,
+      0.058,
+      0.917,
+      0.086
+     ],
+     "box_page": [
+      0.8051,
+      0.1003,
+      0.8221,
+      0.1087
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "code",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "Cross-Entropy Loss",
+     "target": "交叉熵损失",
+     "box": [
+      0.724,
+      0.148,
+      0.903,
+      0.188
+     ],
+     "box_page": [
+      0.6969,
+      0.1295,
+      0.7986,
+      0.1409
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "L_{MTP}^2",
+     "target": "L_{MTP}^2",
+     "box": [
+      0.928,
+      0.148,
+      0.976,
+      0.188
+     ],
+     "box_page": [
+      0.8394,
+      0.1331,
+      0.8615,
+      0.1419
+     ],
+     "snap": "ocr-zoom",
+     "snap_ratio": 0.72,
+     "box_fit": "zoom",
+     "sentence": false,
+     "container": false,
+     "kind": "math"
+    },
+    {
+     "source": "Main Model",
+     "target": "主模型",
+     "box": [
+      0.058,
+      0.228,
+      0.155,
+      0.256
+     ],
+     "box_page": [
+      0.1641,
+      0.1559,
+      0.2296,
+      0.1651
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "(Next Token Prediction)",
+     "target": "（下一token预测）",
+     "box": [
+      0.058,
+      0.256,
+      0.2,
+      0.284
+     ],
+     "box_page": [
+      0.1641,
+      0.1659,
+      0.2605,
+      0.1731
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "axis_title",
+     "kind": "prose"
+    },
+    {
+     "source": "MTP Module 1",
+     "target": "MTP模块1",
+     "box": [
+      0.368,
+      0.228,
+      0.48,
+      0.256
+     ],
+     "box_page": [
+      0.399,
+      0.1557,
+      0.4775,
+      0.1648
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "(Next^2 Token Prediction)",
+     "target": "（下2token预测）",
+     "box": [
+      0.368,
+      0.256,
+      0.52,
+      0.284
+     ],
+     "box_page": [
+      0.3941,
+      0.1633,
+      0.5006,
+      0.1744
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "axis_title",
+     "kind": "prose"
+    },
+    {
+     "source": "MTP Module 2",
+     "target": "MTP模块2",
+     "box": [
+      0.674,
+      0.228,
+      0.786,
+      0.256
+     ],
+     "box_page": [
+      0.637,
+      0.1556,
+      0.7156,
+      0.1648
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "(Next^3 Token Prediction)",
+     "target": "（下3token预测）",
+     "box": [
+      0.674,
+      0.256,
+      0.826,
+      0.284
+     ],
+     "box_page": [
+      0.6298,
+      0.1633,
+      0.7386,
+      0.174
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "axis_title",
+     "kind": "prose"
+    },
+    {
+     "source": "Output Head",
+     "target": "输出头",
+     "box": [
+      0.108,
+      0.318,
+      0.287,
+      0.358
+     ],
+     "box_page": [
+      0.2339,
+      0.1832,
+      0.3018,
+      0.1923
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Shared",
+     "target": "共享",
+     "box": [
+      0.312,
+      0.318,
+      0.36,
+      0.346
+     ],
+     "box_page": [
+      0.3592,
+      0.1787,
+      0.3882,
+      0.1859
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Output Head",
+     "target": "输出头",
+     "box": [
+      0.418,
+      0.318,
+      0.597,
+      0.358
+     ],
+     "box_page": [
+      0.4729,
+      0.1812,
+      0.5432,
+      0.1916
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Shared",
+     "target": "共享",
+     "box": [
+      0.622,
+      0.318,
+      0.67,
+      0.346
+     ],
+     "box_page": [
+      0.5933,
+      0.1759,
+      0.6285,
+      0.1876
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Output Head",
+     "target": "输出头",
+     "box": [
+      0.724,
+      0.318,
+      0.903,
+      0.358
+     ],
+     "box_page": [
+      0.7123,
+      0.1816,
+      0.7831,
+      0.1919
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Transformer Block",
+     "target": "Transformer块",
+     "box": [
+      0.418,
+      0.388,
+      0.597,
+      0.458
+     ],
+     "box_page": [
+      0.4611,
+      0.2149,
+      0.556,
+      0.2241
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Transformer Block",
+     "target": "Transformer块",
+     "box": [
+      0.724,
+      0.388,
+      0.903,
+      0.458
+     ],
+     "box_page": [
+      0.6983,
+      0.2127,
+      0.7963,
+      0.2237
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Transformer Block × L",
+     "target": "Transformer块 × L",
+     "box": [
+      0.108,
+      0.538,
+      0.287,
+      0.608
+     ],
+     "box_page": [
+      0.2156,
+      0.2561,
+      0.3361,
+      0.2675
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Linear Projection",
+     "target": "线性投影",
+     "box": [
+      0.418,
+      0.528,
+      0.597,
+      0.568
+     ],
+     "box_page": [
+      0.4641,
+      0.2478,
+      0.5529,
+      0.2569
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Linear Projection",
+     "target": "线性投影",
+     "box": [
+      0.724,
+      0.528,
+      0.903,
+      0.568
+     ],
+     "box_page": [
+      0.7015,
+      0.2455,
+      0.7934,
+      0.2569
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "concatenation",
+     "target": "拼接",
+     "box": [
+      0.475,
+      0.578,
+      0.54,
+      0.606
+     ],
+     "box_page": [
+      0.512,
+      0.2605,
+      0.5714,
+      0.2677
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "concatenation",
+     "target": "拼接",
+     "box": [
+      0.781,
+      0.578,
+      0.846,
+      0.606
+     ],
+     "box_page": [
+      0.7475,
+      0.2568,
+      0.8127,
+      0.2682
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "RMSNorm",
+     "target": "RMSNorm",
+     "box": [
+      0.418,
+      0.618,
+      0.497,
+      0.658
+     ],
+     "box_page": [
+      0.4419,
+      0.2734,
+      0.5001,
+      0.2847
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "RMSNorm",
+     "target": "RMSNorm",
+     "box": [
+      0.518,
+      0.618,
+      0.597,
+      0.658
+     ],
+     "box_page": [
+      0.5164,
+      0.2734,
+      0.5746,
+      0.2847
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "RMSNorm",
+     "target": "RMSNorm",
+     "box": [
+      0.724,
+      0.618,
+      0.803,
+      0.658
+     ],
+     "box_page": [
+      0.6828,
+      0.273,
+      0.7424,
+      0.2844
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "RMSNorm",
+     "target": "RMSNorm",
+     "box": [
+      0.824,
+      0.618,
+      0.903,
+      0.658
+     ],
+     "box_page": [
+      0.7568,
+      0.272,
+      0.8159,
+      0.2844
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "Embedding Layer",
+     "target": "嵌入层",
+     "box": [
+      0.108,
+      0.698,
+      0.287,
+      0.738
+     ],
+     "box_page": [
+      0.2236,
+      0.2786,
+      0.3344,
+      0.3056
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Shared",
+     "target": "共享",
+     "box": [
+      0.312,
+      0.698,
+      0.36,
+      0.726
+     ],
+     "box_page": [
+      0.352,
+      0.2992,
+      0.3895,
+      0.3109
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Embedding Layer",
+     "target": "嵌入层",
+     "box": [
+      0.418,
+      0.698,
+      0.597,
+      0.738
+     ],
+     "box_page": [
+      0.4602,
+      0.2946,
+      0.553,
+      0.3063
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Shared",
+     "target": "共享",
+     "box": [
+      0.622,
+      0.698,
+      0.67,
+      0.726
+     ],
+     "box_page": [
+      0.5952,
+      0.3012,
+      0.6308,
+      0.3099
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Embedding Layer",
+     "target": "嵌入层",
+     "box": [
+      0.724,
+      0.698,
+      0.903,
+      0.738
+     ],
+     "box_page": [
+      0.6987,
+      0.2943,
+      0.7925,
+      0.3059
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Input Tokens",
+     "target": "输入token",
+     "box": [
+      0.012,
+      0.798,
+      0.108,
+      0.826
+     ],
+     "box_page": [
+      0.1227,
+      0.328,
+      0.1815,
+      0.3362
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "axis_title",
+     "kind": "prose"
+    },
+    {
+     "source": "t_1",
+     "target": "t_1",
+     "box": [
+      0.113,
+      0.798,
+      0.135,
+      0.826
+     ],
+     "box_page": [
+      0.2022,
+      0.321,
+      0.2192,
+      0.3294
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "code",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "t_2",
+     "target": "t_2",
+     "box": [
+      0.17,
+      0.798,
+      0.192,
+      0.826
+     ],
+     "box_page": [
+      0.2409,
+      0.3261,
+      0.2569,
+      0.3391
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_3",
+     "target": "t_3",
+     "box": [
+      0.227,
+      0.798,
+      0.249,
+      0.826
+     ],
+     "box_page": [
+      0.2784,
+      0.3264,
+      0.293,
+      0.3387
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_4",
+     "target": "t_4",
+     "box": [
+      0.284,
+      0.798,
+      0.306,
+      0.826
+     ],
+     "box_page": [
+      0.3149,
+      0.3264,
+      0.3305,
+      0.3384
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_2",
+     "target": "t_2",
+     "box": [
+      0.418,
+      0.798,
+      0.44,
+      0.826
+     ],
+     "box_page": [
+      0.4429,
+      0.3261,
+      0.4589,
+      0.3391
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_3",
+     "target": "t_3",
+     "box": [
+      0.475,
+      0.798,
+      0.497,
+      0.826
+     ],
+     "box_page": [
+      0.4794,
+      0.3261,
+      0.4954,
+      0.3391
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_4",
+     "target": "t_4",
+     "box": [
+      0.532,
+      0.798,
+      0.554,
+      0.826
+     ],
+     "box_page": [
+      0.516,
+      0.3261,
+      0.5324,
+      0.3387
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_3",
+     "target": "t_3",
+     "box": [
+      0.724,
+      0.798,
+      0.746,
+      0.826
+     ],
+     "box_page": [
+      0.6828,
+      0.3267,
+      0.6969,
+      0.3387
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "t_4",
+     "target": "t_4",
+     "box": [
+      0.781,
+      0.798,
+      0.803,
+      0.826
+     ],
+     "box_page": [
+      0.7173,
+      0.321,
+      0.7342,
+      0.3294
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "code",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "t_6",
+     "target": "t_6",
+     "box": [
+      0.895,
+      0.798,
+      0.917,
+      0.826
+     ],
+     "box_page": [
+      0.7915,
+      0.3261,
+      0.808,
+      0.3391
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "...",
+     "target": "...",
+     "box": [
+      0.965,
+      0.488,
+      0.988,
+      0.516
+     ],
+     "box_page": [
+      0.8591,
+      0.2286,
+      0.8768,
+      0.2369
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "Figure 3 | Illustration of our Multi-Token Prediction (MTP) implementation. We keep the complete causal chain for the prediction of each token at each depth.",
+     "target": "图3 | 我们的多token预测（MTP）实现示意图。我们在每个深度上为每个token的预测保留完整的因果链。",
+     "box": [
+      0.0,
+      0.878,
+      1.0,
+      0.978
+     ],
+     "box_page": [
+      0.119,
+      0.3506,
+      0.2001,
+      0.3653
+     ],
+     "snap": "words",
+     "snap_ratio": 0.95,
+     "merged_from": 1,
+     "sentence": true,
+     "container": false,
+     "ext_kind": "axis_title",
+     "kind": "prose"
+    },
+    {
+     "source": "ts",
+     "target": "ts",
+     "box_page": [
+      0.5183,
+      0.103,
+      0.5334,
+      0.115
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "ts",
+     "target": "ts",
+     "box_page": [
+      0.5539,
+      0.3264,
+      0.5685,
+      0.3387
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "complete causal chain for the prediction of each token at each depth.",
+     "target": "在每个深度上为每个token的预测保留完整的因果链。",
+     "box_page": [
+      0.1172,
+      0.3655,
+      0.6725,
+      0.3808
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": true,
+     "container": false,
+     "ext_kind": "axis_title",
+     "kind": "prose"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.1151,
+    "y0": 0.083,
+    "x1": 0.8861,
+    "y1": 0.3813
+   },
+   "crop_dpi": 200,
+   "crop_sha": "cbf98be668fc6569",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 126,
+    "texts": 61,
+    "snapped": 14,
+    "precise": 56,
+    "ocr": 42,
+    "pixels": 0,
+    "vlm": 2,
+    "ocr_boxes": 54,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "fit_estimate": 3,
+    "fit_zoom": 2,
+    "extra": 14,
+    "extra_added": 14,
+    "deduped": 12,
+    "line_merged": 2,
+    "extra_translated": 29,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "prose": 19,
+    "code": 21,
+    "term": 5,
+    "math": 3,
+    "symbol": 13
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 61,
+  "translated": 61,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "garbage": 2,
+  "renderable": 56
+ },
+ "terms_sig": "689dda00ac84",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1151,
+    "y0": 0.083,
+    "x1": 0.8861,
+    "y1": 0.3813
+   },
+   "binding_missing": false,
+   "texts_total": 61,
+   "texts_renderable": 56,
+   "reason": "caption_anchor:junk",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 30,
+   "texts_translatable": 19,
+   "texts_kept_as_is": 31,
+   "texts_missing_zh": 0,
+   "texts_acronym": 4,
+   "texts_axis_title": 7
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

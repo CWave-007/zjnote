@@ -1,0 +1,461 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 44,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.833,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.833,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 5,
+   "char_start": 0,
+   "char_end": 463,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1047,
+    "x1": 0.8817,
+    "y1": 0.1981
+   },
+   "size": 10.9,
+   "source": "R. Zellers, A. Holtzman, Y. Bisk, A. Farhadi, and Y. Choi. HellaSwag: Can a machine really finish your sentence? In A. Korhonen, D. R. Traum, and L. Màrquez, editors, Proceedings of the 57th Conference of the Association for Computational Linguistics, ACL 2019, Florence, Italy, July 28- August 2, 2019, Volume 1: Long Papers, pages 4791–4800. Association for Computational Linguistics, 2019. doi: 10.18653/v1/p19-1472. URL https://doi.org/10.18653/v1/p1 9-1472 .",
+   "target": "R. Zellers、A. Holtzman、Y. Bisk、A. Farhadi 和 Y. Choi。\nHellaSwag：机器真的能补全你的句子吗？\n载于 A. Korhonen、D. R. Traum 和 L. Màrquez 编，第 57 届计算语言学协会年会论文集，ACL 2019，意大利佛罗伦萨，2019 年 7 月 28 日至 8 月 2 日，第 1 卷：长论文，第 4791–4800 页。\n计算语言学协会，2019 年。\ndoi: 10.18653/v1/p19-1472。\nURL https://doi.org/10.18653/v1/p1 9-1472 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "R. Zellers, A. Holtzman, Y. Bisk, A. Farhadi, and Y. Choi.",
+     "target": "R. Zellers、A. Holtzman、Y. Bisk、A. Farhadi 和 Y. Choi。",
+     "from": 0,
+     "to": 58,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.5746,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "HellaSwag: Can a machine really finish your sentence?",
+     "target": "HellaSwag：机器真的能补全你的句子吗？",
+     "from": 59,
+     "to": 112,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.5824,
+       "y0": 0.1047,
+       "x1": 0.8809,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1368,
+       "y0": 0.1208,
+       "x1": 0.25,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In A. Korhonen, D. R. Traum, and L. Màrquez, editors, Proceedings of the 57th Conference of the Association for Computational Linguistics, ACL 2019, Florence, Italy, July 28- August 2, 2019, Volume 1: Long Papers, pages 4791–4800.",
+     "target": "载于 A. Korhonen、D. R. Traum 和 L. Màrquez 编，第 57 届计算语言学协会年会论文集，ACL 2019，意大利佛罗伦萨，2019 年 7 月 28 日至 8 月 2 日，第 1 卷：长论文，第 4791–4800 页。",
+     "from": 113,
+     "to": 343,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.2581,
+       "y0": 0.1208,
+       "x1": 0.881,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1369,
+       "x1": 0.8817,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.153,
+       "x1": 0.6303,
+       "y1": 0.166
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Association for Computational Linguistics, 2019.",
+     "target": "计算语言学协会，2019 年。",
+     "from": 344,
+     "to": 392,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.6387,
+       "y0": 0.153,
+       "x1": 0.881,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1673,
+       "x1": 0.3047,
+       "y1": 0.1821
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "doi: 10.18653/v1/p19-1472.",
+     "target": "doi: 10.18653/v1/p19-1472。",
+     "from": 393,
+     "to": 419,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.314,
+       "y0": 0.1673,
+       "x1": 0.5559,
+       "y1": 0.1821
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://doi.org/10.18653/v1/p1 9-1472 .",
+     "target": "URL https://doi.org/10.18653/v1/p1 9-1472 。",
+     "from": 420,
+     "to": 463,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.5652,
+       "y0": 0.1673,
+       "x1": 0.8815,
+       "y1": 0.1821
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1834,
+       "x1": 0.2062,
+       "y1": 0.1981
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 6,
+   "line_to": 7,
+   "char_start": 464,
+   "char_end": 644,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2119,
+    "x1": 0.8842,
+    "y1": 0.241
+   },
+   "size": 10.9,
+   "source": "W. Zhong, R. Cui, Y. Guo, Y. Liang, S. Lu, Y. Wang, A. Saied, W. Chen, and N. Duan. AGIEval: A human-centric benchmark for evaluating foundation models. CoRR, abs/2304.06364, 2023.",
+   "target": "W. Zhong、R. Cui、Y. Guo、Y. Liang、S. Lu、Y. Wang、A. Saied、W. Chen 和 N. Duan。\nAGIEval：一个以人为中心的基础模型评估基准测试。\nCoRR, abs/2304.06364, 2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "W. Zhong, R. Cui, Y. Guo, Y. Liang, S. Lu, Y. Wang, A. Saied, W. Chen, and N. Duan.",
+     "target": "W. Zhong、R. Cui、Y. Guo、Y. Liang、S. Lu、Y. Wang、A. Saied、W. Chen 和 N. Duan。",
+     "from": 0,
+     "to": 83,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2119,
+       "x1": 0.7924,
+       "y1": 0.2249
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "AGIEval: A human-centric benchmark for evaluating foundation models.",
+     "target": "AGIEval：一个以人为中心的基础模型评估基准测试。",
+     "from": 84,
+     "to": 152,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.8006,
+       "y0": 0.2119,
+       "x1": 0.8817,
+       "y1": 0.2249
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.228,
+       "x1": 0.6382,
+       "y1": 0.241
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2304.06364, 2023.",
+     "target": "CoRR, abs/2304.06364, 2023。",
+     "from": 153,
+     "to": 180,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.6469,
+       "y0": 0.228,
+       "x1": 0.8842,
+       "y1": 0.241
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "contact",
+   "col": -1,
+   "order": 2,
+   "line_from": 8,
+   "line_to": 8,
+   "char_start": 645,
+   "char_end": 724,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.2423,
+    "x1": 0.8818,
+    "y1": 0.2571
+   },
+   "size": 10.9,
+   "source": "doi: 10.48550/arXiv.2304.06364. URL https://doi.org/10.48550/arXiv.2304.06364 .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "doi: 10.48550/arXiv.",
+     "target": "doi: 10.48550/arXiv.",
+     "from": 0,
+     "to": 20,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.2423,
+       "x1": 0.3258,
+       "y1": 0.2571
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "2304.06364.",
+     "target": "2304.06364.",
+     "from": 20,
+     "to": 31,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.3258,
+       "y0": 0.2423,
+       "x1": 0.4294,
+       "y1": 0.2571
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv.",
+     "from": 32,
+     "to": 67,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.4389,
+       "y0": 0.2423,
+       "x1": 0.7687,
+       "y1": 0.2571
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "2304.06364 .",
+     "target": "2304.06364 .",
+     "from": 67,
+     "to": 79,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.7687,
+       "y0": 0.2423,
+       "x1": 0.8818,
+       "y1": 0.2571
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b3",
+   "role": "reference",
+   "col": -1,
+   "order": 3,
+   "line_from": 9,
+   "line_to": 10,
+   "char_start": 725,
+   "char_end": 900,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2709,
+    "x1": 0.8809,
+    "y1": 0.2999
+   },
+   "size": 10.9,
+   "source": "J. Zhou, T. Lu, S. Mishra, S. Brahma, S. Basu, Y. Luan, D. Zhou, and L. Hou. Instruction-following evaluation for large language models. arXiv preprint arXiv:2311.07911, 2023.",
+   "target": "J. Zhou、T. Lu、S. Mishra、S. Brahma、S. Basu、Y. Luan、D. Zhou 和 L. Hou。\n面向大语言模型的指令遵循评估。\narXiv 预印本 arXiv:2311.07911, 2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "J. Zhou, T. Lu, S. Mishra, S. Brahma, S. Basu, Y. Luan, D. Zhou, and L. Hou.",
+     "target": "J. Zhou、T. Lu、S. Mishra、S. Brahma、S. Basu、Y. Luan、D. Zhou 和 L. Hou。",
+     "from": 0,
+     "to": 76,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2709,
+       "x1": 0.7099,
+       "y1": 0.2838
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Instruction-following evaluation for large language models.",
+     "target": "面向大语言模型的指令遵循评估。",
+     "from": 77,
+     "to": 136,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.7176,
+       "y0": 0.2709,
+       "x1": 0.8809,
+       "y1": 0.2838
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.287,
+       "x1": 0.4389,
+       "y1": 0.2999
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2311.07911, 2023.",
+     "target": "arXiv 预印本 arXiv:2311.07911, 2023。",
+     "from": 137,
+     "to": 175,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.4471,
+       "y0": 0.287,
+       "x1": 0.7569,
+       "y1": 0.2999
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 4,
+  "translated": 3,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 16,
+  "sentences_translated": 16,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

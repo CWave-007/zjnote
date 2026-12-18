@@ -1,0 +1,1850 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 15,
+ "target": "zh",
+ "regions_sig": "fa35f20939df1e87",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1633,
+    "y0": 0.1595,
+    "x1": 0.837,
+    "y1": 0.8027,
+    "reason": "ink:region",
+    "crop_meta": {
+     "mode": "clip_caption",
+     "reason": "thin+cluster+caption_incl+caption_out",
+     "ink_keep": 10.292,
+     "fig_rect_layout": {
+      "x0": 0.2023,
+      "y0": 0.6885,
+      "x1": 0.8132,
+      "y1": 0.7384
+     }
+    }
+   },
+   "reason": "ink:region",
+   "crop_meta": {
+    "mode": "clip_caption",
+    "reason": "thin+cluster+caption_incl+caption_out",
+    "ink_keep": 10.292,
+    "fig_rect_layout": {
+     "x0": 0.2023,
+     "y0": 0.6885,
+     "x1": 0.8132,
+     "y1": 0.7384
+    }
+   },
+   "texts": [
+    {
+     "source": "The",
+     "target": "法律",
+     "box": [
+      0.06,
+      0.175,
+      0.085,
+      0.205
+     ],
+     "box_page": [
+      0.2003,
+      0.2682,
+      0.218,
+      0.2906
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Law",
+     "target": "永远",
+     "box": [
+      0.09,
+      0.175,
+      0.115,
+      0.205
+     ],
+     "box_page": [
+      0.2215,
+      0.2673,
+      0.2421,
+      0.2911
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "will",
+     "target": "不会",
+     "box": [
+      0.12,
+      0.175,
+      0.145,
+      0.205
+     ],
+     "box_page": [
+      0.2444,
+      0.687,
+      0.2627,
+      0.7081
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "never",
+     "target": "完美",
+     "box": [
+      0.15,
+      0.175,
+      0.18,
+      0.205
+     ],
+     "box_page": [
+      0.2697,
+      0.2582,
+      0.2868,
+      0.2924
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "be",
+     "target": "但",
+     "box": [
+      0.185,
+      0.175,
+      0.205,
+      0.205
+     ],
+     "box_page": [
+      0.2926,
+      0.5494,
+      0.3085,
+      0.57
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "perfect",
+     "target": "其",
+     "box": [
+      0.215,
+      0.175,
+      0.255,
+      0.205
+     ],
+     "box_page": [
+      0.3114,
+      0.2505,
+      0.3338,
+      0.2933
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": ",",
+     "target": ",",
+     "box": [
+      0.265,
+      0.175,
+      0.275,
+      0.205
+     ],
+     "box_page": [
+      0.3418,
+      0.2721,
+      0.3486,
+      0.2914
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "but",
+     "target": "适用",
+     "box": [
+      0.285,
+      0.175,
+      0.31,
+      0.205
+     ],
+     "box_page": [
+      0.476,
+      0.2714,
+      0.4925,
+      0.2906
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.61,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "its",
+     "target": "应当",
+     "box": [
+      0.32,
+      0.175,
+      0.34,
+      0.205
+     ],
+     "box_page": [
+      0.3789,
+      0.2721,
+      0.3924,
+      0.2914
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "application",
+     "target": "如此",
+     "box": [
+      0.355,
+      0.115,
+      0.385,
+      0.205
+     ],
+     "box_page": [
+      0.4037,
+      0.2314,
+      0.4261,
+      0.2942
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "should",
+     "target": "这",
+     "box": [
+      0.395,
+      0.175,
+      0.43,
+      0.205
+     ],
+     "box_page": [
+      0.4284,
+      0.2528,
+      0.4467,
+      0.2933
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "be",
+     "target": "但",
+     "box": [
+      0.44,
+      0.175,
+      0.46,
+      0.205
+     ],
+     "box_page": [
+      0.4525,
+      0.5499,
+      0.4684,
+      0.5691
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "just",
+     "target": "正是",
+     "box": [
+      0.475,
+      0.175,
+      0.5,
+      0.205
+     ],
+     "box_page": [
+      0.4743,
+      0.4104,
+      0.4943,
+      0.4342
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "-",
+     "target": "-",
+     "box": [
+      0.515,
+      0.175,
+      0.525,
+      0.205
+     ],
+     "box_page": [
+      0.5103,
+      0.2721,
+      0.517,
+      0.2914
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "this",
+     "target": "我们",
+     "box": [
+      0.535,
+      0.175,
+      0.56,
+      0.205
+     ],
+     "box_page": [
+      0.5189,
+      0.4095,
+      0.539,
+      0.4346
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "is",
+     "target": "所",
+     "box": [
+      0.575,
+      0.175,
+      0.59,
+      0.205
+     ],
+     "box_page": [
+      0.6344,
+      0.2473,
+      0.6437,
+      0.2938
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "what",
+     "target": "缺失的",
+     "box": [
+      0.6,
+      0.175,
+      0.63,
+      0.205
+     ],
+     "box_page": [
+      0.5654,
+      0.2628,
+      0.5842,
+      0.2924
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "we",
+     "target": "在",
+     "box": [
+      0.64,
+      0.175,
+      0.66,
+      0.205
+     ],
+     "box_page": [
+      0.5907,
+      0.4109,
+      0.6066,
+      0.4305
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "are",
+     "target": "我",
+     "box": [
+      0.675,
+      0.175,
+      0.7,
+      0.205
+     ],
+     "box_page": [
+      0.613,
+      0.27,
+      0.6301,
+      0.2938
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "missing",
+     "target": "看来",
+     "box": [
+      0.71,
+      0.175,
+      0.75,
+      0.205
+     ],
+     "box_page": [
+      0.6336,
+      0.4099,
+      0.6554,
+      0.456
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": ",",
+     "target": ",",
+     "box": [
+      0.765,
+      0.175,
+      0.775,
+      0.205
+     ],
+     "box_page": [
+      0.6787,
+      0.2721,
+      0.6854,
+      0.2914
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "in",
+     "target": "<EOS>",
+     "box": [
+      0.785,
+      0.175,
+      0.8,
+      0.205
+     ],
+     "box_page": [
+      0.7307,
+      0.2501,
+      0.7383,
+      0.2938
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "my",
+     "target": "<pad>",
+     "box": [
+      0.81,
+      0.175,
+      0.835,
+      0.205
+     ],
+     "box_page": [
+      0.7047,
+      0.4099,
+      0.7224,
+      0.431
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "opinion",
+     "target": "图 5：许多注意力头表现出似乎与句子结构相关的行为。",
+     "box": [
+      0.845,
+      0.175,
+      0.885,
+      0.205
+     ],
+     "box_page": [
+      0.7253,
+      0.4095,
+      0.7459,
+      0.4546
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": ".",
+     "target": ".",
+     "box": [
+      0.895,
+      0.175,
+      0.905,
+      0.205
+     ],
+     "box_page": [
+      0.7663,
+      0.2721,
+      0.773,
+      0.2914
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "<EOS>",
+     "target": "我们在上方给出两个这样的例子，来自编码器自注意力",
+     "box": [
+      0.915,
+      0.175,
+      0.955,
+      0.205
+     ],
+     "box_page": [
+      0.77,
+      0.2487,
+      0.7906,
+      0.2938
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<pad>",
+     "target": "第 5 层（共 6 层）的两个不同注意力头。这些注意力头显然学会了执行不同的任务。",
+     "box": [
+      0.965,
+      0.175,
+      0.995,
+      0.205
+     ],
+     "box_page": [
+      0.7941,
+      0.2541,
+      0.8141,
+      0.2942
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.8,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "The",
+     "target": "法律",
+     "box": [
+      0.06,
+      0.395,
+      0.085,
+      0.425
+     ],
+     "box_page": [
+      0.1985,
+      0.4104,
+      0.2186,
+      0.4342
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Law",
+     "target": "永远",
+     "box": [
+      0.09,
+      0.395,
+      0.115,
+      0.425
+     ],
+     "box_page": [
+      0.2215,
+      0.4104,
+      0.2421,
+      0.4364
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "never",
+     "target": "完美",
+     "box": [
+      0.15,
+      0.395,
+      0.18,
+      0.425
+     ],
+     "box_page": [
+      0.2697,
+      0.4104,
+      0.2868,
+      0.4455
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "perfect",
+     "target": "其",
+     "box": [
+      0.215,
+      0.395,
+      0.255,
+      0.425
+     ],
+     "box_page": [
+      0.3114,
+      0.4095,
+      0.335,
+      0.4523
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": ",",
+     "target": ",",
+     "box": [
+      0.265,
+      0.395,
+      0.275,
+      0.425
+     ],
+     "box_page": [
+      0.3418,
+      0.4136,
+      0.3486,
+      0.4329
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "but",
+     "target": "适用",
+     "box": [
+      0.285,
+      0.395,
+      0.31,
+      0.425
+     ],
+     "box_page": [
+      0.4748,
+      0.5449,
+      0.4925,
+      0.5709
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.61,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "its",
+     "target": "应当",
+     "box": [
+      0.32,
+      0.395,
+      0.34,
+      0.425
+     ],
+     "box_page": [
+      0.3789,
+      0.4136,
+      0.3924,
+      0.4329
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "application",
+     "target": "如此",
+     "box": [
+      0.355,
+      0.335,
+      0.385,
+      0.425
+     ],
+     "box_page": [
+      0.4037,
+      0.4099,
+      0.4261,
+      0.4732
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "should",
+     "target": "这",
+     "box": [
+      0.395,
+      0.395,
+      0.43,
+      0.425
+     ],
+     "box_page": [
+      0.4284,
+      0.4109,
+      0.4467,
+      0.4519
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "-",
+     "target": "-",
+     "box": [
+      0.515,
+      0.395,
+      0.525,
+      0.425
+     ],
+     "box_page": [
+      0.5103,
+      0.4136,
+      0.517,
+      0.4329
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "this",
+     "target": "我们",
+     "box": [
+      0.535,
+      0.395,
+      0.56,
+      0.425
+     ],
+     "box_page": [
+      0.5195,
+      0.5444,
+      0.539,
+      0.5695
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "is",
+     "target": "所",
+     "box": [
+      0.575,
+      0.395,
+      0.59,
+      0.425
+     ],
+     "box_page": [
+      0.5646,
+      0.5062,
+      0.5959,
+      0.5713
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "what",
+     "target": "缺失的",
+     "box": [
+      0.6,
+      0.395,
+      0.63,
+      0.425
+     ],
+     "box_page": [
+      0.5654,
+      0.4099,
+      0.5842,
+      0.441
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "we",
+     "target": "在",
+     "box": [
+      0.64,
+      0.395,
+      0.66,
+      0.425
+     ],
+     "box_page": [
+      0.5907,
+      0.5485,
+      0.6066,
+      0.5695
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "are",
+     "target": "我",
+     "box": [
+      0.675,
+      0.395,
+      0.7,
+      0.425
+     ],
+     "box_page": [
+      0.613,
+      0.4104,
+      0.6301,
+      0.4337
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": ",",
+     "target": ",",
+     "box": [
+      0.765,
+      0.395,
+      0.775,
+      0.425
+     ],
+     "box_page": [
+      0.6787,
+      0.4136,
+      0.6854,
+      0.4329
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": ".",
+     "target": ".",
+     "box": [
+      0.895,
+      0.395,
+      0.905,
+      0.425
+     ],
+     "box_page": [
+      0.7663,
+      0.4136,
+      0.773,
+      0.4329
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "<EOS>",
+     "target": "我们在上方给出两个这样的例子，来自编码器自注意力",
+     "box": [
+      0.915,
+      0.395,
+      0.955,
+      0.425
+     ],
+     "box_page": [
+      0.7694,
+      0.4095,
+      0.79,
+      0.455
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<pad>",
+     "target": "第 5 层（共 6 层）的两个不同注意力头。这些注意力头显然学会了执行不同的任务。",
+     "box": [
+      0.965,
+      0.395,
+      0.995,
+      0.425
+     ],
+     "box_page": [
+      0.8134,
+      0.4136,
+      0.8336,
+      0.4329
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "The",
+     "target": "法律",
+     "box": [
+      0.06,
+      0.795,
+      0.085,
+      0.825
+     ],
+     "box_page": [
+      0.198,
+      0.6857,
+      0.2186,
+      0.7103
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Law",
+     "target": "永远",
+     "box": [
+      0.09,
+      0.795,
+      0.115,
+      0.825
+     ],
+     "box_page": [
+      0.2215,
+      0.6861,
+      0.2409,
+      0.7121
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "never",
+     "target": "完美",
+     "box": [
+      0.15,
+      0.795,
+      0.18,
+      0.825
+     ],
+     "box_page": [
+      0.2691,
+      0.687,
+      0.2862,
+      0.7212
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "be",
+     "target": "但",
+     "box": [
+      0.185,
+      0.795,
+      0.205,
+      0.825
+     ],
+     "box_page": [
+      0.4781,
+      0.7579,
+      0.4957,
+      0.7748
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "perfect",
+     "target": "其",
+     "box": [
+      0.215,
+      0.795,
+      0.255,
+      0.825
+     ],
+     "box_page": [
+      0.312,
+      0.6852,
+      0.3338,
+      0.7276
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": ",",
+     "target": ",",
+     "box": [
+      0.265,
+      0.795,
+      0.275,
+      0.825
+     ],
+     "box_page": [
+      0.3418,
+      0.6708,
+      0.3486,
+      0.6901
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "but",
+     "target": "适用",
+     "box": [
+      0.285,
+      0.795,
+      0.31,
+      0.825
+     ],
+     "box_page": [
+      0.4743,
+      0.6861,
+      0.4937,
+      0.709
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.61,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "its",
+     "target": "应当",
+     "box": [
+      0.32,
+      0.795,
+      0.34,
+      0.825
+     ],
+     "box_page": [
+      0.3789,
+      0.6708,
+      0.3924,
+      0.6901
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "application",
+     "target": "如此",
+     "box": [
+      0.355,
+      0.735,
+      0.385,
+      0.825
+     ],
+     "box_page": [
+      0.4031,
+      0.6852,
+      0.4255,
+      0.7494
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "should",
+     "target": "这",
+     "box": [
+      0.395,
+      0.795,
+      0.43,
+      0.825
+     ],
+     "box_page": [
+      0.4266,
+      0.6852,
+      0.4473,
+      0.7267
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "just",
+     "target": "正是",
+     "box": [
+      0.475,
+      0.795,
+      0.5,
+      0.825
+     ],
+     "box_page": [
+      0.5436,
+      0.6866,
+      0.5595,
+      0.699
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "-",
+     "target": "-",
+     "box": [
+      0.515,
+      0.795,
+      0.525,
+      0.825
+     ],
+     "box_page": [
+      0.5103,
+      0.6708,
+      0.517,
+      0.6901
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "this",
+     "target": "我们",
+     "box": [
+      0.535,
+      0.795,
+      0.56,
+      0.825
+     ],
+     "box_page": [
+      0.5189,
+      0.6852,
+      0.539,
+      0.7099
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "what",
+     "target": "缺失的",
+     "box": [
+      0.6,
+      0.795,
+      0.63,
+      0.825
+     ],
+     "box_page": [
+      0.5654,
+      0.6857,
+      0.5842,
+      0.7167
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "we",
+     "target": "在",
+     "box": [
+      0.64,
+      0.795,
+      0.66,
+      0.825
+     ],
+     "box_page": [
+      0.5895,
+      0.6857,
+      0.6072,
+      0.7067
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "are",
+     "target": "我",
+     "box": [
+      0.675,
+      0.795,
+      0.7,
+      0.825
+     ],
+     "box_page": [
+      0.6136,
+      0.6861,
+      0.6295,
+      0.7081
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "missing",
+     "target": "看来",
+     "box": [
+      0.71,
+      0.795,
+      0.75,
+      0.825
+     ],
+     "box_page": [
+      0.6318,
+      0.6843,
+      0.6554,
+      0.7326
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": ",",
+     "target": ",",
+     "box": [
+      0.765,
+      0.795,
+      0.775,
+      0.825
+     ],
+     "box_page": [
+      0.6787,
+      0.6708,
+      0.6854,
+      0.6901
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "my",
+     "target": "<pad>",
+     "box": [
+      0.81,
+      0.795,
+      0.835,
+      0.825
+     ],
+     "box_page": [
+      0.7039,
+      0.6873,
+      0.7216,
+      0.7065
+     ],
+     "snap": "ocr-zoom",
+     "snap_ratio": 0.72,
+     "box_fit": "zoom",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "opinion",
+     "target": "图 5：许多注意力头表现出似乎与句子结构相关的行为。",
+     "box": [
+      0.845,
+      0.795,
+      0.885,
+      0.825
+     ],
+     "box_page": [
+      0.7253,
+      0.6852,
+      0.7453,
+      0.7299
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": ".",
+     "target": ".",
+     "box": [
+      0.895,
+      0.795,
+      0.905,
+      0.825
+     ],
+     "box_page": [
+      0.7663,
+      0.6708,
+      0.773,
+      0.6901
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "<EOS>",
+     "target": "我们在上方给出两个这样的例子，来自编码器自注意力",
+     "box": [
+      0.915,
+      0.795,
+      0.955,
+      0.825
+     ],
+     "box_page": [
+      0.77,
+      0.6861,
+      0.7906,
+      0.7308
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<pad>",
+     "target": "第 5 层（共 6 层）的两个不同注意力头。这些注意力头显然学会了执行不同的任务。",
+     "box": [
+      0.965,
+      0.795,
+      0.995,
+      0.825
+     ],
+     "box_page": [
+      0.8134,
+      0.6708,
+      0.8336,
+      0.6901
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "sentence. We give two such examples above, from two different heads from the encoder self-attention",
+     "target": "句子。上面我们给出了两个这样的例子，来自编码器自注意力中两个不同的头",
+     "box": [
+      0.015,
+      0.952,
+      0.985,
+      0.975
+     ],
+     "box_page": [
+      0.1765,
+      0.7741,
+      0.2354,
+      0.7866
+     ],
+     "snap": "words",
+     "snap_ratio": 0.95,
+     "sentence": true,
+     "container": false,
+     "ext_kind": "axis_title",
+     "kind": "prose"
+    },
+    {
+     "source": "at layer 5 of 6. The heads clearly learned to perform different tasks.",
+     "target": "位于6层中的第5层。这些头显然学会了执行不同的任务。",
+     "box": [
+      0.015,
+      0.978,
+      0.75,
+      0.998
+     ],
+     "box_page": [
+      0.1765,
+      0.7878,
+      0.1882,
+      0.8004
+     ],
+     "snap": "words",
+     "snap_ratio": 0.95,
+     "sentence": true,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7941,
+      0.4095,
+      0.8141,
+      0.4496
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "perfect",
+     "target": "其",
+     "box_page": [
+      0.3126,
+      0.5258,
+      0.3332,
+      0.5704
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "should",
+     "target": "这",
+     "box_page": [
+      0.4266,
+      0.528,
+      0.4473,
+      0.57
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<EOS>",
+     "target": "我们在上方给出两个这样的例子，来自编码器自注意力",
+     "box_page": [
+      0.77,
+      0.5253,
+      0.7906,
+      0.57
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "never",
+     "target": "完美",
+     "box_page": [
+      0.2691,
+      0.533,
+      0.2862,
+      0.57
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7941,
+      0.5285,
+      0.8141,
+      0.5718
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "The",
+     "target": "法律",
+     "box_page": [
+      0.1997,
+      0.5426,
+      0.2174,
+      0.5672
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "what",
+     "target": "缺失的",
+     "box_page": [
+      0.5654,
+      0.5385,
+      0.5842,
+      0.5695
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Law",
+     "target": "永远",
+     "box_page": [
+      0.2232,
+      0.543,
+      0.2403,
+      0.5677
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "are",
+     "target": "我",
+     "box_page": [
+      0.6136,
+      0.5467,
+      0.6289,
+      0.57
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "<ped>",
+     "target": "<ped>",
+     "box_page": [
+      0.7941,
+      0.6848,
+      0.8141,
+      0.7253
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.1633,
+    "y0": 0.1595,
+    "x1": 0.837,
+    "y1": 0.8027
+   },
+   "crop_dpi": 200,
+   "crop_sha": "e9b93832a0b9b1a3",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 157,
+    "texts": 83,
+    "snapped": 3,
+    "precise": 66,
+    "ocr": 64,
+    "pixels": 0,
+    "vlm": 12,
+    "ocr_boxes": 66,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "fit_estimate": 5,
+    "fit_sliced": 7,
+    "fit_zoom": 1,
+    "extra": 11,
+    "extra_added": 11,
+    "deduped": 9,
+    "line_merged": 3,
+    "extra_translated": 26,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "symbol": 80,
+    "prose": 2
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 82,
+  "translated": 82,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "garbage": 12,
+  "renderable": 68
+ },
+ "terms_sig": "6b93ebf98b74",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1633,
+    "y0": 0.1595,
+    "x1": 0.837,
+    "y1": 0.8027
+   },
+   "binding_missing": false,
+   "texts_total": 82,
+   "texts_renderable": 68,
+   "reason": "ink:region",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 64,
+   "texts_translatable": 2,
+   "texts_kept_as_is": 18,
+   "texts_missing_zh": 0,
+   "texts_acronym": 0,
+   "texts_axis_title": 1
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

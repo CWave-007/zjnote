@@ -1,0 +1,207 @@
+{
+ "count": 6,
+ "digest": "a1960d61b111dd38c8f3a915f7714c6e",
+ "items": {
+  "col--all-to-all": {
+   "allowed": 1,
+   "fingerprint": "3a39067d68c77b24ea16fb7c58bd789d50829df2",
+   "info": {
+    "llm_degraded": false,
+    "llm_groups_ok": 0,
+    "llm_intro": false,
+    "llm_outlook": false,
+    "llm_sections_ok": 0,
+    "mode": "full",
+    "papers_total": 1,
+    "ref_count": 1,
+    "rep_count": 1
+   },
+   "md_len": 1300,
+   "md_sha": "4004ebcea8face67bd6d",
+   "papers": 1,
+   "problems": 0,
+   "refs": {
+    "citations": 3,
+    "ok": true,
+    "out_of_whitelist": [],
+    "unique": 1
+   },
+   "sections": {
+    "intro": "fea88f986dea",
+    "outlook": "e159fe7ede3b",
+    "refs": "e1a13b5ee70b",
+    "reps": "fe7309dd91b4",
+    "timeline": "004588724089"
+   },
+   "title": "旧标签：all-to-all · 我的分类综述"
+  },
+  "col--c-47f64d": {
+   "allowed": 16,
+   "fingerprint": "53339e2d5426da8ef92d7837839678343c4002da",
+   "info": {
+    "llm_degraded": false,
+    "llm_groups_ok": 0,
+    "llm_intro": false,
+    "llm_outlook": false,
+    "llm_sections_ok": 0,
+    "mode": "full",
+    "papers_total": 16,
+    "ref_count": 16,
+    "rep_count": 16
+   },
+   "md_len": 12538,
+   "md_sha": "f5671ad2f7af1c1afbd0",
+   "papers": 16,
+   "problems": 0,
+   "refs": {
+    "citations": 35,
+    "ok": true,
+    "out_of_whitelist": [],
+    "unique": 16
+   },
+   "sections": {
+    "intro": "6e1f8b6565fb",
+    "outlook": "25e7657c3183",
+    "refs": "d985b9f288be",
+    "reps": "6e3cdc7478b8",
+    "timeline": "7c987786d109"
+   },
+   "title": "旧标签：待分类 · 我的分类综述"
+  },
+  "col--load-balancing": {
+   "allowed": 1,
+   "fingerprint": "3a39067d68c77b24ea16fb7c58bd789d50829df2",
+   "info": {
+    "llm_degraded": false,
+    "llm_groups_ok": 0,
+    "llm_intro": false,
+    "llm_outlook": false,
+    "llm_sections_ok": 0,
+    "mode": "full",
+    "papers_total": 1,
+    "ref_count": 1,
+    "rep_count": 1
+   },
+   "md_len": 1308,
+   "md_sha": "d28db12cd846e7dd0a01",
+   "papers": 1,
+   "problems": 0,
+   "refs": {
+    "citations": 3,
+    "ok": true,
+    "out_of_whitelist": [],
+    "unique": 1
+   },
+   "sections": {
+    "intro": "821b73b71599",
+    "outlook": "e159fe7ede3b",
+    "refs": "e1a13b5ee70b",
+    "reps": "fe7309dd91b4",
+    "timeline": "004588724089"
+   },
+   "title": "旧标签：load-balancing · 我的分类综述"
+  },
+  "col--moe": {
+   "allowed": 2,
+   "fingerprint": "d9936f60f5537005a8a754d179faee9d69781878",
+   "info": {
+    "llm_degraded": false,
+    "llm_groups_ok": 0,
+    "llm_intro": false,
+    "llm_outlook": false,
+    "llm_sections_ok": 0,
+    "mode": "full",
+    "papers_total": 2,
+    "ref_count": 2,
+    "rep_count": 2
+   },
+   "md_len": 1819,
+   "md_sha": "70f9a277a3ff0e6fb2e5",
+   "papers": 2,
+   "problems": 0,
+   "refs": {
+    "citations": 6,
+    "ok": true,
+    "out_of_whitelist": [],
+    "unique": 2
+   },
+   "sections": {
+    "intro": "0e78de7380c2",
+    "outlook": "f805871d969b",
+    "refs": "5125435ab6ec",
+    "reps": "02330cb0aa0c",
+    "timeline": "a1571e03b044"
+   },
+   "title": "MoE 推理与通信 · 我的分类综述"
+  },
+  "tax__computer_science": {
+   "allowed": 864,
+   "fingerprint": "fff0a03d04207f77b6ef7a6731dfbed5d2ffb921",
+   "info": {
+    "llm_degraded": false,
+    "llm_groups_ok": 0,
+    "llm_intro": false,
+    "llm_outlook": false,
+    "llm_sections_ok": 0,
+    "mode": "full",
+    "papers_total": 864,
+    "ref_count": 68,
+    "rep_count": 40
+   },
+   "md_len": 34559,
+   "md_sha": "2960713a3ec0ef65131d",
+   "papers": 864,
+   "problems": 0,
+   "refs": {
+    "citations": 136,
+    "ok": true,
+    "out_of_whitelist": [],
+    "unique": 68
+   },
+   "sections": {
+    "intro": "ae9cdd8a3e84",
+    "outlook": "faa724db54db",
+    "refs": "118a0aeeac46",
+    "reps": "f2ea9eb89987",
+    "timeline": "17d23e072e5b"
+   },
+   "title": "计算机科学与技术 · 学科切片综述"
+  },
+  "tax__computer_science-hpc": {
+   "allowed": 6,
+   "fingerprint": "547f4cb4449057996391d61cd919ab8674b99dff",
+   "info": {
+    "llm_degraded": false,
+    "llm_groups_ok": 0,
+    "llm_intro": false,
+    "llm_outlook": false,
+    "llm_sections_ok": 0,
+    "mode": "full",
+    "papers_total": 6,
+    "ref_count": 6,
+    "rep_count": 6
+   },
+   "md_len": 5039,
+   "md_sha": "45f16241a1f802598235",
+   "papers": 6,
+   "problems": 0,
+   "refs": {
+    "citations": 15,
+    "ok": true,
+    "out_of_whitelist": [],
+    "unique": 6
+   },
+   "sections": {
+    "intro": "72d6cd35fa4f",
+    "outlook": "b724c968543f",
+    "refs": "3c2a5a7da6b2",
+    "reps": "f602f7afd617",
+    "timeline": "70a6cad02c1d"
+   },
+   "title": "计算机科学与技术 › 高性能计算 · 学科切片综述"
+  }
+ },
+ "kind": "S5",
+ "sec": 59.8,
+ "spec_hash": "abd922af1c09"
+}

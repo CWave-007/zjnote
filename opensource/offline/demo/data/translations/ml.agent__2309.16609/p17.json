@@ -1,0 +1,1196 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 17,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.857,
+  "gutter_score": 0.403,
+  "signals": {
+   "seg_ratio": 1.857,
+   "scan": 0.403,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.48,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 8,
+   "char_start": 0,
+   "char_end": 861,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1058,
+    "x1": 0.8264,
+    "y1": 0.2294
+   },
+   "size": 10.0,
+   "source": "pretrain on the code data. We continue to pretrain the models on a total of around 90 billion tokens. During the pre-training phase, we initialize the model using the base language models QWEN. Many applications that rely on specialized models for coding may encounter lengthy contextual scenarios, such as tool usage and code interpretation, as mentioned in Section 3.4. To address this issue, we train our models with context lengths of up to 8192 . Similar to base model training in Section 2.4, we employ Flash Attention (Dao et al., 2022) in the attention modules, and adopt the standard optimizer AdamW (Kingma & Ba, 2014; Loshchilov & Hutter, 2017), setting β1 = 0 . 9 , β2 = 0 . 95, and ϵ = 10− 8. We set the learning rate as 6 . 0 × 10− 5 for CODE -QWEN -14B and 3 . 0 × 10− 5 for CODE -QWEN -7B, with 3% warm up iterations and no learning rate decays.",
+   "target": "在代码数据上进行预训练。\n我们继续在总计约 900 亿个 token 上预训练模型。\n在预训练阶段，我们使用基座语言模型 QWEN 初始化模型。\n许多依赖专用模型进行编码的应用可能会遇到长上下文场景，例如第 3.4 节中提到的工具使用和代码解释。\n为解决这一问题，我们以最高 8192 的上下文长度训练模型。\n与第 2.4 节中的基座模型训练类似，我们在注意力模块中采用 Flash Attention（Dao et al., 2022），并采用标准优化器 AdamW（Kingma & Ba, 2014; Loshchilov & Hutter, 2017），设置 β1 = 0 。\n9 ，β2 = 0 。\n95，以及 ϵ = 10− 8。\n我们将学习率设为 6 。\n0 × 10− 5 用于 CODE -QWEN -14B，3 。\n0 × 10− 5 用于 CODE -QWEN -7B，采用 3% 预热迭代且不进行学习率衰减。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "pretrain on the code data.",
+     "target": "在代码数据上进行预训练。",
+     "from": 0,
+     "to": 26,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1058,
+       "x1": 0.3438,
+       "y1": 0.1187
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We continue to pretrain the models on a total of around 90 billion tokens.",
+     "target": "我们继续在总计约 900 亿个 token 上预训练模型。",
+     "from": 27,
+     "to": 101,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.3502,
+       "y0": 0.1058,
+       "x1": 0.8264,
+       "y1": 0.1187
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "During the pre-training phase, we initialize the model using the base language models QWEN.",
+     "target": "在预训练阶段，我们使用基座语言模型 QWEN 初始化模型。",
+     "from": 102,
+     "to": 193,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1199,
+       "x1": 0.7904,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Many applications that rely on specialized models for coding may encounter lengthy contextual scenarios, such as tool usage and code interpretation, as mentioned in Section 3.4.",
+     "target": "许多依赖专用模型进行编码的应用可能会遇到长上下文场景，例如第 3.4 节中提到的工具使用和代码解释。",
+     "from": 194,
+     "to": 371,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.7971,
+       "y0": 0.1199,
+       "x1": 0.8241,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1338,
+       "x1": 0.8256,
+       "y1": 0.1463
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1476,
+       "x1": 0.6518,
+       "y1": 0.1602
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "To address this issue, we train our models with context lengths of up to 8192 .",
+     "target": "为解决这一问题，我们以最高 8192 的上下文长度训练模型。",
+     "from": 372,
+     "to": 451,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.6584,
+       "y0": 0.1476,
+       "x1": 0.8235,
+       "y1": 0.1602
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1611,
+       "x1": 0.5375,
+       "y1": 0.174
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Similar to base model training in Section 2.4, we employ Flash Attention (Dao et al., 2022) in the attention modules, and adopt the standard optimizer AdamW (Kingma & Ba, 2014; Loshchilov & Hutter, 2017), setting β1 = 0 .",
+     "target": "与第 2.4 节中的基座模型训练类似，我们在注意力模块中采用 Flash Attention（Dao et al., 2022），并采用标准优化器 AdamW（Kingma & Ba, 2014; Loshchilov & Hutter, 2017），设置 β1 = 0 。",
+     "from": 452,
+     "to": 673,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.5443,
+       "y0": 0.1611,
+       "x1": 0.8235,
+       "y1": 0.174
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1753,
+       "x1": 0.8235,
+       "y1": 0.1878
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1888,
+       "x1": 0.7118,
+       "y1": 0.2026
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "9 , β2 = 0 .",
+     "target": "9 ，β2 = 0 。",
+     "from": 674,
+     "to": 686,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.7185,
+       "y0": 0.1888,
+       "x1": 0.7988,
+       "y1": 0.2026
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "95, and ϵ = 10− 8.",
+     "target": "95，以及 ϵ = 10− 8。",
+     "from": 687,
+     "to": 705,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.8055,
+       "y0": 0.1888,
+       "x1": 0.8256,
+       "y1": 0.2026
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2011,
+       "x1": 0.269,
+       "y1": 0.2155
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "We set the learning rate as 6 .",
+     "target": "我们将学习率设为 6 。",
+     "from": 706,
+     "to": 737,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.2756,
+       "y0": 0.2011,
+       "x1": 0.4803,
+       "y1": 0.2155
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "0 × 10− 5 for CODE -QWEN -14B and 3 .",
+     "target": "0 × 10− 5 用于 CODE -QWEN -14B，3 。",
+     "from": 738,
+     "to": 775,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.4869,
+       "y0": 0.2011,
+       "x1": 0.7313,
+       "y1": 0.2155
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "0 × 10− 5 for CODE -QWEN -7B, with 3% warm up iterations and no learning rate decays.",
+     "target": "0 × 10− 5 用于 CODE -QWEN -7B，采用 3% 预热迭代且不进行学习率衰减。",
+     "from": 776,
+     "to": 861,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.7379,
+       "y0": 0.2011,
+       "x1": 0.8238,
+       "y1": 0.2155
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.2165,
+       "x1": 0.6701,
+       "y1": 0.2294
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "heading",
+   "col": -1,
+   "order": 1,
+   "line_from": 9,
+   "line_to": 9,
+   "char_start": 862,
+   "char_end": 894,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.2491,
+    "x1": 0.4487,
+    "y1": 0.2617
+   },
+   "size": 10.0,
+   "source": "4.2 CODE SUPERVISED FINE -TUNING",
+   "target": "4.2 CODE 监督微调",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.2 CODE SUPERVISED FINE -TUNING",
+     "target": "4.2 CODE 监督微调",
+     "from": 0,
+     "to": 32,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.2491,
+       "x1": 0.4487,
+       "y1": 0.2617
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 10,
+   "line_to": 16,
+   "char_start": 895,
+   "char_end": 1526,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.2753,
+    "x1": 0.8264,
+    "y1": 0.3709
+   },
+   "size": 10.0,
+   "source": "After conducting a series of empirical experiments, we have determined that the multi-stage SFT strategy yields the best performance compared to other methods. In the supervised fine-tuning stage, the model CODE -QWEN -CHAT initialized by the code foundation model CODE -QWEN are optimized by the AdamW (Kingma & Ba, 2014; Loshchilov & Hutter, 2017) optimizer ( β1 = 0 . 9 , β2 = 0 . 95, ϵ = 10 − 8) with a learning rate of 2. 0 × 10 − 6 and 1 . 0 × 10− 5 for the 14 B and 7 B model respectively. The learning rate increases to the peaking value with the cosine learning rate schedule ( 3% warm-up steps) and then remains constant.",
+   "target": "经过一系列实证实验，我们确定多阶段监督微调策略相比其他方法能取得最佳性能。\n在监督微调阶段，由代码基础模型 CODE -QWEN 初始化的模型 CODE -QWEN -CHAT 通过 AdamW（Kingma & Ba, 2014; Loshchilov & Hutter, 2017）优化器（β1 = 0 。\n9 ，β2 = 0 。\n95，ϵ = 10 − 8）进行优化，学习率为 2。\n0 × 10 − 6 和 1 。\n0 × 10− 5，分别对应 14 B 和 7 B 模型。\n学习率按余弦学习率调度（3% 预热步数）升至峰值后保持不变。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "After conducting a series of empirical experiments, we have determined that the multi-stage SFT strategy yields the best performance compared to other methods.",
+     "target": "经过一系列实证实验，我们确定多阶段监督微调策略相比其他方法能取得最佳性能。",
+     "from": 0,
+     "to": 159,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1759,
+       "y0": 0.2753,
+       "x1": 0.824,
+       "y1": 0.2879
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2892,
+       "x1": 0.5854,
+       "y1": 0.3018
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In the supervised fine-tuning stage, the model CODE -QWEN -CHAT initialized by the code foundation model CODE -QWEN are optimized by the AdamW (Kingma & Ba, 2014; Loshchilov & Hutter, 2017) optimizer ( β1 = 0 .",
+     "target": "在监督微调阶段，由代码基础模型 CODE -QWEN 初始化的模型 CODE -QWEN -CHAT 通过 AdamW（Kingma & Ba, 2014; Loshchilov & Hutter, 2017）优化器（β1 = 0 。",
+     "from": 160,
+     "to": 370,
+     "line_from": 11,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.5919,
+       "y0": 0.2892,
+       "x1": 0.8256,
+       "y1": 0.3018
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.303,
+       "x1": 0.8235,
+       "y1": 0.3156
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3166,
+       "x1": 0.7118,
+       "y1": 0.3303
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "9 , β2 = 0 .",
+     "target": "9 ，β2 = 0 。",
+     "from": 371,
+     "to": 383,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.7185,
+       "y0": 0.3166,
+       "x1": 0.7988,
+       "y1": 0.3303
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "95, ϵ = 10 − 8) with a learning rate of 2.",
+     "target": "95，ϵ = 10 − 8）进行优化，学习率为 2。",
+     "from": 384,
+     "to": 426,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.8055,
+       "y0": 0.3166,
+       "x1": 0.8256,
+       "y1": 0.3303
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3289,
+       "x1": 0.4052,
+       "y1": 0.3433
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "0 × 10 − 6 and 1 .",
+     "target": "0 × 10 − 6 和 1 。",
+     "from": 427,
+     "to": 445,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.4112,
+       "y0": 0.3289,
+       "x1": 0.5195,
+       "y1": 0.3433
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "0 × 10− 5 for the 14 B and 7 B model respectively.",
+     "target": "0 × 10− 5，分别对应 14 B 和 7 B 模型。",
+     "from": 446,
+     "to": 496,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.5255,
+       "y0": 0.3289,
+       "x1": 0.8264,
+       "y1": 0.3433
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "The learning rate increases to the peaking value with the cosine learning rate schedule ( 3% warm-up steps) and then remains constant.",
+     "target": "学习率按余弦学习率调度（3% 预热步数）升至峰值后保持不变。",
+     "from": 497,
+     "to": 631,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.3443,
+       "x1": 0.8235,
+       "y1": 0.3571
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3584,
+       "x1": 0.3921,
+       "y1": 0.3709
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 17,
+   "line_to": 17,
+   "char_start": 1527,
+   "char_end": 1541,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.3907,
+    "x1": 0.3061,
+    "y1": 0.4033
+   },
+   "size": 10.0,
+   "source": "4.3 EVALUATION",
+   "target": "4.3 评估",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.3 EVALUATION",
+     "target": "4.3 评估",
+     "from": 0,
+     "to": 14,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.3907,
+       "x1": 0.3061,
+       "y1": 0.4033
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 18,
+   "line_to": 23,
+   "char_start": 1542,
+   "char_end": 2060,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4169,
+    "x1": 0.8235,
+    "y1": 0.4987
+   },
+   "size": 10.0,
+   "source": "Our CODE -QWEN models have been compared with both proprietary and open-source language models, as shown in Tables 10 and 11. These tables present the results of our evaluation on the test sets of Humaneval (Chen et al., 2021), MBPP (Austin et al., 2021), and the multi-lingual code generation benchmark HUMAN EVAL P ACK (Muennighoff et al., 2023). The comparison is based on the pass@1 performance of the models on these benchmark datasets. The results of this comparison are clearly demonstrated in Tables 10 and 11.",
+   "target": "我们的 CODE -QWEN 模型已与专有和开源语言模型进行了比较，如表 10 和表 11 所示。\n这些表展示了我们在 Humaneval（Chen et al., 2021）、MBPP（Austin et al., 2021）以及多语言代码生成基准 HUMAN EVAL P ACK（Muennighoff et al., 2023）测试集上的评估结果。\n比较基于模型在这些基准数据集上的 pass@1 性能。\n该比较结果在表 10 和表 11 中清晰展示。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Our CODE -QWEN models have been compared with both proprietary and open-source language models, as shown in Tables 10 and 11.",
+     "target": "我们的 CODE -QWEN 模型已与专有和开源语言模型进行了比较，如表 10 和表 11 所示。",
+     "from": 0,
+     "to": 125,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4169,
+       "x1": 0.8235,
+       "y1": 0.4295
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4308,
+       "x1": 0.4285,
+       "y1": 0.4434
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "These tables present the results of our evaluation on the test sets of Humaneval (Chen et al., 2021), MBPP (Austin et al., 2021), and the multi-lingual code generation benchmark HUMAN EVAL P ACK (Muennighoff et al., 2023).",
+     "target": "这些表展示了我们在 Humaneval（Chen et al., 2021）、MBPP（Austin et al., 2021）以及多语言代码生成基准 HUMAN EVAL P ACK（Muennighoff et al., 2023）测试集上的评估结果。",
+     "from": 126,
+     "to": 348,
+     "line_from": 19,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.4353,
+       "y0": 0.4308,
+       "x1": 0.8235,
+       "y1": 0.4434
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4446,
+       "x1": 0.8235,
+       "y1": 0.4572
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4585,
+       "x1": 0.6336,
+       "y1": 0.471
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The comparison is based on the pass@1 performance of the models on these benchmark datasets.",
+     "target": "比较基于模型在这些基准数据集上的 pass@1 性能。",
+     "from": 349,
+     "to": 441,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.6407,
+       "y0": 0.4585,
+       "x1": 0.8235,
+       "y1": 0.471
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4723,
+       "x1": 0.6146,
+       "y1": 0.4849
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The results of this comparison are clearly demonstrated in Tables 10 and 11.",
+     "target": "该比较结果在表 10 和表 11 中清晰展示。",
+     "from": 442,
+     "to": 518,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.6213,
+       "y0": 0.4723,
+       "x1": 0.8235,
+       "y1": 0.4849
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4861,
+       "x1": 0.4717,
+       "y1": 0.4987
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 24,
+   "line_to": 27,
+   "char_start": 2061,
+   "char_end": 2449,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5075,
+    "x1": 0.8262,
+    "y1": 0.5616
+   },
+   "size": 10.0,
+   "source": "Our analysis reveals that specialized models, specifically CODE -QWEN and CODE -QWEN -CHAT, significantly outperform previous baselines with similar parameter counts, such as OCTO GEE X (Muennighoff et al., 2023), InstructCodeT5+ (Wang et al., 2023d), and CodeGeeX2 (Zheng et al., 2023). In fact, these models even rival the performance of larger models like Starcoder (Li et al., 2023d).",
+   "target": "我们的分析表明，专用模型，特别是 CODE -QWEN 和 CODE -QWEN -CHAT，显著优于参数量相近的先前基线，如 OCTO GEE X（Muennighoff et al., 2023）、InstructCodeT5+（Wang et al., 2023d）和 CodeGeeX2（Zheng et al., 2023）。\n事实上，这些模型甚至可与 Starcoder（Li et al., 2023d）等更大模型的表现相媲美。",
+   "sentences": [
+    {
+     "i": 4,
+     "source": "Our analysis reveals that specialized models, specifically CODE -QWEN and CODE -QWEN -CHAT, significantly outperform previous baselines with similar parameter counts, such as OCTO GEE X (Muennighoff et al., 2023), InstructCodeT5+ (Wang et al., 2023d), and CodeGeeX2 (Zheng et al., 2023).",
+     "target": "我们的分析表明，专用模型，特别是 CODE -QWEN 和 CODE -QWEN -CHAT，显著优于参数量相近的先前基线，如 OCTO GEE X（Muennighoff et al., 2023）、InstructCodeT5+（Wang et al., 2023d）和 CodeGeeX2（Zheng et al., 2023）。",
+     "from": 519,
+     "to": 806,
+     "line_from": 24,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5075,
+       "x1": 0.8262,
+       "y1": 0.5201
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5213,
+       "x1": 0.8262,
+       "y1": 0.5339
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5352,
+       "x1": 0.8039,
+       "y1": 0.5478
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "In fact, these models even rival the performance of larger models like Starcoder (Li et al., 2023d).",
+     "target": "事实上，这些模型甚至可与 Starcoder（Li et al., 2023d）等更大模型的表现相媲美。",
+     "from": 807,
+     "to": 907,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.8104,
+       "y0": 0.5352,
+       "x1": 0.8235,
+       "y1": 0.5478
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.549,
+       "x1": 0.7942,
+       "y1": 0.5616
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 28,
+   "line_to": 32,
+   "char_start": 2450,
+   "char_end": 2859,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.5704,
+    "x1": 0.8262,
+    "y1": 0.6383
+   },
+   "size": 10.0,
+   "source": "When compared to some of the extremely large-scale closed-source models, CODE -QWEN and CODE - QWEN -CHAT demonstrate clear advantages in terms of pass@1. However, it is important to note that these models fall behind the state-of-the-art methods, such as GPT-4, in general. Nonetheless, with the continued scaling of both model size and data size, we believe that this gap can be narrowed in the near future.",
+   "target": "与一些极大规模闭源模型相比，CODE -QWEN 和 CODE - QWEN -CHAT 在 pass@1 方面展现出明显优势。\n然而，需要注意的是，这些模型总体上落后于 GPT-4 等最先进方法。\n尽管如此，随着模型规模和数据规模的持续扩展，我们相信这一差距在不久的将来可以缩小。",
+   "sentences": [
+    {
+     "i": 6,
+     "source": "When compared to some of the extremely large-scale closed-source models, CODE -QWEN and CODE - QWEN -CHAT demonstrate clear advantages in terms of pass@1.",
+     "target": "与一些极大规模闭源模型相比，CODE -QWEN 和 CODE - QWEN -CHAT 在 pass@1 方面展现出明显优势。",
+     "from": 908,
+     "to": 1062,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.5704,
+       "x1": 0.8262,
+       "y1": 0.583
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.5842,
+       "x1": 0.5702,
+       "y1": 0.5968
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "However, it is important to note that these models fall behind the state-of-the-art methods, such as GPT-4, in general.",
+     "target": "然而，需要注意的是，这些模型总体上落后于 GPT-4 等最先进方法。",
+     "from": 1063,
+     "to": 1182,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.5769,
+       "y0": 0.5842,
+       "x1": 0.8235,
+       "y1": 0.5968
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5981,
+       "x1": 0.7059,
+       "y1": 0.6107
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "Nonetheless, with the continued scaling of both model size and data size, we believe that this gap can be narrowed in the near future.",
+     "target": "尽管如此，随着模型规模和数据规模的持续扩展，我们相信这一差距在不久的将来可以缩小。",
+     "from": 1183,
+     "to": 1317,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.7124,
+       "y0": 0.5981,
+       "x1": 0.8235,
+       "y1": 0.6107
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6119,
+       "x1": 0.8235,
+       "y1": 0.6245
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6258,
+       "x1": 0.2755,
+       "y1": 0.6383
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 33,
+   "line_to": 36,
+   "char_start": 2860,
+   "char_end": 3167,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6471,
+    "x1": 0.8235,
+    "y1": 0.7012
+   },
+   "size": 10.0,
+   "source": "It is crucial to emphasize that the evaluations mentioned previously are insufficient for grasping the full extent of the strengths and weaknesses of the models. In our opinion, it is necessary to develop more rigorous tests to enable us to accurately assess our relative performance in comparison to GPT-4.",
+   "target": "必须强调的是，前述评估不足以全面把握模型的优势与劣势。\n我们认为，有必要开发更严格的测试，以便准确评估我们相对于 GPT-4 的表现。",
+   "sentences": [
+    {
+     "i": 9,
+     "source": "It is crucial to emphasize that the evaluations mentioned previously are insufficient for grasping the full extent of the strengths and weaknesses of the models.",
+     "target": "必须强调的是，前述评估不足以全面把握模型的优势与劣势。",
+     "from": 1318,
+     "to": 1479,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6471,
+       "x1": 0.8235,
+       "y1": 0.6597
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.661,
+       "x1": 0.59,
+       "y1": 0.6736
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "In our opinion, it is necessary to develop more rigorous tests to enable us to accurately assess our relative performance in comparison to GPT-4.",
+     "target": "我们认为，有必要开发更严格的测试，以便准确评估我们相对于 GPT-4 的表现。",
+     "from": 1480,
+     "to": 1625,
+     "line_from": 34,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.5967,
+       "y0": 0.661,
+       "x1": 0.8235,
+       "y1": 0.6736
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6748,
+       "x1": 0.8235,
+       "y1": 0.6874
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6887,
+       "x1": 0.2401,
+       "y1": 0.7012
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "heading",
+   "col": -1,
+   "order": 8,
+   "line_from": 37,
+   "line_to": 37,
+   "char_start": 3172,
+   "char_end": 3229,
+   "rect": {
+    "x0": 0.177,
+    "y0": 0.7239,
+    "x1": 0.7866,
+    "y1": 0.739
+   },
+   "size": 12.0,
+   "source": "5 MATH -QWEN: SPECIALIZED MODEL FOR MATHEMATICS REASONING",
+   "target": "5 MATH -QWEN：面向数学推理的专用模型",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5 MATH -QWEN: SPECIALIZED MODEL FOR MATHEMATICS REASONING",
+     "target": "5 MATH -QWEN：面向数学推理的专用模型",
+     "from": 0,
+     "to": 57,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.177,
+       "y0": 0.7239,
+       "x1": 0.7866,
+       "y1": 0.739
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 38,
+   "line_to": 42,
+   "char_start": 3230,
+   "char_end": 3687,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.7562,
+    "x1": 0.8235,
+    "y1": 0.8242
+   },
+   "size": 10.0,
+   "source": "We have created a mathematics-specialized model series called MATH -QWEN -CHAT, which is built on top of the QWEN pretrained language models. Specifically, we have developed assistant models that are specifically designed to excel in arithmetic and mathematics and are aligned with human behavior. We are releasing two versions of this model series, MATH -QWEN -14B-CHAT and MATH -QWEN -7B-CHAT, which have 14 billion and 7 billion parameters, respectively.",
+   "target": "我们创建了一个名为 MATH-QWEN-CHAT 的数学专用模型系列，它构建在 QWEN 预训练语言模型之上。\n具体而言，我们开发了专门设计用于在算术和数学方面表现出色、并与人类行为对齐的助手模型。\n我们发布了该模型系列的两个版本，MATH-QWEN-14B-CHAT 和 MATH-QWEN-7B-CHAT，分别具有 14 亿和 7 亿参数。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We have created a mathematics-specialized model series called MATH -QWEN -CHAT, which is built on top of the QWEN pretrained language models.",
+     "target": "我们创建了一个名为 MATH-QWEN-CHAT 的数学专用模型系列，它构建在 QWEN 预训练语言模型之上。",
+     "from": 0,
+     "to": 141,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.7562,
+       "x1": 0.8235,
+       "y1": 0.7688
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7701,
+       "x1": 0.5344,
+       "y1": 0.7827
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Specifically, we have developed assistant models that are specifically designed to excel in arithmetic and mathematics and are aligned with human behavior.",
+     "target": "具体而言，我们开发了专门设计用于在算术和数学方面表现出色、并与人类行为对齐的助手模型。",
+     "from": 142,
+     "to": 297,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.5413,
+       "y0": 0.7701,
+       "x1": 0.8235,
+       "y1": 0.7827
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7839,
+       "x1": 0.8235,
+       "y1": 0.7965
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7978,
+       "x1": 0.282,
+       "y1": 0.8103
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We are releasing two versions of this model series, MATH -QWEN -14B-CHAT and MATH -QWEN -7B-CHAT, which have 14 billion and 7 billion parameters, respectively.",
+     "target": "我们发布了该模型系列的两个版本，MATH-QWEN-14B-CHAT 和 MATH-QWEN-7B-CHAT，分别具有 14 亿和 7 亿参数。",
+     "from": 298,
+     "to": 457,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.289,
+       "y0": 0.7978,
+       "x1": 0.8235,
+       "y1": 0.8103
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.8113,
+       "x1": 0.743,
+       "y1": 0.8242
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "heading",
+   "col": -1,
+   "order": 10,
+   "line_from": 43,
+   "line_to": 43,
+   "char_start": 3688,
+   "char_end": 3700,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.8439,
+    "x1": 0.2865,
+    "y1": 0.8565
+   },
+   "size": 10.0,
+   "source": "5.1 TRAINING",
+   "target": "5.1 训练",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.1 TRAINING",
+     "target": "5.1 训练",
+     "from": 0,
+     "to": 12,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.8439,
+       "x1": 0.2865,
+       "y1": 0.8565
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 44,
+   "line_to": 47,
+   "char_start": 3701,
+   "char_end": 4088,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.8702,
+    "x1": 0.8256,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "We carry out math SFT on our augmented math instructional dataset for mathematics reasoning, and therefore we obtain the chat model, MATH -QWEN -CHAT, directly. Owing to shorter average lengths of the math SFT data, we use a sequence length of 1024 for faster training. Most user inputs in the math SFT dataset are examination questions, and it is easy for the model to predict the input",
+   "target": "我们在面向数学推理的增强数学指令数据集上进行数学监督微调，从而直接得到对话模型 MATH-QWEN-CHAT。\n由于数学监督微调数据的平均长度较短，我们使用 1024 的序列长度以加快训练。\n数学监督微调数据集中的大多数用户输入是考试题目，模型很容易预测输入",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We carry out math SFT on our augmented math instructional dataset for mathematics reasoning, and therefore we obtain the chat model, MATH -QWEN -CHAT, directly.",
+     "target": "我们在面向数学推理的增强数学指令数据集上进行数学监督微调，从而直接得到对话模型 MATH-QWEN-CHAT。",
+     "from": 0,
+     "to": 160,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.8702,
+       "x1": 0.8256,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.6477,
+       "y1": 0.8966
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Owing to shorter average lengths of the math SFT data, we use a sequence length of 1024 for faster training.",
+     "target": "由于数学监督微调数据的平均长度较短，我们使用 1024 的序列长度以加快训练。",
+     "from": 161,
+     "to": 269,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.6547,
+       "y0": 0.884,
+       "x1": 0.8235,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8976,
+       "x1": 0.7135,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Most user inputs in the math SFT dataset are examination questions, and it is easy for the model to predict the input",
+     "target": "数学监督微调数据集中的大多数用户输入是考试题目，模型很容易预测输入",
+     "from": 270,
+     "to": 387,
+     "line_from": 46,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.72,
+       "y0": 0.8976,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9117,
+       "x1": 0.8235,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 12,
+  "translated": 12,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 39,
+  "sentences_translated": 39,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,1037 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 47,
+ "target": "zh",
+ "regions_sig": "8a06014cc2e4b632",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1365,
+    "y0": 0.3671,
+    "x1": 0.901,
+    "y1": 0.5157,
+    "reason": "image",
+    "crop_meta": {
+     "mode": "expand",
+     "reason": "thin+cluster+caption_incl+caption_out",
+     "ink_keep": 1.0,
+     "fig_rect_layout": {
+      "x0": 0.1405,
+      "y0": 0.3671,
+      "x1": 0.897,
+      "y1": 0.5095
+     }
+    }
+   },
+   "reason": "image",
+   "crop_meta": {
+    "mode": "expand",
+    "reason": "thin+cluster+caption_incl+caption_out",
+    "ink_keep": 1.0,
+    "fig_rect_layout": {
+     "x0": 0.1405,
+     "y0": 0.3671,
+     "x1": 0.897,
+     "y1": 0.5095
+    }
+   },
+   "texts": [
+    {
+     "source": "BF16 v.s. FP8 on 16B DeepSeek-V2",
+     "target": "BF16 与 FP8 在 16B DeepSeek-V2 上的对比",
+     "box": [
+      0.03,
+      0.02,
+      0.22,
+      0.055
+     ],
+     "box_page": [
+      0.158,
+      0.3682,
+      0.2618,
+      0.3749
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": true,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "Loss",
+     "target": "损失",
+     "box": [
+      0.008,
+      0.2,
+      0.03,
+      0.24
+     ],
+     "box_page": [
+      0.1405,
+      0.4267,
+      0.148,
+      0.437
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2.5",
+     "target": "2.5",
+     "box": [
+      0.015,
+      0.06,
+      0.03,
+      0.09
+     ],
+     "box_page": [
+      0.151,
+      0.3758,
+      0.1616,
+      0.382
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2.4",
+     "target": "2.4",
+     "box": [
+      0.015,
+      0.12,
+      0.03,
+      0.15
+     ],
+     "box_page": [
+      0.151,
+      0.391,
+      0.1618,
+      0.3974
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2.3",
+     "target": "2.3",
+     "box": [
+      0.015,
+      0.18,
+      0.03,
+      0.21
+     ],
+     "box_page": [
+      0.151,
+      0.4062,
+      0.1618,
+      0.4125
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2.1",
+     "target": "2.1",
+     "box": [
+      0.015,
+      0.3,
+      0.03,
+      0.33
+     ],
+     "box_page": [
+      0.151,
+      0.4364,
+      0.1616,
+      0.4428
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "box": [
+      0.02,
+      0.36,
+      0.03,
+      0.39
+     ],
+     "box_page": [
+      0.151,
+      0.4215,
+      0.1615,
+      0.4278
+     ],
+     "snap": "ocr-zoom",
+     "snap_ratio": 0.72,
+     "box_fit": "zoom",
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1.9",
+     "target": "1.9",
+     "box": [
+      0.015,
+      0.42,
+      0.03,
+      0.45
+     ],
+     "box_page": [
+      0.151,
+      0.4669,
+      0.1618,
+      0.4731
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1.8",
+     "target": "1.8",
+     "box": [
+      0.015,
+      0.48,
+      0.03,
+      0.51
+     ],
+     "box_page": [
+      0.1515,
+      0.4821,
+      0.1621,
+      0.4883
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "200",
+     "target": "200",
+     "box": [
+      0.07,
+      0.52,
+      0.09,
+      0.55
+     ],
+     "box_page": [
+      0.2039,
+      0.4841,
+      0.2154,
+      0.4903
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "400",
+     "target": "400",
+     "box": [
+      0.14,
+      0.52,
+      0.16,
+      0.55
+     ],
+     "box_page": [
+      0.2538,
+      0.4841,
+      0.2653,
+      0.4903
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "600",
+     "target": "600",
+     "box": [
+      0.21,
+      0.52,
+      0.23,
+      0.55
+     ],
+     "box_page": [
+      0.3039,
+      0.4841,
+      0.3152,
+      0.4903
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "800",
+     "target": "800",
+     "box": [
+      0.28,
+      0.52,
+      0.3,
+      0.55
+     ],
+     "box_page": [
+      0.3538,
+      0.4841,
+      0.3651,
+      0.4903
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1000",
+     "target": "1000",
+     "box": [
+      0.345,
+      0.52,
+      0.37,
+      0.55
+     ],
+     "box_page": [
+      0.402,
+      0.484,
+      0.4161,
+      0.4905
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1200",
+     "target": "1200",
+     "box": [
+      0.41,
+      0.52,
+      0.435,
+      0.55
+     ],
+     "box_page": [
+      0.4519,
+      0.484,
+      0.4662,
+      0.4905
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Tokens/B",
+     "target": "Token数/B",
+     "box": [
+      0.22,
+      0.56,
+      0.26,
+      0.59
+     ],
+     "box_page": [
+      0.3137,
+      0.4901,
+      0.3391,
+      0.4969
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "BF16",
+     "target": "BF16",
+     "box": [
+      0.22,
+      0.62,
+      0.24,
+      0.65
+     ],
+     "box_page": [
+      0.314,
+      0.5001,
+      0.3283,
+      0.5062
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "FP8",
+     "target": "FP8",
+     "box": [
+      0.26,
+      0.62,
+      0.28,
+      0.65
+     ],
+     "box_page": [
+      0.3388,
+      0.5001,
+      0.3503,
+      0.5062
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "Relative Loss",
+     "target": "相对损失",
+     "box": [
+      0.245,
+      0.18,
+      0.265,
+      0.26
+     ],
+     "box_page": [
+      0.498,
+      0.4267,
+      0.5053,
+      0.437
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "0.001",
+     "target": "0.001",
+     "box": [
+      0.25,
+      0.1,
+      0.265,
+      0.12
+     ],
+     "box_page": [
+      0.3276,
+      0.382,
+      0.3391,
+      0.3849
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "0.000",
+     "target": "0.000",
+     "box": [
+      0.25,
+      0.16,
+      0.265,
+      0.18
+     ],
+     "box_page": [
+      0.7106,
+      0.3938,
+      0.7198,
+      0.398
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "-0.001",
+     "target": "0.001",
+     "box": [
+      0.25,
+      0.22,
+      0.265,
+      0.24
+     ],
+     "box_page": [
+      0.3276,
+      0.3998,
+      0.3391,
+      0.4028
+     ],
+     "snap": "vlm",
+     "box_fit": "estimate",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "200",
+     "target": "200",
+     "box": [
+      0.28,
+      0.28,
+      0.295,
+      0.3
+     ],
+     "box_page": [
+      0.587,
+      0.4838,
+      0.5988,
+      0.4905
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "400",
+     "target": "400",
+     "box": [
+      0.32,
+      0.28,
+      0.335,
+      0.3
+     ],
+     "box_page": [
+      0.6624,
+      0.4838,
+      0.6744,
+      0.4905
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "600",
+     "target": "600",
+     "box": [
+      0.36,
+      0.28,
+      0.375,
+      0.3
+     ],
+     "box_page": [
+      0.738,
+      0.4841,
+      0.7496,
+      0.4903
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "BF16 v.s. FP8 on 230B DeepSeek-V2",
+     "target": "BF16 与 FP8 在 230B DeepSeek-V2 上的对比",
+     "box": [
+      0.53,
+      0.02,
+      0.72,
+      0.055
+     ],
+     "box_page": [
+      0.5151,
+      0.368,
+      0.6231,
+      0.3749
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": true,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "2.5",
+     "target": "2.5",
+     "box": [
+      0.515,
+      0.06,
+      0.53,
+      0.09
+     ],
+     "box_page": [
+      0.5083,
+      0.3758,
+      0.5192,
+      0.382
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2.4",
+     "target": "2.4",
+     "box": [
+      0.515,
+      0.12,
+      0.53,
+      0.15
+     ],
+     "box_page": [
+      0.5083,
+      0.3892,
+      0.5194,
+      0.3954
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2.3",
+     "target": "2.3",
+     "box": [
+      0.515,
+      0.18,
+      0.53,
+      0.21
+     ],
+     "box_page": [
+      0.5081,
+      0.4021,
+      0.5196,
+      0.4089
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2.2",
+     "target": "2.2",
+     "box": [
+      0.515,
+      0.24,
+      0.53,
+      0.27
+     ],
+     "box_page": [
+      0.5086,
+      0.4154,
+      0.5194,
+      0.4218
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2.1",
+     "target": "2.1",
+     "box": [
+      0.515,
+      0.3,
+      0.53,
+      0.33
+     ],
+     "box_page": [
+      0.5083,
+      0.4286,
+      0.5192,
+      0.4355
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1.9",
+     "target": "1.9",
+     "box": [
+      0.515,
+      0.42,
+      0.53,
+      0.45
+     ],
+     "box_page": [
+      0.5086,
+      0.4554,
+      0.5194,
+      0.4618
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1.8",
+     "target": "1.8",
+     "box": [
+      0.515,
+      0.48,
+      0.53,
+      0.51
+     ],
+     "box_page": [
+      0.5083,
+      0.4688,
+      0.5194,
+      0.4751
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1.7",
+     "target": "1.7",
+     "box": [
+      0.515,
+      0.54,
+      0.53,
+      0.57
+     ],
+     "box_page": [
+      0.5086,
+      0.4821,
+      0.5194,
+      0.4885
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "100",
+     "target": "100",
+     "box": [
+      0.56,
+      0.58,
+      0.58,
+      0.61
+     ],
+     "box_page": [
+      0.5495,
+      0.4841,
+      0.5608,
+      0.4903
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "300",
+     "target": "300",
+     "box": [
+      0.64,
+      0.58,
+      0.66,
+      0.61
+     ],
+     "box_page": [
+      0.6245,
+      0.4838,
+      0.6365,
+      0.4905
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "500",
+     "target": "500",
+     "box": [
+      0.72,
+      0.58,
+      0.74,
+      0.61
+     ],
+     "box_page": [
+      0.7001,
+      0.4838,
+      0.7121,
+      0.4905
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "700",
+     "target": "700",
+     "box": [
+      0.8,
+      0.58,
+      0.82,
+      0.61
+     ],
+     "box_page": [
+      0.7757,
+      0.4841,
+      0.7873,
+      0.4903
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "800",
+     "target": "800",
+     "box": [
+      0.84,
+      0.58,
+      0.86,
+      0.61
+     ],
+     "box_page": [
+      0.8134,
+      0.4841,
+      0.825,
+      0.4903
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Tokens/B",
+     "target": "Token数/B",
+     "box": [
+      0.68,
+      0.62,
+      0.72,
+      0.65
+     ],
+     "box_page": [
+      0.6718,
+      0.4902,
+      0.6967,
+      0.4966
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "BF16",
+     "target": "BF16",
+     "box": [
+      0.68,
+      0.68,
+      0.7,
+      0.71
+     ],
+     "box_page": [
+      0.6718,
+      0.5001,
+      0.6859,
+      0.5062
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "FP8",
+     "target": "FP8",
+     "box": [
+      0.72,
+      0.68,
+      0.74,
+      0.71
+     ],
+     "box_page": [
+      0.6966,
+      0.5001,
+      0.7084,
+      0.5062
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": ".004",
+     "target": ".004",
+     "box_page": [
+      0.7118,
+      0.3821,
+      0.721,
+      0.3871
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.1365,
+    "y0": 0.3671,
+    "x1": 0.901,
+    "y1": 0.5157
+   },
+   "crop_dpi": 200,
+   "crop_sha": "70f43b61cdf39ba5",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "cached": false,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 15,
+    "texts": 43,
+    "snapped": 0,
+    "precise": 41,
+    "ocr": 57,
+    "pixels": 0,
+    "vlm": 0,
+    "ocr_boxes": 41,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "fit_zoom": 1,
+    "fit_sliced": 3,
+    "fit_estimate": 2,
+    "extra": 1,
+    "extra_added": 1,
+    "deduped": 11,
+    "line_merged": 6,
+    "extra_translated": 29,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "term": 2,
+    "symbol": 40,
+    "prose": 1
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 43,
+  "translated": 43,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "renderable": 10
+ },
+ "terms_sig": "689dda00ac84",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1365,
+    "y0": 0.3671,
+    "x1": 0.901,
+    "y1": 0.5157
+   },
+   "binding_missing": false,
+   "texts_total": 43,
+   "texts_renderable": 10,
+   "reason": "image",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 6,
+   "texts_translatable": 1,
+   "texts_kept_as_is": 37,
+   "texts_missing_zh": 0,
+   "texts_acronym": 4,
+   "texts_axis_title": 0
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

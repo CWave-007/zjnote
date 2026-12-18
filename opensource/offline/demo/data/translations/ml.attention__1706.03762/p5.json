@@ -1,0 +1,1053 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 5,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.279,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.279,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 119,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.0936,
+    "x1": 0.8235,
+    "y1": 0.12
+   },
+   "size": 10.0,
+   "source": "output values. These are concatenated and once again projected, resulting in the final values, as depicted in Figure 2.",
+   "target": "输出值。\n这些值被拼接起来并再次投影，得到最终的值，如图2所示。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "output values.",
+     "target": "输出值。",
+     "from": 0,
+     "to": 14,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.0936,
+       "x1": 0.2699,
+       "y1": 0.1062
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "These are concatenated and once again projected, resulting in the final values, as depicted in Figure 2.",
+     "target": "这些值被拼接起来并再次投影，得到最终的值，如图2所示。",
+     "from": 15,
+     "to": 119,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.2766,
+       "y0": 0.0936,
+       "x1": 0.8235,
+       "y1": 0.1062
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1074,
+       "x1": 0.3112,
+       "y1": 0.12
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 3,
+   "char_start": 120,
+   "char_end": 309,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1281,
+    "x1": 0.8235,
+    "y1": 0.1544
+   },
+   "size": 10.0,
+   "source": "Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions. With a single attention head, averaging inhibits this.",
+   "target": "多头注意力使模型能够同时关注不同位置上来自不同表示子空间的信息。\n若只有单个注意力头，平均操作会抑制这一点。",
+   "sentences": [
+    {
+     "i": 2,
+     "source": "Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions.",
+     "target": "多头注意力使模型能够同时关注不同位置上来自不同表示子空间的信息。",
+     "from": 120,
+     "to": 254,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1281,
+       "x1": 0.8235,
+       "y1": 0.1407
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1419,
+       "x1": 0.3831,
+       "y1": 0.1544
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "With a single attention head, averaging inhibits this.",
+     "target": "若只有单个注意力头，平均操作会抑制这一点。",
+     "from": 255,
+     "to": 309,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3893,
+       "y0": 0.1419,
+       "x1": 0.7274,
+       "y1": 0.1544
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 4,
+   "line_to": 7,
+   "char_start": 310,
+   "char_end": 550,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.1839,
+    "x1": 0.8216,
+    "y1": 0.2875
+   },
+   "size": 10.0,
+   "source": "MultiHead( Q, K, V ) = Concat(head 1, ..., head h) WO where head i = Attention( QW i Q, KWi K, V W i V ) Where the projections are parameter matrices Wi Q ∈ Rdmodel × d k, Wi K ∈ Rdmodel × d k, Wi V ∈ Rd model × d v and WO ∈ Rhd v × dmodel.",
+   "target": "MultiHead( Q, K, V ) = Concat(head 1, .\n, head h) WO，其中 head i = Attention( QW i Q, KWi K, V W i V )，其中各投影为参数矩阵 Wi Q ∈ Rdmodel × d k、Wi K ∈ Rdmodel × d k、Wi V ∈ Rd model × d v 以及 WO ∈ Rhd v × dmodel。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "MultiHead( Q, K, V ) = Concat(head 1, .",
+     "target": "MultiHead( Q, K, V ) = Concat(head 1, .",
+     "from": 0,
+     "to": 39,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.3055,
+       "y0": 0.1839,
+       "x1": 0.5747,
+       "y1": 0.1998
+      },
+      {
+       "x0": 0.1757,
+       "y0": 0.2562,
+       "x1": 0.4047,
+       "y1": 0.2745
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": ", head h) WO where head i = Attention( QW i Q, KWi K, V W i V ) Where the projections are parameter matrices Wi Q ∈ Rdmodel × d k, Wi K ∈ Rdmodel × d k, Wi V ∈ Rd model × d v and WO ∈ Rhd v × dmodel.",
+     "target": ", head h) WO，其中 head i = Attention( QW i Q, KWi K, V W i V )，其中各投影为参数矩阵 Wi Q ∈ Rdmodel × d k、Wi K ∈ Rdmodel × d k、Wi V ∈ Rd model × d v 以及 WO ∈ Rhd v × dmodel。",
+     "from": 41,
+     "to": 240,
+     "line_from": 4,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.5886,
+       "y0": 0.1839,
+       "x1": 0.6714,
+       "y1": 0.1998
+      },
+      {
+       "x0": 0.3668,
+       "y0": 0.2043,
+       "x1": 0.6945,
+       "y1": 0.2226
+      },
+      {
+       "x0": 0.4164,
+       "y0": 0.2562,
+       "x1": 0.8216,
+       "y1": 0.2745
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2722,
+       "x1": 0.3288,
+       "y1": 0.2875
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 8,
+   "line_to": 10,
+   "char_start": 551,
+   "char_end": 811,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2953,
+    "x1": 0.8235,
+    "y1": 0.3357
+   },
+   "size": 10.0,
+   "source": "In this work we employ h = 8 parallel attention layers, or heads. For each of these we use d k = d v = dmodel /h = 64. Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality.",
+   "target": "在本工作中，我们采用 h = 8 个并行的注意力层，即注意力头。\n对于每个注意力头，我们使用 d k = d v = dmodel /h = 64。\n由于每个头的维度降低，总计算成本与具有完整维度的单头注意力相近。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In this work we employ h = 8 parallel attention layers, or heads.",
+     "target": "在本工作中，我们采用 h = 8 个并行的注意力层，即注意力头。",
+     "from": 0,
+     "to": 65,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2953,
+       "x1": 0.6438,
+       "y1": 0.3082
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "For each of these we use d k = d v = dmodel /h = 64.",
+     "target": "对于每个注意力头，我们使用 d k = d v = dmodel /h = 64。",
+     "from": 66,
+     "to": 118,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.651,
+       "y0": 0.2953,
+       "x1": 0.8235,
+       "y1": 0.3082
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3091,
+       "x1": 0.353,
+       "y1": 0.323
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality.",
+     "target": "由于每个头的维度降低，总计算成本与具有完整维度的单头注意力相近。",
+     "from": 119,
+     "to": 260,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.3595,
+       "y0": 0.3091,
+       "x1": 0.8235,
+       "y1": 0.323
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3232,
+       "x1": 0.6032,
+       "y1": 0.3357
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "heading",
+   "col": -1,
+   "order": 4,
+   "line_from": 11,
+   "line_to": 11,
+   "char_start": 812,
+   "char_end": 856,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3536,
+    "x1": 0.4949,
+    "y1": 0.3662
+   },
+   "size": 10.0,
+   "source": "3.2.3 Applications of Attention in our Model",
+   "target": "3.2.3 注意力在本模型中的应用",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.2.3 Applications of Attention in our Model",
+     "target": "3.2.3 注意力在本模型中的应用",
+     "from": 0,
+     "to": 44,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3536,
+       "x1": 0.4949,
+       "y1": 0.3662
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 12,
+   "line_to": 17,
+   "char_start": 857,
+   "char_end": 1288,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.3777,
+    "x1": 0.8256,
+    "y1": 0.4717
+   },
+   "size": 10.0,
+   "source": "The Transformer uses multi-head attention in three different ways: • In \"encoder-decoder attention\" layers, the queries come from the previous decoder layer, and the memory keys and values come from the output of the encoder. This allows every position in the decoder to attend over all positions in the input sequence. This mimics the typical encoder-decoder attention mechanisms in sequence-to-sequence models such as [38, 2, 9].",
+   "target": "Transformer 以三种不同方式使用多头注意力：• 在“编码器-解码器注意力”层中，查询来自前一个解码器层，而记忆键和值来自编码器的输出。\n这使解码器中的每个位置都能关注输入序列中的所有位置。\n这模仿了序列到序列模型（如 [38, 2, 9]）中典型的编码器-解码器注意力机制。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The Transformer uses multi-head attention in three different ways: • In \"encoder-decoder attention\" layers, the queries come from the previous decoder layer, and the memory keys and values come from the output of the encoder.",
+     "target": "Transformer 以三种不同方式使用多头注意力：• 在“编码器-解码器注意力”层中，查询来自前一个解码器层，而记忆键和值来自编码器的输出。",
+     "from": 0,
+     "to": 225,
+     "line_from": 12,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.3777,
+       "x1": 0.6088,
+       "y1": 0.3903
+      },
+      {
+       "x0": 0.2212,
+       "y0": 0.404,
+       "x1": 0.8256,
+       "y1": 0.4166
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4178,
+       "x1": 0.8241,
+       "y1": 0.4304
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4316,
+       "x1": 0.5455,
+       "y1": 0.4442
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This allows every position in the decoder to attend over all positions in the input sequence.",
+     "target": "这使解码器中的每个位置都能关注输入序列中的所有位置。",
+     "from": 226,
+     "to": 319,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.5519,
+       "y0": 0.4316,
+       "x1": 0.8235,
+       "y1": 0.4442
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4454,
+       "x1": 0.5896,
+       "y1": 0.458
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This mimics the typical encoder-decoder attention mechanisms in sequence-to-sequence models such as [38, 2, 9].",
+     "target": "这模仿了序列到序列模型（如 [38, 2, 9]）中典型的编码器-解码器注意力机制。",
+     "from": 320,
+     "to": 431,
+     "line_from": 16,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.5966,
+       "y0": 0.4454,
+       "x1": 0.8235,
+       "y1": 0.458
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4591,
+       "x1": 0.2988,
+       "y1": 0.4717
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 18,
+   "line_to": 21,
+   "char_start": 1289,
+   "char_end": 1580,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.4791,
+    "x1": 0.8235,
+    "y1": 0.533
+   },
+   "size": 10.0,
+   "source": "• The encoder contains self-attention layers. In a self-attention layer all of the keys, values and queries come from the same place, in this case, the output of the previous layer in the encoder. Each position in the encoder can attend to all positions in the previous layer of the encoder.",
+   "target": "• 编码器包含自注意力层。\n在自注意力层中，所有键、值和查询都来自同一处，在此即编码器中前一层的输出。\n编码器中的每个位置都能关注编码器前一层的所有位置。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• The encoder contains self-attention layers.",
+     "target": "• 编码器包含自注意力层。",
+     "from": 0,
+     "to": 45,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.4791,
+       "x1": 0.5065,
+       "y1": 0.4917
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In a self-attention layer all of the keys, values and queries come from the same place, in this case, the output of the previous layer in the encoder.",
+     "target": "在自注意力层中，所有键、值和查询都来自同一处，在此即编码器中前一层的输出。",
+     "from": 46,
+     "to": 196,
+     "line_from": 18,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.5128,
+       "y0": 0.4791,
+       "x1": 0.8235,
+       "y1": 0.4917
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4929,
+       "x1": 0.8235,
+       "y1": 0.5055
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5067,
+       "x1": 0.2852,
+       "y1": 0.5193
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Each position in the encoder can attend to all positions in the previous layer of the encoder.",
+     "target": "编码器中的每个位置都能关注编码器前一层的所有位置。",
+     "from": 197,
+     "to": 291,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.2914,
+       "y0": 0.5067,
+       "x1": 0.8235,
+       "y1": 0.5193
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5205,
+       "x1": 0.2898,
+       "y1": 0.533
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 22,
+   "line_to": 26,
+   "char_start": 1581,
+   "char_end": 2027,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.5405,
+    "x1": 0.8235,
+    "y1": 0.6081
+   },
+   "size": 10.0,
+   "source": "• Similarly, self-attention layers in the decoder allow each position in the decoder to attend to all positions in the decoder up to and including that position. We need to prevent leftward information flow in the decoder to preserve the auto-regressive property. We implement this inside of scaled dot-product attention by masking out (setting to −∞ ) all values in the input of the softmax which correspond to illegal connections. See Figure 2.",
+   "target": "同样地，解码器中的自注意力层允许解码器中的每个位置关注解码器中直到并包括该位置的所有位置。\n我们需要在解码器中阻止信息向左流动，以保持自回归特性。\n我们在缩放点积注意力内部实现这一点，方法是将 softmax 输入中所有对应非法连接的值掩蔽掉（设为 −∞）。\n见图 2。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Similarly, self-attention layers in the decoder allow each position in the decoder to attend to all positions in the decoder up to and including that position.",
+     "target": "同样地，解码器中的自注意力层允许解码器中的每个位置关注解码器中直到并包括该位置的所有位置。",
+     "from": 0,
+     "to": 161,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.5405,
+       "x1": 0.8235,
+       "y1": 0.553
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5542,
+       "x1": 0.6425,
+       "y1": 0.5668
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We need to prevent leftward information flow in the decoder to preserve the auto-regressive property.",
+     "target": "我们需要在解码器中阻止信息向左流动，以保持自回归特性。",
+     "from": 162,
+     "to": 263,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.6489,
+       "y0": 0.5542,
+       "x1": 0.8235,
+       "y1": 0.5668
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.568,
+       "x1": 0.7071,
+       "y1": 0.5806
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We implement this inside of scaled dot-product attention by masking out (setting to −∞ ) all values in the input of the softmax which correspond to illegal connections.",
+     "target": "我们在缩放点积注意力内部实现这一点，方法是将 softmax 输入中所有对应非法连接的值掩蔽掉（设为 −∞）。",
+     "from": 264,
+     "to": 432,
+     "line_from": 24,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.7136,
+       "y0": 0.568,
+       "x1": 0.8235,
+       "y1": 0.5806
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5815,
+       "x1": 0.8235,
+       "y1": 0.5944
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5956,
+       "x1": 0.596,
+       "y1": 0.6081
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "See Figure 2.",
+     "target": "见图 2。",
+     "from": 433,
+     "to": 446,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.6026,
+       "y0": 0.5956,
+       "x1": 0.6879,
+       "y1": 0.6081
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "heading",
+   "col": -1,
+   "order": 8,
+   "line_from": 27,
+   "line_to": 27,
+   "char_start": 2028,
+   "char_end": 2067,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6277,
+    "x1": 0.4785,
+    "y1": 0.6403
+   },
+   "size": 10.0,
+   "source": "3.3 Position-wise Feed-Forward Networks",
+   "target": "3.3 逐位置前馈网络",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.3 Position-wise Feed-Forward Networks",
+     "target": "3.3 逐位置前馈网络",
+     "from": 0,
+     "to": 39,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6277,
+       "x1": 0.4785,
+       "y1": 0.6403
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 28,
+   "line_to": 30,
+   "char_start": 2068,
+   "char_end": 2340,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6535,
+    "x1": 0.8241,
+    "y1": 0.6937
+   },
+   "size": 10.0,
+   "source": "In addition to attention sub-layers, each of the layers in our encoder and decoder contains a fully connected feed-forward network, which is applied to each position separately and identically. This consists of two linear transformations with a ReLU activation in between.",
+   "target": "除了注意力子层之外，我们的编码器和解码器中的每一层都包含一个全连接前馈网络，该网络分别且相同地应用于每个位置。\n它由两个线性变换组成，中间夹有一个 ReLU 激活。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In addition to attention sub-layers, each of the layers in our encoder and decoder contains a fully connected feed-forward network, which is applied to each position separately and identically.",
+     "target": "除了注意力子层之外，我们的编码器和解码器中的每一层都包含一个全连接前馈网络，该网络分别且相同地应用于每个位置。",
+     "from": 0,
+     "to": 193,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6535,
+       "x1": 0.8241,
+       "y1": 0.6661
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6673,
+       "x1": 0.7905,
+       "y1": 0.6799
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This consists of two linear transformations with a ReLU activation in between.",
+     "target": "它由两个线性变换组成，中间夹有一个 ReLU 激活。",
+     "from": 194,
+     "to": 272,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.7971,
+       "y0": 0.6673,
+       "x1": 0.8235,
+       "y1": 0.6799
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6811,
+       "x1": 0.6561,
+       "y1": 0.6937
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 31,
+   "line_to": 35,
+   "char_start": 2341,
+   "char_end": 2691,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.7171,
+    "x1": 0.8264,
+    "y1": 0.7996
+   },
+   "size": 10.0,
+   "source": "FFN( x) = max(0 , xW 1 + b 1) W2 + b2 (2) While the linear transformations are the same across different positions, they use different parameters from layer to layer. Another way of describing this is as two convolutions with kernel size 1. The dimensionality of input and output is d model = 512, and the inner-layer has dimensionality d ff = 2048 .",
+   "target": "FFN( x) = max(0 , xW 1 + b 1) W2 + b2 (2) 虽然线性变换在不同位置上是相同的，但它们在层与层之间使用不同的参数。\n另一种描述方式是将其视为两个核大小为 1 的卷积。\n输入和输出的维度为 d model = 512，内层的维度为 d ff = 2048 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "FFN( x) = max(0 , xW 1 + b 1) W2 + b2 (2) While the linear transformations are the same across different positions, they use different parameters from layer to layer.",
+     "target": "FFN( x) = max(0 , xW 1 + b 1) W2 + b2 (2) 虽然线性变换在不同位置上是相同的，但它们在层与层之间使用不同的参数。",
+     "from": 0,
+     "to": 166,
+     "line_from": 31,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.3708,
+       "y0": 0.7171,
+       "x1": 0.8246,
+       "y1": 0.7308
+      },
+      {
+       "x0": 0.1757,
+       "y0": 0.7448,
+       "x1": 0.8235,
+       "y1": 0.7574
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7586,
+       "x1": 0.3148,
+       "y1": 0.7712
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Another way of describing this is as two convolutions with kernel size 1.",
+     "target": "另一种描述方式是将其视为两个核大小为 1 的卷积。",
+     "from": 167,
+     "to": 240,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.3217,
+       "y0": 0.7586,
+       "x1": 0.8264,
+       "y1": 0.7712
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The dimensionality of input and output is d model = 512, and the inner-layer has dimensionality d ff = 2048 .",
+     "target": "输入和输出的维度为 d model = 512，内层的维度为 d ff = 2048 。",
+     "from": 241,
+     "to": 350,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.7721,
+       "x1": 0.8241,
+       "y1": 0.786
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7859,
+       "x1": 0.2593,
+       "y1": 0.7996
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "heading",
+   "col": -1,
+   "order": 11,
+   "line_from": 36,
+   "line_to": 36,
+   "char_start": 2692,
+   "char_end": 2718,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8183,
+    "x1": 0.3922,
+    "y1": 0.8309
+   },
+   "size": 10.0,
+   "source": "3.4 Embeddings and Softmax",
+   "target": "3.4 嵌入与 Softmax",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.4 Embeddings and Softmax",
+     "target": "3.4 嵌入与 Softmax",
+     "from": 0,
+     "to": 26,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8183,
+       "x1": 0.3922,
+       "y1": 0.8309
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 12,
+   "line_from": 37,
+   "line_to": 41,
+   "char_start": 2719,
+   "char_end": 3220,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8441,
+    "x1": 0.8264,
+    "y1": 0.9129
+   },
+   "size": 10.0,
+   "source": "Similarly to other sequence transduction models, we use learned embeddings to convert the input tokens and output tokens to vectors of dimension d model. We also use the usual learned linear transformation and softmax function to convert the decoder output to predicted next-token probabilities. In our model, we share the same weight matrix between the two embedding layers and the pre-softmax √ linear transformation, similar to [30]. In the embedding layers, we multiply those weights by d model.",
+   "target": "与其他序列转换模型类似，我们使用学习到的嵌入将输入词元和输出词元转换为维度为 d model 的向量。\n我们还使用通常的学习线性变换和 softmax 函数，将解码器输出转换为预测的下一个词元概率。\n在我们的模型中，我们在两个嵌入层和 softmax 前的线性变换之间共享相同的权重矩阵，类似于 [30]。\n在嵌入层中，我们将这些权重乘以 d model。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Similarly to other sequence transduction models, we use learned embeddings to convert the input tokens and output tokens to vectors of dimension d model.",
+     "target": "与其他序列转换模型类似，我们使用学习到的嵌入将输入词元和输出词元转换为维度为 d model 的向量。",
+     "from": 0,
+     "to": 153,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8441,
+       "x1": 0.8235,
+       "y1": 0.8567
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8576,
+       "x1": 0.5326,
+       "y1": 0.8716
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We also use the usual learned linear transformation and softmax function to convert the decoder output to predicted next-token probabilities.",
+     "target": "我们还使用通常的学习线性变换和 softmax 函数，将解码器输出转换为预测的下一个词元概率。",
+     "from": 154,
+     "to": 295,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.5388,
+       "y0": 0.8576,
+       "x1": 0.8262,
+       "y1": 0.8716
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8717,
+       "x1": 0.8039,
+       "y1": 0.8843
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In our model, we share the same weight matrix between the two embedding layers and the pre-softmax √ linear transformation, similar to [30].",
+     "target": "在我们的模型中，我们在两个嵌入层和 softmax 前的线性变换之间共享相同的权重矩阵，类似于 [30]。",
+     "from": 296,
+     "to": 436,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.8104,
+       "y0": 0.8717,
+       "x1": 0.8235,
+       "y1": 0.8843
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8855,
+       "x1": 0.8239,
+       "y1": 0.9018
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.899,
+       "x1": 0.425,
+       "y1": 0.9129
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In the embedding layers, we multiply those weights by d model.",
+     "target": "在嵌入层中，我们将这些权重乘以 d model。",
+     "from": 437,
+     "to": 499,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.4314,
+       "y0": 0.899,
+       "x1": 0.8264,
+       "y1": 0.9129
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 13,
+  "translated": 13,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 31,
+  "sentences_translated": 31,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

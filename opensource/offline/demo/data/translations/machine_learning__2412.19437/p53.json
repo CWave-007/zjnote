@@ -1,0 +1,402 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 53,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.667,
+  "gutter_score": 0.56,
+  "signals": {
+   "seg_ratio": 0.667,
+   "scan": 0.56,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.41,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "figure_text",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 23,
+   "rect": {
+    "x0": 0.4591,
+    "y0": 0.3282,
+    "x1": 0.6271,
+    "y1": 0.3385
+   },
+   "size": 8.7,
+   "source": "Aux-Loss-Based Layer 25",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Aux-Loss-Based Layer 25",
+     "target": "",
+     "from": 0,
+     "to": 23,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.4591,
+       "y0": 0.3282,
+       "x1": 0.6271,
+       "y1": 0.3385
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1",
+   "role": "figure_text",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 3,
+   "char_start": 24,
+   "char_end": 60,
+   "rect": {
+    "x0": 0.1295,
+    "y0": 0.3391,
+    "x1": 0.239,
+    "y1": 0.3683
+   },
+   "size": 8.7,
+   "source": "Wikipedia (en)\nGithub\nDM Mathematics\nWikipedia (en)\nGithub\nDM Mathematics\nWikipedia (en)\nGithub\nDM Mathematics\nWikipedia (en)\nGithub\nDM Mathematics",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Wikipedia (en) Github DM Mathematics",
+     "target": "",
+     "from": 0,
+     "to": 36,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1457,
+       "y0": 0.3391,
+       "x1": 0.239,
+       "y1": 0.3494
+      },
+      {
+       "x0": 0.196,
+       "y0": 0.3485,
+       "x1": 0.239,
+       "y1": 0.3589
+      },
+      {
+       "x0": 0.1295,
+       "y0": 0.358,
+       "x1": 0.239,
+       "y1": 0.3683
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "line_from": 4,
+   "line_to": 4,
+   "char_start": 61,
+   "char_end": 189,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.3713,
+    "x1": 0.841,
+    "y1": 0.3764
+   },
+   "role": "junk",
+   "source": "1 2 3 4 5 6 7 8 9 10111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b3",
+   "role": "figure_text",
+   "col": -1,
+   "order": 3,
+   "line_from": 5,
+   "line_to": 5,
+   "char_start": 190,
+   "char_end": 212,
+   "rect": {
+    "x0": 0.4648,
+    "y0": 0.3835,
+    "x1": 0.6214,
+    "y1": 0.3938
+   },
+   "size": 8.7,
+   "source": "Aux-Loss-Free Layer 25",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Aux-Loss-Free Layer 25",
+     "target": "",
+     "from": 0,
+     "to": 22,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.4648,
+       "y0": 0.3835,
+       "x1": 0.6214,
+       "y1": 0.3938
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b4",
+   "line_from": 9,
+   "line_to": 9,
+   "char_start": 250,
+   "char_end": 378,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.4265,
+    "x1": 0.841,
+    "y1": 0.4317
+   },
+   "role": "junk",
+   "source": "1 2 3 4 5 6 7 8 9 10111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b5",
+   "role": "figure_text",
+   "col": -1,
+   "order": 5,
+   "line_from": 10,
+   "line_to": 10,
+   "char_start": 379,
+   "char_end": 402,
+   "rect": {
+    "x0": 0.4591,
+    "y0": 0.4387,
+    "x1": 0.6271,
+    "y1": 0.4491
+   },
+   "size": 8.7,
+   "source": "Aux-Loss-Based Layer 26",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Aux-Loss-Based Layer 26",
+     "target": "",
+     "from": 0,
+     "to": 23,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.4591,
+       "y0": 0.4387,
+       "x1": 0.6271,
+       "y1": 0.4491
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b6",
+   "line_from": 14,
+   "line_to": 14,
+   "char_start": 440,
+   "char_end": 568,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.4818,
+    "x1": 0.841,
+    "y1": 0.4869
+   },
+   "role": "junk",
+   "source": "1 2 3 4 5 6 7 8 9 10111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b7",
+   "role": "figure_text",
+   "col": -1,
+   "order": 7,
+   "line_from": 15,
+   "line_to": 15,
+   "char_start": 569,
+   "char_end": 591,
+   "rect": {
+    "x0": 0.4648,
+    "y0": 0.494,
+    "x1": 0.6214,
+    "y1": 0.5043
+   },
+   "size": 8.7,
+   "source": "Aux-Loss-Free Layer 26",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Aux-Loss-Free Layer 26",
+     "target": "",
+     "from": 0,
+     "to": 22,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.4648,
+       "y0": 0.494,
+       "x1": 0.6214,
+       "y1": 0.5043
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b8",
+   "line_from": 19,
+   "line_to": 19,
+   "char_start": 629,
+   "char_end": 757,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.537,
+    "x1": 0.841,
+    "y1": 0.5422
+   },
+   "role": "junk",
+   "source": "1 2 3 4 5 6 7 8 9 10111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b9",
+   "line_from": 20,
+   "line_to": 31,
+   "char_start": 758,
+   "char_end": 1154,
+   "rect": {
+    "x0": 0.2696,
+    "y0": 0.551,
+    "x1": 0.539,
+    "y1": 0.5942
+   },
+   "role": "figure",
+   "source": "Relative Expert Load (e) Layers 25-27",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b10",
+   "role": "caption",
+   "col": -1,
+   "order": 10,
+   "line_from": 20,
+   "line_to": 31,
+   "char_start": 758,
+   "char_end": 1154,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6123,
+    "x1": 0.881,
+    "y1": 0.6752
+   },
+   "size": 8.7,
+   "source": "Figure 10 | Expert load of auxiliary-loss-free and auxiliary-loss-based models on three domains in the Pile test set. The auxiliary-loss-free model shows greater expert specialization patterns than the auxiliary-loss-based one. The relative expert load denotes the ratio between the actual expert load and the theoretically balanced expert load.",
+   "target": "图10 | 无辅助损失模型与基于辅助损失的模型在Pile测试集三个领域上的专家负载。无辅助损失模型比基于辅助损失的模型表现出更强的专家专业化模式。相对专家负载指实际专家负载与理论均衡专家负载之间的比值。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  }
+ ],
+ "stats": {
+  "blocks": 11,
+  "translated": 1,
+  "cached": 11,
+  "failed": 0,
+  "override": 0,
+  "skipped": 10,
+  "skipped_zh": 0,
+  "sentences": 5,
+  "sentences_translated": 0,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

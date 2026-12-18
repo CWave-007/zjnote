@@ -1,0 +1,483 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 12,
+ "target": "zh",
+ "regions_sig": "28ad1f6adae26995",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1535,
+    "y0": 0.1013,
+    "x1": 0.8461,
+    "y1": 0.1599,
+    "reason": "ink:region",
+    "crop_meta": {
+     "mode": "expand",
+     "reason": "thin+caption_incl",
+     "ink_keep": 1.607,
+     "fig_rect_layout": {
+      "x0": 0.1575,
+      "y0": 0.1013,
+      "x1": 0.8421,
+      "y1": 0.1599
+     }
+    }
+   },
+   "reason": "ink:region",
+   "crop_meta": {
+    "mode": "expand",
+    "reason": "thin+caption_incl",
+    "ink_keep": 1.607,
+    "fig_rect_layout": {
+     "x0": 0.1575,
+     "y0": 0.1013,
+     "x1": 0.8421,
+     "y1": 0.1599
+    }
+   },
+   "texts": [
+    {
+     "source": "Computation",
+     "target": "计算",
+     "box": [
+      0.018,
+      0.035,
+      0.118,
+      0.115
+     ],
+     "box_page": [
+      0.1672,
+      0.1054,
+      0.2167,
+      0.1111
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Communication",
+     "target": "通信",
+     "box": [
+      0.014,
+      0.23,
+      0.118,
+      0.31
+     ],
+     "box_page": [
+      0.1618,
+      0.1178,
+      0.2222,
+      0.1235
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Time",
+     "target": "时间",
+     "box": [
+      0.042,
+      0.45,
+      0.086,
+      0.53
+     ],
+     "box_page": [
+      0.1826,
+      0.1303,
+      0.2014,
+      0.1359
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol",
+     "box_tightened": true
+    },
+    {
+     "source": "→",
+     "target": "→",
+     "box": [
+      0.108,
+      0.44,
+      0.132,
+      0.54
+     ],
+     "box_page": [
+      0.2272,
+      0.1288,
+      0.2423,
+      0.1358
+     ],
+     "snap": "pixels",
+     "snap_ratio": 0.0,
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "MLP(B)▲",
+     "target": "MLP(B)▲",
+     "box": [
+      0.2,
+      0.035,
+      0.29,
+      0.115
+     ],
+     "box_page": [
+      0.2526,
+      0.1049,
+      0.3017,
+      0.1135
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "MLP(W)▲",
+     "target": "MLP(W)▲",
+     "box": [
+      0.31,
+      0.035,
+      0.4,
+      0.115
+     ],
+     "box_page": [
+      0.3306,
+      0.1049,
+      0.3827,
+      0.1135
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "MLP(F)△",
+     "target": "MLP(F)△",
+     "box": [
+      0.43,
+      0.035,
+      0.52,
+      0.115
+     ],
+     "box_page": [
+      0.4155,
+      0.1049,
+      0.4633,
+      0.1135
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "ATTN(B)▲",
+     "target": "ATTN(B)▲",
+     "box": [
+      0.63,
+      0.035,
+      0.73,
+      0.115
+     ],
+     "box_page": [
+      0.5631,
+      0.1049,
+      0.6177,
+      0.1135
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "ATTN(W)▲",
+     "target": "ATTN(W)▲",
+     "box": [
+      0.79,
+      0.035,
+      0.89,
+      0.115
+     ],
+     "box_page": [
+      0.6838,
+      0.1049,
+      0.7415,
+      0.1135
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "ATTN(F)△",
+     "target": "ATTN(F)△",
+     "box": [
+      0.91,
+      0.035,
+      0.995,
+      0.115
+     ],
+     "box_page": [
+      0.7632,
+      0.1049,
+      0.8166,
+      0.1135
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "DISPATCH(F)△",
+     "target": "DISPATCH(F)△",
+     "box": [
+      0.13,
+      0.23,
+      0.25,
+      0.31
+     ],
+     "box_page": [
+      0.2448,
+      0.1173,
+      0.322,
+      0.1259
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "DISPATCH(B)▲",
+     "target": "DISPATCH(B)▲",
+     "box": [
+      0.34,
+      0.23,
+      0.46,
+      0.31
+     ],
+     "box_page": [
+      0.378,
+      0.1173,
+      0.4564,
+      0.1259
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "COMBINE(F)△",
+     "target": "COMBINE(F)△",
+     "box": [
+      0.58,
+      0.23,
+      0.69,
+      0.31
+     ],
+     "box_page": [
+      0.5417,
+      0.1173,
+      0.618,
+      0.1259
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "PP",
+     "target": "PP",
+     "box": [
+      0.74,
+      0.23,
+      0.77,
+      0.31
+     ],
+     "box_page": [
+      0.6712,
+      0.1175,
+      0.6837,
+      0.1254
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "COMBINE(B)▲",
+     "target": "COMBINE(B)▲",
+     "box": [
+      0.82,
+      0.23,
+      0.94,
+      0.31
+     ],
+     "box_page": [
+      0.7264,
+      0.1173,
+      0.804,
+      0.1259
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "code"
+    },
+    {
+     "source": "△ Forward chunk",
+     "target": "△ 前向块",
+     "box": [
+      0.32,
+      0.68,
+      0.46,
+      0.78
+     ],
+     "box_page": [
+      0.3843,
+      0.1436,
+      0.4644,
+      0.1515
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "▲ Backward chunk",
+     "target": "▲ 反向块",
+     "box": [
+      0.55,
+      0.68,
+      0.69,
+      0.78
+     ],
+     "box_page": [
+      0.5423,
+      0.1436,
+      0.6317,
+      0.1515
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.1535,
+    "y0": 0.1013,
+    "x1": 0.8461,
+    "y1": 0.1599
+   },
+   "crop_dpi": 200,
+   "crop_sha": "d3865a904ef360e5",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 36,
+    "texts": 17,
+    "snapped": 16,
+    "precise": 17,
+    "ocr": 0,
+    "pixels": 1,
+    "vlm": 0,
+    "ocr_boxes": 0,
+    "ink_boxes": 7,
+    "engine": "pixels",
+    "ocr_low_conf": 0,
+    "extra": 0,
+    "extra_translated": 16,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "symbol": 5,
+    "code": 10,
+    "prose": 2
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 17,
+  "translated": 17,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "garbage": 1,
+  "renderable": 16
+ },
+ "terms_sig": "689dda00ac84",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1535,
+    "y0": 0.1013,
+    "x1": 0.8461,
+    "y1": 0.1599
+   },
+   "binding_missing": false,
+   "texts_total": 17,
+   "texts_renderable": 16,
+   "reason": "ink:region",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 5,
+   "texts_translatable": 2,
+   "texts_kept_as_is": 12,
+   "texts_missing_zh": 0,
+   "texts_acronym": 1,
+   "texts_axis_title": 0
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

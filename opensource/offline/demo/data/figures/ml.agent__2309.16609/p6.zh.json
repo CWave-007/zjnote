@@ -1,0 +1,891 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 6,
+ "target": "zh",
+ "regions_sig": "2978b95dc116c8ab",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1734,
+    "y0": 0.1105,
+    "x1": 0.8195,
+    "y1": 0.3208,
+    "reason": "vector",
+    "crop_meta": {
+     "mode": "fallback",
+     "reason": "text_mask+thin+cluster+caption_incl 被形变护栏拒绝（面积 15% · 宽高比 3.1→20.8）",
+     "ink_keep": null,
+     "fig_rect_layout": {
+      "x0": 0.1734,
+      "y0": 0.1131,
+      "x1": 0.8195,
+      "y1": 0.3208
+     }
+    }
+   },
+   "reason": "vector",
+   "crop_meta": {
+    "mode": "fallback",
+    "reason": "text_mask+thin+cluster+caption_incl 被形变护栏拒绝（面积 15% · 宽高比 3.1→20.8）",
+    "ink_keep": null,
+    "fig_rect_layout": {
+     "x0": 0.1734,
+     "y0": 0.1131,
+     "x1": 0.8195,
+     "y1": 0.3208
+    }
+   },
+   "texts": [
+    {
+     "source": "Compression Ratio",
+     "target": "压缩率",
+     "box": [
+      0.0,
+      0.33,
+      0.05,
+      0.67
+     ],
+     "box_page": [
+      0.1782,
+      0.1813,
+      0.1885,
+      0.222
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "axis_title",
+     "kind": "prose"
+    },
+    {
+     "source": "3.5",
+     "target": "3.5",
+     "box": [
+      0.012,
+      0.07,
+      0.032,
+      0.1
+     ],
+     "box_page": [
+      0.1878,
+      0.1238,
+      0.1956,
+      0.1281
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "3.0",
+     "target": "3.0",
+     "box": [
+      0.012,
+      0.2,
+      0.032,
+      0.23
+     ],
+     "box_page": [
+      0.1878,
+      0.1484,
+      0.1956,
+      0.1526
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2.5",
+     "target": "2.5",
+     "box": [
+      0.012,
+      0.33,
+      0.032,
+      0.36
+     ],
+     "box_page": [
+      0.1878,
+      0.1729,
+      0.1956,
+      0.1772
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2.0",
+     "target": "2.0",
+     "box": [
+      0.012,
+      0.46,
+      0.032,
+      0.49
+     ],
+     "box_page": [
+      0.1878,
+      0.1974,
+      0.1956,
+      0.2017
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1.5",
+     "target": "1.5",
+     "box": [
+      0.012,
+      0.59,
+      0.032,
+      0.62
+     ],
+     "box_page": [
+      0.1878,
+      0.2219,
+      0.1956,
+      0.2262
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1.0",
+     "target": "1.0",
+     "box": [
+      0.012,
+      0.72,
+      0.032,
+      0.75
+     ],
+     "box_page": [
+      0.1878,
+      0.2465,
+      0.1956,
+      0.2508
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "0.5",
+     "target": "0.5",
+     "box": [
+      0.012,
+      0.85,
+      0.032,
+      0.88
+     ],
+     "box_page": [
+      0.1878,
+      0.271,
+      0.1956,
+      0.2753
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "0.0",
+     "target": "0.0",
+     "box": [
+      0.012,
+      0.98,
+      0.032,
+      1.0
+     ],
+     "box_page": [
+      0.1878,
+      0.2955,
+      0.1956,
+      0.2998
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "th",
+     "target": "th",
+     "box": [
+      0.06,
+      0.965,
+      0.072,
+      0.985
+     ],
+     "box_page": [
+      0.2135,
+      0.3001,
+      0.2181,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "he",
+     "target": "he",
+     "box": [
+      0.106,
+      0.965,
+      0.118,
+      0.985
+     ],
+     "box_page": [
+      0.2453,
+      0.3001,
+      0.2515,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "ar",
+     "target": "ar",
+     "box": [
+      0.152,
+      0.965,
+      0.164,
+      0.985
+     ],
+     "box_page": [
+      0.2786,
+      0.3001,
+      0.2835,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "ko",
+     "target": "ko",
+     "box": [
+      0.198,
+      0.965,
+      0.21,
+      0.985
+     ],
+     "box_page": [
+      0.3107,
+      0.3001,
+      0.3166,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "vi",
+     "target": "vi",
+     "box": [
+      0.244,
+      0.965,
+      0.256,
+      0.985
+     ],
+     "box_page": [
+      0.3443,
+      0.3001,
+      0.3483,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "zh",
+     "target": "zh",
+     "box": [
+      0.29,
+      0.965,
+      0.302,
+      0.985
+     ],
+     "box_page": [
+      0.376,
+      0.3001,
+      0.3819,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "ja",
+     "target": "ja",
+     "box": [
+      0.336,
+      0.965,
+      0.348,
+      0.985
+     ],
+     "box_page": [
+      0.4094,
+      0.3001,
+      0.4137,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "tr",
+     "target": "tr",
+     "box": [
+      0.382,
+      0.965,
+      0.394,
+      0.985
+     ],
+     "box_page": [
+      0.4425,
+      0.3001,
+      0.4459,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "id",
+     "target": "id",
+     "box": [
+      0.428,
+      0.965,
+      0.44,
+      0.985
+     ],
+     "box_page": [
+      0.4747,
+      0.3001,
+      0.479,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "pl",
+     "target": "pl",
+     "box": [
+      0.474,
+      0.965,
+      0.486,
+      0.985
+     ],
+     "box_page": [
+      0.5073,
+      0.3001,
+      0.5117,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "ru",
+     "target": "ru",
+     "box": [
+      0.52,
+      0.965,
+      0.532,
+      0.985
+     ],
+     "box_page": [
+      0.5397,
+      0.3001,
+      0.5446,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "nl",
+     "target": "nl",
+     "box": [
+      0.566,
+      0.965,
+      0.578,
+      0.985
+     ],
+     "box_page": [
+      0.5726,
+      0.3001,
+      0.5769,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "pt",
+     "target": "pt",
+     "box": [
+      0.612,
+      0.965,
+      0.624,
+      0.985
+     ],
+     "box_page": [
+      0.6051,
+      0.3001,
+      0.6097,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "it",
+     "target": "it",
+     "box": [
+      0.658,
+      0.965,
+      0.67,
+      0.985
+     ],
+     "box_page": [
+      0.6386,
+      0.3001,
+      0.6414,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "de",
+     "target": "de",
+     "box": [
+      0.704,
+      0.965,
+      0.716,
+      0.985
+     ],
+     "box_page": [
+      0.6696,
+      0.3001,
+      0.6758,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "es",
+     "target": "es",
+     "box": [
+      0.75,
+      0.965,
+      0.762,
+      0.985
+     ],
+     "box_page": [
+      0.7024,
+      0.3001,
+      0.7082,
+      0.3043
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "fr",
+     "target": "fr",
+     "box": [
+      0.796,
+      0.965,
+      0.808,
+      0.985
+     ],
+     "box_page": [
+      0.6877,
+      0.3134,
+      0.6954,
+      0.3176
+     ],
+     "snap": "unlocated",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "en",
+     "target": "en",
+     "box": [
+      0.842,
+      0.965,
+      0.854,
+      0.985
+     ],
+     "box_page": [
+      0.765,
+      0.2986,
+      0.7753,
+      0.3054
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "code",
+     "target": "代码",
+     "box": [
+      0.888,
+      0.965,
+      0.9,
+      0.985
+     ],
+     "box_page": [
+      0.7944,
+      0.2974,
+      0.811,
+      0.3056
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Languages",
+     "target": "语言",
+     "box": [
+      0.49,
+      0.985,
+      0.53,
+      1.0
+     ],
+     "box_page": [
+      0.4957,
+      0.3058,
+      0.5232,
+      0.31
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Model",
+     "target": "模型",
+     "box": [
+      0.92,
+      0.01,
+      0.95,
+      0.03
+     ],
+     "box_page": [
+      0.7814,
+      0.1105,
+      0.7966,
+      0.1148
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "LLaMA-7B",
+     "target": "LLaMA-7B",
+     "box": [
+      0.92,
+      0.035,
+      0.97,
+      0.055
+     ],
+     "box_page": [
+      0.779,
+      0.1166,
+      0.8053,
+      0.1209
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "Baichuan-7B",
+     "target": "Baichuan-7B",
+     "box": [
+      0.92,
+      0.06,
+      0.97,
+      0.08
+     ],
+     "box_page": [
+      0.779,
+      0.1226,
+      0.8108,
+      0.1269
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "ChatGLM2-6B",
+     "target": "ChatGLM2-6B",
+     "box": [
+      0.92,
+      0.085,
+      0.97,
+      0.105
+     ],
+     "box_page": [
+      0.779,
+      0.1287,
+      0.8145,
+      0.133
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "low_confidence": true,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "InternLM-7B",
+     "target": "InternLM-7B",
+     "box": [
+      0.92,
+      0.11,
+      0.97,
+      0.13
+     ],
+     "box_page": [
+      0.779,
+      0.1348,
+      0.8096,
+      0.1391
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "QWEN",
+     "target": "QWEN",
+     "box": [
+      0.92,
+      0.135,
+      0.97,
+      0.155
+     ],
+     "box_page": [
+      0.779,
+      0.1408,
+      0.7935,
+      0.1451
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "acronym",
+     "kind": "symbol"
+    },
+    {
+     "source": "2h",
+     "target": "2h",
+     "box_page": [
+      0.374,
+      0.2981,
+      0.3843,
+      0.3054
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.5,
+     "from_ocr_only": true,
+     "sentence": false,
+     "container": true,
+     "kind": "symbol"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.1734,
+    "y0": 0.1105,
+    "x1": 0.8195,
+    "y1": 0.3208
+   },
+   "crop_dpi": 200,
+   "crop_sha": "da39a3ee5e6b4b0d",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "acronym_case_fixed": 1,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 49,
+    "texts": 36,
+    "snapped": 31,
+    "precise": 35,
+    "ocr": 3,
+    "pixels": 0,
+    "vlm": 1,
+    "ocr_boxes": 27,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "extra": 24,
+    "extra_added": 24,
+    "deduped": 18,
+    "line_merged": 5,
+    "extra_translated": 35,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "prose": 1,
+    "symbol": 35
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 36,
+  "translated": 36,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "garbage": 1,
+  "renderable": 27
+ },
+ "terms_sig": "36738bb738a0",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1734,
+    "y0": 0.1105,
+    "x1": 0.8195,
+    "y1": 0.3208
+   },
+   "binding_missing": false,
+   "texts_total": 36,
+   "texts_renderable": 27,
+   "reason": "vector",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 4,
+   "texts_translatable": 1,
+   "texts_kept_as_is": 32,
+   "texts_missing_zh": 0,
+   "texts_acronym": 5,
+   "texts_axis_title": 1
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

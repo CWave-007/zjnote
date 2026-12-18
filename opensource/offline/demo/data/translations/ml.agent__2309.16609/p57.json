@@ -1,0 +1,928 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 57,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.111,
+  "gutter_score": 0.236,
+  "signals": {
+   "seg_ratio": 1.111,
+   "scan": 0.236,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.47,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 7,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.1094,
+    "x1": 0.247,
+    "y1": 0.1207
+   },
+   "role": "junk",
+   "source": "GPT-3.5",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 29,
+   "char_start": 8,
+   "char_end": 832,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.1071,
+    "x1": 0.7388,
+    "y1": 0.473
+   },
+   "size": 9.0,
+   "source": "问 题 出 在 第 11 行 代 码 ， 在 将 node. right 添 加到 ttmp 列 表 时 ， 应 该 是 tmp.append(node. right ) 而 不 是 tmp.append(node. left ) 。 修 改 后 的 代 码 如 下 ： def maxDepth(self, root : TreeNode) − > int: if node. left : tmp.append(node. left ) if node. right : tmp.append(node. right ) queue = tmp res += 1 return res The problem lies in line 11 of the code. When adding node. right to the tmp list, it should be tmp.append(node. right ) instead of tmp .append(node. left ). The modified code is as follows: def maxDepth(self, root : TreeNode) − > int: if not root : return 0 queue, res = [root ], 0 while queue: if node. left : tmp.append(node. left ) if node. right : tmp.append(node. right ) queue = tmp res += 1 return res",
+   "target": "问题出在第 11 行代码，在将 node.\nright 添加到 ttmp 列表时，应该是 tmp.append(node.\nright) 而不是 tmp.append(node.\nleft)。\n修改后的代码如下：def maxDepth(self, root : TreeNode) − > int: if node.\nleft: tmp.append(node.\nleft) if node.\nright: tmp.append(node.\nright) queue = tmp res += 1 return res 问题出在代码第 11 行。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "问 题 出 在 第 11 行 代 码 ， 在 将 node.",
+     "target": "问题出在第 11 行代码，在将 node.",
+     "from": 0,
+     "to": 30,
+     "line_from": 1,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1071,
+       "x1": 0.5675,
+       "y1": 0.1208
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.2352,
+       "x1": 0.6185,
+       "y1": 0.2466
+      },
+      {
+       "x0": 0.3534,
+       "y0": 0.3357,
+       "x1": 0.5417,
+       "y1": 0.3473
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.4113,
+       "x1": 0.6185,
+       "y1": 0.4227
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "right 添 加到 ttmp 列 表 时 ， 应 该 是 tmp.append(node.",
+     "target": "right 添加到 ttmp 列表时，应该是 tmp.append(node.",
+     "from": 31,
+     "to": 77,
+     "line_from": 1,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.5746,
+       "y0": 0.1071,
+       "x1": 0.7388,
+       "y1": 0.1208
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1196,
+       "x1": 0.4944,
+       "y1": 0.1334
+      },
+      {
+       "x0": 0.6244,
+       "y0": 0.2352,
+       "x1": 0.6711,
+       "y1": 0.2466
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.2478,
+       "x1": 0.6608,
+       "y1": 0.2592
+      },
+      {
+       "x0": 0.548,
+       "y0": 0.3357,
+       "x1": 0.6296,
+       "y1": 0.3473
+      },
+      {
+       "x0": 0.3847,
+       "y0": 0.3484,
+       "x1": 0.5218,
+       "y1": 0.3598
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.3611,
+       "x1": 0.4397,
+       "y1": 0.3724
+      },
+      {
+       "x0": 0.6244,
+       "y0": 0.4113,
+       "x1": 0.6711,
+       "y1": 0.4227
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.4239,
+       "x1": 0.6608,
+       "y1": 0.4353
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "right ) 而 不 是 tmp.append(node.",
+     "target": "right) 而不是 tmp.append(node.",
+     "from": 78,
+     "to": 108,
+     "line_from": 3,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.5008,
+       "y0": 0.1196,
+       "x1": 0.6931,
+       "y1": 0.1334
+      },
+      {
+       "x0": 0.6667,
+       "y0": 0.2478,
+       "x1": 0.6843,
+       "y1": 0.2592
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.2605,
+       "x1": 0.4875,
+       "y1": 0.2718
+      },
+      {
+       "x0": 0.4133,
+       "y0": 0.273,
+       "x1": 0.4658,
+       "y1": 0.2844
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.2855,
+       "x1": 0.4149,
+       "y1": 0.2969
+      },
+      {
+       "x0": 0.446,
+       "y0": 0.3611,
+       "x1": 0.5284,
+       "y1": 0.3724
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.3736,
+       "x1": 0.4615,
+       "y1": 0.385
+      },
+      {
+       "x0": 0.6667,
+       "y0": 0.4239,
+       "x1": 0.6843,
+       "y1": 0.4353
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.4366,
+       "x1": 0.4875,
+       "y1": 0.4479
+      },
+      {
+       "x0": 0.4133,
+       "y0": 0.4491,
+       "x1": 0.4658,
+       "y1": 0.4605
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.4616,
+       "x1": 0.4149,
+       "y1": 0.473
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "left ) 。",
+     "target": "left)。",
+     "from": 109,
+     "to": 117,
+     "line_from": 3,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.6995,
+       "y0": 0.1196,
+       "x1": 0.738,
+       "y1": 0.1334
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1322,
+       "x1": 0.361,
+       "y1": 0.1445
+      },
+      {
+       "x0": 0.4214,
+       "y0": 0.2855,
+       "x1": 0.4472,
+       "y1": 0.2969
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2982,
+       "x1": 0.3712,
+       "y1": 0.3095
+      },
+      {
+       "x0": 0.4214,
+       "y0": 0.4616,
+       "x1": 0.4472,
+       "y1": 0.473
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "修 改 后 的 代 码 如 下 ： def maxDepth(self, root : TreeNode) − > int: if node.",
+     "target": "修改后的代码如下：def maxDepth(self, root : TreeNode) − > int: if node.",
+     "from": 118,
+     "to": 189,
+     "line_from": 4,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.3687,
+       "y0": 0.1322,
+       "x1": 0.4998,
+       "y1": 0.1445
+      },
+      {
+       "x0": 0.3534,
+       "y0": 0.1596,
+       "x1": 0.6296,
+       "y1": 0.1711
+      },
+      {
+       "x0": 0.3772,
+       "y0": 0.2982,
+       "x1": 0.7362,
+       "y1": 0.3095
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3108,
+       "x1": 0.4092,
+       "y1": 0.3221
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "left : tmp.append(node.",
+     "target": "left: tmp.append(node.",
+     "from": 190,
+     "to": 213,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.4148,
+       "y0": 0.3108,
+       "x1": 0.5433,
+       "y1": 0.3221
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "left ) if node.",
+     "target": "left) if node.",
+     "from": 214,
+     "to": 229,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.5488,
+       "y0": 0.3108,
+       "x1": 0.6326,
+       "y1": 0.3221
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "right : tmp.append(node.",
+     "target": "right: tmp.append(node.",
+     "from": 230,
+     "to": 254,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.6382,
+       "y0": 0.3108,
+       "x1": 0.7388,
+       "y1": 0.3221
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3234,
+       "x1": 0.3824,
+       "y1": 0.3347
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "right ) queue = tmp res += 1 return res The problem lies in line 11 of the code.",
+     "target": "right) queue = tmp res += 1 return res 问题出在代码第 11 行。",
+     "from": 255,
+     "to": 335,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.3882,
+       "y0": 0.3234,
+       "x1": 0.6677,
+       "y1": 0.3347
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 6,
+   "line_to": 24,
+   "char_start": 194,
+   "char_end": 718,
+   "rect": {
+    "x0": 0.3826,
+    "y0": 0.1723,
+    "x1": 0.5303,
+    "y1": 0.4101
+   },
+   "size": 9.0,
+   "source": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue: tmp = [] for node in queue:",
+   "target": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue: tmp = [] for node in queue:",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue: tmp = [] for node in queue:",
+     "target": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue: tmp = [] for node in queue:",
+     "from": 0,
+     "to": 115,
+     "line_from": 6,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.3847,
+       "y0": 0.1723,
+       "x1": 0.5218,
+       "y1": 0.1837
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.185,
+       "x1": 0.5284,
+       "y1": 0.1963
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.1975,
+       "x1": 0.4615,
+       "y1": 0.2089
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.2101,
+       "x1": 0.463,
+       "y1": 0.2215
+      },
+      {
+       "x0": 0.4126,
+       "y0": 0.2226,
+       "x1": 0.5303,
+       "y1": 0.234
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.3862,
+       "x1": 0.463,
+       "y1": 0.3976
+      },
+      {
+       "x0": 0.4126,
+       "y0": 0.3987,
+       "x1": 0.5303,
+       "y1": 0.4101
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "line_from": 30,
+   "line_to": 30,
+   "char_start": 833,
+   "char_end": 838,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.4914,
+    "x1": 0.236,
+    "y1": 0.5027
+   },
+   "role": "junk",
+   "source": "GPT-4",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 31,
+   "line_to": 34,
+   "char_start": 839,
+   "char_end": 975,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.489,
+    "x1": 0.7388,
+    "y1": 0.5414
+   },
+   "size": 9.0,
+   "source": "你 的 代 码 中 有 一个 错 误 ： 你 在 这 一 行 代 码 if node. right : tmp.append(node. left ) 中 应 该 是 想 把 右 子 节 点 加 入 到 tmp 列 表 中 ， 但 是 你 写 的 是 node.",
+   "target": "你的代码中有一个错误：你在这一行代码 if node.\nright : tmp.append(node.\nleft) 中应该是想把右子节点加入到 tmp 列表中，但是你写的是 node.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "你 的 代 码 中 有 一个 错 误 ： 你 在 这 一 行 代 码 if node.",
+     "target": "你的代码中有一个错误：你在这一行代码 if node.",
+     "from": 0,
+     "to": 43,
+     "line_from": 31,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.489,
+       "x1": 0.5145,
+       "y1": 0.5004
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.515,
+       "x1": 0.6391,
+       "y1": 0.5288
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "right : tmp.append(node.",
+     "target": "right : tmp.append(node.",
+     "from": 44,
+     "to": 68,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.6457,
+       "y0": 0.515,
+       "x1": 0.7388,
+       "y1": 0.5288
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5276,
+       "x1": 0.4213,
+       "y1": 0.5414
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "left ) 中 应 该 是 想 把 右 子 节 点 加 入 到 tmp 列 表 中 ， 但 是 你 写 的 是 node.",
+     "target": "left) 中应该是想把右子节点加入到 tmp 列表中，但是你写的是 node.",
+     "from": 69,
+     "to": 131,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.4288,
+       "y0": 0.5276,
+       "x1": 0.7384,
+       "y1": 0.5414
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 35,
+   "line_to": 36,
+   "char_start": 976,
+   "char_end": 1046,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.5402,
+    "x1": 0.7388,
+    "y1": 0.5685
+   },
+   "size": 9.0,
+   "source": "left ， 这 样 就 只 会 把 左 子 节 点 加 入 到 tmp 列 表 中 。 正 确 的 应 该 是 node. right 。",
+   "target": "left，这样就只会把左子节点加入到 tmp 列表中。\n正确的应该是 node.\nright。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "left ， 这 样 就 只 会 把 左 子 节 点 加 入 到 tmp 列 表 中 。",
+     "target": "left，这样就只会把左子节点加入到 tmp 列表中。",
+     "from": 0,
+     "to": 44,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.3567,
+       "y0": 0.5402,
+       "x1": 0.68,
+       "y1": 0.554
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "正 确 的 应 该 是 node.",
+     "target": "正确的应该是 node.",
+     "from": 45,
+     "to": 62,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.6874,
+       "y0": 0.5402,
+       "x1": 0.7388,
+       "y1": 0.554
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5548,
+       "x1": 0.4115,
+       "y1": 0.5685
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "right 。",
+     "target": "right。",
+     "from": 63,
+     "to": 70,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4179,
+       "y0": 0.5548,
+       "x1": 0.4632,
+       "y1": 0.5685
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 37,
+   "line_to": 52,
+   "char_start": 1047,
+   "char_end": 1496,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.5807,
+    "x1": 0.7388,
+    "y1": 0.8077
+   },
+   "size": 9.0,
+   "source": "正 确 的 代 码 如 下 ： def maxDepth(self, root : TreeNode) − > int: if node. left : tmp.append(node. left ) if node. right : tmp.append(node. right ) queue = tmp res += 1 return res 这 种 解 法 的 思 路 是 ： 每次 迭 代 时 ， 都 把 当 前 层 的 所 有 节 点 遍 历 一 遍 ， 同 时 把 下一 层 的 所 有 节 点 都 加到 下一 次 迭 代 的 队 列 中 。 所 以 每次 迭 代 完 ， 深 度 res 就 加 1 。 直 到 遍 历 的 队 列 为 空 ， 此 时 的 深 度 就 是 二 叉 树 的 最 大 深 度 。",
+   "target": "正 确 的 代 码 如 下 ： def maxDepth(self, root : TreeNode) − > int: if node.\nleft : tmp.append(node.\nleft ) if node.\nright : tmp.append(node.\nright ) queue = tmp res += 1 return res 这 种 解 法 的 思 路 是 ： 每次 迭 代 时 ， 都 把 当 前 层 的 所 有 节 点 遍 历 一 遍 ， 同 时 把 下一 层 的 所 有 节 点 都 加到 下一 次 迭 代 的 队 列 中 。\n所 以 每次 迭 代 完 ， 深 度 res 就 加 1 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "正 确 的 代 码 如 下 ： def maxDepth(self, root : TreeNode) − > int: if node.",
+     "target": "正 确 的 代 码 如 下 ： def maxDepth(self, root : TreeNode) − > int: if node.",
+     "from": 0,
+     "to": 69,
+     "line_from": 37,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.5807,
+       "x1": 0.4705,
+       "y1": 0.593
+      },
+      {
+       "x0": 0.3534,
+       "y0": 0.608,
+       "x1": 0.6296,
+       "y1": 0.6196
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.6837,
+       "x1": 0.6711,
+       "y1": 0.6951
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.6963,
+       "x1": 0.6138,
+       "y1": 0.7077
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "left : tmp.append(node.",
+     "target": "left : tmp.append(node.",
+     "from": 70,
+     "to": 93,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.6196,
+       "y0": 0.6963,
+       "x1": 0.6843,
+       "y1": 0.7077
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.7089,
+       "x1": 0.4875,
+       "y1": 0.7202
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "left ) if node.",
+     "target": "left ) if node.",
+     "from": 94,
+     "to": 109,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.4133,
+       "y0": 0.7215,
+       "x1": 0.4658,
+       "y1": 0.7328
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.734,
+       "x1": 0.4214,
+       "y1": 0.7454
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "right : tmp.append(node.",
+     "target": "right : tmp.append(node.",
+     "from": 110,
+     "to": 134,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.4278,
+       "y0": 0.734,
+       "x1": 0.4472,
+       "y1": 0.7454
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7576,
+       "x1": 0.5139,
+       "y1": 0.7699
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "right ) queue = tmp res += 1 return res 这 种 解 法 的 思 路 是 ： 每次 迭 代 时 ， 都 把 当 前 层 的 所 有 节 点 遍 历 一 遍 ， 同 时 把 下一 层 的 所 有 节 点 都 加到 下一 次 迭 代 的 队 列 中 。",
+     "target": "right ) queue = tmp res += 1 return res 这 种 解 法 的 思 路 是 ： 每次 迭 代 时 ， 都 把 当 前 层 的 所 有 节 点 遍 历 一 遍 ， 同 时 把 下一 层 的 所 有 节 点 都 加到 下一 次 迭 代 的 队 列 中 。",
+     "from": 135,
+     "to": 278,
+     "line_from": 49,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.522,
+       "y0": 0.7576,
+       "x1": 0.7388,
+       "y1": 0.7699
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7702,
+       "x1": 0.7388,
+       "y1": 0.7825
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7828,
+       "x1": 0.7388,
+       "y1": 0.7966
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7954,
+       "x1": 0.4512,
+       "y1": 0.8077
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "所 以 每次 迭 代 完 ， 深 度 res 就 加 1 。",
+     "target": "所 以 每次 迭 代 完 ， 深 度 res 就 加 1 。",
+     "from": 279,
+     "to": 309,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.4588,
+       "y0": 0.7954,
+       "x1": 0.617,
+       "y1": 0.8077
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 39,
+   "line_to": 43,
+   "char_start": 1108,
+   "char_end": 1195,
+   "rect": {
+    "x0": 0.3826,
+    "y0": 0.6208,
+    "x1": 0.5303,
+    "y1": 0.6825
+   },
+   "size": 9.0,
+   "source": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue:",
+   "target": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue:",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue:",
+     "target": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue:",
+     "from": 0,
+     "to": 87,
+     "line_from": 39,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.3847,
+       "y0": 0.6208,
+       "x1": 0.5218,
+       "y1": 0.6322
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.6334,
+       "x1": 0.5284,
+       "y1": 0.6448
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.6459,
+       "x1": 0.4615,
+       "y1": 0.6573
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.6586,
+       "x1": 0.463,
+       "y1": 0.6699
+      },
+      {
+       "x0": 0.4126,
+       "y0": 0.6711,
+       "x1": 0.5303,
+       "y1": 0.6825
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 8,
+  "translated": 6,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 0,
+  "sentences": 23,
+  "sentences_translated": 23,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

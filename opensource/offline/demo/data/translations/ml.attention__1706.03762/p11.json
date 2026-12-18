@@ -1,0 +1,1734 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 11,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.489,
+  "gutter_score": 0.37,
+  "signals": {
+   "seg_ratio": 1.489,
+   "scan": 0.37,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.54,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 2,
+   "char_start": 0,
+   "char_end": 230,
+   "rect": {
+    "x0": 0.1846,
+    "y0": 0.0936,
+    "x1": 0.8256,
+    "y1": 0.1338
+   },
+   "size": 10.0,
+   "source": "[5] Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Fethi Bougares, Holger Schwenk, and Yoshua Bengio. Learning phrase representations using rnn encoder-decoder for statistical machine translation. CoRR, abs/1406.1078, 2014.",
+   "target": "[5] Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Fethi Bougares, Holger Schwenk, and Yoshua Bengio。\n使用循环神经网络编码器-解码器学习短语表示用于统计机器翻译。\nCoRR, abs/1406.1078, 2014。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[5] Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Fethi Bougares, Holger Schwenk, and Yoshua Bengio.",
+     "target": "[5] Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Fethi Bougares, Holger Schwenk, and Yoshua Bengio。",
+     "from": 0,
+     "to": 108,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1846,
+       "y0": 0.0936,
+       "x1": 0.8256,
+       "y1": 0.1062
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.1074,
+       "x1": 0.3314,
+       "y1": 0.12
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Learning phrase representations using rnn encoder-decoder for statistical machine translation.",
+     "target": "使用循环神经网络编码器-解码器学习短语表示用于统计机器翻译。",
+     "from": 109,
+     "to": 203,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.338,
+       "y0": 0.1074,
+       "x1": 0.8235,
+       "y1": 0.12
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.1209,
+       "x1": 0.35,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/1406.1078, 2014.",
+     "target": "CoRR, abs/1406.1078, 2014。",
+     "from": 204,
+     "to": 230,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.357,
+       "y0": 0.1209,
+       "x1": 0.5368,
+       "y1": 0.1338
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "reference",
+   "col": -1,
+   "order": 1,
+   "line_from": 3,
+   "line_to": 4,
+   "char_start": 231,
+   "char_end": 355,
+   "rect": {
+    "x0": 0.1846,
+    "y0": 0.1459,
+    "x1": 0.8235,
+    "y1": 0.1725
+   },
+   "size": 10.0,
+   "source": "[6] Francois Chollet. Xception: Deep learning with depthwise separable convolutions. arXiv preprint arXiv:1610.02357 , 2016.",
+   "target": "[6] Francois Chollet。\nXception：使用深度可分离卷积的深度学习。\narXiv preprint arXiv:1610.02357 , 2016。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[6] Francois Chollet.",
+     "target": "[6] Francois Chollet。",
+     "from": 0,
+     "to": 21,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1846,
+       "y0": 0.1459,
+       "x1": 0.3337,
+       "y1": 0.1588
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Xception: Deep learning with depthwise separable convolutions.",
+     "target": "Xception：使用深度可分离卷积的深度学习。",
+     "from": 22,
+     "to": 84,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3408,
+       "y0": 0.1459,
+       "x1": 0.7809,
+       "y1": 0.1588
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1610.02357 , 2016.",
+     "target": "arXiv preprint arXiv:1610.02357 , 2016。",
+     "from": 85,
+     "to": 124,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.788,
+       "y0": 0.1459,
+       "x1": 0.8235,
+       "y1": 0.1588
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.1597,
+       "x1": 0.4322,
+       "y1": 0.1725
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 5,
+   "line_to": 6,
+   "char_start": 356,
+   "char_end": 532,
+   "rect": {
+    "x0": 0.1846,
+    "y0": 0.185,
+    "x1": 0.8235,
+    "y1": 0.2113
+   },
+   "size": 10.0,
+   "source": "[7] Junyoung Chung, Çaglar Gülçehre, Kyunghyun Cho, and Yoshua Bengio. Empirical evaluation of gated recurrent neural networks on sequence modeling. CoRR , abs/1412.3555, 2014.",
+   "target": "[7] Junyoung Chung, Çaglar Gülçehre, Kyunghyun Cho, and Yoshua Bengio。\n门控循环神经网络在序列建模上的实证评估。\nCoRR , abs/1412.3555, 2014。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[7] Junyoung Chung, Çaglar Gülçehre, Kyunghyun Cho, and Yoshua Bengio.",
+     "target": "[7] Junyoung Chung, Çaglar Gülçehre, Kyunghyun Cho, and Yoshua Bengio。",
+     "from": 0,
+     "to": 70,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1846,
+       "y0": 0.185,
+       "x1": 0.6761,
+       "y1": 0.1975
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Empirical evaluation of gated recurrent neural networks on sequence modeling.",
+     "target": "门控循环神经网络在序列建模上的实证评估。",
+     "from": 71,
+     "to": 148,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.6831,
+       "y0": 0.185,
+       "x1": 0.8235,
+       "y1": 0.1975
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.1984,
+       "x1": 0.5922,
+       "y1": 0.2113
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR , abs/1412.3555, 2014.",
+     "target": "CoRR , abs/1412.3555, 2014。",
+     "from": 149,
+     "to": 176,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.599,
+       "y0": 0.1984,
+       "x1": 0.7825,
+       "y1": 0.2113
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "reference",
+   "col": -1,
+   "order": 3,
+   "line_from": 7,
+   "line_to": 8,
+   "char_start": 533,
+   "char_end": 665,
+   "rect": {
+    "x0": 0.1846,
+    "y0": 0.2237,
+    "x1": 0.8235,
+    "y1": 0.2501
+   },
+   "size": 10.0,
+   "source": "[8] Chris Dyer, Adhiguna Kuncoro, Miguel Ballesteros, and Noah A. Smith. Recurrent neural network grammars. In Proc. of NAACL, 2016.",
+   "target": "[8] Chris Dyer, Adhiguna Kuncoro, Miguel Ballesteros, and Noah A. Smith。\n循环神经网络文法。\nIn Proc.\nof NAACL, 2016。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[8] Chris Dyer, Adhiguna Kuncoro, Miguel Ballesteros, and Noah A. Smith.",
+     "target": "[8] Chris Dyer, Adhiguna Kuncoro, Miguel Ballesteros, and Noah A. Smith。",
+     "from": 0,
+     "to": 72,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1846,
+       "y0": 0.2237,
+       "x1": 0.7015,
+       "y1": 0.2363
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Recurrent neural network grammars.",
+     "target": "循环神经网络文法。",
+     "from": 73,
+     "to": 107,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.7086,
+       "y0": 0.2237,
+       "x1": 0.8235,
+       "y1": 0.2363
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.2372,
+       "x1": 0.3332,
+       "y1": 0.2501
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proc.",
+     "target": "In Proc.",
+     "from": 108,
+     "to": 116,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.3404,
+       "y0": 0.2372,
+       "x1": 0.3975,
+       "y1": 0.2501
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "of NAACL, 2016.",
+     "target": "of NAACL, 2016。",
+     "from": 117,
+     "to": 132,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.4047,
+       "y0": 0.2372,
+       "x1": 0.5119,
+       "y1": 0.2501
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "reference",
+   "col": -1,
+   "order": 4,
+   "line_from": 9,
+   "line_to": 10,
+   "char_start": 666,
+   "char_end": 838,
+   "rect": {
+    "x0": 0.1846,
+    "y0": 0.2625,
+    "x1": 0.8262,
+    "y1": 0.2889
+   },
+   "size": 10.0,
+   "source": "[9] Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann N. Dauphin. Convolutional sequence to sequence learning. arXiv preprint arXiv:1705.03122v2 , 2017.",
+   "target": "[9] Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann N. Dauphin。\n卷积序列到序列学习。\narXiv preprint arXiv:1705.03122v2 , 2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[9] Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann N. Dauphin.",
+     "target": "[9] Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann N. Dauphin。",
+     "from": 0,
+     "to": 83,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1846,
+       "y0": 0.2625,
+       "x1": 0.7634,
+       "y1": 0.2751
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Convolutional sequence to sequence learning.",
+     "target": "卷积序列到序列学习。",
+     "from": 84,
+     "to": 128,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.7704,
+       "y0": 0.2625,
+       "x1": 0.8262,
+       "y1": 0.2751
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.276,
+       "x1": 0.4575,
+       "y1": 0.2889
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1705.03122v2 , 2017.",
+     "target": "arXiv preprint arXiv:1705.03122v2 , 2017。",
+     "from": 129,
+     "to": 170,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.4641,
+       "y0": 0.276,
+       "x1": 0.7365,
+       "y1": 0.2889
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "affiliation",
+   "col": -1,
+   "order": 5,
+   "line_from": 11,
+   "line_to": 11,
+   "char_start": 839,
+   "char_end": 856,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3013,
+    "x1": 0.303,
+    "y1": 0.3139
+   },
+   "size": 10.0,
+   "source": "[10] Alex Graves.",
+   "target": "[10] Alex Graves。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[10] Alex Graves.",
+     "target": "[10] Alex Graves。",
+     "from": 0,
+     "to": 17,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3013,
+       "x1": 0.303,
+       "y1": 0.3139
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 12,
+   "line_to": 12,
+   "char_start": 857,
+   "char_end": 909,
+   "rect": {
+    "x0": 0.3235,
+    "y0": 0.3013,
+    "x1": 0.7037,
+    "y1": 0.3139
+   },
+   "size": 10.0,
+   "source": "Generating sequences with recurrent neural networks.",
+   "target": "用循环神经网络生成序列。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Generating sequences with recurrent neural networks.",
+     "target": "用循环神经网络生成序列。",
+     "from": 0,
+     "to": 52,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.3235,
+       "y0": 0.3013,
+       "x1": 0.7037,
+       "y1": 0.3139
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 13,
+   "line_to": 14,
+   "char_start": 910,
+   "char_end": 948,
+   "rect": {
+    "x0": 0.2117,
+    "y0": 0.301,
+    "x1": 0.8235,
+    "y1": 0.3276
+   },
+   "size": 10.0,
+   "source": "arXiv preprint arXiv:1308.0850 , 2013.",
+   "target": "arXiv预印本 arXiv:1308.0850，2013。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:1308.0850 , 2013.",
+     "target": "arXiv预印本 arXiv:1308.0850，2013。",
+     "from": 0,
+     "to": 38,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.7242,
+       "y0": 0.301,
+       "x1": 0.8235,
+       "y1": 0.3136
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.3148,
+       "x1": 0.3673,
+       "y1": 0.3276
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "reference",
+   "col": -1,
+   "order": 8,
+   "line_from": 15,
+   "line_to": 17,
+   "char_start": 949,
+   "char_end": 1159,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3401,
+    "x1": 0.8262,
+    "y1": 0.3802
+   },
+   "size": 10.0,
+   "source": "[11] Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun. Deep residual learning for image recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 770–778, 2016.",
+   "target": "[11] Kaiming He、Xiangyu Zhang、Shaoqing Ren 和 Jian Sun。\n用于图像识别的深度残差学习。\n载于 IEEE 计算机视觉与模式识别会议论文集，第 770–778 页，2016。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[11] Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.",
+     "target": "[11] Kaiming He、Xiangyu Zhang、Shaoqing Ren 和 Jian Sun。",
+     "from": 0,
+     "to": 59,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3401,
+       "x1": 0.6024,
+       "y1": 0.3526
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Deep residual learning for image recognition.",
+     "target": "用于图像识别的深度残差学习。",
+     "from": 60,
+     "to": 105,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.6096,
+       "y0": 0.3401,
+       "x1": 0.8262,
+       "y1": 0.3526
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.3535,
+       "x1": 0.3269,
+       "y1": 0.3664
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 770–778, 2016.",
+     "target": "载于 IEEE 计算机视觉与模式识别会议论文集，第 770–778 页，2016。",
+     "from": 106,
+     "to": 208,
+     "line_from": 16,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.3341,
+       "y0": 0.3535,
+       "x1": 0.8235,
+       "y1": 0.3664
+      },
+      {
+       "x0": 0.2112,
+       "y0": 0.3673,
+       "x1": 0.4408,
+       "y1": 0.3802
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "reference",
+   "col": -1,
+   "order": 9,
+   "line_from": 18,
+   "line_to": 19,
+   "char_start": 1160,
+   "char_end": 1326,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3926,
+    "x1": 0.8235,
+    "y1": 0.419
+   },
+   "size": 10.0,
+   "source": "[12] Sepp Hochreiter, Yoshua Bengio, Paolo Frasconi, and Jürgen Schmidhuber. Gradient flow in recurrent nets: the difficulty of learning long-term dependencies, 2001.",
+   "target": "[12] Sepp Hochreiter、Yoshua Bengio、Paolo Frasconi 和 Jürgen Schmidhuber。\n循环网络中的梯度流：学习长期依赖关系的困难，2001。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[12] Sepp Hochreiter, Yoshua Bengio, Paolo Frasconi, and Jürgen Schmidhuber.",
+     "target": "[12] Sepp Hochreiter、Yoshua Bengio、Paolo Frasconi 和 Jürgen Schmidhuber。",
+     "from": 0,
+     "to": 76,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3926,
+       "x1": 0.7052,
+       "y1": 0.4052
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Gradient flow in recurrent nets: the difficulty of learning long-term dependencies, 2001.",
+     "target": "循环网络中的梯度流：学习长期依赖关系的困难，2001。",
+     "from": 77,
+     "to": 166,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.7122,
+       "y0": 0.3926,
+       "x1": 0.8235,
+       "y1": 0.4052
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.4064,
+       "x1": 0.6734,
+       "y1": 0.419
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "reference",
+   "col": -1,
+   "order": 10,
+   "line_from": 20,
+   "line_to": 21,
+   "char_start": 1327,
+   "char_end": 1437,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4311,
+    "x1": 0.8256,
+    "y1": 0.4577
+   },
+   "size": 10.0,
+   "source": "[13] Sepp Hochreiter and Jürgen Schmidhuber. Long short-term memory. Neural computation, 9(8):1735–1780, 1997.",
+   "target": "[13] Sepp Hochreiter 和 Jürgen Schmidhuber。\n长短期记忆。\n神经计算，9(8):1735–1780，1997。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[13] Sepp Hochreiter and Jürgen Schmidhuber.",
+     "target": "[13] Sepp Hochreiter 和 Jürgen Schmidhuber。",
+     "from": 0,
+     "to": 44,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4311,
+       "x1": 0.501,
+       "y1": 0.444
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Long short-term memory.",
+     "target": "长短期记忆。",
+     "from": 45,
+     "to": 68,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.5084,
+       "y0": 0.4311,
+       "x1": 0.6781,
+       "y1": 0.444
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Neural computation, 9(8):1735–1780, 1997.",
+     "target": "神经计算，9(8):1735–1780，1997。",
+     "from": 69,
+     "to": 110,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.6855,
+       "y0": 0.4311,
+       "x1": 0.8256,
+       "y1": 0.444
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.4452,
+       "x1": 0.3614,
+       "y1": 0.4577
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "reference",
+   "col": -1,
+   "order": 11,
+   "line_from": 22,
+   "line_to": 24,
+   "char_start": 1438,
+   "char_end": 1671,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4702,
+    "x1": 0.8235,
+    "y1": 0.5103
+   },
+   "size": 10.0,
+   "source": "[14] Zhongqiang Huang and Mary Harper. Self-training PCFG grammars with latent annotations across languages. In Proceedings of the 2009 Conference on Empirical Methods in Natural Language Processing , pages 832–841. ACL, August 2009.",
+   "target": "[14] Zhongqiang Huang 和 Mary Harper。\n跨语言带潜在标注的自训练 PCFG 文法。\n载于 2009 年自然语言处理实证方法会议论文集，第 832–841 页。\nACL，2009 年 8 月。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[14] Zhongqiang Huang and Mary Harper.",
+     "target": "[14] Zhongqiang Huang 和 Mary Harper。",
+     "from": 0,
+     "to": 38,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4702,
+       "x1": 0.4497,
+       "y1": 0.4827
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Self-training PCFG grammars with latent annotations across languages.",
+     "target": "跨语言带潜在标注的自训练 PCFG 文法。",
+     "from": 39,
+     "to": 108,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.4569,
+       "y0": 0.4702,
+       "x1": 0.8235,
+       "y1": 0.4827
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.4836,
+       "x1": 0.3312,
+       "y1": 0.4965
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proceedings of the 2009 Conference on Empirical Methods in Natural Language Processing , pages 832–841.",
+     "target": "载于 2009 年自然语言处理实证方法会议论文集，第 832–841 页。",
+     "from": 109,
+     "to": 215,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.3383,
+       "y0": 0.4836,
+       "x1": 0.8235,
+       "y1": 0.4965
+      },
+      {
+       "x0": 0.2113,
+       "y0": 0.4974,
+       "x1": 0.4664,
+       "y1": 0.5103
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "ACL, August 2009.",
+     "target": "ACL，2009 年 8 月。",
+     "from": 216,
+     "to": 233,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.4735,
+       "y0": 0.4974,
+       "x1": 0.5939,
+       "y1": 0.5103
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "reference",
+   "col": -1,
+   "order": 12,
+   "line_from": 25,
+   "line_to": 26,
+   "char_start": 1672,
+   "char_end": 1836,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5227,
+    "x1": 0.8235,
+    "y1": 0.5491
+   },
+   "size": 10.0,
+   "source": "[15] Rafal Jozefowicz, Oriol Vinyals, Mike Schuster, Noam Shazeer, and Yonghui Wu. Exploring the limits of language modeling. arXiv preprint arXiv:1602.02410, 2016.",
+   "target": "[15] Rafal Jozefowicz、Oriol Vinyals、Mike Schuster、Noam Shazeer 和 Yonghui Wu。\n探索语言建模的极限。\narXiv预印本 arXiv:1602.02410，2016。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[15] Rafal Jozefowicz, Oriol Vinyals, Mike Schuster, Noam Shazeer, and Yonghui Wu.",
+     "target": "[15] Rafal Jozefowicz、Oriol Vinyals、Mike Schuster、Noam Shazeer 和 Yonghui Wu。",
+     "from": 0,
+     "to": 82,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5227,
+       "x1": 0.7532,
+       "y1": 0.5353
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Exploring the limits of language modeling.",
+     "target": "探索语言建模的极限。",
+     "from": 83,
+     "to": 125,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.7602,
+       "y0": 0.5227,
+       "x1": 0.8235,
+       "y1": 0.5353
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.5362,
+       "x1": 0.427,
+       "y1": 0.5491
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1602.02410, 2016.",
+     "target": "arXiv预印本 arXiv:1602.02410，2016。",
+     "from": 126,
+     "to": 164,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.4338,
+       "y0": 0.5362,
+       "x1": 0.6895,
+       "y1": 0.5491
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 27,
+   "line_to": 28,
+   "char_start": 1837,
+   "char_end": 1978,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5612,
+    "x1": 0.8235,
+    "y1": 0.5878
+   },
+   "size": 10.0,
+   "source": "[16] Łukasz Kaiser and Samy Bengio. Can active memory replace attention? In Advances in Neural Information Processing Systems, (NIPS) , 2016.",
+   "target": "[16] Łukasz Kaiser 和 Samy Bengio。\n主动记忆能取代注意力吗？\n载于《神经信息处理系统进展》（NIPS），2016。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[16] Łukasz Kaiser and Samy Bengio.",
+     "target": "[16] Łukasz Kaiser 和 Samy Bengio。",
+     "from": 0,
+     "to": 35,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5612,
+       "x1": 0.4174,
+       "y1": 0.5741
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Can active memory replace attention?",
+     "target": "主动记忆能取代注意力吗？",
+     "from": 36,
+     "to": 72,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.4243,
+       "y0": 0.5612,
+       "x1": 0.6721,
+       "y1": 0.5741
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Advances in Neural Information Processing Systems, (NIPS) , 2016.",
+     "target": "载于《神经信息处理系统进展》（NIPS），2016。",
+     "from": 73,
+     "to": 141,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.679,
+       "y0": 0.5612,
+       "x1": 0.8235,
+       "y1": 0.5741
+      },
+      {
+       "x0": 0.2115,
+       "y0": 0.575,
+       "x1": 0.5186,
+       "y1": 0.5878
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 29,
+   "line_to": 30,
+   "char_start": 1979,
+   "char_end": 2118,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6,
+    "x1": 0.8235,
+    "y1": 0.6266
+   },
+   "size": 10.0,
+   "source": "[17] Łukasz Kaiser and Ilya Sutskever. Neural GPUs learn algorithms. In International Conference on Learning Representations (ICLR) , 2016.",
+   "target": "[17] Łukasz Kaiser 和 Ilya Sutskever。\n神经GPU学习算法。\n载于《学习表征国际会议（ICLR）》，2016。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[17] Łukasz Kaiser and Ilya Sutskever.",
+     "target": "[17] Łukasz Kaiser 和 Ilya Sutskever。",
+     "from": 0,
+     "to": 38,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6,
+       "x1": 0.4326,
+       "y1": 0.6128
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Neural GPUs learn algorithms.",
+     "target": "神经GPU学习算法。",
+     "from": 39,
+     "to": 68,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.4393,
+       "y0": 0.6,
+       "x1": 0.6348,
+       "y1": 0.6128
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In International Conference on Learning Representations (ICLR) , 2016.",
+     "target": "载于《学习表征国际会议（ICLR）》，2016。",
+     "from": 69,
+     "to": 139,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.6415,
+       "y0": 0.6,
+       "x1": 0.8235,
+       "y1": 0.6128
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.6137,
+       "x1": 0.4951,
+       "y1": 0.6266
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "reference",
+   "col": -1,
+   "order": 15,
+   "line_from": 31,
+   "line_to": 33,
+   "char_start": 2119,
+   "char_end": 2315,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.639,
+    "x1": 0.8262,
+    "y1": 0.6792
+   },
+   "size": 10.0,
+   "source": "[18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Koray Kavukcuoglu. Neural machine translation in linear time. arXiv preprint arXiv:1610.10099v2, 2017.",
+   "target": "[18] Nal Kalchbrenner、Lasse Espeholt、Karen Simonyan、Aaron van den Oord、Alex Graves 和 Koray Kavukcuoglu。\n线性时间内的神经机器翻译。\narXiv预印本 arXiv:1610.10099v2，2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Koray Kavukcuoglu.",
+     "target": "[18] Nal Kalchbrenner、Lasse Espeholt、Karen Simonyan、Aaron van den Oord、Alex Graves 和 Koray Kavukcuoglu。",
+     "from": 0,
+     "to": 110,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.639,
+       "x1": 0.8262,
+       "y1": 0.6516
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.6525,
+       "x1": 0.3162,
+       "y1": 0.6654
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Neural machine translation in linear time.",
+     "target": "线性时间内的神经机器翻译。",
+     "from": 111,
+     "to": 153,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.3227,
+       "y0": 0.6525,
+       "x1": 0.597,
+       "y1": 0.6654
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1610.10099v2, 2017.",
+     "target": "arXiv预印本 arXiv:1610.10099v2，2017。",
+     "from": 154,
+     "to": 194,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.6036,
+       "y0": 0.6525,
+       "x1": 0.8256,
+       "y1": 0.6654
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.6666,
+       "x1": 0.2484,
+       "y1": 0.6792
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "reference",
+   "col": -1,
+   "order": 16,
+   "line_from": 34,
+   "line_to": 35,
+   "char_start": 2316,
+   "char_end": 2474,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6916,
+    "x1": 0.8264,
+    "y1": 0.7179
+   },
+   "size": 10.0,
+   "source": "[19] Yoon Kim, Carl Denton, Luong Hoang, and Alexander M. Rush. Structured attention networks. In International Conference on Learning Representations , 2017.",
+   "target": "[19] Yoon Kim、Carl Denton、Luong Hoang 和 Alexander M. Rush。\n结构化注意力网络。\n载于《学习表征国际会议》，2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[19] Yoon Kim, Carl Denton, Luong Hoang, and Alexander M. Rush.",
+     "target": "[19] Yoon Kim、Carl Denton、Luong Hoang 和 Alexander M. Rush。",
+     "from": 0,
+     "to": 63,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6916,
+       "x1": 0.6121,
+       "y1": 0.7042
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Structured attention networks.",
+     "target": "结构化注意力网络。",
+     "from": 64,
+     "to": 94,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.619,
+       "y0": 0.6916,
+       "x1": 0.8264,
+       "y1": 0.7042
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In International Conference on Learning Representations , 2017.",
+     "target": "载于《学习表征国际会议》，2017。",
+     "from": 95,
+     "to": 158,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.2117,
+       "y0": 0.7051,
+       "x1": 0.631,
+       "y1": 0.7179
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b17",
+   "role": "reference",
+   "col": -1,
+   "order": 17,
+   "line_from": 36,
+   "line_to": 36,
+   "char_start": 2475,
+   "char_end": 2569,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7301,
+    "x1": 0.8264,
+    "y1": 0.7429
+   },
+   "size": 10.0,
+   "source": "[20] Diederik Kingma and Jimmy Ba. Adam: A method for stochastic optimization. In ICLR , 2015.",
+   "target": "[20] Diederik Kingma 和 Jimmy Ba。\nAdam：一种随机优化方法。\n载于 ICLR，2015。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[20] Diederik Kingma and Jimmy Ba.",
+     "target": "[20] Diederik Kingma 和 Jimmy Ba。",
+     "from": 0,
+     "to": 34,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7301,
+       "x1": 0.4116,
+       "y1": 0.7429
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Adam: A method for stochastic optimization.",
+     "target": "Adam：一种随机优化方法。",
+     "from": 35,
+     "to": 78,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4185,
+       "y0": 0.7301,
+       "x1": 0.7158,
+       "y1": 0.7429
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In ICLR , 2015.",
+     "target": "载于 ICLR，2015。",
+     "from": 79,
+     "to": 94,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.7227,
+       "y0": 0.7301,
+       "x1": 0.8264,
+       "y1": 0.7429
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b18",
+   "role": "reference",
+   "col": -1,
+   "order": 18,
+   "line_from": 37,
+   "line_to": 38,
+   "char_start": 2570,
+   "char_end": 2690,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7551,
+    "x1": 0.8235,
+    "y1": 0.7817
+   },
+   "size": 10.0,
+   "source": "[21] Oleksii Kuchaiev and Boris Ginsburg. Factorization tricks for LSTM networks. arXiv preprint arXiv:1703.10722, 2017.",
+   "target": "[21] Oleksii Kuchaiev 和 Boris Ginsburg。\nLSTM 网络的因子分解技巧。\narXiv 预印本 arXiv:1703.10722，2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[21] Oleksii Kuchaiev and Boris Ginsburg.",
+     "target": "[21] Oleksii Kuchaiev 和 Boris Ginsburg。",
+     "from": 0,
+     "to": 41,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7551,
+       "x1": 0.4528,
+       "y1": 0.7679
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Factorization tricks for LSTM networks.",
+     "target": "LSTM 网络的因子分解技巧。",
+     "from": 42,
+     "to": 81,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.4596,
+       "y0": 0.7551,
+       "x1": 0.7224,
+       "y1": 0.7679
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1703.10722, 2017.",
+     "target": "arXiv 预印本 arXiv:1703.10722，2017。",
+     "from": 82,
+     "to": 120,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.7291,
+       "y0": 0.7551,
+       "x1": 0.8235,
+       "y1": 0.7679
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.7688,
+       "x1": 0.3754,
+       "y1": 0.7817
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b19",
+   "role": "reference",
+   "col": -1,
+   "order": 19,
+   "line_from": 39,
+   "line_to": 41,
+   "char_start": 2691,
+   "char_end": 2886,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7941,
+    "x1": 0.8235,
+    "y1": 0.8343
+   },
+   "size": 10.0,
+   "source": "[22] Zhouhan Lin, Minwei Feng, Cicero Nogueira dos Santos, Mo Yu, Bing Xiang, Bowen Zhou, and Yoshua Bengio. A structured self-attentive sentence embedding. arXiv preprint arXiv:1703.03130, 2017.",
+   "target": "[22] Zhouhan Lin、Minwei Feng、Cicero Nogueira dos Santos、Mo Yu、Bing Xiang、Bowen Zhou 和 Yoshua Bengio。\n一种结构化自注意力句子嵌入。\narXiv 预印本 arXiv:1703.03130，2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[22] Zhouhan Lin, Minwei Feng, Cicero Nogueira dos Santos, Mo Yu, Bing Xiang, Bowen Zhou, and Yoshua Bengio.",
+     "target": "[22] Zhouhan Lin、Minwei Feng、Cicero Nogueira dos Santos、Mo Yu、Bing Xiang、Bowen Zhou 和 Yoshua Bengio。",
+     "from": 0,
+     "to": 108,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7941,
+       "x1": 0.8235,
+       "y1": 0.8067
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.8076,
+       "x1": 0.3805,
+       "y1": 0.8205
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "A structured self-attentive sentence embedding.",
+     "target": "一种结构化自注意力句子嵌入。",
+     "from": 109,
+     "to": 156,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.3875,
+       "y0": 0.8076,
+       "x1": 0.718,
+       "y1": 0.8205
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1703.03130, 2017.",
+     "target": "arXiv 预印本 arXiv:1703.03130，2017。",
+     "from": 157,
+     "to": 195,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.725,
+       "y0": 0.8076,
+       "x1": 0.8235,
+       "y1": 0.8205
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.8214,
+       "x1": 0.3754,
+       "y1": 0.8343
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b20",
+   "role": "reference",
+   "col": -1,
+   "order": 20,
+   "line_from": 42,
+   "line_to": 43,
+   "char_start": 2887,
+   "char_end": 3053,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8467,
+    "x1": 0.8239,
+    "y1": 0.873
+   },
+   "size": 10.0,
+   "source": "[23] Minh-Thang Luong, Quoc V. Le, Ilya Sutskever, Oriol Vinyals, and Lukasz Kaiser. Multi-task sequence to sequence learning. arXiv preprint arXiv:1511.06114 , 2015.",
+   "target": "[23] Minh-Thang Luong、Quoc V. Le、Ilya Sutskever、Oriol Vinyals 和 Lukasz Kaiser。\n多任务序列到序列学习。\narXiv 预印本 arXiv:1511.06114，2015。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[23] Minh-Thang Luong, Quoc V. Le, Ilya Sutskever, Oriol Vinyals, and Lukasz Kaiser.",
+     "target": "[23] Minh-Thang Luong、Quoc V. Le、Ilya Sutskever、Oriol Vinyals 和 Lukasz Kaiser。",
+     "from": 0,
+     "to": 84,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8467,
+       "x1": 0.7489,
+       "y1": 0.8593
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Multi-task sequence to sequence learning.",
+     "target": "多任务序列到序列学习。",
+     "from": 85,
+     "to": 126,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.7558,
+       "y0": 0.8467,
+       "x1": 0.8239,
+       "y1": 0.8593
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.8602,
+       "x1": 0.4124,
+       "y1": 0.873
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1511.06114 , 2015.",
+     "target": "arXiv 预印本 arXiv:1511.06114，2015。",
+     "from": 127,
+     "to": 166,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.4191,
+       "y0": 0.8602,
+       "x1": 0.68,
+       "y1": 0.873
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b21",
+   "role": "reference",
+   "col": -1,
+   "order": 21,
+   "line_from": 44,
+   "line_to": 45,
+   "char_start": 3054,
+   "char_end": 3223,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8855,
+    "x1": 0.8262,
+    "y1": 0.9118
+   },
+   "size": 10.0,
+   "source": "[24] Minh-Thang Luong, Hieu Pham, and Christopher D Manning. Effective approaches to attentionbased neural machine translation. arXiv preprint arXiv:1508.04025 , 2015.",
+   "target": "[24] Minh-Thang Luong、Hieu Pham 和 Christopher D Manning。\n基于注意力的神经机器翻译的有效方法。\narXiv 预印本 arXiv:1508.04025，2015。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[24] Minh-Thang Luong, Hieu Pham, and Christopher D Manning.",
+     "target": "[24] Minh-Thang Luong、Hieu Pham 和 Christopher D Manning。",
+     "from": 0,
+     "to": 60,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8855,
+       "x1": 0.5868,
+       "y1": 0.898
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Effective approaches to attentionbased neural machine translation.",
+     "target": "基于注意力的神经机器翻译的有效方法。",
+     "from": 61,
+     "to": 127,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.5937,
+       "y0": 0.8855,
+       "x1": 0.8262,
+       "y1": 0.898
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.8989,
+       "x1": 0.4307,
+       "y1": 0.9118
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1508.04025 , 2015.",
+     "target": "arXiv 预印本 arXiv:1508.04025，2015。",
+     "from": 128,
+     "to": 167,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.4374,
+       "y0": 0.8989,
+       "x1": 0.6962,
+       "y1": 0.9118
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 22,
+  "translated": 22,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 61,
+  "sentences_translated": 61,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

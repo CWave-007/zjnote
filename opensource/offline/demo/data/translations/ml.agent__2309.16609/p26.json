@@ -1,0 +1,1594 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 26,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.346,
+  "gutter_score": 0.295,
+  "signals": {
+   "seg_ratio": 1.346,
+   "scan": 0.295,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.52,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "reference",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 154,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8235,
+    "y1": 0.1325
+   },
+   "size": 10.0,
+   "source": "Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, and Luke Zettlemoyer. QLoRA: Efficient finetuning of quantized LLMs. arXiv preprint arXiv:2305.14314 , 2023.",
+   "target": "Tim Dettmers、Artidoro Pagnoni、Ari Holtzman 和 Luke Zettlemoyer。\nQLoRA：量化大语言模型的高效微调。\narXiv 预印本 arXiv:2305.14314，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, and Luke Zettlemoyer.",
+     "target": "Tim Dettmers、Artidoro Pagnoni、Ari Holtzman 和 Luke Zettlemoyer。",
+     "from": 0,
+     "to": 67,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.6328,
+       "y1": 0.1187
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "QLoRA: Efficient finetuning of quantized LLMs.",
+     "target": "QLoRA：量化大语言模型的高效微调。",
+     "from": 68,
+     "to": 114,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.6396,
+       "y0": 0.1061,
+       "x1": 0.8235,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1196,
+       "x1": 0.3157,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2305.14314 , 2023.",
+     "target": "arXiv 预印本 arXiv:2305.14314，2023。",
+     "from": 115,
+     "to": 154,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.3226,
+       "y0": 0.1196,
+       "x1": 0.5891,
+       "y1": 0.1325
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "reference",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 3,
+   "char_start": 155,
+   "char_end": 341,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.145,
+    "x1": 0.8235,
+    "y1": 0.1714
+   },
+   "size": 10.0,
+   "source": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. BERT: Pre-training of deep bidirectional transformers for language understanding. arXiv preprint arXiv:1810.04805, 2018.",
+   "target": "Jacob Devlin、Ming-Wei Chang、Kenton Lee 和 Kristina Toutanova。\nBERT：用于语言理解的深度双向变换器预训练。\narXiv 预印本 arXiv:1810.04805，2018。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova.",
+     "target": "Jacob Devlin、Ming-Wei Chang、Kenton Lee 和 Kristina Toutanova。",
+     "from": 0,
+     "to": 65,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.145,
+       "x1": 0.6336,
+       "y1": 0.1576
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "BERT: Pre-training of deep bidirectional transformers for language understanding.",
+     "target": "BERT：用于语言理解的深度双向变换器预训练。",
+     "from": 66,
+     "to": 147,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.6407,
+       "y0": 0.145,
+       "x1": 0.8235,
+       "y1": 0.1576
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1586,
+       "x1": 0.5536,
+       "y1": 0.1714
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1810.04805, 2018.",
+     "target": "arXiv 预印本 arXiv:1810.04805，2018。",
+     "from": 148,
+     "to": 186,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.5603,
+       "y0": 0.1586,
+       "x1": 0.8143,
+       "y1": 0.1714
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 4,
+   "line_to": 6,
+   "char_start": 342,
+   "char_end": 576,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.184,
+    "x1": 0.8235,
+    "y1": 0.2242
+   },
+   "size": 10.0,
+   "source": "Ning Ding, Yulin Chen, Bokai Xu, Yujia Qin, Zhi Zheng, Shengding Hu, Zhiyuan Liu, Maosong Sun, and Bowen Zhou. Enhancing chat language models by scaling high-quality instructional conversations. arXiv preprint arXiv:2305.14233 , 2023.",
+   "target": "Ning Ding、Yulin Chen、Bokai Xu、Yujia Qin、Zhi Zheng、Shengding Hu、Zhiyuan Liu、Maosong Sun 和 Bowen Zhou。\n通过扩展高质量指令对话增强聊天语言模型。\narXiv 预印本 arXiv:2305.14233，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Ning Ding, Yulin Chen, Bokai Xu, Yujia Qin, Zhi Zheng, Shengding Hu, Zhiyuan Liu, Maosong Sun, and Bowen Zhou.",
+     "target": "Ning Ding、Yulin Chen、Bokai Xu、Yujia Qin、Zhi Zheng、Shengding Hu、Zhiyuan Liu、Maosong Sun 和 Bowen Zhou。",
+     "from": 0,
+     "to": 110,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.184,
+       "x1": 0.8235,
+       "y1": 0.1966
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1978,
+       "x1": 0.3345,
+       "y1": 0.2104
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Enhancing chat language models by scaling high-quality instructional conversations.",
+     "target": "通过扩展高质量指令对话增强聊天语言模型。",
+     "from": 111,
+     "to": 194,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.3415,
+       "y0": 0.1978,
+       "x1": 0.8235,
+       "y1": 0.2104
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2114,
+       "x1": 0.2859,
+       "y1": 0.2242
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2305.14233 , 2023.",
+     "target": "arXiv 预印本 arXiv:2305.14233，2023。",
+     "from": 195,
+     "to": 234,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.2925,
+       "y0": 0.2114,
+       "x1": 0.5521,
+       "y1": 0.2242
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "reference",
+   "col": -1,
+   "order": 3,
+   "line_from": 7,
+   "line_to": 9,
+   "char_start": 577,
+   "char_end": 814,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2368,
+    "x1": 0.8235,
+    "y1": 0.277
+   },
+   "size": 10.0,
+   "source": "Danny Driess, Fei Xia, Mehdi SM Sajjadi, Corey Lynch, Aakanksha Chowdhery, Brian Ichter, Ayzaan Wahid, Jonathan Tompson, Quan Vuong, Tianhe Yu, et al. Palm-e: An embodied multimodal language model. arXiv preprint arXiv:2303.03378 , 2023.",
+   "target": "Danny Driess、Fei Xia、Mehdi SM Sajjadi、Corey Lynch、Aakanksha Chowdhery、Brian Ichter、Ayzaan Wahid、Jonathan Tompson、Quan Vuong、Tianhe Yu 等。Palm-e：一种具身多模态语言模型。\narXiv 预印本 arXiv:2303.03378，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Danny Driess, Fei Xia, Mehdi SM Sajjadi, Corey Lynch, Aakanksha Chowdhery, Brian Ichter, Ayzaan Wahid, Jonathan Tompson, Quan Vuong, Tianhe Yu, et al. Palm-e: An embodied multimodal language model.",
+     "target": "Danny Driess、Fei Xia、Mehdi SM Sajjadi、Corey Lynch、Aakanksha Chowdhery、Brian Ichter、Ayzaan Wahid、Jonathan Tompson、Quan Vuong、Tianhe Yu 等。Palm-e：一种具身多模态语言模型。",
+     "from": 0,
+     "to": 197,
+     "line_from": 7,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2368,
+       "x1": 0.8235,
+       "y1": 0.2493
+      },
+      {
+       "x0": 0.192,
+       "y0": 0.2506,
+       "x1": 0.8235,
+       "y1": 0.2632
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2641,
+       "x1": 0.2948,
+       "y1": 0.277
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2303.03378 , 2023.",
+     "target": "arXiv 预印本 arXiv:2303.03378，2023。",
+     "from": 198,
+     "to": 237,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.3016,
+       "y0": 0.2641,
+       "x1": 0.567,
+       "y1": 0.277
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 10,
+   "line_to": 12,
+   "char_start": 815,
+   "char_end": 1087,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2895,
+    "x1": 0.8264,
+    "y1": 0.3298
+   },
+   "size": 10.0,
+   "source": "Nan Du, Yanping Huang, Andrew M Dai, Simon Tong, Dmitry Lepikhin, Yuanzhong Xu, Maxim Krikun, Yanqi Zhou, Adams Wei Yu, Orhan Firat, et al. GLaM: Efficient scaling of language models with mixture-of-experts. In International Conference on Machine Learning , pp. 5547–5569.",
+   "target": "Nan Du、Yanping Huang、Andrew M Dai、Simon Tong、Dmitry Lepikhin、Yuanzhong Xu、Maxim Krikun、Yanqi Zhou、Adams Wei Yu、Orhan Firat 等。GLaM：基于专家混合的语言模型高效扩展。\n载于《国际机器学习会议论文集》，第 5547–5569 页。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Nan Du, Yanping Huang, Andrew M Dai, Simon Tong, Dmitry Lepikhin, Yuanzhong Xu, Maxim Krikun, Yanqi Zhou, Adams Wei Yu, Orhan Firat, et al. GLaM: Efficient scaling of language models with mixture-of-experts.",
+     "target": "Nan Du、Yanping Huang、Andrew M Dai、Simon Tong、Dmitry Lepikhin、Yuanzhong Xu、Maxim Krikun、Yanqi Zhou、Adams Wei Yu、Orhan Firat 等。GLaM：基于专家混合的语言模型高效扩展。",
+     "from": 0,
+     "to": 207,
+     "line_from": 10,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2895,
+       "x1": 0.8235,
+       "y1": 0.3021
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3034,
+       "x1": 0.8235,
+       "y1": 0.316
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3169,
+       "x1": 0.3973,
+       "y1": 0.3298
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In International Conference on Machine Learning , pp. 5547–5569.",
+     "target": "载于《国际机器学习会议论文集》，第 5547–5569 页。",
+     "from": 208,
+     "to": 272,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.4039,
+       "y0": 0.3169,
+       "x1": 0.8264,
+       "y1": 0.3298
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 13,
+   "line_to": 13,
+   "char_start": 1088,
+   "char_end": 1099,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.3311,
+    "x1": 0.2818,
+    "y1": 0.3436
+   },
+   "size": 10.0,
+   "source": "PMLR, 2022.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "PMLR, 2022.",
+     "target": "PMLR, 2022.",
+     "from": 0,
+     "to": 11,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.3311,
+       "x1": 0.2818,
+       "y1": 0.3436
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "formula",
+   "skip_reason": "formula",
+   "skipped": true
+  },
+  {
+   "block_id": "b6",
+   "role": "reference",
+   "col": -1,
+   "order": 6,
+   "line_from": 14,
+   "line_to": 16,
+   "char_start": 1100,
+   "char_end": 1304,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3562,
+    "x1": 0.8264,
+    "y1": 0.3964
+   },
+   "size": 10.0,
+   "source": "Zhengxiao Du, Yujie Qian, Xiao Liu, Ming Ding, Jiezhong Qiu, Zhilin Yang, and Jie Tang. GLM: General language model pretraining with autoregressive blank infilling. arXiv preprint arXiv:2103.10360 , 2021.",
+   "target": "Zhengxiao Du、Yujie Qian、Xiao Liu、Ming Ding、Jiezhong Qiu、Zhilin Yang 和 Jie Tang。\nGLM：采用自回归空白填充的通用语言模型预训练。\narXiv 预印本 arXiv:2103.10360，2021。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Zhengxiao Du, Yujie Qian, Xiao Liu, Ming Ding, Jiezhong Qiu, Zhilin Yang, and Jie Tang.",
+     "target": "Zhengxiao Du、Yujie Qian、Xiao Liu、Ming Ding、Jiezhong Qiu、Zhilin Yang 和 Jie Tang。",
+     "from": 0,
+     "to": 87,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3562,
+       "x1": 0.8264,
+       "y1": 0.3687
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "GLM: General language model pretraining with autoregressive blank infilling.",
+     "target": "GLM：采用自回归空白填充的通用语言模型预训练。",
+     "from": 88,
+     "to": 164,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.3697,
+       "x1": 0.7195,
+       "y1": 0.3826
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2103.10360 , 2021.",
+     "target": "arXiv 预印本 arXiv:2103.10360，2021。",
+     "from": 165,
+     "to": 204,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.7265,
+       "y0": 0.3697,
+       "x1": 0.8235,
+       "y1": 0.3826
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3835,
+       "x1": 0.3564,
+       "y1": 0.3964
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "reference",
+   "col": -1,
+   "order": 7,
+   "line_from": 17,
+   "line_to": 21,
+   "char_start": 1305,
+   "char_end": 1687,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4089,
+    "x1": 0.8256,
+    "y1": 0.4769
+   },
+   "size": 10.0,
+   "source": "Kawin Ethayarajh, Yejin Choi, and Swabha Swayamdipta. Understanding dataset difficulty with V -usable information. In Kamalika Chaudhuri, Stefanie Jegelka, Le Song, Csaba Szepesvari, Gang Niu, and Sivan Sabato (eds.), Proceedings of the 39th International Conference on Machine Learning , volume 162 of Proceedings of Machine Learning Research , pp. 5988–6008. PMLR, 17–23 Jul 2022.",
+   "target": "Kawin Ethayarajh、Yejin Choi 和 Swabha Swayamdipta。\n用 V-可用信息（V-usable information，一种衡量数据集中某特征对模型可用信息量的指标）理解数据集难度。\n载于 Kamalika Chaudhuri、Stefanie Jegelka、Le Song、Csaba Szepesvari、Gang Niu 和 Sivan Sabato（编）\n，《第39届国际机器学习会议论文集》，机器学习研究论文集第162卷，第5988–6008页。\nPMLR，2022年7月17–23日。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Kawin Ethayarajh, Yejin Choi, and Swabha Swayamdipta.",
+     "target": "Kawin Ethayarajh、Yejin Choi 和 Swabha Swayamdipta。",
+     "from": 0,
+     "to": 53,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4089,
+       "x1": 0.5533,
+       "y1": 0.4215
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Understanding dataset difficulty with V -usable information.",
+     "target": "用 V-可用信息（V-usable information，一种衡量数据集中某特征对模型可用信息量的指标）理解数据集难度。",
+     "from": 54,
+     "to": 114,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.5604,
+       "y0": 0.4089,
+       "x1": 0.8235,
+       "y1": 0.4215
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4225,
+       "x1": 0.3474,
+       "y1": 0.4354
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Kamalika Chaudhuri, Stefanie Jegelka, Le Song, Csaba Szepesvari, Gang Niu, and Sivan Sabato (eds.)",
+     "target": "载于 Kamalika Chaudhuri、Stefanie Jegelka、Le Song、Csaba Szepesvari、Gang Niu 和 Sivan Sabato（编）",
+     "from": 115,
+     "to": 216,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.3544,
+       "y0": 0.4225,
+       "x1": 0.8256,
+       "y1": 0.4354
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4363,
+       "x1": 0.4142,
+       "y1": 0.4492
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", Proceedings of the 39th International Conference on Machine Learning , volume 162 of Proceedings of Machine Learning Research , pp. 5988–6008.",
+     "target": "，《第39届国际机器学习会议论文集》，机器学习研究论文集第162卷，第5988–6008页。",
+     "from": 216,
+     "to": 360,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.4142,
+       "y0": 0.4363,
+       "x1": 0.8235,
+       "y1": 0.4492
+      },
+      {
+       "x0": 0.1923,
+       "y0": 0.4502,
+       "x1": 0.7824,
+       "y1": 0.463
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "PMLR, 17–23 Jul 2022.",
+     "target": "PMLR，2022年7月17–23日。",
+     "from": 361,
+     "to": 382,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.7896,
+       "y0": 0.4502,
+       "x1": 0.8256,
+       "y1": 0.463
+      },
+      {
+       "x0": 0.1915,
+       "y0": 0.4643,
+       "x1": 0.296,
+       "y1": 0.4769
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "affiliation",
+   "col": -1,
+   "order": 8,
+   "line_from": 22,
+   "line_to": 23,
+   "char_start": 1688,
+   "char_end": 1876,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4894,
+    "x1": 0.8258,
+    "y1": 0.5158
+   },
+   "size": 10.0,
+   "source": "William Fedus, Barret Zoph, and Noam Shazeer. Switch transformers: Scaling to trillion parameter models with simple and efficient sparsity. The Journal of Machine Learning Research, 23(1):",
+   "target": "William Fedus、Barret Zoph 和 Noam Shazeer。\nSwitch transformers：以简单高效的稀疏性扩展到万亿参数模型。\n《机器学习研究杂志》，23(1)：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "William Fedus, Barret Zoph, and Noam Shazeer.",
+     "target": "William Fedus、Barret Zoph 和 Noam Shazeer。",
+     "from": 0,
+     "to": 45,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4894,
+       "x1": 0.4799,
+       "y1": 0.502
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Switch transformers: Scaling to trillion parameter models with simple and efficient sparsity.",
+     "target": "Switch transformers：以简单高效的稀疏性扩展到万亿参数模型。",
+     "from": 46,
+     "to": 139,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.4867,
+       "y0": 0.4894,
+       "x1": 0.8238,
+       "y1": 0.502
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.503,
+       "x1": 0.4849,
+       "y1": 0.5158
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The Journal of Machine Learning Research, 23(1):",
+     "target": "《机器学习研究杂志》，23(1)：",
+     "from": 140,
+     "to": 188,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.4919,
+       "y0": 0.503,
+       "x1": 0.8258,
+       "y1": 0.5158
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "line_from": 24,
+   "line_to": 24,
+   "char_start": 1877,
+   "char_end": 1893,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.5171,
+    "x1": 0.3108,
+    "y1": 0.5297
+   },
+   "role": "junk",
+   "source": "5232–5270, 2022.",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b10",
+   "role": "reference",
+   "col": -1,
+   "order": 10,
+   "line_from": 25,
+   "line_to": 26,
+   "char_start": 1894,
+   "char_end": 2082,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5422,
+    "x1": 0.8235,
+    "y1": 0.5686
+   },
+   "size": 10.0,
+   "source": "Elias Frantar, Saleh Ashkboos, Torsten Hoefler, and Dan Alistarh. GPTQ: Accurate post-training quantization for generative pre-trained transformers. arXiv preprint arXiv:2210.17323 , 2022.",
+   "target": "Elias Frantar、Saleh Ashkboos、Torsten Hoefler 和 Dan Alistarh。\nGPTQ：面向生成式预训练变换器（generative pre-trained transformers）的精确训练后量化。\narXiv 预印本 arXiv:2210.17323，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Elias Frantar, Saleh Ashkboos, Torsten Hoefler, and Dan Alistarh.",
+     "target": "Elias Frantar、Saleh Ashkboos、Torsten Hoefler 和 Dan Alistarh。",
+     "from": 0,
+     "to": 65,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5422,
+       "x1": 0.6239,
+       "y1": 0.5548
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "GPTQ: Accurate post-training quantization for generative pre-trained transformers.",
+     "target": "GPTQ：面向生成式预训练变换器（generative pre-trained transformers）的精确训练后量化。",
+     "from": 66,
+     "to": 148,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.6308,
+       "y0": 0.5422,
+       "x1": 0.8235,
+       "y1": 0.5548
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5557,
+       "x1": 0.5388,
+       "y1": 0.5686
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2210.17323 , 2022.",
+     "target": "arXiv 预印本 arXiv:2210.17323，2022。",
+     "from": 149,
+     "to": 188,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.5453,
+       "y0": 0.5557,
+       "x1": 0.8,
+       "y1": 0.5686
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 27,
+   "line_to": 29,
+   "char_start": 2083,
+   "char_end": 2316,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5811,
+    "x1": 0.8256,
+    "y1": 0.6214
+   },
+   "size": 10.0,
+   "source": "Daniel Fried, Armen Aghajanyan, Jessy Lin, Sida I. Wang, Eric Wallace, Freda Shi, Ruiqi Zhong, Wen tau Yih, Luke Zettlemoyer, and Mike Lewis. Incoder: A generative model for code infilling and synthesis. ArXiv , abs/2204.05999, 2022.",
+   "target": "Daniel Fried、Armen Aghajanyan、Jessy Lin、Sida I. Wang、Eric Wallace、Freda Shi、Ruiqi Zhong、Wen tau Yih、Luke Zettlemoyer 和 Mike Lewis。\nIncoder：用于代码填充与合成的生成模型。\nArXiv，abs/2204.05999，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Daniel Fried, Armen Aghajanyan, Jessy Lin, Sida I. Wang, Eric Wallace, Freda Shi, Ruiqi Zhong, Wen tau Yih, Luke Zettlemoyer, and Mike Lewis.",
+     "target": "Daniel Fried、Armen Aghajanyan、Jessy Lin、Sida I. Wang、Eric Wallace、Freda Shi、Ruiqi Zhong、Wen tau Yih、Luke Zettlemoyer 和 Mike Lewis。",
+     "from": 0,
+     "to": 141,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5811,
+       "x1": 0.8256,
+       "y1": 0.5937
+      },
+      {
+       "x0": 0.192,
+       "y0": 0.595,
+       "x1": 0.5044,
+       "y1": 0.6076
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Incoder: A generative model for code infilling and synthesis.",
+     "target": "Incoder：用于代码填充与合成的生成模型。",
+     "from": 142,
+     "to": 203,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.5111,
+       "y0": 0.595,
+       "x1": 0.8235,
+       "y1": 0.6076
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6085,
+       "x1": 0.2855,
+       "y1": 0.6214
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "ArXiv , abs/2204.05999, 2022.",
+     "target": "ArXiv，abs/2204.05999，2022。",
+     "from": 204,
+     "to": 233,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.2921,
+       "y0": 0.6085,
+       "x1": 0.4844,
+       "y1": 0.6214
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 12,
+   "line_from": 30,
+   "line_to": 30,
+   "char_start": 2317,
+   "char_end": 2324,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6339,
+    "x1": 0.2295,
+    "y1": 0.6465
+   },
+   "size": 10.0,
+   "source": "Google.",
+   "target": "Google。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Google.",
+     "target": "Google。",
+     "from": 0,
+     "to": 7,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6339,
+       "x1": 0.2295,
+       "y1": 0.6465
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 31,
+   "line_to": 31,
+   "char_start": 2325,
+   "char_end": 2372,
+   "rect": {
+    "x0": 0.2419,
+    "y0": 0.6339,
+    "x1": 0.5784,
+    "y1": 0.6465
+   },
+   "size": 10.0,
+   "source": "An important next step on our AI journey, 2023.",
+   "target": "我们 AI 旅程中的重要下一步，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "An important next step on our AI journey, 2023.",
+     "target": "我们 AI 旅程中的重要下一步，2023。",
+     "from": 0,
+     "to": 47,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.2419,
+       "y0": 0.6339,
+       "x1": 0.5784,
+       "y1": 0.6465
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "contact",
+   "col": -1,
+   "order": 14,
+   "line_from": 32,
+   "line_to": 33,
+   "char_start": 2373,
+   "char_end": 2443,
+   "rect": {
+    "x0": 0.1928,
+    "y0": 0.6331,
+    "x1": 0.8255,
+    "y1": 0.6603
+   },
+   "size": 10.0,
+   "source": "URL https://blog.google/ technology/ai/bard-google-ai-search-updates/.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://blog.google/ technology/ai/bard-google-ai-search-updates/.",
+     "target": "URL https://blog.google/ technology/ai/bard-google-ai-search-updates/.",
+     "from": 0,
+     "to": 70,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.5908,
+       "y0": 0.6331,
+       "x1": 0.8255,
+       "y1": 0.6465
+      },
+      {
+       "x0": 0.1928,
+       "y0": 0.6469,
+       "x1": 0.6298,
+       "y1": 0.6603
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b15",
+   "role": "contact",
+   "col": -1,
+   "order": 15,
+   "line_from": 34,
+   "line_to": 35,
+   "char_start": 2444,
+   "char_end": 2620,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6729,
+    "x1": 0.8304,
+    "y1": 0.6993
+   },
+   "size": 10.0,
+   "source": "Dan Hendrycks and Kevin Gimpel. Bridging nonlinearities and stochastic regularizers with Gaussian error linear units. CoRR, abs/1606.08415, 2016. URL http://arxiv.org/abs/1606.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Dan Hendrycks and Kevin Gimpel.",
+     "target": "Dan Hendrycks and Kevin Gimpel.",
+     "from": 0,
+     "to": 31,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6729,
+       "x1": 0.3833,
+       "y1": 0.6854
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Bridging nonlinearities and stochastic regularizers with Gaussian error linear units.",
+     "target": "Bridging nonlinearities and stochastic regularizers with Gaussian error linear units.",
+     "from": 32,
+     "to": 117,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.3899,
+       "y0": 0.6729,
+       "x1": 0.8235,
+       "y1": 0.6854
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6858,
+       "x1": 0.348,
+       "y1": 0.6993
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/1606.08415, 2016.",
+     "target": "CoRR, abs/1606.08415, 2016.",
+     "from": 118,
+     "to": 145,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.3562,
+       "y0": 0.6858,
+       "x1": 0.577,
+       "y1": 0.6993
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "URL http://arxiv.org/abs/1606.",
+     "target": "URL http://arxiv.org/abs/1606.",
+     "from": 146,
+     "to": 176,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.5851,
+       "y0": 0.6858,
+       "x1": 0.8304,
+       "y1": 0.6993
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b16",
+   "line_from": 36,
+   "line_to": 36,
+   "char_start": 2621,
+   "char_end": 2627,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.6997,
+    "x1": 0.2457,
+    "y1": 0.7131
+   },
+   "role": "junk",
+   "source": "08415.",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b17",
+   "role": "body",
+   "col": -1,
+   "order": 17,
+   "line_from": 37,
+   "line_to": 38,
+   "char_start": 2628,
+   "char_end": 2730,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7257,
+    "x1": 0.8235,
+    "y1": 0.7521
+   },
+   "size": 10.0,
+   "source": "Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhardt.",
+   "target": "Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhardt。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhardt.",
+     "target": "Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhardt。",
+     "from": 0,
+     "to": 102,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7257,
+       "x1": 0.8235,
+       "y1": 0.7382
+      },
+      {
+       "x0": 0.1924,
+       "y0": 0.7395,
+       "x1": 0.3108,
+       "y1": 0.7521
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b18",
+   "role": "body",
+   "col": -1,
+   "order": 18,
+   "line_from": 39,
+   "line_to": 39,
+   "char_start": 2731,
+   "char_end": 2782,
+   "rect": {
+    "x0": 0.3296,
+    "y0": 0.7395,
+    "x1": 0.7059,
+    "y1": 0.7521
+   },
+   "size": 10.0,
+   "source": "Measuring massive multitask language understanding.",
+   "target": "测量大规模多任务语言理解。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Measuring massive multitask language understanding.",
+     "target": "测量大规模多任务语言理解。",
+     "from": 0,
+     "to": 51,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.3296,
+       "y0": 0.7395,
+       "x1": 0.7059,
+       "y1": 0.7521
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b19",
+   "role": "body",
+   "col": -1,
+   "order": 19,
+   "line_from": 40,
+   "line_to": 41,
+   "char_start": 2783,
+   "char_end": 2822,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.7392,
+    "x1": 0.8235,
+    "y1": 0.7659
+   },
+   "size": 10.0,
+   "source": "arXiv preprint arXiv:2009.03300 , 2020.",
+   "target": "arXiv预印本arXiv:2009.03300，2020。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:2009.03300 , 2020.",
+     "target": "arXiv预印本arXiv:2009.03300，2020。",
+     "from": 0,
+     "to": 39,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.7247,
+       "y0": 0.7392,
+       "x1": 0.8235,
+       "y1": 0.7518
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.753,
+       "x1": 0.3564,
+       "y1": 0.7659
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b20",
+   "role": "reference",
+   "col": -1,
+   "order": 20,
+   "line_from": 42,
+   "line_to": 44,
+   "char_start": 2823,
+   "char_end": 3041,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7784,
+    "x1": 0.8256,
+    "y1": 0.8187
+   },
+   "size": 10.0,
+   "source": "Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart, Eric Tang, Dawn Song, and Jacob Steinhardt. Measuring mathematical problem solving with the math dataset. arXiv preprint arXiv:2103.03874 , 2021.",
+   "target": "Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart, Eric Tang, Dawn Song, and Jacob Steinhardt。\n用数学数据集测量数学问题求解能力。\narXiv预印本arXiv:2103.03874，2021。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart, Eric Tang, Dawn Song, and Jacob Steinhardt.",
+     "target": "Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart, Eric Tang, Dawn Song, and Jacob Steinhardt。",
+     "from": 0,
+     "to": 116,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7784,
+       "x1": 0.8256,
+       "y1": 0.791
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.792,
+       "x1": 0.3415,
+       "y1": 0.8049
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Measuring mathematical problem solving with the math dataset.",
+     "target": "用数学数据集测量数学问题求解能力。",
+     "from": 117,
+     "to": 178,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.3486,
+       "y0": 0.792,
+       "x1": 0.781,
+       "y1": 0.8049
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2103.03874 , 2021.",
+     "target": "arXiv预印本arXiv:2103.03874，2021。",
+     "from": 179,
+     "to": 218,
+     "line_from": 43,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.7881,
+       "y0": 0.792,
+       "x1": 0.8235,
+       "y1": 0.8049
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8058,
+       "x1": 0.4133,
+       "y1": 0.8187
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b21",
+   "role": "body",
+   "col": -1,
+   "order": 21,
+   "line_from": 45,
+   "line_to": 46,
+   "char_start": 3042,
+   "char_end": 3219,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8312,
+    "x1": 0.8264,
+    "y1": 0.8576
+   },
+   "size": 10.0,
+   "source": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, et al.",
+   "target": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, et al。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, et al.",
+     "target": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, et al。",
+     "from": 0,
+     "to": 177,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8312,
+       "x1": 0.8235,
+       "y1": 0.8438
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8451,
+       "x1": 0.8264,
+       "y1": 0.8576
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b22",
+   "role": "reference",
+   "col": -1,
+   "order": 22,
+   "line_from": 47,
+   "line_to": 47,
+   "char_start": 3220,
+   "char_end": 3307,
+   "rect": {
+    "x0": 0.1922,
+    "y0": 0.8586,
+    "x1": 0.784,
+    "y1": 0.8715
+   },
+   "size": 10.0,
+   "source": "Training compute-optimal large language models. arXiv preprint arXiv:2203.15556 , 2022.",
+   "target": "训练计算最优的大语言模型。\narXiv预印本arXiv:2203.15556，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Training compute-optimal large language models.",
+     "target": "训练计算最优的大语言模型。",
+     "from": 0,
+     "to": 47,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.1922,
+       "y0": 0.8586,
+       "x1": 0.5119,
+       "y1": 0.8715
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2203.15556 , 2022.",
+     "target": "arXiv预印本arXiv:2203.15556，2022。",
+     "from": 48,
+     "to": 87,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.5187,
+       "y0": 0.8586,
+       "x1": 0.784,
+       "y1": 0.8715
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b23",
+   "role": "reference",
+   "col": -1,
+   "order": 23,
+   "line_from": 48,
+   "line_to": 50,
+   "char_start": 3308,
+   "char_end": 3556,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.884,
+    "x1": 0.8235,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "Sirui Hong, Xiawu Zheng, Jonathan Chen, Yuheng Cheng, Ceyao Zhang, Zili Wang, Steven Ka Shing Yau, Zijuan Lin, Liyang Zhou, Chenyu Ran, et al. Metagpt: Meta programming for multi-agent collaborative framework. arXiv preprint arXiv:2308.00352, 2023.",
+   "target": "Sirui Hong, Xiawu Zheng, Jonathan Chen, Yuheng Cheng, Ceyao Zhang, Zili Wang, Steven Ka Shing Yau, Zijuan Lin, Liyang Zhou, Chenyu Ran, et al. Metagpt：面向多智能体协作框架的元编程。\narXiv预印本arXiv:2308.00352，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Sirui Hong, Xiawu Zheng, Jonathan Chen, Yuheng Cheng, Ceyao Zhang, Zili Wang, Steven Ka Shing Yau, Zijuan Lin, Liyang Zhou, Chenyu Ran, et al. Metagpt: Meta programming for multi-agent collaborative framework.",
+     "target": "Sirui Hong, Xiawu Zheng, Jonathan Chen, Yuheng Cheng, Ceyao Zhang, Zili Wang, Steven Ka Shing Yau, Zijuan Lin, Liyang Zhou, Chenyu Ran, et al. Metagpt：面向多智能体协作框架的元编程。",
+     "from": 0,
+     "to": 209,
+     "line_from": 48,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.8235,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.9114,
+       "x1": 0.3565,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2308.00352, 2023.",
+     "target": "arXiv预印本arXiv:2308.00352，2023。",
+     "from": 210,
+     "to": 248,
+     "line_from": 50,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.3633,
+       "y0": 0.9114,
+       "x1": 0.6227,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 24,
+  "translated": 19,
+  "cached": 5,
+  "failed": 0,
+  "override": 0,
+  "skipped": 5,
+  "skipped_zh": 0,
+  "sentences": 49,
+  "sentences_translated": 49,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

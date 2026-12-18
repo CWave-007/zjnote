@@ -1,0 +1,843 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 23,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.579,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.579,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 9,
+   "char_start": 0,
+   "char_end": 919,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.1013,
+    "x1": 0.8842,
+    "y1": 0.2625
+   },
+   "size": 10.9,
+   "source": "of 7.3 × 10− 6 in the remaining 167B tokens. The gradient clipping norm is set to 1.0. We employ a batch size scheduling strategy, where the batch size is gradually increased from 3072 to 15360 in the training of the first 469B tokens, and then keeps 15360 in the remaining training. We leverage pipeline parallelism to deploy different layers of a model on different GPUs, and for each layer, the routed experts will be uniformly deployed on 64 GPUs belonging to 8 nodes. As for the node-limited routing, each token will be sent to at most 4 nodes (i.e., 𝑀 = 4). For auxiliary-loss-free load balancing, we set the bias update speed 𝛾 to 0.001 for the first 14.3T tokens, and to 0.0 for the remaining 500B tokens. For the balance loss, we set 𝛼 to 0.0001, just to avoid extreme imbalance within any single sequence. The MTP loss weight 𝜆 is set to 0.3 for the first 10T tokens, and to 0.1 for the remaining 4.8T tokens.",
+   "target": "在剩余的167B个token中为7.3 × 10−6。\n梯度裁剪范数设为1.0。\n我们采用批次大小调度策略，在前469B个token的训练中将批次大小从3072逐渐增加到15360，然后在剩余训练中保持15360。\n我们利用流水线并行将模型的不同层部署在不同的GPU上，对于每一层，路由专家将均匀部署在属于8个节点的64个GPU上。\n至于节点受限路由，每个token最多被发送到4个节点（即\n，𝑀 = 4）。\n对于无辅助损失负载均衡，我们在前14.3T个token中将偏置更新速度𝛾设为0.001，在剩余的500B个token中设为0.0。\n对于均衡损失，我们将𝛼设为0.0001，仅用于避免任何单个序列内的极端不平衡。\nMTP损失权重𝜆在前10T个token中设为0.3，在剩余的4.8T个token中设为0.1。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "of 7.3 × 10− 6 in the remaining 167B tokens.",
+     "target": "在剩余的167B个token中为7.3 × 10−6。",
+     "from": 0,
+     "to": 44,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1013,
+       "x1": 0.4686,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The gradient clipping norm is set to 1.0.",
+     "target": "梯度裁剪范数设为1.0。",
+     "from": 45,
+     "to": 86,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.4765,
+       "y0": 0.1013,
+       "x1": 0.8023,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We employ a batch size scheduling strategy, where the batch size is gradually increased from 3072 to 15360 in the training of the first 469B tokens, and then keeps 15360 in the remaining training.",
+     "target": "我们采用批次大小调度策略，在前469B个token的训练中将批次大小从3072逐渐增加到15360，然后在剩余训练中保持15360。",
+     "from": 87,
+     "to": 283,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.8102,
+       "y0": 0.1013,
+       "x1": 0.8817,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1208,
+       "x1": 0.881,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1369,
+       "x1": 0.8562,
+       "y1": 0.1499
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "We leverage pipeline parallelism to deploy different layers of a model on different GPUs, and for each layer, the routed experts will be uniformly deployed on 64 GPUs belonging to 8 nodes.",
+     "target": "我们利用流水线并行将模型的不同层部署在不同的GPU上，对于每一层，路由专家将均匀部署在属于8个节点的64个GPU上。",
+     "from": 284,
+     "to": 472,
+     "line_from": 2,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.8644,
+       "y0": 0.1369,
+       "x1": 0.881,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.8813,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1691,
+       "x1": 0.8842,
+       "y1": 0.1821
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "As for the node-limited routing, each token will be sent to at most 4 nodes (i.e.",
+     "target": "至于节点受限路由，每个token最多被发送到4个节点（即",
+     "from": 473,
+     "to": 554,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1183,
+       "y0": 0.1826,
+       "x1": 0.7758,
+       "y1": 0.1981
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": ", 𝑀 = 4).",
+     "target": "，𝑀 = 4）。",
+     "from": 554,
+     "to": 563,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.7758,
+       "y0": 0.1826,
+       "x1": 0.8488,
+       "y1": 0.1981
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "For auxiliary-loss-free load balancing, we set the bias update speed 𝛾 to 0.001 for the first 14.3T tokens, and to 0.0 for the remaining 500B tokens.",
+     "target": "对于无辅助损失负载均衡，我们在前14.3T个token中将偏置更新速度𝛾设为0.001，在剩余的500B个token中设为0.0。",
+     "from": 564,
+     "to": 713,
+     "line_from": 5,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.8569,
+       "y0": 0.1826,
+       "x1": 0.8813,
+       "y1": 0.1981
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1987,
+       "x1": 0.8815,
+       "y1": 0.2142
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2148,
+       "x1": 0.4962,
+       "y1": 0.2303
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "For the balance loss, we set 𝛼 to 0.0001, just to avoid extreme imbalance within any single sequence.",
+     "target": "对于均衡损失，我们将𝛼设为0.0001，仅用于避免任何单个序列内的极端不平衡。",
+     "from": 714,
+     "to": 815,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.5038,
+       "y0": 0.2148,
+       "x1": 0.881,
+       "y1": 0.2303
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2309,
+       "x1": 0.5281,
+       "y1": 0.2464
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "The MTP loss weight 𝜆 is set to 0.3 for the first 10T tokens, and to 0.1 for the remaining 4.8T tokens.",
+     "target": "MTP损失权重𝜆在前10T个token中设为0.3，在剩余的4.8T个token中设为0.1。",
+     "from": 816,
+     "to": 919,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.5361,
+       "y0": 0.2309,
+       "x1": 0.881,
+       "y1": 0.2464
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2496,
+       "x1": 0.5785,
+       "y1": 0.2625
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "figure_text",
+   "col": -1,
+   "order": 1,
+   "line_from": 10,
+   "line_to": 10,
+   "char_start": 920,
+   "char_end": 988,
+   "rect": {
+    "x0": 0.1934,
+    "y0": 0.2796,
+    "x1": 0.7938,
+    "y1": 0.2926
+   },
+   "size": 11.0,
+   "source": "Pressure Testing DeepSeek-V3 128K Context via \"Needle In A HayStack\"",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Pressure Testing DeepSeek-V3 128K Context via \"Needle In A HayStack\"",
+     "target": "",
+     "from": 0,
+     "to": 68,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.1934,
+       "y0": 0.2796,
+       "x1": 0.7938,
+       "y1": 0.2926
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "role": "figure_text",
+   "col": -1,
+   "order": 2,
+   "line_from": 11,
+   "line_to": 11,
+   "char_start": 989,
+   "char_end": 993,
+   "rect": {
+    "x0": 0.1731,
+    "y0": 0.2946,
+    "x1": 0.8514,
+    "y1": 0.3118
+   },
+   "size": 9.1,
+   "source": "0 10",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "0 10",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1731,
+       "y0": 0.2946,
+       "x1": 0.8514,
+       "y1": 0.3118
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b3",
+   "role": "figure_text",
+   "col": -1,
+   "order": 3,
+   "line_from": 14,
+   "line_to": 24,
+   "char_start": 1001,
+   "char_end": 1047,
+   "rect": {
+    "x0": 0.1644,
+    "y0": 0.3436,
+    "x1": 0.8427,
+    "y1": 0.5028
+   },
+   "size": 9.1,
+   "source": "21 8 36 7 43 6 57 5 71 4 79 3 93 2",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "21 8 36 7 43 6 57 5 71 4 79 3 93 2",
+     "target": "",
+     "from": 0,
+     "to": 34,
+     "line_from": 14,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.1644,
+       "y0": 0.3436,
+       "x1": 0.8427,
+       "y1": 0.3559
+      },
+      {
+       "x0": 0.1644,
+       "y0": 0.3681,
+       "x1": 0.8427,
+       "y1": 0.3853
+      },
+      {
+       "x0": 0.1644,
+       "y0": 0.3891,
+       "x1": 0.8427,
+       "y1": 0.4034
+      },
+      {
+       "x0": 0.1644,
+       "y0": 0.417,
+       "x1": 0.8427,
+       "y1": 0.4293
+      },
+      {
+       "x0": 0.1644,
+       "y0": 0.4415,
+       "x1": 0.8427,
+       "y1": 0.4587
+      },
+      {
+       "x0": 0.1644,
+       "y0": 0.4625,
+       "x1": 0.8427,
+       "y1": 0.4769
+      },
+      {
+       "x0": 0.1644,
+       "y0": 0.4905,
+       "x1": 0.8427,
+       "y1": 0.5028
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b4",
+   "role": "figure_text",
+   "col": -1,
+   "order": 4,
+   "line_from": 36,
+   "line_to": 36,
+   "char_start": 1091,
+   "char_end": 1114,
+   "rect": {
+    "x0": 0.603,
+    "y0": 0.5214,
+    "x1": 0.7987,
+    "y1": 0.5323
+   },
+   "size": 9.1,
+   "source": "92K 101K 110K 119K 128K",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "92K 101K 110K 119K 128K",
+     "target": "",
+     "from": 0,
+     "to": 23,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.603,
+       "y0": 0.5214,
+       "x1": 0.7987,
+       "y1": 0.5323
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b5",
+   "role": "figure_text",
+   "col": -1,
+   "order": 5,
+   "line_from": 38,
+   "line_to": 40,
+   "char_start": 1117,
+   "char_end": 1287,
+   "rect": {
+    "x0": 0.4018,
+    "y0": 0.5387,
+    "x1": 0.5845,
+    "y1": 0.5496
+   },
+   "size": 9.1,
+   "source": "Context Length (#Tokens)",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b6",
+   "role": "caption",
+   "col": -1,
+   "order": 6,
+   "line_from": 38,
+   "line_to": 40,
+   "char_start": 1117,
+   "char_end": 1287,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.565,
+    "x1": 0.881,
+    "y1": 0.5957
+   },
+   "size": 9.1,
+   "source": "Figure 8 | Evaluation results on the ”Needle In A Haystack” (NIAH) tests. DeepSeek-V3 performs well across all context window lengths up to 128K.",
+   "target": "图8 | “大海捞针”（NIAH）测试的评估结果。DeepSeek-V3 在长达 128K 的所有上下文窗口长度下均表现良好。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b7",
+   "role": "heading",
+   "col": -1,
+   "order": 7,
+   "line_from": 41,
+   "line_to": 41,
+   "char_start": 1288,
+   "char_end": 1315,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6292,
+    "x1": 0.3552,
+    "y1": 0.6421
+   },
+   "size": 10.9,
+   "source": "4.3. Long Context Extension",
+   "target": "4.3.\n长上下文扩展",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.3.",
+     "target": "4.3.",
+     "from": 0,
+     "to": 4,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6292,
+       "x1": 0.154,
+       "y1": 0.6421
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Long Context Extension",
+     "target": "长上下文扩展",
+     "from": 5,
+     "to": 27,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1627,
+       "y0": 0.6292,
+       "x1": 0.3552,
+       "y1": 0.6421
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 42,
+   "line_to": 51,
+   "char_start": 1316,
+   "char_end": 2241,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.6559,
+    "x1": 0.8832,
+    "y1": 0.8137
+   },
+   "size": 10.9,
+   "source": "We adopt a similar approach to DeepSeek-V2 (DeepSeek-AI, 2024c) to enable long context capabilities in DeepSeek-V3. After the pre-training stage, we apply YaRN (Peng et al., 2023a) for context extension and perform two additional training phases, each comprising 1000 steps, to progressively expand the context window from 4K to 32K and then to 128K. The YaRN configuration is consistent with that used in DeepSeek-V2, being applied exclusively to the decoupled shared key k 𝑡 𝑅. The hyper-parameters √ remain identical across both phases, with the scale 𝑠 = 40, 𝛼 = 1, 𝛽 = 32, and the scaling factor 𝑡 = 0.1 ln 𝑠 + 1. In the first phase, the sequence length is set to 32K, and the batch size is 1920. During the second phase, the sequence length is increased to 128K, and the batch size is reduced to 480. The learning rate for both phases is set to 7.3 × 10− 6, matching the final learning rate from the pre-training stage.",
+   "target": "我们采用与DeepSeek-V2（DeepSeek-AI, 2024c）类似的方法，在DeepSeek-V3中实现长上下文能力。\n在预训练阶段之后，我们应用YaRN（Peng et al., 2023a）进行上下文扩展，并执行两个额外的训练阶段，每个阶段包含1000步，以将上下文窗口从4K逐步扩展到32K，然后再扩展到128K。\nYaRN配置与DeepSeek-V2中使用的配置一致，仅应用于解耦的共享键k 𝑡 𝑅。两个阶段的超参数√保持一致，缩放𝑠 = 40、𝛼 = 1、𝛽 = 32，缩放因子𝑡 = 0.1 ln 𝑠 + 1。\n在第一阶段，序列长度设为32K，批次大小为1920。\n在第二阶段，序列长度增加到128K，批次大小减少到480。\n两个阶段的学习率均设为 7.3 × 10−6，与预训练阶段的最终学习率一致。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We adopt a similar approach to DeepSeek-V2 (DeepSeek-AI, 2024c) to enable long context capabilities in DeepSeek-V3.",
+     "target": "我们采用与DeepSeek-V2（DeepSeek-AI, 2024c）类似的方法，在DeepSeek-V3中实现长上下文能力。",
+     "from": 0,
+     "to": 115,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1181,
+       "y0": 0.6559,
+       "x1": 0.881,
+       "y1": 0.6689
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.672,
+       "x1": 0.349,
+       "y1": 0.685
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "After the pre-training stage, we apply YaRN (Peng et al., 2023a) for context extension and perform two additional training phases, each comprising 1000 steps, to progressively expand the context window from 4K to 32K and then to 128K.",
+     "target": "在预训练阶段之后，我们应用YaRN（Peng et al., 2023a）进行上下文扩展，并执行两个额外的训练阶段，每个阶段包含1000步，以将上下文窗口从4K逐步扩展到32K，然后再扩展到128K。",
+     "from": 116,
+     "to": 350,
+     "line_from": 43,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.3572,
+       "y0": 0.672,
+       "x1": 0.8828,
+       "y1": 0.685
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6881,
+       "x1": 0.8832,
+       "y1": 0.7011
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7042,
+       "x1": 0.7994,
+       "y1": 0.7171
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The YaRN configuration is consistent with that used in DeepSeek-V2, being applied exclusively to the decoupled shared key k 𝑡 𝑅. The hyper-parameters √ remain identical across both phases, with the scale 𝑠 = 40, 𝛼 = 1, 𝛽 = 32, and the scaling factor 𝑡 = 0.1 ln 𝑠 + 1.",
+     "target": "YaRN配置与DeepSeek-V2中使用的配置一致，仅应用于解耦的共享键k 𝑡 𝑅。两个阶段的超参数√保持一致，缩放𝑠 = 40、𝛼 = 1、𝛽 = 32，缩放因子𝑡 = 0.1 ln 𝑠 + 1。",
+     "from": 351,
+     "to": 618,
+     "line_from": 45,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.8084,
+       "y0": 0.7042,
+       "x1": 0.881,
+       "y1": 0.7171
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7203,
+       "x1": 0.881,
+       "y1": 0.7332
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7323,
+       "x1": 0.881,
+       "y1": 0.7538
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7499,
+       "x1": 0.6345,
+       "y1": 0.7654
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In the first phase, the sequence length is set to 32K, and the batch size is 1920.",
+     "target": "在第一阶段，序列长度设为32K，批次大小为1920。",
+     "from": 619,
+     "to": 701,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.6419,
+       "y0": 0.7499,
+       "x1": 0.881,
+       "y1": 0.7654
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7686,
+       "x1": 0.5039,
+       "y1": 0.7815
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "During the second phase, the sequence length is increased to 128K, and the batch size is reduced to 480.",
+     "target": "在第二阶段，序列长度增加到128K，批次大小减少到480。",
+     "from": 702,
+     "to": 806,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.5118,
+       "y0": 0.7686,
+       "x1": 0.881,
+       "y1": 0.7815
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7847,
+       "x1": 0.5589,
+       "y1": 0.7976
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "The learning rate for both phases is set to 7.3 × 10− 6, matching the final learning rate from the pre-training stage.",
+     "target": "两个阶段的学习率均设为 7.3 × 10−6，与预训练阶段的最终学习率一致。",
+     "from": 807,
+     "to": 925,
+     "line_from": 50,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.5668,
+       "y0": 0.7847,
+       "x1": 0.881,
+       "y1": 0.7976
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7973,
+       "x1": 0.7075,
+       "y1": 0.8137
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 52,
+   "line_to": 55,
+   "char_start": 2242,
+   "char_end": 2608,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.8249,
+    "x1": 0.8832,
+    "y1": 0.8861
+   },
+   "size": 10.9,
+   "source": "Through this two-phase extension training, DeepSeek-V3 is capable of handling inputs up to 128K in length while maintaining strong performance. Figure 8 illustrates that DeepSeek-V3, following supervised fine-tuning, achieves notable performance on the \"Needle In A Haystack\" (NIAH) test, demonstrating consistent robustness across context window lengths up to 128K.",
+   "target": "通过这一两阶段扩展训练，DeepSeek-V3 能够处理长度最高达 128K 的输入，同时保持强劲性能。\n图 8 表明，经过监督微调后的 DeepSeek-V3 在“大海捞针”（NIAH）测试中取得了显著性能，在最高达 128K 的上下文窗口长度范围内表现出一致的稳健性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Through this two-phase extension training, DeepSeek-V3 is capable of handling inputs up to 128K in length while maintaining strong performance.",
+     "target": "通过这一两阶段扩展训练，DeepSeek-V3 能够处理长度最高达 128K 的输入，同时保持强劲性能。",
+     "from": 0,
+     "to": 143,
+     "line_from": 52,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.8249,
+       "x1": 0.881,
+       "y1": 0.8378
+      },
+      {
+       "x0": 0.1181,
+       "y0": 0.841,
+       "x1": 0.5553,
+       "y1": 0.8539
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Figure 8 illustrates that DeepSeek-V3, following supervised fine-tuning, achieves notable performance on the \"Needle In A Haystack\" (NIAH) test, demonstrating consistent robustness across context window lengths up to 128K.",
+     "target": "图 8 表明，经过监督微调后的 DeepSeek-V3 在“大海捞针”（NIAH）测试中取得了显著性能，在最高达 128K 的上下文窗口长度范围内表现出一致的稳健性。",
+     "from": 144,
+     "to": 366,
+     "line_from": 53,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.5637,
+       "y0": 0.841,
+       "x1": 0.8832,
+       "y1": 0.8539
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8571,
+       "x1": 0.8809,
+       "y1": 0.87
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.8732,
+       "x1": 0.8714,
+       "y1": 0.8861
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 10,
+  "translated": 5,
+  "cached": 6,
+  "failed": 0,
+  "override": 0,
+  "skipped": 5,
+  "skipped_zh": 0,
+  "sentences": 23,
+  "sentences_translated": 19,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

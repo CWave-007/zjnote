@@ -1,0 +1,845 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 55,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.827,
+  "gutter_score": 0.272,
+  "signals": {
+   "seg_ratio": 0.827,
+   "scan": 0.272,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.43,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 2,
+   "line_to": 14,
+   "char_start": 29,
+   "char_end": 165,
+   "rect": {
+    "x0": 0.1945,
+    "x1": 0.6127,
+    "y0": 0.116,
+    "y1": 0.2533
+   },
+   "size": 9.0,
+   "source": "TreeNode ) − > int :\nnode . l e f t :\ndef maxDepth ( self ,\nroot :",
+   "target": "TreeNode ) − > int : node .",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "TreeNode ) − > int : node .",
+     "target": "TreeNode ) − > int : node .",
+     "from": 0,
+     "to": 27,
+     "line_from": 2,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.4138,
+       "y0": 0.116,
+       "x1": 0.5596,
+       "y1": 0.1275
+      },
+      {
+       "x0": 0.3259,
+       "y0": 0.1917,
+       "x1": 0.4102,
+       "y1": 0.203
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "formula",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 21,
+   "char_start": 54,
+   "char_end": 284,
+   "rect": {
+    "x0": 0.2292,
+    "y0": 0.1287,
+    "x1": 0.6127,
+    "y1": 0.2533
+   },
+   "size": 9.0,
+   "source": "not root : return 0 queue , res = [ root ] , 0 while queue : tmp = [ ] for node in queue : tmp . append ( node . l e f t ) node . r i g h t : tmp . append ( node . l e f t ) queue = tmp res += 1 return res",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "formula",
+   "skipped": true
+  },
+  {
+   "block_id": "b2",
+   "role": "affiliation",
+   "col": -1,
+   "order": 2,
+   "line_from": 22,
+   "line_to": 25,
+   "char_start": 285,
+   "char_end": 294,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.2703,
+    "x1": 0.7848,
+    "y1": 0.3214
+   },
+   "size": 12.0,
+   "source": "Responses\nModel Response\nElo",
+   "target": "Responses\nModel Response\nElo",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Responses\nModel Response\nElo",
+     "target": "Responses\nModel Response\nElo",
+     "from": 0,
+     "to": 28,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.2703,
+       "x1": 0.2785,
+       "y1": 0.2854
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 26,
+   "line_to": 31,
+   "char_start": 314,
+   "char_end": 538,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.3212,
+    "x1": 0.7388,
+    "y1": 0.3727
+   },
+   "size": 9.0,
+   "source": "Qwen-7B-Chat (SFT) 你 的 代 码 是 正 确 的 ， 答 案 是 正 确 的 。 在 你 的 代 码 中 ， 你 首 先 将 根 节 点 添 加到 队 列 中 ， 然 后 进 入 一个 循 环 ， 直 到 队 列 为 空 。 在 每次 循 环 中 ， 你 都 会 将 队 列 中 的 所 有 节 点 的 左 子 节 点 和 右 子 节 点 添 加到 队 列 中 。 然 后 ， 你 增 加 深 度 计 数 器 res 。",
+   "target": "Qwen-7B-Chat (SFT) 你 的 代 码 是 正 确 的 ， 答 案 是 正 确 的 。 在 你 的 代 码 中 ， 你 首 先 将 根 节 点 添 加到 队 列 中 ， 然 后 进 入 一个 循 环 ， 直 到 队 列 为 空 。 在 每次 循 环 中 ， 你 都 会 将 队 列 中 的 所 有 节 点 的 左 子 节 点 和 右 子 节 点 添 加到 队 列 中 。 然 后 ， 你 增 加 深 度 计 数 器 res 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-7B-Chat (SFT) 你 的 代 码 是 正 确 的 ， 答 案 是 正 确 的 。",
+     "target": "Qwen-7B-Chat (SFT) 你 的 代 码 是 正 确 的 ， 答 案 是 正 确 的 。",
+     "from": 0,
+     "to": 50,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.3235,
+       "x1": 0.3298,
+       "y1": 0.3349
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3212,
+       "x1": 0.7388,
+       "y1": 0.3335
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "在 你 的 代 码 中 ， 你 首 先 将 根 节 点 添 加到 队 列 中 ， 然 后 进 入 一个 循 环 ， 直 到 队 列 为 空 。",
+     "target": "在 你 的 代 码 中 ， 你 首 先 将 根 节 点 添 加到 队 列 中 ， 然 后 进 入 一个 循 环 ， 直 到 队 列 为 空 。",
+     "from": 51,
+     "to": 122,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.3612,
+       "y0": 0.3337,
+       "x1": 0.7388,
+       "y1": 0.3461
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3463,
+       "x1": 0.5229,
+       "y1": 0.3586
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "在 每次 循 环 中 ， 你 都 会 将 队 列 中 的 所 有 节 点 的 左 子 节 点 和 右 子 节 点 添 加到 队 列 中 。",
+     "target": "在 每次 循 环 中 ， 你 都 会 将 队 列 中 的 所 有 节 点 的 左 子 节 点 和 右 子 节 点 添 加到 队 列 中 。",
+     "from": 123,
+     "to": 192,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.5306,
+       "y0": 0.3463,
+       "x1": 0.7388,
+       "y1": 0.3586
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3589,
+       "x1": 0.6694,
+       "y1": 0.3727
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "然 后 ， 你 增 加 深 度 计 数 器 res 。",
+     "target": "然 后 ， 你 增 加 深 度 计 数 器 res 。",
+     "from": 193,
+     "to": 220,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.6771,
+       "y0": 0.3589,
+       "x1": 0.7388,
+       "y1": 0.3727
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 32,
+   "line_to": 37,
+   "char_start": 539,
+   "char_end": 899,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.3715,
+    "x1": 0.7389,
+    "y1": 0.4481
+   },
+   "size": 9.0,
+   "source": "最 后 ， 你 返 回 深 度 计 数 器 res 。 Your code is correct, the answer is correct. In your code, you first add the root node to the queue, then enter a loop until the queue is empty. In each loop, you add the left child node and right child node of all nodes in the queue to the queue. Then, you increase the depth counter res. Finally, you return the depth counter res.",
+   "target": "最后，你返回深度计数器 res。\n你的代码是正确的，答案也是正确的。\n在你的代码中，你首先将根节点加入队列，然后进入一个循环，直到队列为空。\n在每次循环中，你将队列中所有节点的左子节点和右子节点加入队列。\n然后，你增加深度计数器 res。\n最后，你返回深度计数器 res。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "最 后 ， 你 返 回 深 度 计 数 器 res 。",
+     "target": "最后，你返回深度计数器 res。",
+     "from": 0,
+     "to": 27,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.3715,
+       "x1": 0.5489,
+       "y1": 0.3852
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Your code is correct, the answer is correct.",
+     "target": "你的代码是正确的，答案也是正确的。",
+     "from": 28,
+     "to": 72,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.3865,
+       "x1": 0.6027,
+       "y1": 0.3978
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In your code, you first add the root node to the queue, then enter a loop until the queue is empty.",
+     "target": "在你的代码中，你首先将根节点加入队列，然后进入一个循环，直到队列为空。",
+     "from": 73,
+     "to": 172,
+     "line_from": 33,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.6084,
+       "y0": 0.3865,
+       "x1": 0.7388,
+       "y1": 0.3978
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3991,
+       "x1": 0.7388,
+       "y1": 0.4104
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4117,
+       "x1": 0.4051,
+       "y1": 0.423
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In each loop, you add the left child node and right child node of all nodes in the queue to the queue.",
+     "target": "在每次循环中，你将队列中所有节点的左子节点和右子节点加入队列。",
+     "from": 173,
+     "to": 275,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4108,
+       "y0": 0.4117,
+       "x1": 0.7388,
+       "y1": 0.423
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4242,
+       "x1": 0.6065,
+       "y1": 0.4356
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Then, you increase the depth counter res.",
+     "target": "然后，你增加深度计数器 res。",
+     "from": 276,
+     "to": 317,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.6123,
+       "y0": 0.4242,
+       "x1": 0.7389,
+       "y1": 0.4356
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4368,
+       "x1": 0.4574,
+       "y1": 0.4481
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Finally, you return the depth counter res.",
+     "target": "最后，你返回深度计数器 res。",
+     "from": 318,
+     "to": 360,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.4632,
+       "y0": 0.4368,
+       "x1": 0.7061,
+       "y1": 0.4481
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 38,
+   "line_to": 71,
+   "char_start": 900,
+   "char_end": 1986,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.4641,
+    "x1": 0.7415,
+    "y1": 0.8678
+   },
+   "size": 9.0,
+   "source": "Qwen-14B-Chat (SFT) 你 的 代 码 会 返 回 二 叉 树 的 节 点 数 量 ， 而 不 是 最 大 深 度 。 这 是 因 为 你 在 每次 循 环 中 都 增 加 了 res 的 值 ， 而 不 是 只 在 找 到 新 的 最 深 节 点 时 增 加 。 你 可 以 通 过 在 找 到 新 的 最 深 节 点 时 才 增 加 res 的 值 来 修 复 这 个 问 题 。 以下 是 修 复 后 的 代 码 ： def maxDepth(self, root : TreeNode) − > int: if node. left : tmp.append(node. left ) if node. right : tmp.append(node. right ) queue = tmp if len (queue) > res: res = len (queue) return res Your code will return the number of nodes in the binary tree, not the maximum depth. This is because you increase the value of ”res” in every loop, instead of only increasing it when a new deepest node is found. You can fix this problem by increasing the value of ”res” only when a new deepest node is found. Here is the modified code: def maxDepth(self, root : TreeNode) − > int: if not root : return 0 queue, res = [root ], 0 while queue: if node. left : tmp.append(node. left ) if node. right : tmp.append(node. right ) queue = tmp if len (queue) > res:",
+   "target": "Qwen-14B-Chat（监督微调）你的代码会返回二叉树的节点数量，而不是最大深度。\n这是因为你在每次循环中都增加了 res 的值，而不是只在找到新的最深节点时增加。\n你可以通过在找到新的最深节点时才增加 res 的值来修复这个问题。\n以下是修复后的代码： def maxDepth(self, root : TreeNode) − > int: if node.\nleft : tmp.append(node.\nleft ) if node.\nright : tmp.append(node.\nright ) queue = tmp if len (queue) > res: res = len (queue) return res 你的代码会返回二叉树的节点数量，而不是最大深度。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-14B-Chat (SFT) 你 的 代 码 会 返 回 二 叉 树 的 节 点 数 量 ， 而 不 是 最 大 深 度 。",
+     "target": "Qwen-14B-Chat（监督微调）你的代码会返回二叉树的节点数量，而不是最大深度。",
+     "from": 0,
+     "to": 67,
+     "line_from": 38,
+     "line_to": 69,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.4665,
+       "x1": 0.3371,
+       "y1": 0.4778
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4641,
+       "x1": 0.7388,
+       "y1": 0.4764
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4767,
+       "x1": 0.4689,
+       "y1": 0.4905
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.5923,
+       "x1": 0.6711,
+       "y1": 0.6037
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.6049,
+       "x1": 0.602,
+       "y1": 0.6163
+      },
+      {
+       "x0": 0.4426,
+       "y0": 0.6426,
+       "x1": 0.547,
+       "y1": 0.654
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.6552,
+       "x1": 0.4472,
+       "y1": 0.6666
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6678,
+       "x1": 0.5787,
+       "y1": 0.6792
+      },
+      {
+       "x0": 0.3534,
+       "y0": 0.7431,
+       "x1": 0.6296,
+       "y1": 0.7546
+      },
+      {
+       "x0": 0.3847,
+       "y0": 0.7558,
+       "x1": 0.5218,
+       "y1": 0.7672
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.8187,
+       "x1": 0.6711,
+       "y1": 0.8301
+      },
+      {
+       "x0": 0.4433,
+       "y0": 0.8313,
+       "x1": 0.602,
+       "y1": 0.8427
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "这 是 因 为 你 在 每次 循 环 中 都 增 加 了 res 的 值 ， 而 不 是 只 在 找 到 新 的 最 深 节 点 时 增 加 。",
+     "target": "这是因为你在每次循环中都增加了 res 的值，而不是只在找到新的最深节点时增加。",
+     "from": 68,
+     "to": 140,
+     "line_from": 41,
+     "line_to": 71,
+     "rects": [
+      {
+       "x0": 0.4767,
+       "y0": 0.4767,
+       "x1": 0.7388,
+       "y1": 0.4905
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4893,
+       "x1": 0.633,
+       "y1": 0.5016
+      },
+      {
+       "x0": 0.6079,
+       "y0": 0.6049,
+       "x1": 0.6843,
+       "y1": 0.6163
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.6175,
+       "x1": 0.4875,
+       "y1": 0.6288
+      },
+      {
+       "x0": 0.414,
+       "y0": 0.6299,
+       "x1": 0.5425,
+       "y1": 0.6414
+      },
+      {
+       "x0": 0.5846,
+       "y0": 0.6678,
+       "x1": 0.7388,
+       "y1": 0.6792
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6804,
+       "x1": 0.618,
+       "y1": 0.6917
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.7685,
+       "x1": 0.5284,
+       "y1": 0.7798
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.781,
+       "x1": 0.4615,
+       "y1": 0.7924
+      },
+      {
+       "x0": 0.6079,
+       "y0": 0.8313,
+       "x1": 0.6843,
+       "y1": 0.8427
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.8439,
+       "x1": 0.4875,
+       "y1": 0.8553
+      },
+      {
+       "x0": 0.414,
+       "y0": 0.8563,
+       "x1": 0.5425,
+       "y1": 0.8678
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "你 可 以 通 过 在 找 到 新 的 最 深 节 点 时 才 增 加 res 的 值 来 修 复 这 个 问 题 。",
+     "target": "你可以通过在找到新的最深节点时才增加 res 的值来修复这个问题。",
+     "from": 141,
+     "to": 200,
+     "line_from": 42,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.6405,
+       "y0": 0.4893,
+       "x1": 0.7388,
+       "y1": 0.5016
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5019,
+       "x1": 0.6781,
+       "y1": 0.5156
+      },
+      {
+       "x0": 0.6239,
+       "y0": 0.6804,
+       "x1": 0.7415,
+       "y1": 0.6917
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.693,
+       "x1": 0.5858,
+       "y1": 0.7043
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "以下 是 修 复 后 的 代 码 ： def maxDepth(self, root : TreeNode) − > int: if node.",
+     "target": "以下是修复后的代码： def maxDepth(self, root : TreeNode) − > int: if node.",
+     "from": 201,
+     "to": 273,
+     "line_from": 44,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.3597,
+       "y0": 0.5166,
+       "x1": 0.6296,
+       "y1": 0.5282
+      },
+      {
+       "x0": 0.5919,
+       "y0": 0.693,
+       "x1": 0.7388,
+       "y1": 0.7043
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7056,
+       "x1": 0.6278,
+       "y1": 0.7169
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "left : tmp.append(node.",
+     "target": "left : tmp.append(node.",
+     "from": 274,
+     "to": 297,
+     "line_from": 59,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.6337,
+       "y0": 0.7056,
+       "x1": 0.7388,
+       "y1": 0.7169
+      },
+      {
+       "x0": 0.3514,
+       "y0": 0.7182,
+       "x1": 0.3752,
+       "y1": 0.7295
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "left ) if node.",
+     "target": "left ) if node.",
+     "from": 298,
+     "to": 313,
+     "line_from": 60,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.3812,
+       "y0": 0.7182,
+       "x1": 0.4706,
+       "y1": 0.7295
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "right : tmp.append(node.",
+     "target": "right : tmp.append(node.",
+     "from": 314,
+     "to": 338,
+     "line_from": 60,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.4766,
+       "y0": 0.7182,
+       "x1": 0.6196,
+       "y1": 0.7295
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "right ) queue = tmp if len (queue) > res: res = len (queue) return res Your code will return the number of nodes in the binary tree, not the maximum depth.",
+     "target": "right ) queue = tmp if len (queue) > res: res = len (queue) return res 你的代码会返回二叉树的节点数量，而不是最大深度。",
+     "from": 339,
+     "to": 494,
+     "line_from": 60,
+     "line_to": 61,
+     "rects": [
+      {
+       "x0": 0.6256,
+       "y0": 0.7182,
+       "x1": 0.7388,
+       "y1": 0.7295
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7307,
+       "x1": 0.3851,
+       "y1": 0.7421
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 45,
+   "line_to": 73,
+   "char_start": 1169,
+   "char_end": 2015,
+   "rect": {
+    "x0": 0.3826,
+    "y0": 0.5294,
+    "x1": 0.547,
+    "y1": 0.893
+   },
+   "size": 9.0,
+   "source": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue: tmp = [] for node in queue: res = len (queue) return res",
+   "target": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue: tmp = [] for node in queue: res = len (queue) return res",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue: tmp = [] for node in queue: res = len (queue) return res",
+     "target": "if not root : return 0 queue, res = [root ], 0 while queue: tmp = [] for node in queue: tmp = [] for node in queue: res = len (queue) return res",
+     "from": 0,
+     "to": 144,
+     "line_from": 45,
+     "line_to": 73,
+     "rects": [
+      {
+       "x0": 0.3847,
+       "y0": 0.5294,
+       "x1": 0.5218,
+       "y1": 0.5408
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.542,
+       "x1": 0.5284,
+       "y1": 0.5534
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.5545,
+       "x1": 0.4615,
+       "y1": 0.5659
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.5672,
+       "x1": 0.463,
+       "y1": 0.5785
+      },
+      {
+       "x0": 0.4126,
+       "y0": 0.5797,
+       "x1": 0.5303,
+       "y1": 0.5911
+      },
+      {
+       "x0": 0.4119,
+       "y0": 0.7936,
+       "x1": 0.463,
+       "y1": 0.805
+      },
+      {
+       "x0": 0.4126,
+       "y0": 0.8061,
+       "x1": 0.5303,
+       "y1": 0.8175
+      },
+      {
+       "x0": 0.4426,
+       "y0": 0.869,
+       "x1": 0.547,
+       "y1": 0.8804
+      },
+      {
+       "x0": 0.3826,
+       "y0": 0.8816,
+       "x1": 0.4472,
+       "y1": 0.893
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 6,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 1,
+  "sentences": 21,
+  "sentences_translated": 21,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

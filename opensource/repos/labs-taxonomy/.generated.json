@@ -1,0 +1,65 @@
+{
+ "note": "由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。",
+ "schema_version": 2,
+ "sha_semantics": "dst_sha256 = 子仓产物哈希（唯一权威，消费方按它复算）；src_sha256 = 主仓源文件当次内容哈希（仅 source/data/vendored）；sha256 为 dst_sha256 的兼容别名（旧消费方仍可读）。",
+ "repo": "labs-taxonomy",
+ "package": "labs_taxonomy",
+ "version": "1.54.0",
+ "source_commit": "2b3920da0fd44634bb9dce5f1daf0609834e90c1",
+ "source_dirty": false,
+ "deps": [
+  "core"
+ ],
+ "actual_deps": [
+  "core"
+ ],
+ "allow_upward": [],
+ "patches": [
+  {
+   "file": "taxonomy.py",
+   "find": "TAXO_PATH = Path(__file__).resolve().parent.parent / \"data\" / \"taxonomy.yaml\"",
+   "replace": "TAXO_PATH = Path(__file__).resolve().parent / \"data\" / \"taxonomy.yaml\"",
+   "why": "门类数据随包发布（labs_taxonomy/data/taxonomy.yaml）"
+  }
+ ],
+ "files": [
+  {
+   "dst": "src/labs_taxonomy/__init__.py",
+   "kind": "generated",
+   "dst_sha256": "8dbe2a5d18c154fec7bdd63ee4827bcc4d2753c30a5b9cb860ad2e273e31661e",
+   "sha256": "8dbe2a5d18c154fec7bdd63ee4827bcc4d2753c30a5b9cb860ad2e273e31661e"
+  },
+  {
+   "dst": "src/labs_taxonomy/__main__.py",
+   "kind": "generated",
+   "dst_sha256": "333de40f84dc6893adf11afed1eedfc7a2d12a738f5debe1b3d5dbc8aea2bbe3",
+   "sha256": "333de40f84dc6893adf11afed1eedfc7a2d12a738f5debe1b3d5dbc8aea2bbe3"
+  },
+  {
+   "dst": "src/labs_taxonomy/data/taxonomy.yaml",
+   "kind": "data",
+   "src": "zjnote/data/taxonomy.yaml",
+   "src_sha256": "083214485ae22df1c0d488d5447124c7c3539215f43f27ee20f3b3a1ebe48411",
+   "dst_sha256": "083214485ae22df1c0d488d5447124c7c3539215f43f27ee20f3b3a1ebe48411",
+   "sha256": "083214485ae22df1c0d488d5447124c7c3539215f43f27ee20f3b3a1ebe48411"
+  },
+  {
+   "dst": "src/labs_taxonomy/relocate.py",
+   "kind": "source",
+   "src": "zjnote/ingest/relocate.py",
+   "src_sha256": "fc6721fd4b439ec45dae2732cac5fba5768f4b622692bc6786ff366092509dd8",
+   "dst_sha256": "4ff33050ff9c66a9c36730e3381bf66f73d792c42119ffbf9beed50fed277a1a",
+   "sha256": "4ff33050ff9c66a9c36730e3381bf66f73d792c42119ffbf9beed50fed277a1a",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_taxonomy/taxonomy.py",
+   "kind": "source",
+   "src": "zjnote/ingest/taxonomy.py",
+   "src_sha256": "20b6482a66547bd39d13999d9b630e70e3918035d8891174424ff84c3e1a28d3",
+   "dst_sha256": "e94d115b786b30069209fdfed95e9a5c7d0b3346cc3bc01bed15fac17e16db98",
+   "sha256": "e94d115b786b30069209fdfed95e9a5c7d0b3346cc3bc01bed15fac17e16db98",
+   "rewritten": true
+  }
+ ]
+}

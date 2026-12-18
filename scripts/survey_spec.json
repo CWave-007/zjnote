@@ -1,0 +1,22 @@
+{
+  "_comment": "survey_build.py 生成参数。可在不改代码的情况下调节综述切片与篇幅。修改后重跑 `python3 survey_build.py --all`（或 `kb.py survey`）生效。",
+  "min_branch_papers": 6,
+  "min_theme_papers": 12,
+  "topic_max_clusters": 12,
+  "topic_min_size": 8,
+  "max_rep_domain": 30,
+  "max_rep_branch": 40,
+  "max_rep_theme": 30,
+  "tldr_clip_chars": 230,
+  "contribution_clip_chars": 180,
+  "llm": true,
+  "llm_model": "DeepSeek-V4.1-Flash",
+  "llm_max_citations_intro": 8,
+  "ignore_tags": [],
+  "domain_title_override": {
+    "_comment_example": "把某 domain slug 显示为自定义中文名"
+  },
+  "theme_title_override": {
+    "_comment_example": "把某 tag（跨域主题）显示为自定义中文名"
+  }
+}

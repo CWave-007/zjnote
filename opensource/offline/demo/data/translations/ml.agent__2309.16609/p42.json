@@ -1,0 +1,1044 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 42,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.548,
+  "gutter_score": 0.55,
+  "signals": {
+   "seg_ratio": 1.548,
+   "scan": 0.55,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.48,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 1,
+   "line_to": 3,
+   "char_start": 6,
+   "char_end": 69,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.1234,
+    "x1": 0.7389,
+    "y1": 0.1483
+   },
+   "size": 9.0,
+   "source": "世 界 上 现 存 最 高 的 木 塔 是 中 国 的 应 县 木 塔 ， 也 被 称 为 佛 宫寺 大 佛 塔 。",
+   "target": "世 界 上 现 存 最 高 的 木 塔 是 中 国 的 应 县 木 塔 ， 也 被 称 为 佛 宫寺 大 佛 塔 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "世 界 上 现 存 最 高 的 木 塔 是 中 国 的 应 县 木 塔 ， 也 被 称 为 佛 宫寺 大 佛 塔 。",
+     "target": "世 界 上 现 存 最 高 的 木 塔 是 中 国 的 应 县 木 塔 ， 也 被 称 为 佛 宫寺 大 佛 塔 。",
+     "from": 0,
+     "to": 58,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1234,
+       "x1": 0.7389,
+       "y1": 0.1357
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.136,
+       "x1": 0.4119,
+       "y1": 0.1483
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b1",
+   "role": "affiliation",
+   "col": -1,
+   "order": 1,
+   "line_from": 0,
+   "line_to": 13,
+   "char_start": 70,
+   "char_end": 214,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.1258,
+    "x1": 0.7848,
+    "y1": 0.3143
+   },
+   "size": 9.0,
+   "source": "The tallest wooden pagoda currently in existence in the world is the Yingxian Wooden Pagoda in China, also known as the Pagoda of Fogong Temple.\nGPT-4\nLanguage Understanding\nResponses\nModel Response\nElo",
+   "target": "目前世界上现存最高的木塔是中国的应县木塔，又称佛宫寺释迦塔。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The tallest wooden pagoda currently in existence in the world is the Yingxian Wooden Pagoda in China, also known as the Pagoda of Fogong Temple.",
+     "target": "目前世界上现存最高的木塔是中国的应县木塔，又称佛宫寺释迦塔。",
+     "from": 0,
+     "to": 144,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.151,
+       "x1": 0.7388,
+       "y1": 0.1623
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1636,
+       "x1": 0.7388,
+       "y1": 0.1749
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1762,
+       "x1": 0.4648,
+       "y1": 0.1875
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 8,
+   "line_to": 9,
+   "char_start": 238,
+   "char_end": 307,
+   "rect": {
+    "x0": 0.1921,
+    "y0": 0.2288,
+    "x1": 0.4692,
+    "y1": 0.2551
+   },
+   "size": 9.0,
+   "source": "吃 葡萄 不 吐 葡萄 皮的 拼 音 怎 么 写 ？ What is the Pingyin for “ 吃 葡萄 不 吐 葡萄 皮 ”?",
+   "target": "吃葡萄不吐葡萄皮的拼音怎么写？\n“吃葡萄不吐葡萄皮”的拼音是什么？",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "吃 葡萄 不 吐 葡萄 皮的 拼 音 怎 么 写 ？",
+     "target": "吃葡萄不吐葡萄皮的拼音怎么写？",
+     "from": 0,
+     "to": 26,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.2288,
+       "x1": 0.4125,
+       "y1": 0.2411
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "What is the Pingyin for “ 吃 葡萄 不 吐 葡萄 皮 ”?",
+     "target": "“吃葡萄不吐葡萄皮”的拼音是什么？",
+     "from": 27,
+     "to": 69,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1921,
+       "y0": 0.2413,
+       "x1": 0.4692,
+       "y1": 0.2551
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 14,
+   "line_to": 18,
+   "char_start": 337,
+   "char_end": 505,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.3141,
+    "x1": 0.7393,
+    "y1": 0.353
+   },
+   "size": 9.0,
+   "source": "Qwen-7B-Chat (SFT) 吃 葡萄 不 吐 葡萄 皮的 拼 音 是 ： “ch¯ı pu´ bu` tuˇ pu´ p´ı” 。 To eat grapes without spitting out the grape skins, the pinyin is “ch¯ı pu´ bu` tuˇ pu´ p´ı”.",
+   "target": "Qwen-7B-Chat（监督微调）吃葡萄不吐葡萄皮的拼音是：“ch¯ı pu´ bu` tuˇ pu´ p´ı”。\n吃葡萄不吐葡萄皮，拼音是“ch¯ı pu´ bu` tuˇ pu´ p´ı”。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-7B-Chat (SFT) 吃 葡萄 不 吐 葡萄 皮的 拼 音 是 ： “ch¯ı pu´ bu` tuˇ pu´ p´ı” 。",
+     "target": "Qwen-7B-Chat（监督微调）吃葡萄不吐葡萄皮的拼音是：“ch¯ı pu´ bu` tuˇ pu´ p´ı”。",
+     "from": 0,
+     "to": 70,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.3164,
+       "x1": 0.3298,
+       "y1": 0.3278
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3141,
+       "x1": 0.6744,
+       "y1": 0.3278
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To eat grapes without spitting out the grape skins, the pinyin is “ch¯ı pu´ bu` tuˇ pu´ p´ı”.",
+     "target": "吃葡萄不吐葡萄皮，拼音是“ch¯ı pu´ bu` tuˇ pu´ p´ı”。",
+     "from": 71,
+     "to": 164,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.329,
+       "x1": 0.7393,
+       "y1": 0.3404
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3416,
+       "x1": 0.4449,
+       "y1": 0.353
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 19,
+   "line_to": 23,
+   "char_start": 506,
+   "char_end": 676,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.369,
+    "x1": 0.7388,
+    "y1": 0.4079
+   },
+   "size": 9.0,
+   "source": "Qwen-14B-Chat (SFT) 拼 音 ： 吃 葡萄 不 吐 葡萄 皮 “ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı” Pingyin: To eat grapes without spitting out the grape skins, ‘ch¯ı pu´ bu` tuˇ pu´ p´ı”.",
+   "target": "Qwen-14B-Chat（监督微调）拼音：吃葡萄不吐葡萄皮“ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı” 拼音：吃葡萄不吐葡萄皮，‘ch¯ı pu´ bu` tuˇ pu´ p´ı”。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-14B-Chat (SFT) 拼 音 ： 吃 葡萄 不 吐 葡萄 皮 “ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı” Pingyin: To eat grapes without spitting out the grape skins, ‘ch¯ı pu´ bu` tuˇ pu´ p´ı”.",
+     "target": "Qwen-14B-Chat（监督微调）拼音：吃葡萄不吐葡萄皮“ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı” 拼音：吃葡萄不吐葡萄皮，‘ch¯ı pu´ bu` tuˇ pu´ p´ı”。",
+     "from": 0,
+     "to": 165,
+     "line_from": 19,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.3713,
+       "x1": 0.3371,
+       "y1": 0.3827
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.369,
+       "x1": 0.6736,
+       "y1": 0.3827
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3839,
+       "x1": 0.7388,
+       "y1": 0.3953
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3965,
+       "x1": 0.4266,
+       "y1": 0.4079
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 24,
+   "line_to": 28,
+   "char_start": 677,
+   "char_end": 961,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.4239,
+    "x1": 0.7889,
+    "y1": 0.488
+   },
+   "size": 9.0,
+   "source": "Qwen-14B-Chat (RLHF) 吃 葡萄 不 吐 葡萄 皮的 拼 音 是 ： ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı 。 拼 音 1068 是 一 种 用 拉 丁 字 母 表 示 汉 字 发 音 的 方 法 ， 它 可 以 帮 助 人们 学 习 和 记 忆 汉 字 的 发 音 。 在 这 个 拼 音 中 ， “ 吃 ” 表 示 “ch¯ı” ， “ 葡 萄 ” 表 示 “pu´ ta´o” ， “ 不 ” 表 示 “bu`” ， “ 吐 ” 表 示 “tuˇ” ， “ 葡萄 皮 ” 表 示 “pu´ ta´o p´ı” 。",
+   "target": "Qwen-14B-Chat (RLHF) 吃 葡萄 不 吐 葡萄 皮的 拼 音 是 ： ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı 。 拼 音 1068 是 一 种 用 拉 丁 字 母 表 示 汉 字 发 音 的 方 法 ， 它 可 以 帮 助 人们 学 习 和 记 忆 汉 字 的 发 音 。 在 这 个 拼 音 中 ， “ 吃 ” 表 示 “ch¯ı” ， “ 葡 萄 ” 表 示 “pu´ ta´o” ， “ 不 ” 表 示 “bu`” ， “ 吐 ” 表 示 “tuˇ” ， “ 葡萄 皮 ” 表 示 “pu´ ta´o p´ı” 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-14B-Chat (RLHF) 吃 葡萄 不 吐 葡萄 皮的 拼 音 是 ： ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı 。",
+     "target": "Qwen-14B-Chat (RLHF) 吃 葡萄 不 吐 葡萄 皮的 拼 音 是 ： ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı 。",
+     "from": 0,
+     "to": 80,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.4239,
+       "x1": 0.7289,
+       "y1": 0.4377
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "拼 音 1068 是 一 种 用 拉 丁 字 母 表 示 汉 字 发 音 的 方 法 ， 它 可 以 帮 助 人们 学 习 和 记 忆 汉 字 的 发 音 。",
+     "target": "拼 音 1068 是 一 种 用 拉 丁 字 母 表 示 汉 字 发 音 的 方 法 ， 它 可 以 帮 助 人们 学 习 和 记 忆 汉 字 的 发 音 。",
+     "from": 81,
+     "to": 160,
+     "line_from": 24,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.7355,
+       "y0": 0.4239,
+       "x1": 0.7889,
+       "y1": 0.4377
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4365,
+       "x1": 0.7388,
+       "y1": 0.4488
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4491,
+       "x1": 0.4841,
+       "y1": 0.4628
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "在 这 个 拼 音 中 ， “ 吃 ” 表 示 “ch¯ı” ， “ 葡 萄 ” 表 示 “pu´ ta´o” ， “ 不 ” 表 示 “bu`” ， “ 吐 ” 表 示 “tuˇ” ， “ 葡萄 皮 ” 表 示 “pu´ ta´o p´ı” 。",
+     "target": "在 这 个 拼 音 中 ， “ 吃 ” 表 示 “ch¯ı” ， “ 葡 萄 ” 表 示 “pu´ ta´o” ， “ 不 ” 表 示 “bu`” ， “ 吐 ” 表 示 “tuˇ” ， “ 葡萄 皮 ” 表 示 “pu´ ta´o p´ı” 。",
+     "from": 161,
+     "to": 284,
+     "line_from": 26,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.491,
+       "y0": 0.4491,
+       "x1": 0.7388,
+       "y1": 0.4628
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4616,
+       "x1": 0.7388,
+       "y1": 0.4754
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4742,
+       "x1": 0.4469,
+       "y1": 0.488
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 29,
+   "line_to": 35,
+   "char_start": 962,
+   "char_end": 1407,
+   "rect": {
+    "x0": 0.3514,
+    "y0": 0.4876,
+    "x1": 0.7415,
+    "y1": 0.5768
+   },
+   "size": 9.0,
+   "source": "The pinyin for ’ 吃 葡萄 不 吐 葡萄 皮 ’ is “ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı”. Pinyin is a method of representing the pronunciation of Chinese characters using Latin letters, which can help people learn and remember the pronunciation of Chinese characters. In this pinyin, “ 吃 ” is represented as ’ch¯ı’, “ 葡萄 ” is represented as “pu´ ta´o”, “ 不 ” is represented as “bu`”, “ 吐 ” is represented as “tuˇ”, and “ 葡萄 皮 ” is represented as “pu´ ta´o p´ı”.",
+   "target": "“吃葡萄不吐葡萄皮”的拼音是“ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı”。\n拼音是用拉丁字母表示汉字读音的方法，可以帮助人们学习和记忆汉字的读音。\n在这个拼音中，“吃”表示为“ch¯ı”，“葡萄”表示为“pu´ ta´o”，“不”表示为“bu`”，“吐”表示为“tuˇ”，“葡萄皮”表示为“pu´ ta´o p´ı”。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The pinyin for ’ 吃 葡萄 不 吐 葡萄 皮 ’ is “ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı”.",
+     "target": "“吃葡萄不吐葡萄皮”的拼音是“ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı”。",
+     "from": 0,
+     "to": 73,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.4876,
+       "x1": 0.7414,
+       "y1": 0.5013
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Pinyin is a method of representing the pronunciation of Chinese characters using Latin letters, which can help people learn and remember the pronunciation of Chinese characters.",
+     "target": "拼音是用拉丁字母表示汉字读音的方法，可以帮助人们学习和记忆汉字的读音。",
+     "from": 74,
+     "to": 251,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.5026,
+       "x1": 0.7388,
+       "y1": 0.5139
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5152,
+       "x1": 0.7388,
+       "y1": 0.5265
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5278,
+       "x1": 0.6453,
+       "y1": 0.5391
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In this pinyin, “ 吃 ” is represented as ’ch¯ı’, “ 葡萄 ” is represented as “pu´ ta´o”, “ 不 ” is represented as “bu`”, “ 吐 ” is represented as “tuˇ”, and “ 葡萄 皮 ” is represented as “pu´ ta´o p´ı”.",
+     "target": "在这个拼音中，“吃”表示为“ch¯ı”，“葡萄”表示为“pu´ ta´o”，“不”表示为“bu`”，“吐”表示为“tuˇ”，“葡萄皮”表示为“pu´ ta´o p´ı”。",
+     "from": 252,
+     "to": 445,
+     "line_from": 32,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.6513,
+       "y0": 0.5278,
+       "x1": 0.7407,
+       "y1": 0.5391
+      },
+      {
+       "x0": 0.3514,
+       "y0": 0.5379,
+       "x1": 0.7415,
+       "y1": 0.5517
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5505,
+       "x1": 0.7415,
+       "y1": 0.5642
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5654,
+       "x1": 0.5218,
+       "y1": 0.5768
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 36,
+   "line_to": 39,
+   "char_start": 1408,
+   "char_end": 1545,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.592,
+    "x1": 0.6435,
+    "y1": 0.6183
+   },
+   "size": 9.0,
+   "source": "GPT-3.5 ch¯ı pu´ ta´o bu´ tuˇ pu´ ta´o p´ı de p¯ın y¯ın zeˇn me xieˇ ？ ch¯ı pu´ ta´o bu´ tuˇ pu´ ta´o p´ı de p¯ın y¯ın zeˇn me xieˇ ？",
+   "target": "GPT-3.5 ch¯ı pu´ ta´o bu´ tuˇ pu´ ta´o p´ı de p¯ın y¯ın zeˇn me xieˇ ？\nch¯ı pu´ ta´o bu´ tuˇ pu´ ta´o p´ı de p¯ın y¯ın zeˇn me xieˇ ？",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "GPT-3.5 ch¯ı pu´ ta´o bu´ tuˇ pu´ ta´o p´ı de p¯ın y¯ın zeˇn me xieˇ ？",
+     "target": "GPT-3.5 ch¯ı pu´ ta´o bu´ tuˇ pu´ ta´o p´ı de p¯ın y¯ın zeˇn me xieˇ ？",
+     "from": 0,
+     "to": 70,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.5944,
+       "x1": 0.247,
+       "y1": 0.6057
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.592,
+       "x1": 0.6435,
+       "y1": 0.6058
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "ch¯ı pu´ ta´o bu´ tuˇ pu´ ta´o p´ı de p¯ın y¯ın zeˇn me xieˇ ？",
+     "target": "ch¯ı pu´ ta´o bu´ tuˇ pu´ ta´o p´ı de p¯ın y¯ın zeˇn me xieˇ ？",
+     "from": 71,
+     "to": 133,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.6046,
+       "x1": 0.6435,
+       "y1": 0.6183
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 40,
+   "line_to": 57,
+   "char_start": 1546,
+   "char_end": 2378,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.6359,
+    "x1": 0.8073,
+    "y1": 0.8644
+   },
+   "size": 9.0,
+   "source": "GPT-4 ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı Language Understanding 父 亲 ： 儿 子 ， 你 高 中 毕 业了 ， 现 在 打 算 上 哪 个 大 学 ？ 儿 子 ： 爸爸 ， 我 已 经 准 备好 了 申 请 资 料 ， 想 申 请 一个 好 的 本 科 专业 。 父 亲 ： 那 你 已 经 想 好 申 请 哪 些 大 学 了 吗 ？ 儿 子 ： 是 的 ， 我 计 划 申 请 几 所 排 名 靠 前 的 大 学 。 我 已 经 做 了 很 多 研 究 ， 准 备 在 学 业 、 社 交 和 职 业 规 划 等 方 面 全 面 提 升 自 己 。 父 亲 ： 很 好 ！ 你 一 直 都 很 努力 ， 爸爸 妈妈 一 直 都 很 自 豪 。 上 大 学 是 一个 新 的 起 点 ， 你 需 要 面 对 更 多 的 挑 战 和 机 会 。 你 有 什么 打 算 ？ 儿 子 ： 我 计 划 尽 早 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。 同 时 ， 我 会 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。 父 亲 ： 非 常 好 ！ 你 的 计 划 很 明智 ， 爸爸 相 信你 一 定 会 有 一个 充 实 而 有 意 义 的 大 学 生 活 。 爸爸 会 一 直 支 持 你 的 决 定 ， 希 望 你 取 得 好 成 绩 ， 为 你 的 未来 打 下 坚 实 的 基 础 。 儿 子 ： 谢谢 爸爸 ！ 我 会 加 倍 努力 ， 不 辜 负 您 对 我 的 期望 。 这 段 对 话 中 ， 儿 子 打 算 上 大 学 后 有 哪 些 计 划 和 打 算 ？",
+   "target": "GPT-4 ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı 语言理解 父亲：儿子，你高中毕业了，现在打算上哪个大学？\n儿子：爸爸，我已经准备好了申请资料，想申请一个好的本科专业。\n父亲：那你想好申请哪些大学了吗？\n儿子：是的，我计划申请几所排名靠前的大学。\n我已经做了很多研究，准备在学业、社交和职业规划等方面全面提升自己。\n父亲：很好！\n你一直都很努力，爸爸妈妈一直都很自豪。\n上大学是一个新的起点，你需要面对更多的挑战和机会。\n你有什么打算？\n儿子：我计划尽早适应大学生活，参加各种社团和课外活动，拓宽自己的视野和人际圈。\n同时，我会认真学习专业知识和技能，努力取得好成绩，争取获得奖学金和其他荣誉。\n父亲：非常好！\n你的计划很明智，爸爸相信你一定会有充实而有意义的大学生活。\n爸爸会一直支持你的决定，希望你取得好成绩，为你的未来打下坚实的基础。\n儿子：谢谢爸爸！\n我会加倍努力，不辜负您对我的期望。\n这段对话中，儿子打算上大学后有哪些计划和打算？",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "GPT-4 ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı Language Understanding 父 亲 ： 儿 子 ， 你 高 中 毕 业了 ， 现 在 打 算 上 哪 个 大 学 ？",
+     "target": "GPT-4 ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı ch¯ı pu´ ta´o bu` tuˇ pu´ ta´o p´ı 语言理解 父亲：儿子，你高中毕业了，现在打算上哪个大学？",
+     "from": 0,
+     "to": 143,
+     "line_from": 40,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.6359,
+       "x1": 0.236,
+       "y1": 0.6472
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6359,
+       "x1": 0.4998,
+       "y1": 0.6473
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6485,
+       "x1": 0.4998,
+       "y1": 0.6598
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6789,
+       "x1": 0.405,
+       "y1": 0.694
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7011,
+       "x1": 0.5297,
+       "y1": 0.7135
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "儿 子 ： 爸爸 ， 我 已 经 准 备好 了 申 请 资 料 ， 想 申 请 一个 好 的 本 科 专业 。",
+     "target": "儿子：爸爸，我已经准备好了申请资料，想申请一个好的本科专业。",
+     "from": 144,
+     "to": 199,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.1928,
+       "y0": 0.7137,
+       "x1": 0.6323,
+       "y1": 0.7261
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "父 亲 ： 那 你 已 经 想 好 申 请 哪 些 大 学 了 吗 ？",
+     "target": "父亲：那你想好申请哪些大学了吗？",
+     "from": 200,
+     "to": 235,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.7263,
+       "x1": 0.4565,
+       "y1": 0.7387
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "儿 子 ： 是 的 ， 我 计 划 申 请 几 所 排 名 靠 前 的 大 学 。",
+     "target": "儿子：是的，我计划申请几所排名靠前的大学。",
+     "from": 236,
+     "to": 277,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.7389,
+       "x1": 0.5038,
+       "y1": 0.7512
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "我 已 经 做 了 很 多 研 究 ， 准 备 在 学 业 、 社 交 和 职 业 规 划 等 方 面 全 面 提 升 自 己 。",
+     "target": "我已经做了很多研究，准备在学业、社交和职业规划等方面全面提升自己。",
+     "from": 278,
+     "to": 343,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.5114,
+       "y0": 0.7389,
+       "x1": 0.8073,
+       "y1": 0.7512
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7515,
+       "x1": 0.3832,
+       "y1": 0.7638
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "父 亲 ： 很 好 ！",
+     "target": "父亲：很好！",
+     "from": 344,
+     "to": 355,
+     "line_from": 50,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.764,
+       "x1": 0.2805,
+       "y1": 0.7764
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "你 一 直 都 很 努力 ， 爸爸 妈妈 一 直 都 很 自 豪 。",
+     "target": "你一直都很努力，爸爸妈妈一直都很自豪。",
+     "from": 356,
+     "to": 390,
+     "line_from": 50,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.2885,
+       "y0": 0.764,
+       "x1": 0.5599,
+       "y1": 0.7764
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "上 大 学 是 一个 新 的 起 点 ， 你 需 要 面 对 更 多 的 挑 战 和 机 会 。",
+     "target": "上大学是一个新的起点，你需要面对更多的挑战和机会。",
+     "from": 391,
+     "to": 439,
+     "line_from": 50,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.5678,
+       "y0": 0.764,
+       "x1": 0.8073,
+       "y1": 0.7764
+      },
+      {
+       "x0": 0.1928,
+       "y0": 0.7766,
+       "x1": 0.3256,
+       "y1": 0.7889
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "你 有 什么 打 算 ？",
+     "target": "你有什么打算？",
+     "from": 440,
+     "to": 452,
+     "line_from": 51,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.3334,
+       "y0": 0.7766,
+       "x1": 0.4272,
+       "y1": 0.7889
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "儿 子 ： 我 计 划 尽 早 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。",
+     "target": "儿子：我计划尽早适应大学生活，参加各种社团和课外活动，拓宽自己的视野和人际圈。",
+     "from": 453,
+     "to": 529,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.1928,
+       "y0": 0.7892,
+       "x1": 0.7915,
+       "y1": 0.8015
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "同 时 ， 我 会 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "target": "同时，我会认真学习专业知识和技能，努力取得好成绩，争取获得奖学金和其他荣誉。",
+     "from": 530,
+     "to": 602,
+     "line_from": 52,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.7994,
+       "y0": 0.7892,
+       "x1": 0.8073,
+       "y1": 0.8015
+      },
+      {
+       "x0": 0.1928,
+       "y0": 0.8018,
+       "x1": 0.7348,
+       "y1": 0.8142
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "父 亲 ： 非 常 好 ！",
+     "target": "父亲：非常好！",
+     "from": 603,
+     "to": 616,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.1928,
+       "y0": 0.8143,
+       "x1": 0.2979,
+       "y1": 0.8267
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "source": "你 的 计 划 很 明智 ， 爸爸 相 信你 一 定 会 有 一个 充 实 而 有 意 义 的 大 学 生 活 。",
+     "target": "你的计划很明智，爸爸相信你一定会有充实而有意义的大学生活。",
+     "from": 617,
+     "to": 674,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.306,
+       "y0": 0.8143,
+       "x1": 0.7669,
+       "y1": 0.8267
+      }
+     ]
+    },
+    {
+     "i": 13,
+     "source": "爸爸 会 一 直 支 持 你 的 决 定 ， 希 望 你 取 得 好 成 绩 ， 为 你 的 未来 打 下 坚 实 的 基 础 。",
+     "target": "爸爸会一直支持你的决定，希望你取得好成绩，为你的未来打下坚实的基础。",
+     "from": 675,
+     "to": 740,
+     "line_from": 54,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.775,
+       "y0": 0.8143,
+       "x1": 0.8073,
+       "y1": 0.8267
+      },
+      {
+       "x0": 0.1928,
+       "y0": 0.8269,
+       "x1": 0.6469,
+       "y1": 0.8392
+      }
+     ]
+    },
+    {
+     "i": 14,
+     "source": "儿 子 ： 谢谢 爸爸 ！",
+     "target": "儿子：谢谢爸爸！",
+     "from": 741,
+     "to": 754,
+     "line_from": 56,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.1928,
+       "y0": 0.8395,
+       "x1": 0.2986,
+       "y1": 0.8519
+      }
+     ]
+    },
+    {
+     "i": 15,
+     "source": "我 会 加 倍 努力 ， 不 辜 负 您 对 我 的 期望 。",
+     "target": "我会加倍努力，不辜负您对我的期望。",
+     "from": 755,
+     "to": 786,
+     "line_from": 56,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.3067,
+       "y0": 0.8395,
+       "x1": 0.559,
+       "y1": 0.8519
+      }
+     ]
+    },
+    {
+     "i": 16,
+     "source": "这 段 对 话 中 ， 儿 子 打 算 上 大 学 后 有 哪 些 计 划 和 打 算 ？",
+     "target": "这段对话中，儿子打算上大学后有哪些计划和打算？",
+     "from": 787,
+     "to": 832,
+     "line_from": 57,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.8521,
+       "x1": 0.5297,
+       "y1": 0.8644
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 58,
+   "line_to": 60,
+   "char_start": 2379,
+   "char_end": 2597,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.8797,
+    "x1": 0.8097,
+    "y1": 0.9162
+   },
+   "size": 9.0,
+   "source": "Father: Son, you have graduated from high school. Which university are you planning to attend now? Son: Dad, I have already prepared my application materials, and I want to apply for an excellent undergraduate program.",
+   "target": "父亲：儿子，你已经高中毕业了。\n你现在打算上哪所大学？\n儿子：爸爸，我已经准备好了申请材料，我想申请一个优秀的本科项目。",
+   "sentences": [
+    {
+     "i": 17,
+     "source": "Father: Son, you have graduated from high school.",
+     "target": "父亲：儿子，你已经高中毕业了。",
+     "from": 833,
+     "to": 882,
+     "line_from": 58,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.8797,
+       "x1": 0.49,
+       "y1": 0.891
+      }
+     ]
+    },
+    {
+     "i": 18,
+     "source": "Which university are you planning to attend now?",
+     "target": "你现在打算上哪所大学？",
+     "from": 883,
+     "to": 931,
+     "line_from": 58,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.4961,
+       "y0": 0.8797,
+       "x1": 0.7873,
+       "y1": 0.891
+      }
+     ]
+    },
+    {
+     "i": 19,
+     "source": "Son: Dad, I have already prepared my application materials, and I want to apply for an excellent undergraduate program.",
+     "target": "儿子：爸爸，我已经准备好了申请材料，我想申请一个优秀的本科项目。",
+     "from": 932,
+     "to": 1051,
+     "line_from": 59,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.8923,
+       "x1": 0.8097,
+       "y1": 0.9036
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.9048,
+       "x1": 0.3002,
+       "y1": 0.9162
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 10,
+  "translated": 10,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 2,
+  "sentences": 35,
+  "sentences_translated": 35,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

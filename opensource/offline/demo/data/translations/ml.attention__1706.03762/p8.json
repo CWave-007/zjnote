@@ -1,0 +1,938 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 8,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.95,
+  "gutter_score": 0.633,
+  "signals": {
+   "seg_ratio": 0.95,
+   "scan": 0.633,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.59,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 192,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.0896,
+    "x1": 0.8235,
+    "y1": 0.1159
+   },
+   "size": 10.0,
+   "source": "Table 2: The Transformer achieves better BLEU scores than previous state-of-the-art models on the English-to-German and English-to-French newstest2014 tests at a fraction of the training cost.",
+   "target": "表 2：在英语到德语和英语到法语 newstest2014 测试中，Transformer 以极小的训练成本取得了比之前当前最优模型更好的 BLEU 分数。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 2: The Transformer achieves better BLEU scores than previous state-of-the-art models on the English-to-German and English-to-French newstest2014 tests at a fraction of the training cost.",
+     "target": "表 2：在英语到德语和英语到法语 newstest2014 测试中，Transformer 以极小的训练成本取得了比之前当前最优模型更好的 BLEU 分数。",
+     "from": 0,
+     "to": 192,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.0896,
+       "x1": 0.8235,
+       "y1": 0.1022
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1034,
+       "x1": 0.79,
+       "y1": 0.1159
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.2233,
+    "y0": 0.12162811541316484,
+    "x1": 0.7766735101836959,
+    "y1": 0.3034
+   },
+   "size": 10.0,
+   "source": "Model | BLEU EN-DE | EN-FR | EN-DE | Training Cost (FLOPs) | EN-FR\nByteNet [18] | 23.75\nDeep-Att + PosUnk [39] |  | 39.2 |  |  | 1.0 · 1020\nGNMT + RL [38] | 24.6 | 39.92 | 2.3 · 1019 |  | 1.4 · 1020\nConvS2S [9] | 25.16 | 40.46 | 9.6 · 1018 |  | 1.5 · 1020\nMoE [32] | 26.03 | 40.56 | 2.0 · 1019 |  | 1.2 · 1020\nDeep-Att + PosUnk Ensemble [39] |  | 40.4 |  |  | 8.0 · 1020\nGNMT + RL Ensemble [38] | 26.30 | 41.16 | 1.8 · 1020 |  | 1.1 · 1021\nConvS2S Ensemble [9] | 26.36 | 41.29 | 7.7 · 1019 |  | 1.2 · 1021\nTransformer (base model) | 27.3 | 38.1 |  | 3.3 · 1018\nTransformer (big) | 28.4 | 41.8 |  | 2.3 · 1019",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b18",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 48,
+   "line_to": 51,
+   "char_start": 720,
+   "char_end": 1031,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3447,
+    "x1": 0.8235,
+    "y1": 0.3995
+   },
+   "size": 10.0,
+   "source": "Residual Dropout We apply dropout [33] to the output of each sub-layer, before it is added to the sub-layer input and normalized. In addition, we apply dropout to the sums of the embeddings and the positional encodings in both the encoder and decoder stacks. For the base model, we use a rate of Pdrop = 0 . 1 .",
+   "target": "残差丢弃（Residual Dropout）我们在每个子层的输出被加到子层输入并归一化之前，对其应用丢弃（dropout）[33]。\n此外，我们对编码器和解码器堆栈中嵌入与位置编码的和应用丢弃。\n对于基础模型，我们使用 Pdrop = 0 的比率。\n1 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Residual Dropout We apply dropout [33] to the output of each sub-layer, before it is added to the sub-layer input and normalized.",
+     "target": "残差丢弃（Residual Dropout）我们在每个子层的输出被加到子层输入并归一化之前，对其应用丢弃（dropout）[33]。",
+     "from": 0,
+     "to": 129,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3447,
+       "x1": 0.8235,
+       "y1": 0.3573
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3585,
+       "x1": 0.3791,
+       "y1": 0.3711
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In addition, we apply dropout to the sums of the embeddings and the positional encodings in both the encoder and decoder stacks.",
+     "target": "此外，我们对编码器和解码器堆栈中嵌入与位置编码的和应用丢弃。",
+     "from": 130,
+     "to": 258,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.3856,
+       "y0": 0.3585,
+       "x1": 0.8235,
+       "y1": 0.3711
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3723,
+       "x1": 0.5767,
+       "y1": 0.3849
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "For the base model, we use a rate of Pdrop = 0 .",
+     "target": "对于基础模型，我们使用 Pdrop = 0 的比率。",
+     "from": 259,
+     "to": 307,
+     "line_from": 50,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.5834,
+       "y0": 0.3723,
+       "x1": 0.8235,
+       "y1": 0.3849
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3858,
+       "x1": 0.2382,
+       "y1": 0.3995
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "1 .",
+     "target": "1 。",
+     "from": 308,
+     "to": 311,
+     "line_from": 51,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.2438,
+       "y0": 0.3858,
+       "x1": 0.2606,
+       "y1": 0.3995
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b19",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 52,
+   "line_to": 53,
+   "char_start": 1032,
+   "char_end": 1219,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4178,
+    "x1": 0.8235,
+    "y1": 0.4444
+   },
+   "size": 10.0,
+   "source": "Label Smoothing During training, we employed label smoothing of value ϵls = 0 . 1 [36]. This hurts perplexity, as the model learns to be more unsure, but improves accuracy and BLEU score.",
+   "target": "标签平滑（Label Smoothing）在训练期间，我们采用了值为 ϵls = 0 的标签平滑。\n1 [36]。\n这会损害困惑度，因为模型会学会更加不确定，但会提高准确率和 BLEU 分数。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Label Smoothing During training, we employed label smoothing of value ϵls = 0 .",
+     "target": "标签平滑（Label Smoothing）在训练期间，我们采用了值为 ϵls = 0 的标签平滑。",
+     "from": 0,
+     "to": 79,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4178,
+       "x1": 0.7321,
+       "y1": 0.4315
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "1 [36].",
+     "target": "1 [36]。",
+     "from": 80,
+     "to": 87,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.7391,
+       "y0": 0.4178,
+       "x1": 0.7883,
+       "y1": 0.4315
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This hurts perplexity, as the model learns to be more unsure, but improves accuracy and BLEU score.",
+     "target": "这会损害困惑度，因为模型会学会更加不确定，但会提高准确率和 BLEU 分数。",
+     "from": 88,
+     "to": 187,
+     "line_from": 52,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.7954,
+       "y0": 0.4178,
+       "x1": 0.8235,
+       "y1": 0.4315
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4319,
+       "x1": 0.8034,
+       "y1": 0.4444
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b20",
+   "role": "heading",
+   "col": -1,
+   "order": 4,
+   "line_from": 54,
+   "line_to": 54,
+   "char_start": 1220,
+   "char_end": 1229,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4684,
+    "x1": 0.2665,
+    "y1": 0.4835
+   },
+   "size": 12.0,
+   "source": "6 Results",
+   "target": "6 结果",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6 Results",
+     "target": "6 结果",
+     "from": 0,
+     "to": 9,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4684,
+       "x1": 0.2665,
+       "y1": 0.4835
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b21",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 55,
+   "line_to": 55,
+   "char_start": 1230,
+   "char_end": 1253,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5013,
+    "x1": 0.358,
+    "y1": 0.5139
+   },
+   "size": 10.0,
+   "source": "6.1 Machine Translation",
+   "target": "6.1 机器翻译",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6.1 Machine Translation",
+     "target": "6.1 机器翻译",
+     "from": 0,
+     "to": 23,
+     "line_from": 55,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5013,
+       "x1": 0.358,
+       "y1": 0.5139
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b22",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 56,
+   "line_to": 74,
+   "char_start": 1254,
+   "char_end": 2941,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.5277,
+    "x1": 0.8256,
+    "y1": 0.809
+   },
+   "size": 10.0,
+   "source": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2 . 0 BLEU, establishing a new state-of-the-art BLEU score of 28. 4 . The configuration of this model is listed in the bottom line of Table 3. Training took 3 . 5 days on 8 P100 GPUs. Even our base model surpasses all previously published models and ensembles, at a fraction of the training cost of any of the competitive models. On the WMT 2014 English-to-French translation task, our big model achieves a BLEU score of 41 . 0 , outperforming all of the previously published single models, at less than 1 / 4 the training cost of the previous state-of-the-art model. The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0 . 1, instead of 0 . 3 . For the base models, we used a single model obtained by averaging the last 5 checkpoints, which were written at 10-minute intervals. For the big models, we averaged the last 20 checkpoints. We used beam search with a beam size of 4 and length penalty α = 0 . 6 [38]. These hyperparameters were chosen after experimentation on the development set. We set the maximum output length during inference to input length + 50, but terminate early when possible [38]. Table 2 summarizes our results and compares our translation quality and training costs to other model architectures from the literature. We estimate the number of floating point operations used to train a model by multiplying the training time, the number of GPUs used, and an estimate of the sustained single-precision floating-point capacity of each GPU 5.",
+   "target": "在 WMT 2014 英语到德语翻译任务上，大 Transformer 模型（表 2 中的 Transformer (big)）比之前报告的最佳模型（包括集成模型）高出 2 以上。\n0 BLEU，确立了 28 的新的当前最优 BLEU 分数。\n4 。\n该模型的配置列于表 3 的最后一行。\n训练耗时 3 。\n在 8 个 P100 GPU 上耗时 5 天。\n甚至我们的基础模型也超越了所有此前发表的模型和集成模型，而训练成本仅为任何竞争模型的一小部分。\n在 WMT 2014 英语到法语翻译任务上，我们的大模型取得了 41 的 BLEU 分数。\n0，超越了所有此前发表的单一模型，训练成本不到此前当前最优模型的 1 / 4。\n用于英语到法语训练的 Transformer（big）模型使用了 dropout 率 Pdrop = 0。\n1，而不是 0。\n3。\n对于基础模型，我们使用对最后 5 个检查点取平均得到的单一模型，这些检查点以 10 分钟间隔写入。\n对于大模型，我们对最后 20 个检查点取平均。\n我们使用了束搜索，束大小为 4，长度惩罚 α = 0。\n6 [38]。\n这些超参数是在开发集上实验后选定的。\n我们将推理时的最大输出长度设为输入长度 + 50，但在可能时提前终止 [38]。\n表 2 总结了我们的结果，并将我们的翻译质量和训练成本与文献中的其他模型架构进行了比较。\n我们通过将训练时间、使用的 GPU 数量以及每个 GPU 的持续单精度浮点容量估计值相乘，来估计训练一个模型所使用的浮点运算次数 5。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2 .",
+     "target": "在 WMT 2014 英语到德语翻译任务上，大 Transformer 模型（表 2 中的 Transformer (big)）比之前报告的最佳模型（包括集成模型）高出 2 以上。",
+     "from": 0,
+     "to": 195,
+     "line_from": 56,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5277,
+       "x1": 0.8246,
+       "y1": 0.5403
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5412,
+       "x1": 0.811,
+       "y1": 0.5541
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "0 BLEU, establishing a new state-of-the-art BLEU score of 28.",
+     "target": "0 BLEU，确立了 28 的新的当前最优 BLEU 分数。",
+     "from": 196,
+     "to": 257,
+     "line_from": 57,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.8174,
+       "y0": 0.5412,
+       "x1": 0.8239,
+       "y1": 0.5541
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.555,
+       "x1": 0.566,
+       "y1": 0.5679
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "4 .",
+     "target": "4 。",
+     "from": 258,
+     "to": 261,
+     "line_from": 58,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.5726,
+       "y0": 0.555,
+       "x1": 0.5924,
+       "y1": 0.5679
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The configuration of this model is listed in the bottom line of Table 3.",
+     "target": "该模型的配置列于表 3 的最后一行。",
+     "from": 262,
+     "to": 334,
+     "line_from": 58,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.599,
+       "y0": 0.555,
+       "x1": 0.8235,
+       "y1": 0.5679
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5688,
+       "x1": 0.4208,
+       "y1": 0.5816
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Training took 3 .",
+     "target": "训练耗时 3 。",
+     "from": 335,
+     "to": 352,
+     "line_from": 59,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.4274,
+       "y0": 0.5688,
+       "x1": 0.5396,
+       "y1": 0.5816
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "5 days on 8 P100 GPUs.",
+     "target": "在 8 个 P100 GPU 上耗时 5 天。",
+     "from": 353,
+     "to": 375,
+     "line_from": 59,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.5462,
+       "y0": 0.5688,
+       "x1": 0.6915,
+       "y1": 0.5816
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Even our base model surpasses all previously published models and ensembles, at a fraction of the training cost of any of the competitive models.",
+     "target": "甚至我们的基础模型也超越了所有此前发表的模型和集成模型，而训练成本仅为任何竞争模型的一小部分。",
+     "from": 376,
+     "to": 521,
+     "line_from": 59,
+     "line_to": 61,
+     "rects": [
+      {
+       "x0": 0.6981,
+       "y0": 0.5688,
+       "x1": 0.8235,
+       "y1": 0.5816
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5828,
+       "x1": 0.8235,
+       "y1": 0.5954
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5966,
+       "x1": 0.3318,
+       "y1": 0.6092
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "On the WMT 2014 English-to-French translation task, our big model achieves a BLEU score of 41 .",
+     "target": "在 WMT 2014 英语到法语翻译任务上，我们的大模型取得了 41 的 BLEU 分数。",
+     "from": 522,
+     "to": 617,
+     "line_from": 62,
+     "line_to": 62,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.617,
+       "x1": 0.7994,
+       "y1": 0.6299
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "0 , outperforming all of the previously published single models, at less than 1 / 4 the training cost of the previous state-of-the-art model.",
+     "target": "0，超越了所有此前发表的单一模型，训练成本不到此前当前最优模型的 1 / 4。",
+     "from": 618,
+     "to": 759,
+     "line_from": 62,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.8059,
+       "y0": 0.617,
+       "x1": 0.8256,
+       "y1": 0.6299
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6308,
+       "x1": 0.8235,
+       "y1": 0.6437
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6449,
+       "x1": 0.3944,
+       "y1": 0.6574
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0 .",
+     "target": "用于英语到法语训练的 Transformer（big）模型使用了 dropout 率 Pdrop = 0。",
+     "from": 760,
+     "to": 847,
+     "line_from": 64,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.4012,
+       "y0": 0.6449,
+       "x1": 0.8235,
+       "y1": 0.6574
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6583,
+       "x1": 0.3143,
+       "y1": 0.6721
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "1, instead of 0 .",
+     "target": "1，而不是 0。",
+     "from": 848,
+     "to": 865,
+     "line_from": 65,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.32,
+       "y0": 0.6583,
+       "x1": 0.4176,
+       "y1": 0.6721
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "3 .",
+     "target": "3。",
+     "from": 866,
+     "to": 869,
+     "line_from": 65,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.4234,
+       "y0": 0.6583,
+       "x1": 0.4406,
+       "y1": 0.6721
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "source": "For the base models, we used a single model obtained by averaging the last 5 checkpoints, which were written at 10-minute intervals.",
+     "target": "对于基础模型，我们使用对最后 5 个检查点取平均得到的单一模型，这些检查点以 10 分钟间隔写入。",
+     "from": 870,
+     "to": 1002,
+     "line_from": 66,
+     "line_to": 67,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6793,
+       "x1": 0.8235,
+       "y1": 0.6919
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.6931,
+       "x1": 0.4187,
+       "y1": 0.7057
+      }
+     ]
+    },
+    {
+     "i": 13,
+     "source": "For the big models, we averaged the last 20 checkpoints.",
+     "target": "对于大模型，我们对最后 20 个检查点取平均。",
+     "from": 1003,
+     "to": 1059,
+     "line_from": 67,
+     "line_to": 67,
+     "rects": [
+      {
+       "x0": 0.4255,
+       "y0": 0.6931,
+       "x1": 0.8033,
+       "y1": 0.7057
+      }
+     ]
+    },
+    {
+     "i": 14,
+     "source": "We used beam search with a beam size of 4 and length penalty α = 0 .",
+     "target": "我们使用了束搜索，束大小为 4，长度惩罚 α = 0。",
+     "from": 1060,
+     "to": 1128,
+     "line_from": 67,
+     "line_to": 68,
+     "rects": [
+      {
+       "x0": 0.81,
+       "y0": 0.6931,
+       "x1": 0.8235,
+       "y1": 0.7057
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7066,
+       "x1": 0.6192,
+       "y1": 0.7194
+      }
+     ]
+    },
+    {
+     "i": 15,
+     "source": "6 [38].",
+     "target": "6 [38]。",
+     "from": 1129,
+     "to": 1136,
+     "line_from": 68,
+     "line_to": 68,
+     "rects": [
+      {
+       "x0": 0.626,
+       "y0": 0.7066,
+       "x1": 0.6737,
+       "y1": 0.7194
+      }
+     ]
+    },
+    {
+     "i": 16,
+     "source": "These hyperparameters were chosen after experimentation on the development set.",
+     "target": "这些超参数是在开发集上实验后选定的。",
+     "from": 1137,
+     "to": 1216,
+     "line_from": 68,
+     "line_to": 69,
+     "rects": [
+      {
+       "x0": 0.6805,
+       "y0": 0.7066,
+       "x1": 0.8235,
+       "y1": 0.7194
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.7206,
+       "x1": 0.5564,
+       "y1": 0.7332
+      }
+     ]
+    },
+    {
+     "i": 17,
+     "source": "We set the maximum output length during inference to input length + 50, but terminate early when possible [38].",
+     "target": "我们将推理时的最大输出长度设为输入长度 + 50，但在可能时提前终止 [38]。",
+     "from": 1217,
+     "to": 1328,
+     "line_from": 69,
+     "line_to": 70,
+     "rects": [
+      {
+       "x0": 0.5631,
+       "y0": 0.7206,
+       "x1": 0.8235,
+       "y1": 0.7332
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7341,
+       "x1": 0.6325,
+       "y1": 0.747
+      }
+     ]
+    },
+    {
+     "i": 18,
+     "source": "Table 2 summarizes our results and compares our translation quality and training costs to other model architectures from the literature.",
+     "target": "表 2 总结了我们的结果，并将我们的翻译质量和训练成本与文献中的其他模型架构进行了比较。",
+     "from": 1329,
+     "to": 1465,
+     "line_from": 71,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.7551,
+       "x1": 0.8235,
+       "y1": 0.7677
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7689,
+       "x1": 0.3922,
+       "y1": 0.7815
+      }
+     ]
+    },
+    {
+     "i": 19,
+     "source": "We estimate the number of floating point operations used to train a model by multiplying the training time, the number of GPUs used, and an estimate of the sustained single-precision floating-point capacity of each GPU 5.",
+     "target": "我们通过将训练时间、使用的 GPU 数量以及每个 GPU 的持续单精度浮点容量估计值相乘，来估计训练一个模型所使用的浮点运算次数 5。",
+     "from": 1466,
+     "to": 1687,
+     "line_from": 72,
+     "line_to": 74,
+     "rects": [
+      {
+       "x0": 0.3985,
+       "y0": 0.7689,
+       "x1": 0.8235,
+       "y1": 0.7815
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7827,
+       "x1": 0.8235,
+       "y1": 0.7952
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7948,
+       "x1": 0.5343,
+       "y1": 0.809
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b23",
+   "role": "heading",
+   "col": -1,
+   "order": 7,
+   "line_from": 75,
+   "line_to": 75,
+   "char_start": 2942,
+   "char_end": 2962,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.83,
+    "x1": 0.3332,
+    "y1": 0.8426
+   },
+   "size": 10.0,
+   "source": "6.2 Model Variations",
+   "target": "6.2 模型变体",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6.2 Model Variations",
+     "target": "6.2 模型变体",
+     "from": 0,
+     "to": 20,
+     "line_from": 75,
+     "line_to": 75,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.83,
+       "x1": 0.3332,
+       "y1": 0.8426
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b24",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 76,
+   "line_to": 78,
+   "char_start": 2963,
+   "char_end": 3244,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.8565,
+    "x1": 0.8235,
+    "y1": 0.9115
+   },
+   "size": 10.0,
+   "source": "To evaluate the importance of different components of the Transformer, we varied our base model in different ways, measuring the change in performance on English-to-German translation on the 5 We used values of 2.8, 3.7, 6.0 and 9.5 TFLOPS for K80, K40, M40 and P100, respectively.",
+   "target": "为了评估 Transformer 不同组件的重要性，我们以不同方式改变基础模型，测量英语到德语翻译性能的变化，在 5 上我们分别对 K80、K40、M40 和 P100 使用了 2.8、3.7、6.0 和 9.5 TFLOPS 的数值。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To evaluate the importance of different components of the Transformer, we varied our base model in different ways, measuring the change in performance on English-to-German translation on the 5 We used values of 2.8, 3.7, 6.0 and 9.5 TFLOPS for K80, K40, M40 and P100, respectively.",
+     "target": "为了评估 Transformer 不同组件的重要性，我们以不同方式改变基础模型，测量英语到德语翻译性能的变化，在 5 上我们分别对 K80、K40、M40 和 P100 使用了 2.8、3.7、6.0 和 9.5 TFLOPS 的数值。",
+     "from": 0,
+     "to": 281,
+     "line_from": 76,
+     "line_to": 78,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.8565,
+       "x1": 0.8235,
+       "y1": 0.8691
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8703,
+       "x1": 0.8235,
+       "y1": 0.8828
+      },
+      {
+       "x0": 0.1971,
+       "y0": 0.8984,
+       "x1": 0.7411,
+       "y1": 0.9115
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 9,
+  "translated": 8,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 32,
+  "sentences_translated": 32,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,766 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 13,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.297,
+  "gutter_score": 0.558,
+  "signals": {
+   "seg_ratio": 0.297,
+   "scan": 0.558,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.64,
+   "source": null
+  },
+  "body_gutter": 249.39,
+  "body_gutter_band": [
+   0.16,
+   0.41
+  ],
+  "split_gutter": 0.4075
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "code",
+   "col": 1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 43,
+   "rect": {
+    "x0": 0.4298,
+    "y0": 0.1068,
+    "x1": 0.59,
+    "y1": 0.1192
+   },
+   "size": 9.8,
+   "source": "\u0000:\u0000L\u0000Q\u0000U\u0000D\u0000W\u0000H\u0000\u0003\u0000\u000b\u0000Y\u0000\u0011\u0000V\u0000\u0011\u0000\u0003\u0000*\u00003\u00007\u0000\u0010\u0000\u0016\u0000\u0011\u0000\u0018\u0000",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "\u0000:\u0000L\u0000Q\u0000U\u0000D\u0000W\u0000H\u0000\u0003\u0000\u000b\u0000Y\u0000\u0011\u0000V\u0000\u0011\u0000\u0003\u0000*\u00003\u00007\u0000\u0010\u0000\u0016\u0000\u0011\u0000\u0018\u0000",
+     "target": "\u0000:\u0000L\u0000Q\u0000U\u0000D\u0000W\u0000H\u0000\u0003\u0000\u000b\u0000Y\u0000\u0011\u0000V\u0000\u0011\u0000\u0003\u0000*\u00003\u00007\u0000\u0010\u0000\u0016\u0000\u0011\u0000\u0018\u0000",
+     "from": 0,
+     "to": 43,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.4298,
+       "y0": 0.1068,
+       "x1": 0.59,
+       "y1": 0.1192
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "asis",
+   "skip_reason": "code",
+   "skipped": true
+  },
+  {
+   "block_id": "b1",
+   "role": "figure_text",
+   "col": 0,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 1,
+   "char_start": 44,
+   "char_end": 79,
+   "rect": {
+    "x0": 0.2355,
+    "y0": 0.1286,
+    "x1": 0.3398,
+    "y1": 0.1372
+   },
+   "size": 6.8,
+   "source": "\u00004\u0000Z\u0000H\u0000Q\u0000\u0010\u0000\u001a\u0000%\u0000\u0010\u0000&\u0000K\u0000D\u0000W\u0000\u0003\u0000\u000b\u00006\u0000)\u00007\u0000",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "\u00004\u0000Z\u0000H\u0000Q\u0000\u0010\u0000\u001a\u0000%\u0000\u0010\u0000&\u0000K\u0000D\u0000W\u0000\u0003\u0000\u000b\u00006\u0000)\u00007\u0000",
+     "target": "",
+     "from": 0,
+     "to": 35,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.2355,
+       "y0": 0.1286,
+       "x1": 0.3398,
+       "y1": 0.1372
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "line_from": 2,
+   "line_to": 4,
+   "char_start": 80,
+   "char_end": 168,
+   "rect": {
+    "x0": 0.4112,
+    "y0": 0.1286,
+    "x1": 0.8155,
+    "y1": 0.1372
+   },
+   "role": "junk",
+   "source": "\u00004\u0000Z\u0000H\u0000Q\u0000\u0010\u0000\u0014\u0000\u0017\u0000%\u0000\u0010\u0000&\u0000K\u0000D\u0000W\u0000\u0003\u0000\u000b\u00006\u0000)\u00007\u0000 \u00004\u0000Z\u0000H\u0000Q\u0000\u0010\u0000\u0014\u0000\u0017\u0000%\u0000\u0010\u0000&\u0000K\u0000D\u0000W\u0000\u0003\u0000\u000b\u00005\u0000/\u0000+\u0000)\u0000 \u0000*\u00003\u00007\u0000\u0010\u0000\u0017",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b3",
+   "role": "figure_text",
+   "col": -1,
+   "order": 3,
+   "line_from": 46,
+   "line_to": 46,
+   "char_start": 1031,
+   "char_end": 1056,
+   "rect": {
+    "x0": 0.1856,
+    "y0": 0.3628,
+    "x1": 0.7664,
+    "y1": 0.3801
+   },
+   "size": 6.7,
+   "source": "\u0000\u0015\u0000\u0013 \u0000\u0014 \u0000\u001a \u0000\u0011 \u0000\u0018 \u0000\u0018 \u0000\u0011 \u0000\u001b",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "\u0000\u0015\u0000\u0013 \u0000\u0014 \u0000\u001a \u0000\u0011 \u0000\u0018 \u0000\u0018 \u0000\u0011 \u0000\u001b",
+     "target": "",
+     "from": 0,
+     "to": 25,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.1856,
+       "y0": 0.3628,
+       "x1": 0.7664,
+       "y1": 0.3801
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b4",
+   "line_from": 7,
+   "line_to": 42,
+   "char_start": 457,
+   "char_end": 1000,
+   "rect": {
+    "x0": 0.1801,
+    "y0": 0.1681,
+    "x1": 0.3996,
+    "y1": 0.3514
+   },
+   "role": "junk",
+   "source": "\u0000\u0014\u0000\u0013\u0000\u0013 \u0000\u001b\u0000\u0013 \u0000\u0016 \u0000\u0015 \u0000\u0011 \u0000\u0015 \u0000\u0015 \u0000\u0011 \u0000\u001b \u0000\u0017 \u0000\u0013 \u0000\u0011 \u0000\u001b \u0000\u0011 \u0000\u001c \u0000\u0016 \u0000\u0011 \u0000\u0016 \u0000\u0015 \u0000\u0014 \u0000\u0016 \u0000\u0016 \u0000\u0011 \u0000\u0016 \u0000\u0015 \u0000\u0016 \u0000\u0014 \u0000\u0011 \u0000\u0015 \u0000\u001b \u0000\u0011 \u0000\u0016 \u0000\u0019\u0000\u0013 \u0000\u001a \u0000\u0017 \u0000\u0016 \u0000\u0011 \u0000\u0017 \u0000\u0015 \u0000\u0011 \u0000\u0015 \u0000\u0016 \u0000\u001b \u0000\u0011 \u0000\u001a \u0000\u0011 \u0000\u0015 \u0000\u0017\u0000\u0013 \u0000\u0011 \u0000\u001b \u0000\u0016 \u0000\u0017 \u0000\u0016 \u0000\u0013 \u0000\u0011 \u0000\u001a \u0000\u0016 \u0000\u0014 \u0000\u0011 \u0000\u0014 \u0000\u0016 \u0000\u0015 \u0000\u0015 \u0000\u001b \u0000\u0011",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b5",
+   "line_from": 8,
+   "line_to": 44,
+   "char_start": 464,
+   "char_end": 1027,
+   "rect": {
+    "x0": 0.4196,
+    "y0": 0.1955,
+    "x1": 0.8072,
+    "y1": 0.3624
+   },
+   "role": "junk",
+   "source": "\u0000\u0018 \u0000\u0017 \u0000\u0011 \u0000\u001a \u0000\u001a \u0000\u0011 \u0000\u0016 \u0000\u0016 \u0000\u0016 \u0000\u0011 \u0000\u0016 \u0000\u001c \u0000\u0011 \u0000\u0015 \u0000\u0016 \u0000\u0011 \u0000\u0016 \u0000\u0016 \u0000\u0016 \u0000\u0016 \u0000\u0016 \u0000\u0011 \u0000\u0016 \u0000\u0017 \u0000\u0019 \u0000\u0011 \u0000\u0014 \u0000\u001c \u0000\u0011 \u0000\u0013 \u0000\u0016 \u0000\u0017 \u0000\u0011 \u0000\u0015 \u0000\u0014 \u0000\u0011 \u0000\u0013 \u0000\u0011 \u0000\u001a \u0000\u0015 \u0000\u0015 \u0000\u0011 \u0000\u001a \u0000\u0015 \u0000\u0015 \u0000\u0019 \u0000\u0011 \u0000\u001a \u0000\u0014 \u0000\u001c \u0000\u001c \u0000\u0011 \u0000\u0015 \u0000\u001c \u0000\u0011 \u0000\u001a \u0000\u0015 \u0000\u0017 \u0000\u0019 \u0000\u0011 \u0000\u001a \u0000\u0018 \u0000\u0011 \u0000\u001b \u0000\u0016 \u0000\u0011 \u0000\u001a \u0000\u0015 \u0000\u0017 \u0000\u0011 \u0000\u0018 \u0000\u0018 \u0000\u0011 \u0000\u0013 \u0000\u0016 \u0000\u001c \u0000\u0011 \u0000\u0013 \u0000\u0016 \u0000\u0016 \u0000\u001c \u0000\u0016 \u0000\u001c \u0000\u0011 \u0000\u0015 \u0000\u0015 \u0000\u0015 \u0000\u0016 \u0000\u0019 \u0000\u0011 \u0000\u0016 \u0000\u0018 \u0000\u0011 \u0000\u0016 \u0000\u0017 \u0000\u0011 \u0000\u001a \u0000\u0017 \u0000\u0011 \u0000\u0015 \u0000\u001c \u0000\u0011 \u0000\u0016 \u0000\u0016 \u0000\u0013 \u0000\u0011 \u0000\u0013 \u0000\u0015 \u0000\u0016 \u0000\u0015 \u0000\u0017 \u0000\u0011 \u0000\u0013 \u0000\u0016 \u0000\u0011 \u0000\u0016",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b6",
+   "role": "figure_text",
+   "col": 0,
+   "order": 6,
+   "line_from": 49,
+   "line_to": 49,
+   "char_start": 1063,
+   "char_end": 1096,
+   "rect": {
+    "x0": 0.2356,
+    "y0": 0.4251,
+    "x1": 0.3853,
+    "y1": 0.4337
+   },
+   "size": 6.8,
+   "source": "\u0000$\u0000Y\u0000H\u0000U\u0000D\u0000J\u0000H \u0000.\u0000Q\u0000R\u0000Z\u0000O\u0000H\u0000G\u0000J\u0000H",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "\u0000$\u0000Y\u0000H\u0000U\u0000D\u0000J\u0000H \u0000.\u0000Q\u0000R\u0000Z\u0000O\u0000H\u0000G\u0000J\u0000H",
+     "target": "",
+     "from": 0,
+     "to": 33,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.2356,
+       "y0": 0.4251,
+       "x1": 0.3853,
+       "y1": 0.4337
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b7",
+   "line_from": 50,
+   "line_to": 50,
+   "char_start": 1097,
+   "char_end": 1195,
+   "rect": {
+    "x0": 0.3978,
+    "y0": 0.4251,
+    "x1": 0.7831,
+    "y1": 0.4338
+   },
+   "role": "junk",
+   "source": "\u0000/\u0000D\u0000Q\u0000J\u0000X\u0000D\u0000J\u0000H\u0000\u0003\u00008\u0000Q\u0000G\u0000H\u0000U\u0000V\u0000W\u0000D\u0000Q\u0000G\u0000L\u0000Q\u0000J\u0000&\u0000U\u0000H\u0000D\u0000W\u0000L\u0000Y\u0000H\u0000\u0003\u0000:\u0000U\u0000L\u0000W\u0000L\u0000Q\u0000J \u00000\u0000D\u0000W\u0000K \u0000&\u0000R\u0000G\u0000L\u0000Q\u0000J",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b8",
+   "role": "caption",
+   "col": -1,
+   "order": 8,
+   "line_from": 51,
+   "line_to": 54,
+   "char_start": 1196,
+   "char_end": 1542,
+   "rect": {
+    "x0": 0.1752,
+    "y0": 0.4478,
+    "x1": 0.8262,
+    "y1": 0.502
+   },
+   "size": 10.0,
+   "source": "Figure 4: Results of the human evaluation for chat models. We compare Qwen-7B (SFT), Qwen- 14B (SFT), Qwen-14B (RLHF), as well as GPT-4 against GPT-3.5. Each bar segment represents the percentage of wins, ties, and losses, from bottom to top. On average, the RLHF model outperforms the SFT model. The dataset consists of 300 Chinese instructions.",
+   "target": "图 4：对话模型的人工评估结果。\n我们将 Qwen-7B（SFT）、Qwen-14B（SFT）、Qwen-14B（RLHF）以及 GPT-4 与 GPT-3.5 进行比较。\n每个条形段从下到上依次表示胜、平、负的百分比。\n平均而言，RLHF 模型优于 SFT 模型。\n该数据集由 300 条中文指令组成。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 4: Results of the human evaluation for chat models.",
+     "target": "图 4：对话模型的人工评估结果。",
+     "from": 0,
+     "to": 58,
+     "line_from": 51,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4478,
+       "x1": 0.5952,
+       "y1": 0.4605
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We compare Qwen-7B (SFT), Qwen- 14B (SFT), Qwen-14B (RLHF), as well as GPT-4 against GPT-3.5.",
+     "target": "我们将 Qwen-7B（SFT）、Qwen-14B（SFT）、Qwen-14B（RLHF）以及 GPT-4 与 GPT-3.5 进行比较。",
+     "from": 59,
+     "to": 152,
+     "line_from": 51,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.6024,
+       "y0": 0.4478,
+       "x1": 0.8262,
+       "y1": 0.4605
+      },
+      {
+       "x0": 0.1752,
+       "y0": 0.4618,
+       "x1": 0.6004,
+       "y1": 0.4743
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Each bar segment represents the percentage of wins, ties, and losses, from bottom to top.",
+     "target": "每个条形段从下到上依次表示胜、平、负的百分比。",
+     "from": 153,
+     "to": 242,
+     "line_from": 52,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.6074,
+       "y0": 0.4618,
+       "x1": 0.8235,
+       "y1": 0.4743
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4756,
+       "x1": 0.5607,
+       "y1": 0.4882
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "On average, the RLHF model outperforms the SFT model.",
+     "target": "平均而言，RLHF 模型优于 SFT 模型。",
+     "from": 243,
+     "to": 296,
+     "line_from": 53,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.5674,
+       "y0": 0.4756,
+       "x1": 0.8235,
+       "y1": 0.4882
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4894,
+       "x1": 0.269,
+       "y1": 0.502
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "The dataset consists of 300 Chinese instructions.",
+     "target": "该数据集由 300 条中文指令组成。",
+     "from": 297,
+     "to": 346,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.2756,
+       "y0": 0.4894,
+       "x1": 0.5993,
+       "y1": 0.502
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 55,
+   "line_to": 56,
+   "char_start": 1543,
+   "char_end": 1660,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5328,
+    "x1": 0.8235,
+    "y1": 0.5592
+   },
+   "size": 10.0,
+   "source": "models and the proprietary models. As such, a more extensive and rigorous assessment is required for the chat models.",
+   "target": "模型与闭源模型。\n因此，需要对对话模型进行更广泛、更严格的评估。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "models and the proprietary models.",
+     "target": "模型与闭源模型。",
+     "from": 0,
+     "to": 34,
+     "line_from": 55,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5328,
+       "x1": 0.4056,
+       "y1": 0.5454
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "As such, a more extensive and rigorous assessment is required for the chat models.",
+     "target": "因此，需要对对话模型进行更广泛、更严格的评估。",
+     "from": 35,
+     "to": 117,
+     "line_from": 55,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.4124,
+       "y0": 0.5328,
+       "x1": 0.8235,
+       "y1": 0.5454
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5467,
+       "x1": 0.3058,
+       "y1": 0.5592
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "heading",
+   "col": -1,
+   "order": 10,
+   "line_from": 57,
+   "line_to": 59,
+   "char_start": 1661,
+   "char_end": 1833,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.5799,
+    "x1": 0.5324,
+    "y1": 0.5925
+   },
+   "size": 10.0,
+   "source": "3.4 TOOL USE, CODE INTERPRETER, AND AGENT",
+   "target": "3.4 工具使用、代码解释器与智能体",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b11",
+   "role": "caption",
+   "col": -1,
+   "order": 11,
+   "line_from": 57,
+   "line_to": 59,
+   "char_start": 1661,
+   "char_end": 1833,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.6132,
+    "x1": 0.8235,
+    "y1": 0.6396
+   },
+   "size": 10.0,
+   "source": "Table 6: Performance of QWEN on the in-house Chinese benchmark that evaluates its ability to use unseen tools via ReAct prompting.",
+   "target": "表 6：QWEN 在内部中文基准上的表现，该基准评估其通过 ReAct 提示词使用未见工具的能力。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 12,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.17829248016955807,
+    "y0": 0.6456,
+    "x1": 0.8217103247549019,
+    "y1": 0.7513
+   },
+   "size": 10.0,
+   "source": "Model | Params | Tool Selection (Acc.↑) | Tool Input (Rouge-L↑) | False Positive Error (%)↓\nGPT-4 | - | 95 | 90 | 15.0\nGPT-3.5 | - | 85 | 88 | 75.0\n | 1.8B | 92 | 89 | 19.3\nQWEN-CHAT | 7B | 98 | 91 | 7.3\n | 14B | 98 | 93 | 2.4",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b24",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 88,
+   "line_to": 91,
+   "char_start": 2017,
+   "char_end": 2330,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.7746,
+    "x1": 0.8235,
+    "y1": 0.8287
+   },
+   "size": 10.0,
+   "source": "The QWEN models, which are designed to be versatile, have the remarkable ability to assist with (semi-)automating daily tasks by leveraging their skills in tool-use and planning. As such, they can serve as agents or copilots to help streamline various tasks. We explore QWEN ’s proficiency in the following areas:",
+   "target": "QWEN 模型被设计为多才多艺，具有显著的能力，能够利用其在工具使用和规划方面的技能来协助（半）自动化日常任务。\n因此，它们可以作为智能体或副驾驶来帮助简化各种任务。\n我们探索 QWEN 在以下领域的能力：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The QWEN models, which are designed to be versatile, have the remarkable ability to assist with (semi-)automating daily tasks by leveraging their skills in tool-use and planning.",
+     "target": "QWEN 模型被设计为多才多艺，具有显著的能力，能够利用其在工具使用和规划方面的技能来协助（半）自动化日常任务。",
+     "from": 0,
+     "to": 178,
+     "line_from": 88,
+     "line_to": 89,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.7746,
+       "x1": 0.8235,
+       "y1": 0.7871
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.7884,
+       "x1": 0.7069,
+       "y1": 0.801
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "As such, they can serve as agents or copilots to help streamline various tasks.",
+     "target": "因此，它们可以作为智能体或副驾驶来帮助简化各种任务。",
+     "from": 179,
+     "to": 258,
+     "line_from": 89,
+     "line_to": 90,
+     "rects": [
+      {
+       "x0": 0.7134,
+       "y0": 0.7884,
+       "x1": 0.8235,
+       "y1": 0.801
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8022,
+       "x1": 0.5752,
+       "y1": 0.8148
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We explore QWEN ’s proficiency in the following areas:",
+     "target": "我们探索 QWEN 在以下领域的能力：",
+     "from": 259,
+     "to": 313,
+     "line_from": 90,
+     "line_to": 91,
+     "rects": [
+      {
+       "x0": 0.5817,
+       "y0": 0.8022,
+       "x1": 0.8235,
+       "y1": 0.8148
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8161,
+       "x1": 0.2814,
+       "y1": 0.8287
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b25",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 92,
+   "line_to": 94,
+   "char_start": 2331,
+   "char_end": 2525,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.8432,
+    "x1": 0.8235,
+    "y1": 0.89
+   },
+   "size": 10.0,
+   "source": "• Utilizing unseen tools through ReAct prompting (Yao et al., 2022) (see Table 6). • Using a Python code interpreter to enhance math reasoning, data analysis, and more (see Table 7 and Table 8).",
+   "target": "• 通过 ReAct 提示词（Yao et al., 2022）利用未见过的工具（见表 6）。\n• 使用 Python 代码解释器来增强数学推理、数据分析等能力（见表 7 和表 8）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Utilizing unseen tools through ReAct prompting (Yao et al., 2022) (see Table 6).",
+     "target": "• 通过 ReAct 提示词（Yao et al., 2022）利用未见过的工具（见表 6）。",
+     "from": 0,
+     "to": 82,
+     "line_from": 92,
+     "line_to": 92,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.8432,
+       "x1": 0.7589,
+       "y1": 0.8558
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "• Using a Python code interpreter to enhance math reasoning, data analysis, and more (see Table 7 and Table 8).",
+     "target": "• 使用 Python 代码解释器来增强数学推理、数据分析等能力（见表 7 和表 8）。",
+     "from": 83,
+     "to": 194,
+     "line_from": 93,
+     "line_to": 94,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.8636,
+       "x1": 0.8235,
+       "y1": 0.8762
+      },
+      {
+       "x0": 0.2346,
+       "y0": 0.8775,
+       "x1": 0.3717,
+       "y1": 0.89
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b26",
+   "role": "body",
+   "col": -1,
+   "order": 15,
+   "line_from": 95,
+   "line_to": 96,
+   "char_start": 2526,
+   "char_end": 2664,
+   "rect": {
+    "x0": 0.2212,
+    "y0": 0.8978,
+    "x1": 0.8235,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "• Functioning as an agent that accesses Hugging Face’s extensive collection of multimodal models while engaging with humans (see Table 9).",
+   "target": "• 作为一个智能体，在与人交互的同时访问 Hugging Face 丰富的多模态模型集合（见表 9）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• Functioning as an agent that accesses Hugging Face’s extensive collection of multimodal models while engaging with humans (see Table 9).",
+     "target": "• 作为一个智能体，在与人交互的同时访问 Hugging Face 丰富的多模态模型集合（见表 9）。",
+     "from": 0,
+     "to": 138,
+     "line_from": 95,
+     "line_to": 96,
+     "rects": [
+      {
+       "x0": 0.2212,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.9117,
+       "x1": 0.5655,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 16,
+  "translated": 7,
+  "cached": 11,
+  "failed": 0,
+  "override": 0,
+  "skipped": 9,
+  "skipped_zh": 0,
+  "sentences": 17,
+  "sentences_translated": 14,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

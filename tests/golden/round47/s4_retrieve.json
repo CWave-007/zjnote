@@ -1,0 +1,1592 @@
+{
+ "count": 24,
+ "digest": "0bd03b3f2d2a56c84165f7bfb384ba94",
+ "items": {
+  "KV cache offload": [
+   {
+    "doc_id": "ml.serving/2609.33385",
+    "kind": "pdf",
+    "page": 14,
+    "score": 10.167638,
+    "source_type": "pdf",
+    "text_sha": "f3f5cc11e3b7"
+   },
+   {
+    "doc_id": "ml.serving/2609.13537",
+    "kind": "pdf",
+    "page": 12,
+    "score": 9.681538,
+    "source_type": "pdf",
+    "text_sha": "4daf5af43bd3"
+   },
+   {
+    "doc_id": "ml.serving/2604.26074",
+    "kind": "pdf",
+    "page": 10,
+    "score": 9.6652,
+    "source_type": "pdf",
+    "text_sha": "36b0d0f65d81"
+   },
+   {
+    "doc_id": "ml.moe/2512.03927",
+    "kind": "pdf",
+    "page": 3,
+    "score": 9.519527,
+    "source_type": "pdf",
+    "text_sha": "284e5b2ef035"
+   },
+   {
+    "doc_id": "ml.serving/2502.05370",
+    "kind": "pdf",
+    "page": 5,
+    "score": 9.410996,
+    "source_type": "pdf",
+    "text_sha": "ed3699610607"
+   },
+   {
+    "doc_id": "ml.moe/2411.01433",
+    "kind": "pdf",
+    "page": 1,
+    "score": 9.278086,
+    "source_type": "pdf",
+    "text_sha": "aa73384db1e5"
+   },
+   {
+    "doc_id": "ml.serving/2609.01338",
+    "kind": "pdf",
+    "page": 11,
+    "score": 9.242707,
+    "source_type": "pdf",
+    "text_sha": "8d39538532c5"
+   },
+   {
+    "doc_id": "ml.serving/2503.09716",
+    "kind": "pdf",
+    "page": 4,
+    "score": 9.206353,
+    "source_type": "pdf",
+    "text_sha": "4646dd6c9fc1"
+   }
+  ],
+  "LLM serving throughput": [
+   {
+    "doc_id": "ml.serving/2408.05499",
+    "kind": "pdf",
+    "page": 9,
+    "score": 10.216268,
+    "source_type": "pdf",
+    "text_sha": "1efb4152b989"
+   },
+   {
+    "doc_id": "ml.serving/2602.23036",
+    "kind": "pdf",
+    "page": 7,
+    "score": 9.686893,
+    "source_type": "pdf",
+    "text_sha": "c0f59d1c3a1a"
+   },
+   {
+    "doc_id": "ml.serving/2511.04791",
+    "kind": "pdf",
+    "page": 8,
+    "score": 9.163316,
+    "source_type": "pdf",
+    "text_sha": "c3703a5082fa"
+   },
+   {
+    "doc_id": "ml.serving/2403.02310",
+    "kind": "pdf",
+    "page": 1,
+    "score": 9.16033,
+    "source_type": "pdf",
+    "text_sha": "ae3780bf82f1"
+   },
+   {
+    "doc_id": "machine_learning/2310.19102",
+    "kind": "pdf",
+    "page": 1,
+    "score": 8.993597,
+    "source_type": "pdf",
+    "text_sha": "45aae21b4f56"
+   },
+   {
+    "doc_id": "ml.serving/2309.06180",
+    "kind": "pdf",
+    "page": 1,
+    "score": 8.788549,
+    "source_type": "pdf",
+    "text_sha": "c84002b9f911"
+   },
+   {
+    "doc_id": "ml.serving/17-efficient-memory-management-for-large-language-model-serving-with-pagedattention",
+    "kind": "pdf",
+    "page": 1,
+    "score": 8.788549,
+    "source_type": "pdf",
+    "text_sha": "c84002b9f911"
+   },
+   {
+    "doc_id": "ml.serving/efficient-memory-management-for-large-language-model-serving-withpagedattention",
+    "kind": "pdf",
+    "page": 1,
+    "score": 8.788549,
+    "source_type": "pdf",
+    "text_sha": "c84002b9f911"
+   }
+  ],
+  "MoE load balancing": [
+   {
+    "doc_id": "ml.moe/2608.07964",
+    "kind": "pdf",
+    "page": 9,
+    "score": 10.752379,
+    "source_type": "pdf",
+    "text_sha": "882b5f7c82dc"
+   },
+   {
+    "doc_id": "machine_learning/2609.35481",
+    "kind": "pdf",
+    "page": 1,
+    "score": 10.651516,
+    "source_type": "pdf",
+    "text_sha": "96d455f90c9a"
+   },
+   {
+    "doc_id": "ml.moe/2604.00801",
+    "kind": "pdf",
+    "page": 4,
+    "score": 10.559918,
+    "source_type": "pdf",
+    "text_sha": "4d1e14682cd2"
+   },
+   {
+    "doc_id": "ml.moe/2606.04101",
+    "kind": "pdf",
+    "page": 13,
+    "score": 10.45517,
+    "source_type": "pdf",
+    "text_sha": "6a38b44f2e97"
+   },
+   {
+    "doc_id": "ml.moe/2411.10003",
+    "kind": "pdf",
+    "page": 12,
+    "score": 10.425971,
+    "source_type": "pdf",
+    "text_sha": "af2a616aa63d"
+   },
+   {
+    "doc_id": "ml.moe/2610.07207",
+    "kind": "pdf",
+    "page": 19,
+    "score": 10.362569,
+    "source_type": "pdf",
+    "text_sha": "258e1e6c469d"
+   },
+   {
+    "doc_id": "machine_learning/2605.06206",
+    "kind": "pdf",
+    "page": 21,
+    "score": 10.184371,
+    "source_type": "pdf",
+    "text_sha": "639a94b31dae"
+   },
+   {
+    "doc_id": "ml.attention/2609.14507",
+    "kind": "pdf",
+    "page": 11,
+    "score": 10.059226,
+    "source_type": "pdf",
+    "text_sha": "b1205dae33ad"
+   }
+  ],
+  "RDMA congestion control": [
+   {
+    "doc_id": "unclassified/2611.07559",
+    "kind": "pdf",
+    "page": 28,
+    "score": 18.507361,
+    "source_type": "pdf",
+    "text_sha": "97855f94f543"
+   },
+   {
+    "doc_id": "net.dc-network/2407.09808",
+    "kind": "pdf",
+    "page": 3,
+    "score": 16.935583,
+    "source_type": "pdf",
+    "text_sha": "62ce0e0843f2"
+   },
+   {
+    "doc_id": "net.dc-network/2610.12815",
+    "kind": "pdf",
+    "page": 11,
+    "score": 16.190746,
+    "source_type": "pdf",
+    "text_sha": "9ff73b5402db"
+   },
+   {
+    "doc_id": "net.dc-network/2609.37828",
+    "kind": "pdf",
+    "page": 13,
+    "score": 16.125271,
+    "source_type": "pdf",
+    "text_sha": "1e80aac2d2dc"
+   },
+   {
+    "doc_id": "net.dc-network/2610.13130",
+    "kind": "pdf",
+    "page": 12,
+    "score": 15.9792,
+    "source_type": "pdf",
+    "text_sha": "26fac166bfd2"
+   },
+   {
+    "doc_id": "net.collective/2504.17307",
+    "kind": "pdf",
+    "page": 8,
+    "score": 14.682834,
+    "source_type": "pdf",
+    "text_sha": "5bcd90f61ce8"
+   },
+   {
+    "doc_id": "net.collective/2609.04417",
+    "kind": "pdf",
+    "page": 11,
+    "score": 13.976647,
+    "source_type": "pdf",
+    "text_sha": "d36c7f06f08a"
+   },
+   {
+    "doc_id": "ml.efficiency/2512.19849",
+    "kind": "pdf",
+    "page": 4,
+    "score": 13.572707,
+    "source_type": "pdf",
+    "text_sha": "8bc45ee2ded7"
+   }
+  ],
+  "all-to-all collective communication": [
+   {
+    "doc_id": "ml.efficiency/2611.05104",
+    "kind": "pdf",
+    "page": 6,
+    "score": 12.18746,
+    "source_type": "pdf",
+    "text_sha": "3fd5c434f413"
+   },
+   {
+    "doc_id": "ml.efficiency/2608.28511",
+    "kind": "pdf",
+    "page": 1,
+    "score": 11.872374,
+    "source_type": "pdf",
+    "text_sha": "898ced220214"
+   },
+   {
+    "doc_id": "ml.training/2504.03871",
+    "kind": "pdf",
+    "page": 11,
+    "score": 11.493384,
+    "source_type": "pdf",
+    "text_sha": "2b603d6543fc"
+   },
+   {
+    "doc_id": "ml.training/2610.09372",
+    "kind": "pdf",
+    "page": 1,
+    "score": 11.425572,
+    "source_type": "pdf",
+    "text_sha": "cad9fc53e955"
+   },
+   {
+    "doc_id": "ml.efficiency/ernie-4-5-technical-report",
+    "kind": "pdf",
+    "page": 23,
+    "score": 11.299583,
+    "source_type": "pdf",
+    "text_sha": "2e56adfbe4d3"
+   },
+   {
+    "doc_id": "ml.training/2607.01844",
+    "kind": "pdf",
+    "page": 7,
+    "score": 11.280189,
+    "source_type": "pdf",
+    "text_sha": "93f76e96a6f7"
+   },
+   {
+    "doc_id": "ml.serving/2611.04032",
+    "kind": "pdf",
+    "page": 33,
+    "score": 11.206811,
+    "source_type": "pdf",
+    "text_sha": "fd80b1a45ca4"
+   },
+   {
+    "doc_id": "ml.efficiency/astra-sim2-0",
+    "kind": "pdf",
+    "page": 3,
+    "score": 11.176213,
+    "source_type": "pdf",
+    "text_sha": "fb8465c0d5f3"
+   }
+  ],
+  "benchmark latency tail": [
+   {
+    "doc_id": "machine_learning/2610.09778",
+    "kind": "pdf",
+    "page": 2,
+    "score": 10.654386,
+    "source_type": "pdf",
+    "text_sha": "c4d57fdd5605"
+   },
+   {
+    "doc_id": "ml.serving/2609.18112",
+    "kind": "pdf",
+    "page": 12,
+    "score": 9.571215,
+    "source_type": "pdf",
+    "text_sha": "df65fa0740b5"
+   },
+   {
+    "doc_id": "ml.agent/2609.29808",
+    "kind": "pdf",
+    "page": 15,
+    "score": 9.485907,
+    "source_type": "pdf",
+    "text_sha": "99fee5627599"
+   },
+   {
+    "doc_id": "ml.serving/2606.28565",
+    "kind": "pdf",
+    "page": 1,
+    "score": 8.725499,
+    "source_type": "pdf",
+    "text_sha": "d9f77f63d280"
+   },
+   {
+    "doc_id": "optics.transmission/2609.38235",
+    "kind": "pdf",
+    "page": 2,
+    "score": 8.704625,
+    "source_type": "pdf",
+    "text_sha": "21d69daaeeb5"
+   },
+   {
+    "doc_id": "ml.training/2407.21783",
+    "kind": "pdf",
+    "page": 34,
+    "score": 8.594433,
+    "source_type": "pdf",
+    "text_sha": "7eaef99c1c52"
+   },
+   {
+    "doc_id": "optics.transmission/2610.02235",
+    "kind": "pdf",
+    "page": 10,
+    "score": 8.56226,
+    "source_type": "pdf",
+    "text_sha": "4d50e9d8bbdc"
+   },
+   {
+    "doc_id": "ml.efficiency/2609.14117",
+    "kind": "pdf",
+    "page": 2,
+    "score": 8.554033,
+    "source_type": "pdf",
+    "text_sha": "d45e83946669"
+   }
+  ],
+  "co-packaged optics": [
+   {
+    "doc_id": "optics.cpo/2303.01744",
+    "kind": "pdf",
+    "page": 1,
+    "score": 18.231434,
+    "source_type": "pdf",
+    "text_sha": "5ef74d21eba2"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/th3c.2",
+    "kind": "pdf",
+    "page": 3,
+    "score": 17.104694,
+    "source_type": "pdf",
+    "text_sha": "0aad50ebd6da"
+   },
+   {
+    "doc_id": "optics.cpo/th1d.3",
+    "kind": "pdf",
+    "page": 3,
+    "score": 15.761848,
+    "source_type": "pdf",
+    "text_sha": "e54ef32176d8"
+   },
+   {
+    "doc_id": "optics.cpo/th2a.13",
+    "kind": "pdf",
+    "page": 1,
+    "score": 15.737435,
+    "source_type": "pdf",
+    "text_sha": "55f5936671a8"
+   },
+   {
+    "doc_id": "optics.cpo/unknown-unknown-upn512-v1-0",
+    "kind": "pdf",
+    "page": 15,
+    "score": 15.284764,
+    "source_type": "pdf",
+    "text_sha": "2cdc12750efe"
+   },
+   {
+    "doc_id": "optics.cpo/w1b.5",
+    "kind": "pdf",
+    "page": 3,
+    "score": 13.767249,
+    "source_type": "pdf",
+    "text_sha": "dc4f0c45c380"
+   },
+   {
+    "doc_id": "optics.cpo/w3e.1",
+    "kind": "pdf",
+    "page": 1,
+    "score": 13.559952,
+    "source_type": "pdf",
+    "text_sha": "2e41c9824f1d"
+   },
+   {
+    "doc_id": "optics.cpo/2412.06570",
+    "kind": "pdf",
+    "page": 1,
+    "score": 13.443428,
+    "source_type": "pdf",
+    "text_sha": "2b94019cbfdd"
+   }
+  ],
+  "diffusion model sampling": [
+   {
+    "doc_id": "optics.switching/m3a.6",
+    "kind": "pdf",
+    "page": 1,
+    "score": 13.788308,
+    "source_type": "pdf",
+    "text_sha": "1eac6596dd1b"
+   },
+   {
+    "doc_id": "ee.power-devices/2612.13490",
+    "kind": "pdf",
+    "page": 2,
+    "score": 13.382842,
+    "source_type": "pdf",
+    "text_sha": "124eea864695"
+   },
+   {
+    "doc_id": "unclassified/2612.13634",
+    "kind": "pdf",
+    "page": 27,
+    "score": 12.49566,
+    "source_type": "pdf",
+    "text_sha": "4ecce2f8cf58"
+   },
+   {
+    "doc_id": "ml.efficiency/2507.18192",
+    "kind": "pdf",
+    "page": 4,
+    "score": 12.138991,
+    "source_type": "pdf",
+    "text_sha": "dd5bed44148b"
+   },
+   {
+    "doc_id": "ml.serving/2612.13291",
+    "kind": "pdf",
+    "page": 4,
+    "score": 11.17348,
+    "source_type": "pdf",
+    "text_sha": "fe8855a63fa5"
+   },
+   {
+    "doc_id": "ml.efficiency/2610.00311",
+    "kind": "pdf",
+    "page": 2,
+    "score": 11.020376,
+    "source_type": "pdf",
+    "text_sha": "9b39e4936bf6"
+   },
+   {
+    "doc_id": "ml.training/2610.10411",
+    "kind": "pdf",
+    "page": 15,
+    "score": 11.005878,
+    "source_type": "pdf",
+    "text_sha": "134eaef8e1ff"
+   },
+   {
+    "doc_id": "machine_learning/s41586-024-08252-9",
+    "kind": "pdf",
+    "page": 12,
+    "score": 10.775728,
+    "source_type": "pdf",
+    "text_sha": "ce02a2d2f1ca"
+   }
+  ],
+  "disaggregated prefill decode": [
+   {
+    "doc_id": "machine_learning/2609.26763",
+    "kind": "pdf",
+    "page": 1,
+    "score": 14.969728,
+    "source_type": "pdf",
+    "text_sha": "eb202d3418f1"
+   },
+   {
+    "doc_id": "ml.efficiency/2609.24639",
+    "kind": "pdf",
+    "page": 2,
+    "score": 14.542888,
+    "source_type": "pdf",
+    "text_sha": "e3af1fb20964"
+   },
+   {
+    "doc_id": "ml.efficiency/2410.12247",
+    "kind": "pdf",
+    "page": 3,
+    "score": 14.307706,
+    "source_type": "pdf",
+    "text_sha": "c429fa7af878"
+   },
+   {
+    "doc_id": "machine_learning/2609.27085",
+    "kind": "pdf",
+    "page": 7,
+    "score": 14.273413,
+    "source_type": "pdf",
+    "text_sha": "bd12ecdf6a84"
+   },
+   {
+    "doc_id": "ml.serving/2511.04791",
+    "kind": "pdf",
+    "page": 4,
+    "score": 14.113615,
+    "source_type": "pdf",
+    "text_sha": "d69ba8b7e0ee"
+   },
+   {
+    "doc_id": "ml.serving/2609.11133",
+    "kind": "pdf",
+    "page": 24,
+    "score": 13.988235,
+    "source_type": "pdf",
+    "text_sha": "b32db4d03623"
+   },
+   {
+    "doc_id": "ml.serving/2609.35263",
+    "kind": "pdf",
+    "page": 4,
+    "score": 13.532744,
+    "source_type": "pdf",
+    "text_sha": "b2dacb6b4d12"
+   },
+   {
+    "doc_id": "ml.serving/serving-large-language-models-on-huawei-cloudmatrix384",
+    "kind": "pdf",
+    "page": 32,
+    "score": 13.5052,
+    "source_type": "pdf",
+    "text_sha": "d91a2e3ba71c"
+   }
+  ],
+  "flash attention": [
+   {
+    "doc_id": "ml.attention/2407.08608",
+    "kind": "pdf",
+    "page": 9,
+    "score": 10.68262,
+    "source_type": "pdf",
+    "text_sha": "c612ece1bd31"
+   },
+   {
+    "doc_id": "ml.serving/2501.01005",
+    "kind": "pdf",
+    "page": 9,
+    "score": 10.636991,
+    "source_type": "pdf",
+    "text_sha": "7024a159f8bb"
+   },
+   {
+    "doc_id": "ml.attention/2205.14135",
+    "kind": "pdf",
+    "page": 10,
+    "score": 10.601484,
+    "source_type": "pdf",
+    "text_sha": "c8def65b5dd1"
+   },
+   {
+    "doc_id": "ml.attention/2611.04401",
+    "kind": "pdf",
+    "page": 10,
+    "score": 10.160568,
+    "source_type": "pdf",
+    "text_sha": "073ca2b2e3b5"
+   },
+   {
+    "doc_id": "ml.attention/2603.05451",
+    "kind": "pdf",
+    "page": 14,
+    "score": 9.868218,
+    "source_type": "pdf",
+    "text_sha": "7e94bf10ef50"
+   },
+   {
+    "doc_id": "ml.hardware/2609.15311",
+    "kind": "pdf",
+    "page": 11,
+    "score": 9.807736,
+    "source_type": "pdf",
+    "text_sha": "7431cd8262e3"
+   },
+   {
+    "doc_id": "ml.attention/2609.33410",
+    "kind": "pdf",
+    "page": 10,
+    "score": 9.645762,
+    "source_type": "pdf",
+    "text_sha": "e8f76d354793"
+   },
+   {
+    "doc_id": "ml.hardware/2604.23466",
+    "kind": "pdf",
+    "page": 6,
+    "score": 9.435373,
+    "source_type": "pdf",
+    "text_sha": "1e367ff79cb9"
+   }
+  ],
+  "graph neural network": [
+   {
+    "doc_id": "ml.training/2610.15730",
+    "kind": "pdf",
+    "page": 13,
+    "score": 11.58841,
+    "source_type": "pdf",
+    "text_sha": "1f5ecf5bf65d"
+   },
+   {
+    "doc_id": "ic.general/intelligent-computing-the-latest-advances-challenges-and-fut-3570e5",
+    "kind": "pdf",
+    "page": 11,
+    "score": 11.574733,
+    "source_type": "pdf",
+    "text_sha": "8c0d987911d4"
+   },
+   {
+    "doc_id": "unclassified/2612.13395",
+    "kind": "pdf",
+    "page": 6,
+    "score": 11.272039,
+    "source_type": "pdf",
+    "text_sha": "cf6bf0e04cd6"
+   },
+   {
+    "doc_id": "ml.efficiency/2609.36752",
+    "kind": "pdf",
+    "page": 6,
+    "score": 10.711851,
+    "source_type": "pdf",
+    "text_sha": "4c2b1ca2f709"
+   },
+   {
+    "doc_id": "ml.efficiency/2609.24802",
+    "kind": "pdf",
+    "page": 30,
+    "score": 10.60887,
+    "source_type": "pdf",
+    "text_sha": "e6b087e16377"
+   },
+   {
+    "doc_id": "ml.hardware/1802.04799",
+    "kind": "pdf",
+    "page": 3,
+    "score": 10.05904,
+    "source_type": "pdf",
+    "text_sha": "188f08f7a405"
+   },
+   {
+    "doc_id": "ml.multimodal/2501.07451",
+    "kind": "pdf",
+    "page": 1,
+    "score": 9.771235,
+    "source_type": "pdf",
+    "text_sha": "c632d6c16602"
+   },
+   {
+    "doc_id": "machine_learning/applsci-16-00972-v2",
+    "kind": "pdf",
+    "page": 18,
+    "score": 9.730782,
+    "source_type": "pdf",
+    "text_sha": "aaab326cc75e"
+   }
+  ],
+  "inference batching": [
+   {
+    "doc_id": "ml.serving/2503.09716",
+    "kind": "pdf",
+    "page": 1,
+    "score": 10.833893,
+    "source_type": "pdf",
+    "text_sha": "76ec0a370099"
+   },
+   {
+    "doc_id": "ml.training/2407.21783",
+    "kind": "pdf",
+    "page": 52,
+    "score": 10.480974,
+    "source_type": "pdf",
+    "text_sha": "944f42fbdc20"
+   },
+   {
+    "doc_id": "ml.serving/2403.02310",
+    "kind": "pdf",
+    "page": 2,
+    "score": 9.881905,
+    "source_type": "pdf",
+    "text_sha": "d14ca9502d9a"
+   },
+   {
+    "doc_id": "ml.serving/2408.05499",
+    "kind": "pdf",
+    "page": 3,
+    "score": 9.557572,
+    "source_type": "pdf",
+    "text_sha": "4e9c0f700753"
+   },
+   {
+    "doc_id": "ml.serving/2311.18677",
+    "kind": "pdf",
+    "page": 2,
+    "score": 9.501999,
+    "source_type": "pdf",
+    "text_sha": "6aca72d0a169"
+   },
+   {
+    "doc_id": "ml.serving/2609.20957",
+    "kind": "pdf",
+    "page": 2,
+    "score": 9.453003,
+    "source_type": "pdf",
+    "text_sha": "fd16b4c887de"
+   },
+   {
+    "doc_id": "ml.serving/2402.16363",
+    "kind": "pdf",
+    "page": 22,
+    "score": 9.296295,
+    "source_type": "pdf",
+    "text_sha": "e2452599c1d1"
+   },
+   {
+    "doc_id": "ml.efficiency/2312.03863",
+    "kind": "pdf",
+    "page": 33,
+    "score": 9.170389,
+    "source_type": "pdf",
+    "text_sha": "31767b99548f"
+   }
+  ],
+  "mixture of experts routing": [
+   {
+    "doc_id": "ml.moe/2508.12801",
+    "kind": "pdf",
+    "page": 1,
+    "score": 11.895788,
+    "source_type": "pdf",
+    "text_sha": "64194773f280"
+   },
+   {
+    "doc_id": "ml.moe/2604.00421",
+    "kind": "pdf",
+    "page": 2,
+    "score": 11.831345,
+    "source_type": "pdf",
+    "text_sha": "b18481947eed"
+   },
+   {
+    "doc_id": "ml.moe/2608.08650",
+    "kind": "pdf",
+    "page": 1,
+    "score": 11.74674,
+    "source_type": "pdf",
+    "text_sha": "4b124f601214"
+   },
+   {
+    "doc_id": "ml.moe/2612.13265",
+    "kind": "pdf",
+    "page": 20,
+    "score": 11.6505,
+    "source_type": "pdf",
+    "text_sha": "daf1cc1322d7"
+   },
+   {
+    "doc_id": "ml.training/2505.14864",
+    "kind": "pdf",
+    "page": 13,
+    "score": 11.627994,
+    "source_type": "pdf",
+    "text_sha": "f907673b1c1a"
+   },
+   {
+    "doc_id": "ml.training/2601.17111",
+    "kind": "pdf",
+    "page": 1,
+    "score": 11.397301,
+    "source_type": "pdf",
+    "text_sha": "482331fddaf3"
+   },
+   {
+    "doc_id": "ml.moe/2604.00801",
+    "kind": "pdf",
+    "page": 1,
+    "score": 11.237197,
+    "source_type": "pdf",
+    "text_sha": "8507ae5e5627"
+   },
+   {
+    "doc_id": "ml.moe/2610.07207",
+    "kind": "pdf",
+    "page": 1,
+    "score": 11.139147,
+    "source_type": "pdf",
+    "text_sha": "b356a2769c23"
+   }
+  ],
+  "optical interconnect 1.6T": [
+   {
+    "doc_id": "optics.silicon-photonics/th4a.7",
+    "kind": "pdf",
+    "page": 1,
+    "score": 13.051658,
+    "source_type": "pdf",
+    "text_sha": "c8e3117afae1"
+   },
+   {
+    "doc_id": "optics.transmission/th1c.2",
+    "kind": "pdf",
+    "page": 3,
+    "score": 12.791558,
+    "source_type": "pdf",
+    "text_sha": "795ef24e14ca"
+   },
+   {
+    "doc_id": "optics.coherent/m3b.7",
+    "kind": "pdf",
+    "page": 1,
+    "score": 12.615777,
+    "source_type": "pdf",
+    "text_sha": "e9c373660bf7"
+   },
+   {
+    "doc_id": "optics.transmission/m3b.5",
+    "kind": "pdf",
+    "page": 1,
+    "score": 12.129523,
+    "source_type": "pdf",
+    "text_sha": "cabe997d0eeb"
+   },
+   {
+    "doc_id": "optics.cpo/th1g.4",
+    "kind": "pdf",
+    "page": 3,
+    "score": 11.715697,
+    "source_type": "pdf",
+    "text_sha": "987715ffbdea"
+   },
+   {
+    "doc_id": "optics.transmission/th2a.44",
+    "kind": "pdf",
+    "page": 1,
+    "score": 10.943626,
+    "source_type": "pdf",
+    "text_sha": "c7240930ddf4"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/tu3j.1",
+    "kind": "pdf",
+    "page": 3,
+    "score": 10.589563,
+    "source_type": "pdf",
+    "text_sha": "85fb9c4b1b73"
+   },
+   {
+    "doc_id": "optics.cpo/tu2a.1",
+    "kind": "pdf",
+    "page": 3,
+    "score": 10.472951,
+    "source_type": "pdf",
+    "text_sha": "258e45287d6d"
+   }
+  ],
+  "paged attention kv cache": [
+   {
+    "doc_id": "ml.serving/2309.06180",
+    "kind": "pdf",
+    "page": 5,
+    "score": 15.450349,
+    "source_type": "pdf",
+    "text_sha": "355235fd4adb"
+   },
+   {
+    "doc_id": "ml.serving/17-efficient-memory-management-for-large-language-model-serving-with-pagedattention",
+    "kind": "pdf",
+    "page": 5,
+    "score": 15.450349,
+    "source_type": "pdf",
+    "text_sha": "355235fd4adb"
+   },
+   {
+    "doc_id": "ml.serving/efficient-memory-management-for-large-language-model-serving-withpagedattention",
+    "kind": "pdf",
+    "page": 5,
+    "score": 15.450349,
+    "source_type": "pdf",
+    "text_sha": "355235fd4adb"
+   },
+   {
+    "doc_id": "ml.efficiency/2404.14294",
+    "kind": "pdf",
+    "page": 25,
+    "score": 15.300048,
+    "source_type": "pdf",
+    "text_sha": "5cc5f94da7c1"
+   },
+   {
+    "doc_id": "machine_learning/2411.11217",
+    "kind": "pdf",
+    "page": 7,
+    "score": 14.65121,
+    "source_type": "pdf",
+    "text_sha": "6459ff5e4890"
+   },
+   {
+    "doc_id": "ml.serving/2611.07149",
+    "kind": "pdf",
+    "page": 3,
+    "score": 12.848489,
+    "source_type": "pdf",
+    "text_sha": "de712de037ed"
+   },
+   {
+    "doc_id": "ml.serving/2609.33762",
+    "kind": "pdf",
+    "page": 9,
+    "score": 12.664394,
+    "source_type": "pdf",
+    "text_sha": "b4773dafcbba"
+   },
+   {
+    "doc_id": "ml.serving/2610.19405",
+    "kind": "pdf",
+    "page": 2,
+    "score": 12.662403,
+    "source_type": "pdf",
+    "text_sha": "a090ba74534d"
+   }
+  ],
+  "photonic integrated circuit": [
+   {
+    "doc_id": "optics.silicon-photonics/th3d.6",
+    "kind": "pdf",
+    "page": 3,
+    "score": 17.738229,
+    "source_type": "pdf",
+    "text_sha": "de338648a89d"
+   },
+   {
+    "doc_id": "ml.hardware/th3h.5",
+    "kind": "pdf",
+    "page": 1,
+    "score": 17.694358,
+    "source_type": "pdf",
+    "text_sha": "98f58cb93072"
+   },
+   {
+    "doc_id": "optics.transmission/w2a.3",
+    "kind": "pdf",
+    "page": 1,
+    "score": 17.357494,
+    "source_type": "pdf",
+    "text_sha": "b00eeb484756"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/th2a.5",
+    "kind": "pdf",
+    "page": 3,
+    "score": 16.594315,
+    "source_type": "pdf",
+    "text_sha": "6bb20ff89d43"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/dfm-aware-characterization-of-curvilinear-photonic-layouts-f-03e119",
+    "kind": "pdf",
+    "page": 3,
+    "score": 16.594315,
+    "source_type": "pdf",
+    "text_sha": "6bb20ff89d43"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/w2a.2",
+    "kind": "pdf",
+    "page": 3,
+    "score": 16.500571,
+    "source_type": "pdf",
+    "text_sha": "7428e6c950c8"
+   },
+   {
+    "doc_id": "photonics/th2a.60",
+    "kind": "pdf",
+    "page": 3,
+    "score": 16.412402,
+    "source_type": "pdf",
+    "text_sha": "5b88c0a86365"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/m4d.3",
+    "kind": "pdf",
+    "page": 3,
+    "score": 16.354154,
+    "source_type": "pdf",
+    "text_sha": "88a2202f3a01"
+   }
+  ],
+  "pipeline parallelism bubble": [
+   {
+    "doc_id": "ml.training/2505.14864",
+    "kind": "pdf",
+    "page": 2,
+    "score": 16.254539,
+    "source_type": "pdf",
+    "text_sha": "0cf38c3dcf09"
+   },
+   {
+    "doc_id": "ml.training/12-efficient-large-scale-language-model-training-on-gpu-clusters-using-megatron-lm",
+    "kind": "pdf",
+    "page": 5,
+    "score": 16.14243,
+    "source_type": "pdf",
+    "text_sha": "b4bb4008808a"
+   },
+   {
+    "doc_id": "ml.training/2510.27257",
+    "kind": "pdf",
+    "page": 1,
+    "score": 15.833934,
+    "source_type": "pdf",
+    "text_sha": "39bae479fcea"
+   },
+   {
+    "doc_id": "ml.training/2310.12670",
+    "kind": "pdf",
+    "page": 5,
+    "score": 15.743646,
+    "source_type": "pdf",
+    "text_sha": "096dee1e8cd5"
+   },
+   {
+    "doc_id": "ml.serving/2610.05305",
+    "kind": "pdf",
+    "page": 6,
+    "score": 15.553023,
+    "source_type": "pdf",
+    "text_sha": "a6d14c54f506"
+   },
+   {
+    "doc_id": "ml.training/efficient-large-scale-language-model-training-on-gpu-clusters-using-megatron-lm",
+    "kind": "pdf",
+    "page": 2,
+    "score": 15.497422,
+    "source_type": "pdf",
+    "text_sha": "8885216ab167"
+   },
+   {
+    "doc_id": "ml.serving/2403.02310",
+    "kind": "pdf",
+    "page": 7,
+    "score": 15.321056,
+    "source_type": "pdf",
+    "text_sha": "93225299320b"
+   },
+   {
+    "doc_id": "ml.training/2406.18485",
+    "kind": "pdf",
+    "page": 2,
+    "score": 15.172199,
+    "source_type": "pdf",
+    "text_sha": "3349cd8da879"
+   }
+  ],
+  "prefix caching": [
+   {
+    "doc_id": "ml.serving/2609.33762",
+    "kind": "pdf",
+    "page": 22,
+    "score": 13.300422,
+    "source_type": "pdf",
+    "text_sha": "f55413bff905"
+   },
+   {
+    "doc_id": "ml.serving/2609.33477",
+    "kind": "pdf",
+    "page": 2,
+    "score": 12.728222,
+    "source_type": "pdf",
+    "text_sha": "0b60bea98726"
+   },
+   {
+    "doc_id": "ml.serving/2602.23036",
+    "kind": "pdf",
+    "page": 6,
+    "score": 12.644113,
+    "source_type": "pdf",
+    "text_sha": "21f840cdf006"
+   },
+   {
+    "doc_id": "ml.serving/2609.10790",
+    "kind": "pdf",
+    "page": 11,
+    "score": 12.315437,
+    "source_type": "pdf",
+    "text_sha": "ca67e44f3dc4"
+   },
+   {
+    "doc_id": "ml.serving/2609.04748",
+    "kind": "pdf",
+    "page": 4,
+    "score": 11.493704,
+    "source_type": "pdf",
+    "text_sha": "d094d32d509f"
+   },
+   {
+    "doc_id": "ml.serving/2609.35263",
+    "kind": "pdf",
+    "page": 4,
+    "score": 11.493409,
+    "source_type": "pdf",
+    "text_sha": "b9ef2241548a"
+   },
+   {
+    "doc_id": "ml.serving/2610.13325",
+    "kind": "pdf",
+    "page": 23,
+    "score": 11.217229,
+    "source_type": "pdf",
+    "text_sha": "8f4c24b5f79a"
+   },
+   {
+    "doc_id": "ml.serving/2609.19657",
+    "kind": "pdf",
+    "page": 2,
+    "score": 11.166805,
+    "source_type": "pdf",
+    "text_sha": "6649a8d86d8c"
+   }
+  ],
+  "quantization int8 fp8": [
+   {
+    "doc_id": "ml.efficiency/ernie-4-5-technical-report",
+    "kind": "pdf",
+    "page": 32,
+    "score": 20.275578,
+    "source_type": "pdf",
+    "text_sha": "3befd1d90db4"
+   },
+   {
+    "doc_id": "ml.compression/2309.14592",
+    "kind": "pdf",
+    "page": 14,
+    "score": 18.950342,
+    "source_type": "pdf",
+    "text_sha": "205e313ff129"
+   },
+   {
+    "doc_id": "ml.agent/2612.13627",
+    "kind": "pdf",
+    "page": 21,
+    "score": 18.522959,
+    "source_type": "pdf",
+    "text_sha": "a67d0df8973c"
+   },
+   {
+    "doc_id": "ml.training/2610.14277",
+    "kind": "pdf",
+    "page": 3,
+    "score": 18.158754,
+    "source_type": "pdf",
+    "text_sha": "144fe0b25b7e"
+   },
+   {
+    "doc_id": "machine_learning/2310.19102",
+    "kind": "pdf",
+    "page": 5,
+    "score": 17.347666,
+    "source_type": "pdf",
+    "text_sha": "83655e3e26e8"
+   },
+   {
+    "doc_id": "ml.serving/2402.16363",
+    "kind": "pdf",
+    "page": 9,
+    "score": 16.42556,
+    "source_type": "pdf",
+    "text_sha": "ae3d74cf680f"
+   },
+   {
+    "doc_id": "ml.efficiency/2404.14294",
+    "kind": "pdf",
+    "page": 13,
+    "score": 16.206583,
+    "source_type": "pdf",
+    "text_sha": "6c30ac3f6c85"
+   },
+   {
+    "doc_id": "ml.attention/2603.05451",
+    "kind": "pdf",
+    "page": 2,
+    "score": 15.472155,
+    "source_type": "pdf",
+    "text_sha": "bdc252e36c39"
+   }
+  ],
+  "reinforcement learning from human feedback": [
+   {
+    "doc_id": "ml.agent/2309.16609",
+    "kind": "pdf",
+    "page": 23,
+    "score": 20.133031,
+    "source_type": "pdf",
+    "text_sha": "7c1257e2ba3c"
+   },
+   {
+    "doc_id": "ml.serving/2401.10774",
+    "kind": "pdf",
+    "page": 10,
+    "score": 19.288114,
+    "source_type": "pdf",
+    "text_sha": "a2fa313278b5"
+   },
+   {
+    "doc_id": "ml.efficiency/ernie-4-5-technical-report",
+    "kind": "pdf",
+    "page": 51,
+    "score": 18.9257,
+    "source_type": "pdf",
+    "text_sha": "7484da5998c3"
+   },
+   {
+    "doc_id": "unclassified/llmbook-2dffa820-eea170",
+    "kind": "pdf",
+    "page": 370,
+    "score": 18.459414,
+    "source_type": "pdf",
+    "text_sha": "873657cfb2a5"
+   },
+   {
+    "doc_id": "ml.agent/2612.13673",
+    "kind": "pdf",
+    "page": 11,
+    "score": 18.148037,
+    "source_type": "pdf",
+    "text_sha": "412d97adf414"
+   },
+   {
+    "doc_id": "machine_learning/2610.16866",
+    "kind": "pdf",
+    "page": 13,
+    "score": 17.546909,
+    "source_type": "pdf",
+    "text_sha": "896181a607f6"
+   },
+   {
+    "doc_id": "ml.agent/2609.32226",
+    "kind": "pdf",
+    "page": 5,
+    "score": 16.589894,
+    "source_type": "pdf",
+    "text_sha": "371df5f40273"
+   },
+   {
+    "doc_id": "ml.agent/2609.13236",
+    "kind": "pdf",
+    "page": 26,
+    "score": 16.330679,
+    "source_type": "pdf",
+    "text_sha": "450f78c0fb87"
+   }
+  ],
+  "silicon photonics microring": [
+   {
+    "doc_id": "optics.silicon-photonics/m2a.1",
+    "kind": "pdf",
+    "page": 3,
+    "score": 20.892946,
+    "source_type": "pdf",
+    "text_sha": "d5f52131ba1e"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/m2a.4",
+    "kind": "pdf",
+    "page": 3,
+    "score": 20.416916,
+    "source_type": "pdf",
+    "text_sha": "788665c893e3"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/m2a.2",
+    "kind": "pdf",
+    "page": 3,
+    "score": 20.080532,
+    "source_type": "pdf",
+    "text_sha": "5160fdce18ff"
+   },
+   {
+    "doc_id": "photonics/th2a.14",
+    "kind": "pdf",
+    "page": 1,
+    "score": 19.785006,
+    "source_type": "pdf",
+    "text_sha": "8c31e04adb5d"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/m2a.7",
+    "kind": "pdf",
+    "page": 3,
+    "score": 19.51976,
+    "source_type": "pdf",
+    "text_sha": "1e79756a9a32"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/w2a.12",
+    "kind": "pdf",
+    "page": 3,
+    "score": 19.266288,
+    "source_type": "pdf",
+    "text_sha": "1dc797c407d5"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/th2a.11",
+    "kind": "pdf",
+    "page": 3,
+    "score": 18.765791,
+    "source_type": "pdf",
+    "text_sha": "20ed006792c0"
+   },
+   {
+    "doc_id": "optics.silicon-photonics/m4b.3",
+    "kind": "pdf",
+    "page": 1,
+    "score": 16.770836,
+    "source_type": "pdf",
+    "text_sha": "8372915c5a1c"
+   }
+  ],
+  "speculative decoding": [
+   {
+    "doc_id": "ml.efficiency/2404.14294",
+    "kind": "pdf",
+    "page": 34,
+    "score": 13.969904,
+    "source_type": "pdf",
+    "text_sha": "cedb18cf784c"
+   },
+   {
+    "doc_id": "ml.efficiency/2312.03863",
+    "kind": "pdf",
+    "page": 17,
+    "score": 13.500312,
+    "source_type": "pdf",
+    "text_sha": "e44c0d2a4680"
+   },
+   {
+    "doc_id": "machine_learning/2609.14643",
+    "kind": "pdf",
+    "page": 3,
+    "score": 13.346623,
+    "source_type": "pdf",
+    "text_sha": "ff159a51e77c"
+   },
+   {
+    "doc_id": "ml.training/2610.10411",
+    "kind": "pdf",
+    "page": 5,
+    "score": 13.311453,
+    "source_type": "pdf",
+    "text_sha": "c78630e864c8"
+   },
+   {
+    "doc_id": "ml.serving/2401.10774",
+    "kind": "pdf",
+    "page": 14,
+    "score": 13.228986,
+    "source_type": "pdf",
+    "text_sha": "1644d44b89ab"
+   },
+   {
+    "doc_id": "machine_learning/2610.22877",
+    "kind": "pdf",
+    "page": 13,
+    "score": 13.062222,
+    "source_type": "pdf",
+    "text_sha": "1def132fed3c"
+   },
+   {
+    "doc_id": "ml.serving/2609.29364",
+    "kind": "pdf",
+    "page": 12,
+    "score": 12.97078,
+    "source_type": "pdf",
+    "text_sha": "0f9c9beb40d4"
+   },
+   {
+    "doc_id": "ml.serving/2609.33184",
+    "kind": "pdf",
+    "page": 1,
+    "score": 12.75953,
+    "source_type": "pdf",
+    "text_sha": "57143dd3ee2f"
+   }
+  ],
+  "tensor parallelism": [
+   {
+    "doc_id": "ml.training/alpa",
+    "kind": "pdf",
+    "page": 3,
+    "score": 8.883814,
+    "source_type": "pdf",
+    "text_sha": "8609c02b83b9"
+   },
+   {
+    "doc_id": "ml.training/alpa-automating-inter-and-intra-operator-parallelism-for-distributed-deep-learning",
+    "kind": "pdf",
+    "page": 3,
+    "score": 8.883814,
+    "source_type": "pdf",
+    "text_sha": "8609c02b83b9"
+   },
+   {
+    "doc_id": "ml.efficiency/comprehensive-performance-modeling-and-system-design-insights-for-foundation-models",
+    "kind": "pdf",
+    "page": 2,
+    "score": 8.836063,
+    "source_type": "pdf",
+    "text_sha": "314b35b3f4d5"
+   },
+   {
+    "doc_id": "machine_learning/2609.19924",
+    "kind": "pdf",
+    "page": 18,
+    "score": 8.809843,
+    "source_type": "pdf",
+    "text_sha": "ddd2fec53abd"
+   },
+   {
+    "doc_id": "ml.training/12-efficient-large-scale-language-model-training-on-gpu-clusters-using-megatron-lm",
+    "kind": "pdf",
+    "page": 5,
+    "score": 8.762926,
+    "source_type": "pdf",
+    "text_sha": "ff516100c851"
+   },
+   {
+    "doc_id": "ml.agent/2610.17528",
+    "kind": "pdf",
+    "page": 15,
+    "score": 8.636159,
+    "source_type": "pdf",
+    "text_sha": "7965d1583b0b"
+   },
+   {
+    "doc_id": "ml.training/efficient-large-scale-language-model-training-on-gpu-clusters-using-megatron-lm",
+    "kind": "pdf",
+    "page": 10,
+    "score": 8.608989,
+    "source_type": "pdf",
+    "text_sha": "acc57f9fe134"
+   },
+   {
+    "doc_id": "ml.training/2605.05049",
+    "kind": "pdf",
+    "page": 2,
+    "score": 8.579337,
+    "source_type": "pdf",
+    "text_sha": "3c06205daa78"
+   }
+  ],
+  "zzz-不存在-的检索词-qwerty": [
+   {
+    "doc_id": "unclassified/e7-94-b5-e5-8a-a8-e6-b1-bd-e8-bd-a6-e7-94-a8-e6-b0-b8-e7-a3-66a234",
+    "kind": "pdf",
+    "page": 64,
+    "score": 12.472373,
+    "source_type": "pdf",
+    "text_sha": "0484c21f0c81"
+   },
+   {
+    "doc_id": "optics.cpo/unknown-unknown-upn512-v1-0",
+    "kind": "pdf",
+    "page": 19,
+    "score": 10.22146,
+    "source_type": "pdf",
+    "text_sha": "a0e7f8bca852"
+   },
+   {
+    "doc_id": "ml.moe/2608.08650",
+    "kind": "pdf",
+    "page": 27,
+    "score": 9.944888,
+    "source_type": "pdf",
+    "text_sha": "3022a954ff03"
+   },
+   {
+    "doc_id": "unclassified/llmbook-2dffa820-eea170",
+    "kind": "pdf",
+    "page": 36,
+    "score": 7.677468,
+    "source_type": "pdf",
+    "text_sha": "061393345e1a"
+   },
+   {
+    "doc_id": "ml.attention/2609.09208",
+    "kind": "note",
+    "page": 0,
+    "score": 5.06033,
+    "source_type": "note_llm",
+    "text_sha": "654df290783b"
+   },
+   {
+    "doc_id": "optics.free-space/tu3f.1",
+    "kind": "note",
+    "page": 0,
+    "score": 4.795083,
+    "source_type": "note_llm",
+    "text_sha": "77d757fa1fd9"
+   },
+   {
+    "doc_id": "machine_learning/2606.05951",
+    "kind": "note",
+    "page": 0,
+    "score": 4.529972,
+    "source_type": "note_llm",
+    "text_sha": "528a9f34356b"
+   },
+   {
+    "doc_id": "ml.serving/2603.08797",
+    "kind": "note",
+    "page": 0,
+    "score": 4.506142,
+    "source_type": "note_llm",
+    "text_sha": "bcfc109e50a4"
+   }
+  ]
+ },
+ "kind": "S4",
+ "sec": 315.4
+}

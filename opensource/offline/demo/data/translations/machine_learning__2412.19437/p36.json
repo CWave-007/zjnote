@@ -1,0 +1,1222 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 36,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.729,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.729,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 2,
+   "char_start": 0,
+   "char_end": 227,
+   "rect": {
+    "x0": 0.1446,
+    "y0": 0.1047,
+    "x1": 0.881,
+    "y1": 0.1499
+   },
+   "size": 10.9,
+   "source": "• We will continuously iterate on the quantity and quality of our training data, and explore the incorporation of additional training signal sources, aiming to drive data scaling across a more comprehensive range of dimensions.",
+   "target": "• 我们将持续迭代训练数据的数量与质量，并探索引入更多训练信号来源，力求在更全面的维度上推动数据规模化。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• We will continuously iterate on the quantity and quality of our training data, and explore the incorporation of additional training signal sources, aiming to drive data scaling across a more comprehensive range of dimensions.",
+     "target": "• 我们将持续迭代训练数据的数量与质量，并探索引入更多训练信号来源，力求在更全面的维度上推动数据规模化。",
+     "from": 0,
+     "to": 227,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.1047,
+       "x1": 0.881,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.1208,
+       "x1": 0.881,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.1369,
+       "x1": 0.5226,
+       "y1": 0.1499
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 3,
+   "line_to": 5,
+   "char_start": 228,
+   "char_end": 433,
+   "rect": {
+    "x0": 0.1446,
+    "y0": 0.153,
+    "x1": 0.8832,
+    "y1": 0.1981
+   },
+   "size": 10.9,
+   "source": "• We will consistently explore and iterate on the deep thinking capabilities of our models, aiming to enhance their intelligence and problem-solving abilities by expanding their reasoning length and depth.",
+   "target": "• 我们将持续探索并迭代模型的深度思考能力，通过扩展推理长度与深度来提升其智能水平和问题解决能力。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• We will consistently explore and iterate on the deep thinking capabilities of our models, aiming to enhance their intelligence and problem-solving abilities by expanding their reasoning length and depth.",
+     "target": "• 我们将持续探索并迭代模型的深度思考能力，通过扩展推理长度与深度来提升其智能水平和问题解决能力。",
+     "from": 0,
+     "to": 205,
+     "line_from": 3,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.153,
+       "x1": 0.8832,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.1691,
+       "x1": 0.8813,
+       "y1": 0.1821
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.1852,
+       "x1": 0.3929,
+       "y1": 0.1981
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "affiliation",
+   "col": -1,
+   "order": 2,
+   "line_from": 6,
+   "line_to": 10,
+   "char_start": 434,
+   "char_end": 710,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2013,
+    "x1": 0.881,
+    "y1": 0.3057
+   },
+   "size": 10.9,
+   "source": "• We will explore more comprehensive and multi-dimensional model evaluation methods to prevent the tendency towards optimizing a fixed set of benchmarks during research, which may create a misleading impression of the model capabilities and affect our foundational assessment.\nReferences",
+   "target": "• 我们将探索更全面、多维度的模型评估方法，以防止研究中出现针对固定基准测试集进行优化的倾向，这种倾向可能造成对模型能力的误导性印象并影响我们的基础评估。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• We will explore more comprehensive and multi-dimensional model evaluation methods to prevent the tendency towards optimizing a fixed set of benchmarks during research, which may create a misleading impression of the model capabilities and affect our foundational assessment.",
+     "target": "• 我们将探索更全面、多维度的模型评估方法，以防止研究中出现针对固定基准测试集进行优化的倾向，这种倾向可能造成对模型能力的误导性印象并影响我们的基础评估。",
+     "from": 0,
+     "to": 276,
+     "line_from": 6,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.2013,
+       "x1": 0.8809,
+       "y1": 0.2142
+      },
+      {
+       "x0": 0.1643,
+       "y0": 0.2174,
+       "x1": 0.881,
+       "y1": 0.2303
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.2335,
+       "x1": 0.8809,
+       "y1": 0.2464
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.2496,
+       "x1": 0.2601,
+       "y1": 0.2625
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 11,
+   "line_to": 12,
+   "char_start": 722,
+   "char_end": 825,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3206,
+    "x1": 0.8809,
+    "y1": 0.3514
+   },
+   "size": 10.9,
+   "source": "AI@Meta. Llama 3 model card, 2024a. URL https://github.com/meta-llama/llama3/bl ob/main/MODEL_CARD.md .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "AI@Meta.",
+     "target": "AI@Meta.",
+     "from": 0,
+     "to": 8,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3206,
+       "x1": 0.1962,
+       "y1": 0.3353
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Llama 3 model card, 2024a.",
+     "target": "Llama 3 model card, 2024a.",
+     "from": 9,
+     "to": 35,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.2058,
+       "y0": 0.3206,
+       "x1": 0.4566,
+       "y1": 0.3353
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://github.com/meta-llama/llama3/bl ob/main/MODEL_CARD.md .",
+     "target": "URL https://github.com/meta-llama/llama3/bl ob/main/MODEL_CARD.md .",
+     "from": 36,
+     "to": 103,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.4662,
+       "y0": 0.3206,
+       "x1": 0.8809,
+       "y1": 0.3353
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3367,
+       "x1": 0.3641,
+       "y1": 0.3514
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 13,
+   "line_to": 14,
+   "char_start": 826,
+   "char_end": 953,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3633,
+    "x1": 0.881,
+    "y1": 0.3941
+   },
+   "size": 10.9,
+   "source": "AI@Meta. Llama 3.1 model card, 2024b. URL https://github.com/meta-llama/llama-m odels/blob/main/models/llama3_1/MODEL_CARD.md .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 3,
+     "source": "AI@Meta.",
+     "target": "AI@Meta.",
+     "from": 104,
+     "to": 112,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3633,
+       "x1": 0.1962,
+       "y1": 0.3781
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Llama 3.1 model card, 2024b.",
+     "target": "Llama 3.1 model card, 2024b.",
+     "from": 113,
+     "to": 141,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.2058,
+       "y0": 0.3633,
+       "x1": 0.4759,
+       "y1": 0.3781
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://github.com/meta-llama/llama-m odels/blob/main/models/llama3_1/MODEL_CARD.md .",
+     "target": "URL https://github.com/meta-llama/llama-m odels/blob/main/models/llama3_1/MODEL_CARD.md .",
+     "from": 142,
+     "to": 231,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.4855,
+       "y0": 0.3633,
+       "x1": 0.881,
+       "y1": 0.3781
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3794,
+       "x1": 0.6181,
+       "y1": 0.3941
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 15,
+   "line_to": 16,
+   "char_start": 954,
+   "char_end": 1044,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4061,
+    "x1": 0.8809,
+    "y1": 0.4369
+   },
+   "size": 10.9,
+   "source": "Anthropic. Claude 3.5 sonnet, 2024. URL https://www.anthropic.com/news/claude-3 -5-sonnet.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 6,
+     "source": "Anthropic.",
+     "target": "Anthropic.",
+     "from": 232,
+     "to": 242,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4061,
+       "x1": 0.2154,
+       "y1": 0.4208
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Claude 3.5 sonnet, 2024.",
+     "target": "Claude 3.5 sonnet, 2024.",
+     "from": 243,
+     "to": 267,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.2251,
+       "y0": 0.4061,
+       "x1": 0.4566,
+       "y1": 0.4208
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "URL https://www.anthropic.com/news/claude-3 -5-sonnet.",
+     "target": "URL https://www.anthropic.com/news/claude-3 -5-sonnet.",
+     "from": 268,
+     "to": 322,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.4662,
+       "y0": 0.4061,
+       "x1": 0.8809,
+       "y1": 0.4208
+      },
+      {
+       "x0": 0.132,
+       "y0": 0.4222,
+       "x1": 0.2335,
+       "y1": 0.4369
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b6",
+   "role": "reference",
+   "col": -1,
+   "order": 6,
+   "line_from": 17,
+   "line_to": 19,
+   "char_start": 1045,
+   "char_end": 1236,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4506,
+    "x1": 0.8832,
+    "y1": 0.4958
+   },
+   "size": 10.9,
+   "source": "J. Austin, A. Odena, M. Nye, M. Bosma, H. Michalewski, D. Dohan, E. Jiang, C. Cai, M. Terry, Q. Le, et al. Program synthesis with large language models. arXiv preprint arXiv:2108.07732, 2021.",
+   "target": "J. Austin, A. Odena, M. Nye, M. Bosma, H. Michalewski, D. Dohan, E. Jiang, C. Cai, M. Terry, Q. Le, et al. 基于大语言模型的程序合成。\narXiv preprint arXiv:2108.07732, 2021.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "J. Austin, A. Odena, M. Nye, M. Bosma, H. Michalewski, D. Dohan, E. Jiang, C. Cai, M. Terry, Q. Le, et al. Program synthesis with large language models.",
+     "target": "J. Austin, A. Odena, M. Nye, M. Bosma, H. Michalewski, D. Dohan, E. Jiang, C. Cai, M. Terry, Q. Le, et al. 基于大语言模型的程序合成。",
+     "from": 0,
+     "to": 152,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4506,
+       "x1": 0.8832,
+       "y1": 0.4636
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.4667,
+       "x1": 0.6156,
+       "y1": 0.4797
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2108.07732, 2021.",
+     "target": "arXiv preprint arXiv:2108.07732, 2021.",
+     "from": 153,
+     "to": 191,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.6238,
+       "y0": 0.4667,
+       "x1": 0.8832,
+       "y1": 0.4797
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.4828,
+       "x1": 0.1785,
+       "y1": 0.4958
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 20,
+   "line_to": 21,
+   "char_start": 1237,
+   "char_end": 1355,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5095,
+    "x1": 0.8832,
+    "y1": 0.5385
+   },
+   "size": 10.9,
+   "source": "Y. Bai, S. Kadavath, S. Kundu, A. Askell, J. Kernion, A. Jones, A. Chen, A. Goldie, A. Mirhoseini, C. McKinnon, et al.",
+   "target": "Y. Bai, S. Kadavath, S. Kundu, A. Askell, J. Kernion, A. Jones, A. Chen, A. Goldie, A. Mirhoseini, C. McKinnon, et al.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y. Bai, S. Kadavath, S. Kundu, A. Askell, J. Kernion, A. Jones, A. Chen, A. Goldie, A. Mirhoseini, C. McKinnon, et al.",
+     "target": "Y. Bai, S. Kadavath, S. Kundu, A. Askell, J. Kernion, A. Jones, A. Chen, A. Goldie, A. Mirhoseini, C. McKinnon, et al.",
+     "from": 0,
+     "to": 118,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5095,
+       "x1": 0.8832,
+       "y1": 0.5224
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5255,
+       "x1": 0.3032,
+       "y1": 0.5385
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 22,
+   "line_to": 22,
+   "char_start": 1356,
+   "char_end": 1405,
+   "rect": {
+    "x0": 0.3169,
+    "y0": 0.5255,
+    "x1": 0.7492,
+    "y1": 0.5385
+   },
+   "size": 10.9,
+   "source": "Constitutional AI: Harmlessness from AI feedback.",
+   "target": "宪法AI：从AI反馈中获得无害性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Constitutional AI: Harmlessness from AI feedback.",
+     "target": "宪法AI：从AI反馈中获得无害性。",
+     "from": 0,
+     "to": 49,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.3169,
+       "y0": 0.5255,
+       "x1": 0.7492,
+       "y1": 0.5385
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 23,
+   "line_to": 24,
+   "char_start": 1406,
+   "char_end": 1444,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.5255,
+    "x1": 0.881,
+    "y1": 0.5546
+   },
+   "size": 10.9,
+   "source": "arXiv preprint arXiv:2212.08073, 2022.",
+   "target": "arXiv preprint arXiv:2212.08073, 2022.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:2212.08073, 2022.",
+     "target": "arXiv preprint arXiv:2212.08073, 2022.",
+     "from": 0,
+     "to": 38,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.7629,
+       "y0": 0.5255,
+       "x1": 0.881,
+       "y1": 0.5385
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5416,
+       "x1": 0.3236,
+       "y1": 0.5546
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "reference",
+   "col": -1,
+   "order": 10,
+   "line_from": 25,
+   "line_to": 27,
+   "char_start": 1445,
+   "char_end": 1680,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5683,
+    "x1": 0.881,
+    "y1": 0.6134
+   },
+   "size": 10.9,
+   "source": "Y. Bai, S. Tu, J. Zhang, H. Peng, X. Wang, X. Lv, S. Cao, J. Xu, L. Hou, Y. Dong, J. Tang, and J. Li. LongBench v2: Towards deeper understanding and reasoning on realistic long-context multitasks. arXiv preprint arXiv:2412.15204, 2024.",
+   "target": "Y. Bai, S. Tu, J. Zhang, H. Peng, X. Wang, X. Lv, S. Cao, J. Xu, L. Hou, Y. Dong, J. Tang, and J. Li.\nLongBench v2：面向真实长上下文多任务的更深理解与推理。\narXiv preprint arXiv:2412.15204, 2024.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y. Bai, S. Tu, J. Zhang, H. Peng, X. Wang, X. Lv, S. Cao, J. Xu, L. Hou, Y. Dong, J. Tang, and J. Li.",
+     "target": "Y. Bai, S. Tu, J. Zhang, H. Peng, X. Wang, X. Lv, S. Cao, J. Xu, L. Hou, Y. Dong, J. Tang, and J. Li.",
+     "from": 0,
+     "to": 101,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5683,
+       "x1": 0.881,
+       "y1": 0.5813
+      },
+      {
+       "x0": 0.137,
+       "y0": 0.5844,
+       "x1": 0.1872,
+       "y1": 0.5974
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "LongBench v2: Towards deeper understanding and reasoning on realistic long-context multitasks.",
+     "target": "LongBench v2：面向真实长上下文多任务的更深理解与推理。",
+     "from": 102,
+     "to": 196,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1955,
+       "y0": 0.5844,
+       "x1": 0.881,
+       "y1": 0.5974
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6005,
+       "x1": 0.2259,
+       "y1": 0.6134
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2412.15204, 2024.",
+     "target": "arXiv preprint arXiv:2412.15204, 2024.",
+     "from": 197,
+     "to": 235,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.2339,
+       "y0": 0.6005,
+       "x1": 0.5399,
+       "y1": 0.6134
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "reference",
+   "col": -1,
+   "order": 11,
+   "line_from": 28,
+   "line_to": 31,
+   "char_start": 1681,
+   "char_end": 1974,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6271,
+    "x1": 0.881,
+    "y1": 0.6884
+   },
+   "size": 10.9,
+   "source": "M. Bauer, S. Treichler, and A. Aiken. Singe: leveraging warp specialization for high performance on GPUs. In Proceedings of the 19th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming, PPoPP ’14, page 119–130, New York, NY, USA, 2014. Association for Computing Machinery.",
+   "target": "M. Bauer, S. Treichler, and A. Aiken.\nSinge：利用warp特化实现GPU高性能。\nIn Proceedings of the 19th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming, PPoPP ’14, page 119–130, New York, NY, USA, 2014.\nAssociation for Computing Machinery.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "M. Bauer, S. Treichler, and A. Aiken.",
+     "target": "M. Bauer, S. Treichler, and A. Aiken.",
+     "from": 0,
+     "to": 37,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6271,
+       "x1": 0.4126,
+       "y1": 0.6401
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Singe: leveraging warp specialization for high performance on GPUs.",
+     "target": "Singe：利用warp特化实现GPU高性能。",
+     "from": 38,
+     "to": 105,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.4206,
+       "y0": 0.6271,
+       "x1": 0.8809,
+       "y1": 0.6401
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6432,
+       "x1": 0.2081,
+       "y1": 0.6562
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proceedings of the 19th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming, PPoPP ’14, page 119–130, New York, NY, USA, 2014.",
+     "target": "In Proceedings of the 19th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming, PPoPP ’14, page 119–130, New York, NY, USA, 2014.",
+     "from": 106,
+     "to": 256,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.217,
+       "y0": 0.6432,
+       "x1": 0.881,
+       "y1": 0.6562
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6593,
+       "x1": 0.7771,
+       "y1": 0.6723
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Association for Computing Machinery.",
+     "target": "Association for Computing Machinery.",
+     "from": 257,
+     "to": 293,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.7858,
+       "y0": 0.6593,
+       "x1": 0.8809,
+       "y1": 0.6723
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6754,
+       "x1": 0.3611,
+       "y1": 0.6884
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 12,
+   "line_from": 32,
+   "line_to": 32,
+   "char_start": 1975,
+   "char_end": 1994,
+   "rect": {
+    "x0": 0.3737,
+    "y0": 0.6754,
+    "x1": 0.5494,
+    "y1": 0.6884
+   },
+   "size": 10.9,
+   "source": "ISBN 9781450326568.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "ISBN 9781450326568.",
+     "target": "ISBN 9781450326568.",
+     "from": 0,
+     "to": 19,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.3737,
+       "y0": 0.6754,
+       "x1": 0.5494,
+       "y1": 0.6884
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "formula",
+   "skip_reason": "formula",
+   "skipped": true
+  },
+  {
+   "block_id": "b13",
+   "line_from": 33,
+   "line_to": 33,
+   "char_start": 1995,
+   "char_end": 2024,
+   "rect": {
+    "x0": 0.5619,
+    "y0": 0.6754,
+    "x1": 0.8305,
+    "y1": 0.6884
+   },
+   "role": "junk",
+   "source": "doi: 10.1145/2555243.2555258.",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b14",
+   "role": "contact",
+   "col": -1,
+   "order": 14,
+   "line_from": 34,
+   "line_to": 35,
+   "char_start": 2025,
+   "char_end": 2070,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.6754,
+    "x1": 0.8815,
+    "y1": 0.7045
+   },
+   "size": 10.9,
+   "source": "URL https://doi.org/10.1145/2555243.2555258 .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://doi.org/10.1145/2555243.2555258 .",
+     "target": "URL https://doi.org/10.1145/2555243.2555258 .",
+     "from": 0,
+     "to": 45,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.8431,
+       "y0": 0.6754,
+       "x1": 0.8815,
+       "y1": 0.6884
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6897,
+       "x1": 0.5546,
+       "y1": 0.7045
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b15",
+   "role": "reference",
+   "col": -1,
+   "order": 15,
+   "line_from": 36,
+   "line_to": 40,
+   "char_start": 2071,
+   "char_end": 2524,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7182,
+    "x1": 0.8832,
+    "y1": 0.7955
+   },
+   "size": 10.9,
+   "source": "Y. Bisk, R. Zellers, R. L. Bras, J. Gao, and Y. Choi. PIQA: reasoning about physical commonsense in natural language. In The Thirty-Fourth AAAI Conference on Artificial Intelligence, AAAI 2020, The Thirty-Second Innovative Applications of Artificial Intelligence Conference, IAAI 2020, The Tenth AAAI Symposium on Educational Advances in Artificial Intelligence, EAAI 2020, New York, NY, USA, February 7-12, 2020, pages 7432–7439. AAAI Press, 2020. doi:",
+   "target": "Y. Bisk, R. Zellers, R. L. Bras, J. Gao, and Y. Choi.\nPIQA：对自然语言中物理常识的推理。\n载于第三十四届AAAI人工智能会议（AAAI 2020）、第三十二届人工智能创新应用会议（IAAI 2020）、第十届AAAI人工智能教育进展研讨会（EAAI 2020），美国纽约州纽约市，2020年2月7日至12日，第7432–7439页。\nAAAI Press，2020。\ndoi：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y. Bisk, R. Zellers, R. L. Bras, J. Gao, and Y. Choi.",
+     "target": "Y. Bisk, R. Zellers, R. L. Bras, J. Gao, and Y. Choi.",
+     "from": 0,
+     "to": 53,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7182,
+       "x1": 0.5397,
+       "y1": 0.7311
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "PIQA: reasoning about physical commonsense in natural language.",
+     "target": "PIQA：对自然语言中物理常识的推理。",
+     "from": 54,
+     "to": 117,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.5476,
+       "y0": 0.7182,
+       "x1": 0.881,
+       "y1": 0.7311
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7343,
+       "x1": 0.3026,
+       "y1": 0.7472
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In The Thirty-Fourth AAAI Conference on Artificial Intelligence, AAAI 2020, The Thirty-Second Innovative Applications of Artificial Intelligence Conference, IAAI 2020, The Tenth AAAI Symposium on Educational Advances in Artificial Intelligence, EAAI 2020, New York, NY, USA, February 7-12, 2020, pages 7432–7439.",
+     "target": "载于第三十四届AAAI人工智能会议（AAAI 2020）、第三十二届人工智能创新应用会议（IAAI 2020）、第十届AAAI人工智能教育进展研讨会（EAAI 2020），美国纽约州纽约市，2020年2月7日至12日，第7432–7439页。",
+     "from": 118,
+     "to": 430,
+     "line_from": 37,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.3108,
+       "y0": 0.7343,
+       "x1": 0.881,
+       "y1": 0.7472
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7504,
+       "x1": 0.881,
+       "y1": 0.7633
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7665,
+       "x1": 0.881,
+       "y1": 0.7794
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7826,
+       "x1": 0.6814,
+       "y1": 0.7955
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "AAAI Press, 2020.",
+     "target": "AAAI Press，2020。",
+     "from": 431,
+     "to": 448,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.6901,
+       "y0": 0.7826,
+       "x1": 0.8393,
+       "y1": 0.7955
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "doi:",
+     "target": "doi：",
+     "from": 449,
+     "to": 453,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.8481,
+       "y0": 0.7826,
+       "x1": 0.8832,
+       "y1": 0.7955
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "contact",
+   "col": -1,
+   "order": 16,
+   "line_from": 41,
+   "line_to": 41,
+   "char_start": 2525,
+   "char_end": 2597,
+   "rect": {
+    "x0": 0.1364,
+    "y0": 0.7969,
+    "x1": 0.8194,
+    "y1": 0.8116
+   },
+   "size": 10.9,
+   "source": "10.1609/aaai.v34i05.6239. URL https://doi.org/10.1609/aaai.v34i05.6239 .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "10.1609/aaai.v34i05.6239.",
+     "target": "10.1609/aaai.v34i05.6239.",
+     "from": 0,
+     "to": 25,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1364,
+       "y0": 0.7969,
+       "x1": 0.3736,
+       "y1": 0.8116
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "URL https://doi.org/10.1609/aaai.v34i05.6239 .",
+     "target": "URL https://doi.org/10.1609/aaai.v34i05.6239 .",
+     "from": 26,
+     "to": 72,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.383,
+       "y0": 0.7969,
+       "x1": 0.8194,
+       "y1": 0.8116
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b17",
+   "role": "body",
+   "col": -1,
+   "order": 17,
+   "line_from": 42,
+   "line_to": 46,
+   "char_start": 2598,
+   "char_end": 3074,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8253,
+    "x1": 0.8833,
+    "y1": 0.9026
+   },
+   "size": 10.9,
+   "source": "M. Chen, J. Tworek, H. Jun, Q. Yuan, H. P. de Oliveira Pinto, J. Kaplan, H. Edwards, Y. Burda, N. Joseph, G. Brockman, A. Ray, R. Puri, G. Krueger, M. Petrov, H. Khlaaf, G. Sastry, P. Mishkin, B. Chan, S. Gray, N. Ryder, M. Pavlov, A. Power, L. Kaiser, M. Bavarian, C. Winter, P. Tillet, F. P. Such, D. Cummings, M. Plappert, F. Chantzis, E. Barnes, A. Herbert-Voss, W. H. Guss, A. Nichol, A. Paino, N. Tezak, J. Tang, I. Babuschkin, S. Balaji, S. Jain, W. Saunders, C. Hesse,",
+   "target": "M. Chen, J. Tworek, H. Jun, Q. Yuan, H. P. de Oliveira Pinto, J. Kaplan, H. Edwards, Y. Burda, N. Joseph, G. Brockman, A. Ray, R. Puri, G. Krueger, M. Petrov, H. Khlaaf, G. Sastry, P. Mishkin, B. Chan, S. Gray, N. Ryder, M. Pavlov, A. Power, L. Kaiser, M. Bavarian, C. Winter, P. Tillet, F. P. Such, D. Cummings, M. Plappert, F. Chantzis, E. Barnes, A. Herbert-Voss, W. H. Guss, A. Nichol, A. Paino, N. Tezak, J. Tang, I. Babuschkin, S. Balaji, S. Jain, W. Saunders, C. Hesse,",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "M. Chen, J. Tworek, H. Jun, Q. Yuan, H. P. de Oliveira Pinto, J. Kaplan, H. Edwards, Y. Burda, N. Joseph, G. Brockman, A. Ray, R. Puri, G. Krueger, M. Petrov, H. Khlaaf, G. Sastry, P. Mishkin, B. Chan, S. Gray, N. Ryder, M. Pavlov, A. Power, L. Kaiser, M. Bavarian, C. Winter, P. Tillet, F. P. Such, D. Cummings, M. Plappert, F. Chantzis, E. Barnes, A. Herbert-Voss, W. H. Guss, A. Nichol, A. Paino, N. Tezak, J. Tang, I. Babuschkin, S. Balaji, S. Jain, W. Saunders, C. Hesse,",
+     "target": "M. Chen, J. Tworek, H. Jun, Q. Yuan, H. P. de Oliveira Pinto, J. Kaplan, H. Edwards, Y. Burda, N. Joseph, G. Brockman, A. Ray, R. Puri, G. Krueger, M. Petrov, H. Khlaaf, G. Sastry, P. Mishkin, B. Chan, S. Gray, N. Ryder, M. Pavlov, A. Power, L. Kaiser, M. Bavarian, C. Winter, P. Tillet, F. P. Such, D. Cummings, M. Plappert, F. Chantzis, E. Barnes, A. Herbert-Voss, W. H. Guss, A. Nichol, A. Paino, N. Tezak, J. Tang, I. Babuschkin, S. Balaji, S. Jain, W. Saunders, C. Hesse,",
+     "from": 0,
+     "to": 476,
+     "line_from": 42,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8253,
+       "x1": 0.8832,
+       "y1": 0.8383
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8414,
+       "x1": 0.8832,
+       "y1": 0.8544
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8575,
+       "x1": 0.8832,
+       "y1": 0.8705
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8736,
+       "x1": 0.8832,
+       "y1": 0.8865
+      },
+      {
+       "x0": 0.1366,
+       "y0": 0.8897,
+       "x1": 0.8833,
+       "y1": 0.9026
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 18,
+  "translated": 11,
+  "cached": 7,
+  "failed": 0,
+  "override": 0,
+  "skipped": 7,
+  "skipped_zh": 0,
+  "sentences": 34,
+  "sentences_translated": 34,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

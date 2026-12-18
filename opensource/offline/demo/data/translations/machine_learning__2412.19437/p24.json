@@ -1,0 +1,939 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 24,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.167,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.167,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "title",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 45,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1045,
+    "x1": 0.3655,
+    "y1": 0.1439
+   },
+   "size": 10.9,
+   "source": "4.4. Evaluations 4.4.1. Evaluation Benchmarks",
+   "target": "4.4.\n评估 4.4.1.\n评估基准测试",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.4.",
+     "target": "4.4.",
+     "from": 0,
+     "to": 4,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1045,
+       "x1": 0.1528,
+       "y1": 0.1175
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1309,
+       "x1": 0.1542,
+       "y1": 0.1439
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Evaluations 4.4.1.",
+     "target": "评估 4.4.1.",
+     "from": 5,
+     "to": 23,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1613,
+       "y0": 0.1045,
+       "x1": 0.2544,
+       "y1": 0.1175
+      },
+      {
+       "x0": 0.163,
+       "y0": 0.1309,
+       "x1": 0.3215,
+       "y1": 0.1439
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Evaluation Benchmarks",
+     "target": "评估基准测试",
+     "from": 24,
+     "to": 45,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.3303,
+       "y0": 0.1309,
+       "x1": 0.3655,
+       "y1": 0.1439
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 7,
+   "char_start": 46,
+   "char_end": 555,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.1577,
+    "x1": 0.8817,
+    "y1": 0.2512
+   },
+   "size": 10.9,
+   "source": "The base model of DeepSeek-V3 is pretrained on a multilingual corpus with English and Chinese constituting the majority, so we evaluate its performance on a series of benchmarks primarily in English and Chinese, as well as on a multilingual benchmark. Our evaluation is based on our internal evaluation framework integrated in our HAI-LLM framework. Considered benchmarks are categorized and listed as follows, where underlined benchmarks are in Chinese and double-underlined benchmarks are multilingual ones:",
+   "target": "DeepSeek-V3 的基础模型在多语言语料上预训练，其中英语和中文占多数，因此我们主要在一系列英语和中文基准测试以及一个多语言基准测试上评估其性能。\n我们的评估基于集成在 HAI-LLM 框架中的内部评估框架。\n所考虑的基准测试分类列出如下，其中带下划线的基准测试为中文基准测试，带双下划线的基准测试为多语言基准测试：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The base model of DeepSeek-V3 is pretrained on a multilingual corpus with English and Chinese constituting the majority, so we evaluate its performance on a series of benchmarks primarily in English and Chinese, as well as on a multilingual benchmark.",
+     "target": "DeepSeek-V3 的基础模型在多语言语料上预训练，其中英语和中文占多数，因此我们主要在一系列英语和中文基准测试以及一个多语言基准测试上评估其性能。",
+     "from": 0,
+     "to": 251,
+     "line_from": 2,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.1577,
+       "x1": 0.881,
+       "y1": 0.1707
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1738,
+       "x1": 0.8817,
+       "y1": 0.1868
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1899,
+       "x1": 0.6708,
+       "y1": 0.2029
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Our evaluation is based on our internal evaluation framework integrated in our HAI-LLM framework.",
+     "target": "我们的评估基于集成在 HAI-LLM 框架中的内部评估框架。",
+     "from": 252,
+     "to": 349,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.6796,
+       "y0": 0.1899,
+       "x1": 0.881,
+       "y1": 0.2029
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.206,
+       "x1": 0.7812,
+       "y1": 0.219
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Considered benchmarks are categorized and listed as follows, where underlined benchmarks are in Chinese and double-underlined benchmarks are multilingual ones:",
+     "target": "所考虑的基准测试分类列出如下，其中带下划线的基准测试为中文基准测试，带双下划线的基准测试为多语言基准测试：",
+     "from": 350,
+     "to": 509,
+     "line_from": 5,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.7903,
+       "y0": 0.206,
+       "x1": 0.881,
+       "y1": 0.219
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2221,
+       "x1": 0.881,
+       "y1": 0.2351
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2382,
+       "x1": 0.5923,
+       "y1": 0.2512
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 8,
+   "line_to": 10,
+   "char_start": 556,
+   "char_end": 778,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.2621,
+    "x1": 0.884,
+    "y1": 0.3075
+   },
+   "size": 10.9,
+   "source": "Multi-subject multiple-choice datasets include MMLU (Hendrycks et al., 2020), MMLU- Redux (Gema et al., 2024), MMLU-Pro (Wang et al., 2024b), MMMLU (OpenAI, 2024b), C-Eval (Huang et al., 2023), and CMMLU (Li et al., 2023).",
+   "target": "多学科多项选择数据集包括 MMLU（Hendrycks et al., 2020）、MMLU-Redux（Gema et al., 2024）、MMLU-Pro（Wang et al., 2024b）、MMMLU（OpenAI, 2024b）、C-Eval（Huang et al., 2023）和 CMMLU（Li et al., 2023）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Multi-subject multiple-choice datasets include MMLU (Hendrycks et al., 2020), MMLU- Redux (Gema et al., 2024), MMLU-Pro (Wang et al., 2024b), MMMLU (OpenAI, 2024b), C-Eval (Huang et al., 2023), and CMMLU (Li et al., 2023).",
+     "target": "多学科多项选择数据集包括 MMLU（Hendrycks et al., 2020）、MMLU-Redux（Gema et al., 2024）、MMLU-Pro（Wang et al., 2024b）、MMMLU（OpenAI, 2024b）、C-Eval（Huang et al., 2023）和 CMMLU（Li et al., 2023）。",
+     "from": 0,
+     "to": 222,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.2621,
+       "x1": 0.884,
+       "y1": 0.2753
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2784,
+       "x1": 0.881,
+       "y1": 0.2914
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.2945,
+       "x1": 0.5204,
+       "y1": 0.3075
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "reference",
+   "col": -1,
+   "order": 3,
+   "line_from": 11,
+   "line_to": 12,
+   "char_start": 779,
+   "char_end": 965,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3185,
+    "x1": 0.8842,
+    "y1": 0.3477
+   },
+   "size": 10.9,
+   "source": "Language understanding and reasoning datasets include HellaSwag (Zellers et al., 2019), PIQA (Bisk et al., 2020), ARC (Clark et al., 2018), and BigBench Hard (BBH) (Suzgun et al., 2022).",
+   "target": "语言理解与推理数据集包括 HellaSwag（Zellers et al., 2019）、PIQA（Bisk et al., 2020）、ARC（Clark et al., 2018）和 BigBench Hard（BBH）（Suzgun et al., 2022）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Language understanding and reasoning datasets include HellaSwag (Zellers et al., 2019), PIQA (Bisk et al., 2020), ARC (Clark et al., 2018), and BigBench Hard (BBH) (Suzgun et al., 2022).",
+     "target": "语言理解与推理数据集包括 HellaSwag（Zellers et al., 2019）、PIQA（Bisk et al., 2020）、ARC（Clark et al., 2018）和 BigBench Hard（BBH）（Suzgun et al., 2022）。",
+     "from": 0,
+     "to": 186,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.3185,
+       "x1": 0.8832,
+       "y1": 0.3316
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3348,
+       "x1": 0.8842,
+       "y1": 0.3477
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "reference",
+   "col": -1,
+   "order": 4,
+   "line_from": 13,
+   "line_to": 14,
+   "char_start": 966,
+   "char_end": 1094,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3587,
+    "x1": 0.884,
+    "y1": 0.388
+   },
+   "size": 10.9,
+   "source": "Closed-book question answering datasets include TriviaQA (Joshi et al., 2017) and NaturalQuestions (Kwiatkowski et al., 2019).",
+   "target": "闭卷问答数据集包括 TriviaQA（Joshi et al., 2017）和 NaturalQuestions（Kwiatkowski et al., 2019）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Closed-book question answering datasets include TriviaQA (Joshi et al., 2017) and NaturalQuestions (Kwiatkowski et al., 2019).",
+     "target": "闭卷问答数据集包括 TriviaQA（Joshi et al., 2017）和 NaturalQuestions（Kwiatkowski et al., 2019）。",
+     "from": 0,
+     "to": 126,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.3587,
+       "x1": 0.884,
+       "y1": 0.3719
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.375,
+       "x1": 0.4405,
+       "y1": 0.388
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "reference",
+   "col": -1,
+   "order": 5,
+   "line_from": 15,
+   "line_to": 16,
+   "char_start": 1095,
+   "char_end": 1235,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3989,
+    "x1": 0.8833,
+    "y1": 0.4282
+   },
+   "size": 10.9,
+   "source": "Reading comprehension datasets include RACE Lai et al. (2017), DROP (Dua et al., 2019), C3 (Sun et al., 2019a), and CMRC (Cui et al., 2019).",
+   "target": "阅读理解数据集包括 RACE Lai et al. (2017)、DROP（Dua et al., 2019）、C3（Sun et al., 2019a）和 CMRC（Cui et al., 2019）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Reading comprehension datasets include RACE Lai et al. (2017), DROP (Dua et al., 2019), C3 (Sun et al., 2019a), and CMRC (Cui et al., 2019).",
+     "target": "阅读理解数据集包括 RACE Lai et al. (2017)、DROP（Dua et al., 2019）、C3（Sun et al., 2019a）和 CMRC（Cui et al., 2019）。",
+     "from": 0,
+     "to": 140,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.3989,
+       "x1": 0.8833,
+       "y1": 0.4121
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4152,
+       "x1": 0.5272,
+       "y1": 0.4282
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "reference",
+   "col": -1,
+   "order": 6,
+   "line_from": 17,
+   "line_to": 18,
+   "char_start": 1236,
+   "char_end": 1343,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4392,
+    "x1": 0.881,
+    "y1": 0.4684
+   },
+   "size": 10.9,
+   "source": "Reference disambiguation datasets include CLUEWSC (Xu et al., 2020) and WinoGrande Sakaguchi et al. (2019).",
+   "target": "指代消解数据集包括 CLUEWSC（Xu et al., 2020）和 WinoGrande Sakaguchi et al. (2019)。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Reference disambiguation datasets include CLUEWSC (Xu et al., 2020) and WinoGrande Sakaguchi et al. (2019).",
+     "target": "指代消解数据集包括 CLUEWSC（Xu et al., 2020）和 WinoGrande Sakaguchi et al. (2019)。",
+     "from": 0,
+     "to": 107,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.4392,
+       "x1": 0.881,
+       "y1": 0.4523
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4555,
+       "x1": 0.3036,
+       "y1": 0.4684
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "reference",
+   "col": -1,
+   "order": 7,
+   "line_from": 19,
+   "line_to": 20,
+   "char_start": 1344,
+   "char_end": 1478,
+   "rect": {
+    "x0": 0.1475,
+    "y0": 0.4794,
+    "x1": 0.7643,
+    "y1": 0.5167
+   },
+   "size": 10.9,
+   "source": "Language modeling datasets include Pile (Gao et al., 2020). Chinese understanding and culture datasets include CCPM (Li et al., 2021).",
+   "target": "语言建模数据集包括 Pile（Gao et al., 2020）。\n中文理解与文化数据集包括 CCPM（Li et al., 2021）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Language modeling datasets include Pile (Gao et al., 2020).",
+     "target": "语言建模数据集包括 Pile（Gao et al., 2020）。",
+     "from": 0,
+     "to": 59,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.4794,
+       "x1": 0.6278,
+       "y1": 0.4926
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Chinese understanding and culture datasets include CCPM (Li et al., 2021).",
+     "target": "中文理解与文化数据集包括 CCPM（Li et al., 2021）。",
+     "from": 60,
+     "to": 134,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.5035,
+       "x1": 0.7643,
+       "y1": 0.5167
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "reference",
+   "col": -1,
+   "order": 8,
+   "line_from": 21,
+   "line_to": 22,
+   "char_start": 1479,
+   "char_end": 1614,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.5277,
+    "x1": 0.8809,
+    "y1": 0.5569
+   },
+   "size": 10.9,
+   "source": "Math datasets include GSM8K (Cobbe et al., 2021), MATH (Hendrycks et al., 2021), MGSM (Shi et al., 2023), and CMath (Wei et al., 2023).",
+   "target": "数学数据集包括 GSM8K（Cobbe et al., 2021）、MATH（Hendrycks et al., 2021）、MGSM（Shi et al., 2023）和 CMath（Wei et al., 2023）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Math datasets include GSM8K (Cobbe et al., 2021), MATH (Hendrycks et al., 2021), MGSM (Shi et al., 2023), and CMath (Wei et al., 2023).",
+     "target": "数学数据集包括 GSM8K（Cobbe et al., 2021）、MATH（Hendrycks et al., 2021）、MGSM（Shi et al., 2023）和 CMath（Wei et al., 2023）。",
+     "from": 0,
+     "to": 135,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.5277,
+       "x1": 0.8809,
+       "y1": 0.5409
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.544,
+       "x1": 0.4869,
+       "y1": 0.5569
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "reference",
+   "col": -1,
+   "order": 9,
+   "line_from": 23,
+   "line_to": 24,
+   "char_start": 1615,
+   "char_end": 1779,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5679,
+    "x1": 0.881,
+    "y1": 0.5972
+   },
+   "size": 10.9,
+   "source": "Code datasets include HumanEval (Chen et al., 2021), LiveCodeBench-Base (0801-1101) (Jain et al., 2024), MBPP (Austin et al., 2021), and CRUXEval (Gu et al., 2024).",
+   "target": "代码数据集包括 HumanEval（Chen et al., 2021）、LiveCodeBench-Base (0801-1101)（Jain et al., 2024）、MBPP（Austin et al., 2021）和 CRUXEval（Gu et al., 2024）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Code datasets include HumanEval (Chen et al., 2021), LiveCodeBench-Base (0801-1101) (Jain et al., 2024), MBPP (Austin et al., 2021), and CRUXEval (Gu et al., 2024).",
+     "target": "代码数据集包括 HumanEval（Chen et al., 2021）、LiveCodeBench-Base (0801-1101)（Jain et al., 2024）、MBPP（Austin et al., 2021）和 CRUXEval（Gu et al., 2024）。",
+     "from": 0,
+     "to": 164,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.5679,
+       "x1": 0.881,
+       "y1": 0.5811
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5842,
+       "x1": 0.6976,
+       "y1": 0.5972
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "reference",
+   "col": -1,
+   "order": 10,
+   "line_from": 25,
+   "line_to": 26,
+   "char_start": 1780,
+   "char_end": 1897,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6082,
+    "x1": 0.8809,
+    "y1": 0.6374
+   },
+   "size": 10.9,
+   "source": "Standardized exams include AGIEval (Zhong et al., 2023). Note that AGIEval includes both English and Chinese subsets.",
+   "target": "标准化考试包括 AGIEval（Zhong et al., 2023）。\n注意，AGIEval 同时包含英文和中文子集。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Standardized exams include AGIEval (Zhong et al., 2023).",
+     "target": "标准化考试包括 AGIEval（Zhong et al., 2023）。",
+     "from": 0,
+     "to": 56,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.6082,
+       "x1": 0.6142,
+       "y1": 0.6213
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Note that AGIEval includes both English and Chinese subsets.",
+     "target": "注意，AGIEval 同时包含英文和中文子集。",
+     "from": 57,
+     "to": 117,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.6225,
+       "y0": 0.6082,
+       "x1": 0.8809,
+       "y1": 0.6213
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6245,
+       "x1": 0.3538,
+       "y1": 0.6374
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 27,
+   "line_to": 34,
+   "char_start": 1898,
+   "char_end": 2520,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6486,
+    "x1": 0.884,
+    "y1": 0.7742
+   },
+   "size": 10.9,
+   "source": "Following our previous work (DeepSeek-AI, 2024b,c), we adopt perplexity-based evaluation for datasets including HellaSwag, PIQA, WinoGrande, RACE-Middle, RACE-High, MMLU, MMLU-Redux, MMLU-Pro, MMMLU, ARC-Easy, ARC-Challenge, C-Eval, CMMLU, C3, and CCPM, and adopt generation-based evaluation for TriviaQA, NaturalQuestions, DROP, MATH, GSM8K, MGSM, HumanEval, MBPP, LiveCodeBench-Base, CRUXEval, BBH, AGIEval, CLUEWSC, CMRC, and CMath. In addition, we perform language-modeling-based evaluation for Pile-test and use Bits-Per-Byte (BPB) as the metric to guarantee fair comparison among models using different tokenizers.",
+   "target": "沿用我们此前的工作（DeepSeek-AI, 2024b,c），我们对 HellaSwag、PIQA、WinoGrande、RACE-Middle、RACE-High、MMLU、MMLU-Redux、MMLU-Pro、MMMLU、ARC-Easy、ARC-Challenge、C-Eval、CMMLU、C3 和 CCPM 等数据集采用基于困惑度的评估，对 TriviaQA、NaturalQuestions、DROP、MATH、GSM8K、MGSM、HumanEval、MBPP、LiveCodeBench-Base、CRUXEval、BBH、AGIEval、CLUEWSC、CMRC 和 CMath 采用基于生成的评估。\n此外，我们对 Pile-test 进行基于语言建模的评估，并使用每字节比特数（BPB）作为指标，以保证使用不同分词器的模型之间进行公平比较。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Following our previous work (DeepSeek-AI, 2024b,c), we adopt perplexity-based evaluation for datasets including HellaSwag, PIQA, WinoGrande, RACE-Middle, RACE-High, MMLU, MMLU-Redux, MMLU-Pro, MMMLU, ARC-Easy, ARC-Challenge, C-Eval, CMMLU, C3, and CCPM, and adopt generation-based evaluation for TriviaQA, NaturalQuestions, DROP, MATH, GSM8K, MGSM, HumanEval, MBPP, LiveCodeBench-Base, CRUXEval, BBH, AGIEval, CLUEWSC, CMRC, and CMath.",
+     "target": "沿用我们此前的工作（DeepSeek-AI, 2024b,c），我们对 HellaSwag、PIQA、WinoGrande、RACE-Middle、RACE-High、MMLU、MMLU-Redux、MMLU-Pro、MMMLU、ARC-Easy、ARC-Challenge、C-Eval、CMMLU、C3 和 CCPM 等数据集采用基于困惑度的评估，对 TriviaQA、NaturalQuestions、DROP、MATH、GSM8K、MGSM、HumanEval、MBPP、LiveCodeBench-Base、CRUXEval、BBH、AGIEval、CLUEWSC、CMRC 和 CMath 采用基于生成的评估。",
+     "from": 0,
+     "to": 435,
+     "line_from": 27,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.6486,
+       "x1": 0.884,
+       "y1": 0.6616
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6647,
+       "x1": 0.8832,
+       "y1": 0.6777
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6808,
+       "x1": 0.8832,
+       "y1": 0.6937
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6969,
+       "x1": 0.8832,
+       "y1": 0.7098
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.713,
+       "x1": 0.8832,
+       "y1": 0.7259
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7291,
+       "x1": 0.3458,
+       "y1": 0.742
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In addition, we perform language-modeling-based evaluation for Pile-test and use Bits-Per-Byte (BPB) as the metric to guarantee fair comparison among models using different tokenizers.",
+     "target": "此外，我们对 Pile-test 进行基于语言建模的评估，并使用每字节比特数（BPB）作为指标，以保证使用不同分词器的模型之间进行公平比较。",
+     "from": 436,
+     "to": 620,
+     "line_from": 32,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.3549,
+       "y0": 0.7291,
+       "x1": 0.881,
+       "y1": 0.742
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7452,
+       "x1": 0.881,
+       "y1": 0.7581
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7613,
+       "x1": 0.3951,
+       "y1": 0.7742
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "heading",
+   "col": -1,
+   "order": 12,
+   "line_from": 35,
+   "line_to": 35,
+   "char_start": 2521,
+   "char_end": 2546,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7972,
+    "x1": 0.3268,
+    "y1": 0.8102
+   },
+   "size": 10.9,
+   "source": "4.4.2. Evaluation Results",
+   "target": "4.4.2.\n评估结果",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.4.2.",
+     "target": "4.4.2.",
+     "from": 0,
+     "to": 6,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7972,
+       "x1": 0.1689,
+       "y1": 0.8102
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Evaluation Results",
+     "target": "评估结果",
+     "from": 7,
+     "to": 25,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1772,
+       "y0": 0.7972,
+       "x1": 0.3268,
+       "y1": 0.8102
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 36,
+   "line_to": 40,
+   "char_start": 2547,
+   "char_end": 3016,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.8241,
+    "x1": 0.8842,
+    "y1": 0.9014
+   },
+   "size": 10.9,
+   "source": "In Table 3, we compare the base model of DeepSeek-V3 with the state-of-the-art open-source base models, including DeepSeek-V2-Base (DeepSeek-AI, 2024c) (our previous release), Qwen2.5 72B Base (Qwen, 2024b), and LLaMA-3.1 405B Base (AI@Meta, 2024b). We evaluate all these models with our internal evaluation framework, and ensure that they share the same evaluation setting. Note that due to the changes in our evaluation framework over the past months, the performance",
+   "target": "在表 3 中，我们将 DeepSeek-V3 的基础模型与最先进的开源基础模型进行比较，包括 DeepSeek-V2-Base（DeepSeek-AI, 2024c）（我们此前发布的版本）、Qwen2.5 72B Base（Qwen, 2024b）和 LLaMA-3.1 405B Base（AI@Meta, 2024b）。\n我们使用内部评估框架评估所有这些模型，并确保它们共享相同的评估设置。\n注意，由于过去几个月我们评估框架的变化，性能",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In Table 3, we compare the base model of DeepSeek-V3 with the state-of-the-art open-source base models, including DeepSeek-V2-Base (DeepSeek-AI, 2024c) (our previous release), Qwen2.5 72B Base (Qwen, 2024b), and LLaMA-3.1 405B Base (AI@Meta, 2024b).",
+     "target": "在表 3 中，我们将 DeepSeek-V3 的基础模型与最先进的开源基础模型进行比较，包括 DeepSeek-V2-Base（DeepSeek-AI, 2024c）（我们此前发布的版本）、Qwen2.5 72B Base（Qwen, 2024b）和 LLaMA-3.1 405B Base（AI@Meta, 2024b）。",
+     "from": 0,
+     "to": 249,
+     "line_from": 36,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8241,
+       "x1": 0.8809,
+       "y1": 0.837
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8402,
+       "x1": 0.881,
+       "y1": 0.8531
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8562,
+       "x1": 0.6355,
+       "y1": 0.8692
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We evaluate all these models with our internal evaluation framework, and ensure that they share the same evaluation setting.",
+     "target": "我们使用内部评估框架评估所有这些模型，并确保它们共享相同的评估设置。",
+     "from": 250,
+     "to": 374,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.6439,
+       "y0": 0.8562,
+       "x1": 0.881,
+       "y1": 0.8692
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.8723,
+       "x1": 0.8842,
+       "y1": 0.8853
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Note that due to the changes in our evaluation framework over the past months, the performance",
+     "target": "注意，由于过去几个月我们评估框架的变化，性能",
+     "from": 375,
+     "to": 469,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8884,
+       "x1": 0.8809,
+       "y1": 0.9014
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 14,
+  "translated": 14,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 24,
+  "sentences_translated": 24,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

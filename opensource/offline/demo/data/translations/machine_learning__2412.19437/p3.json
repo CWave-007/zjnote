@@ -1,0 +1,776 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 3,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.309,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.309,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 1,
+   "line_to": 1,
+   "char_start": 6,
+   "char_end": 78,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.1047,
+    "x1": 0.8429,
+    "y1": 0.1177
+   },
+   "size": 10.9,
+   "source": "Batch-Wise Load Balance VS. Sequence-Wise Load Balance . . . . . . . . .",
+   "target": "批级负载均衡与序列级负载均衡。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Batch-Wise Load Balance VS. Sequence-Wise Load Balance .",
+     "target": "批级负载均衡与序列级负载均衡。",
+     "from": 0,
+     "to": 56,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.2473,
+       "y0": 0.1047,
+       "x1": 0.7105,
+       "y1": 0.1177
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "line_from": 8,
+   "line_to": 8,
+   "char_start": 128,
+   "char_end": 193,
+   "rect": {
+    "x0": 0.3985,
+    "y0": 0.1627,
+    "x1": 0.8429,
+    "y1": 0.1757
+   },
+   "role": "junk",
+   "source": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b2",
+   "role": "affiliation",
+   "col": -1,
+   "order": 2,
+   "line_from": 0,
+   "line_to": 34,
+   "char_start": 201,
+   "char_end": 223,
+   "rect": {
+    "x0": 0.1465,
+    "y0": 0.1047,
+    "x1": 0.3851,
+    "y1": 0.356
+   },
+   "size": 10.9,
+   "source": "Reinforcement Learning\n4.5.3\nPost-Training Supervised Fine-Tuning\n5.2.1\nReward Model\n5.2.2\n5.3.1\n5.3.2\n5.3.3\n5.3.4",
+   "target": "强化学习\n4.5.3\n训练后监督微调\n5.2.1\n奖励模型\n5.2.2\n5.3.1\n5.3.2\n5.3.3\n5.3.4",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Reinforcement Learning\n4.5.3\nPost-Training Supervised Fine-Tuning\n5.2.1\nReward Model\n5.2.2\n5.3.1\n5.3.2\n5.3.3\n5.3.4",
+     "target": "强化学习\n4.5.3\n训练后监督微调\n5.2.1\n奖励模型\n5.2.2\n5.3.1\n5.3.2\n5.3.3\n5.3.4",
+     "from": 0,
+     "to": 114,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1887,
+       "y0": 0.1853,
+       "x1": 0.3851,
+       "y1": 0.1982
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "line_from": 12,
+   "line_to": 12,
+   "char_start": 224,
+   "char_end": 289,
+   "rect": {
+    "x0": 0.3985,
+    "y0": 0.1853,
+    "x1": 0.8429,
+    "y1": 0.1982
+   },
+   "role": "junk",
+   "source": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b4",
+   "line_from": 16,
+   "line_to": 16,
+   "char_start": 312,
+   "char_end": 379,
+   "rect": {
+    "x0": 0.3848,
+    "y0": 0.2078,
+    "x1": 0.8429,
+    "y1": 0.2208
+   },
+   "role": "junk",
+   "source": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 19,
+   "line_to": 22,
+   "char_start": 389,
+   "char_end": 486,
+   "rect": {
+    "x0": 0.1887,
+    "y0": 0.2303,
+    "x1": 0.8429,
+    "y1": 0.2658
+   },
+   "size": 10.9,
+   "source": "Group Relative Policy Optimization . . . . . . . . . . . . . . . . . . . . . . Evaluations",
+   "target": "组相对策略优化。\n评估",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Group Relative Policy Optimization .",
+     "target": "组相对策略优化。",
+     "from": 0,
+     "to": 36,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.2473,
+       "y0": 0.2303,
+       "x1": 0.5222,
+       "y1": 0.2433
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Evaluations",
+     "target": "评估",
+     "from": 79,
+     "to": 90,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1887,
+       "y0": 0.2529,
+       "x1": 0.2847,
+       "y1": 0.2658
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "line_from": 23,
+   "line_to": 23,
+   "char_start": 487,
+   "char_end": 566,
+   "rect": {
+    "x0": 0.3023,
+    "y0": 0.2529,
+    "x1": 0.8429,
+    "y1": 0.2658
+   },
+   "role": "junk",
+   "source": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 26,
+   "line_to": 26,
+   "char_start": 576,
+   "char_end": 659,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.2754,
+    "x1": 0.8429,
+    "y1": 0.2884
+   },
+   "size": 10.9,
+   "source": "Evaluation Settings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "评估设置。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Evaluation Settings .",
+     "target": "评估设置。",
+     "from": 0,
+     "to": 21,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2473,
+       "y0": 0.2754,
+       "x1": 0.398,
+       "y1": 0.2884
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 29,
+   "line_to": 29,
+   "char_start": 669,
+   "char_end": 750,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.2979,
+    "x1": 0.8429,
+    "y1": 0.3109
+   },
+   "size": 10.9,
+   "source": "Standard Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "标准评估。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Standard Evaluation .",
+     "target": "标准评估。",
+     "from": 0,
+     "to": 21,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.2473,
+       "y0": 0.2979,
+       "x1": 0.4017,
+       "y1": 0.3109
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 32,
+   "line_to": 32,
+   "char_start": 760,
+   "char_end": 839,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.3205,
+    "x1": 0.8429,
+    "y1": 0.3334
+   },
+   "size": 10.9,
+   "source": "Open-Ended Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "开放式评估。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Open-Ended Evaluation .",
+     "target": "开放式评估。",
+     "from": 0,
+     "to": 23,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.2473,
+       "y0": 0.3205,
+       "x1": 0.4207,
+       "y1": 0.3334
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 35,
+   "line_to": 38,
+   "char_start": 849,
+   "char_end": 1023,
+   "rect": {
+    "x0": 0.1887,
+    "y0": 0.343,
+    "x1": 0.8429,
+    "y1": 0.3785
+   },
+   "size": 10.9,
+   "source": "DeepSeek-V3 as a Generative Reward Model . . . . . . . . . . . . . . . . . Discussion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "DeepSeek-V3 as a Generative Reward Model .",
+     "target": "DeepSeek-V3 as a Generative Reward Model .",
+     "from": 0,
+     "to": 42,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.2473,
+       "y0": 0.343,
+       "x1": 0.5853,
+       "y1": 0.356
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Discussion .",
+     "target": "Discussion .",
+     "from": 75,
+     "to": 87,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1887,
+       "y0": 0.3655,
+       "x1": 0.274,
+       "y1": 0.3785
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "formula",
+   "skip_reason": "formula",
+   "skipped": true
+  },
+  {
+   "block_id": "b11",
+   "line_from": 40,
+   "line_to": 40,
+   "char_start": 1027,
+   "char_end": 1032,
+   "rect": {
+    "x0": 0.1887,
+    "y0": 0.3881,
+    "x1": 0.2253,
+    "y1": 0.401
+   },
+   "role": "junk",
+   "source": "5.4.1",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 12,
+   "line_from": 41,
+   "line_to": 41,
+   "char_start": 1033,
+   "char_end": 1062,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.3881,
+    "x1": 0.4937,
+    "y1": 0.401
+   },
+   "size": 10.9,
+   "source": "Distillation from DeepSeek-R1",
+   "target": "从 DeepSeek-R1 蒸馏",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Distillation from DeepSeek-R1",
+     "target": "从 DeepSeek-R1 蒸馏",
+     "from": 0,
+     "to": 29,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.2473,
+       "y0": 0.3881,
+       "x1": 0.4937,
+       "y1": 0.401
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "line_from": 42,
+   "line_to": 42,
+   "char_start": 1063,
+   "char_end": 1112,
+   "rect": {
+    "x0": 0.5085,
+    "y0": 0.3881,
+    "x1": 0.8429,
+    "y1": 0.401
+   },
+   "role": "junk",
+   "source": ". . . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b14",
+   "line_from": 44,
+   "line_to": 44,
+   "char_start": 1116,
+   "char_end": 1121,
+   "rect": {
+    "x0": 0.1887,
+    "y0": 0.4106,
+    "x1": 0.2253,
+    "y1": 0.4235
+   },
+   "role": "junk",
+   "source": "5.4.2",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 15,
+   "line_from": 45,
+   "line_to": 45,
+   "char_start": 1122,
+   "char_end": 1204,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.4106,
+    "x1": 0.8429,
+    "y1": 0.4235
+   },
+   "size": 10.9,
+   "source": "Self-Rewarding . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "自我奖励。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Self-Rewarding .",
+     "target": "自我奖励。",
+     "from": 0,
+     "to": 16,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.2473,
+       "y0": 0.4106,
+       "x1": 0.3635,
+       "y1": 0.4235
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "line_from": 47,
+   "line_to": 47,
+   "char_start": 1208,
+   "char_end": 1213,
+   "rect": {
+    "x0": 0.1887,
+    "y0": 0.4331,
+    "x1": 0.2253,
+    "y1": 0.4461
+   },
+   "role": "junk",
+   "source": "5.4.3",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b17",
+   "role": "body",
+   "col": -1,
+   "order": 17,
+   "line_from": 48,
+   "line_to": 48,
+   "char_start": 1214,
+   "char_end": 1293,
+   "rect": {
+    "x0": 0.2473,
+    "y0": 0.4331,
+    "x1": 0.8429,
+    "y1": 0.4461
+   },
+   "size": 10.9,
+   "source": "Multi-Token Prediction Evaluation . . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "多token预测评估。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Multi-Token Prediction Evaluation .",
+     "target": "多token预测评估。",
+     "from": 0,
+     "to": 35,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.2473,
+       "y0": 0.4331,
+       "x1": 0.5112,
+       "y1": 0.4461
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b18",
+   "role": "body",
+   "col": -1,
+   "order": 18,
+   "line_from": 51,
+   "line_to": 64,
+   "char_start": 1299,
+   "char_end": 1623,
+   "rect": {
+    "x0": 0.1458,
+    "y0": 0.4684,
+    "x1": 0.8429,
+    "y1": 0.5976
+   },
+   "size": 10.9,
+   "source": "Conclusion, Limitations, and Future Directions Contributions and Acknowledgments Ablation Studies for Low-Precision Training FP8 v.s. BF16 Training . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Discussion About Block-Wise Quantization . . . . . . . . . . . . . . . . . . . . . .",
+   "target": "结论、局限性与未来方向 贡献与致谢 低精度训练的消融实验 FP8 与\nBF16 训练。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Conclusion, Limitations, and Future Directions Contributions and Acknowledgments Ablation Studies for Low-Precision Training FP8 v.s.",
+     "target": "结论、局限性与未来方向 贡献与致谢 低精度训练的消融实验 FP8 与",
+     "from": 0,
+     "to": 133,
+     "line_from": 51,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.1465,
+       "y0": 0.4684,
+       "x1": 0.5405,
+       "y1": 0.4814
+      },
+      {
+       "x0": 0.1465,
+       "y0": 0.5039,
+       "x1": 0.4631,
+       "y1": 0.5168
+      },
+      {
+       "x0": 0.1458,
+       "y0": 0.5394,
+       "x1": 0.5174,
+       "y1": 0.5523
+      },
+      {
+       "x0": 0.1887,
+       "y0": 0.5621,
+       "x1": 0.3671,
+       "y1": 0.5751
+      },
+      {
+       "x0": 0.3848,
+       "y0": 0.5621,
+       "x1": 0.8429,
+       "y1": 0.5751
+      },
+      {
+       "x0": 0.1887,
+       "y0": 0.5846,
+       "x1": 0.6949,
+       "y1": 0.5976
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "BF16 Training .",
+     "target": "BF16 训练。",
+     "from": 134,
+     "to": 149,
+     "line_from": 64,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.7027,
+       "y0": 0.5846,
+       "x1": 0.8195,
+       "y1": 0.5976
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b19",
+   "role": "body",
+   "col": -1,
+   "order": 19,
+   "line_from": 66,
+   "line_to": 66,
+   "char_start": 1627,
+   "char_end": 1713,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6199,
+    "x1": 0.881,
+    "y1": 0.6329
+   },
+   "size": 10.9,
+   "source": "C Expert Specialization Patterns of the 16B Aux-Loss-Based and Aux-Loss-Free Models 48",
+   "target": "C 16B 基于辅助损失与无辅助损失模型的专家专业化模式 48",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "C Expert Specialization Patterns of the 16B Aux-Loss-Based and Aux-Loss-Free Models 48",
+     "target": "C 16B 基于辅助损失与无辅助损失模型的专家专业化模式 48",
+     "from": 0,
+     "to": 86,
+     "line_from": 66,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6199,
+       "x1": 0.881,
+       "y1": 0.6329
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 20,
+  "translated": 11,
+  "cached": 9,
+  "failed": 0,
+  "override": 0,
+  "skipped": 9,
+  "skipped_zh": 0,
+  "sentences": 15,
+  "sentences_translated": 15,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

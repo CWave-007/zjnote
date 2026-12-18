@@ -1,0 +1,906 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 35,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.977,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.977,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 7,
+   "char_start": 0,
+   "char_end": 714,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.1047,
+    "x1": 0.881,
+    "y1": 0.2303
+   },
+   "size": 10.9,
+   "source": "produced notable alignment effects, significantly enhancing the performance of DeepSeek-V3 in subjective evaluations. By integrating additional constitutional inputs, DeepSeek-V3 can optimize towards the constitutional direction. We believe that this paradigm, which combines supplementary information with LLMs as a feedback source, is of paramount importance. The LLM serves as a versatile processor capable of transforming unstructured information from diverse scenarios into rewards, ultimately facilitating the self-improvement of LLMs. Beyond self-rewarding, we are also dedicated to uncovering other general and scalable rewarding methods to consistently advance the model capabilities in general scenarios.",
+   "target": "产生了显著的对齐效果，大幅提升了 DeepSeek-V3 在主观评估中的表现。\n通过整合额外的宪法性输入，DeepSeek-V3 可以朝着宪法方向进行优化。\n我们认为，这种将补充信息与大语言模型（LLM）作为反馈源相结合的范式至关重要。\n大语言模型（LLM）充当多功能处理器，能够将来自多样化场景的非结构化信息转化为奖励，最终促进大语言模型（LLM）的自我改进。\n除自我奖励外，我们还致力于发掘其他通用且可扩展的奖励方法，以持续提升模型在通用场景中的能力。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "produced notable alignment effects, significantly enhancing the performance of DeepSeek-V3 in subjective evaluations.",
+     "target": "产生了显著的对齐效果，大幅提升了 DeepSeek-V3 在主观评估中的表现。",
+     "from": 0,
+     "to": 117,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.1047,
+       "x1": 0.881,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1208,
+       "x1": 0.3367,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "By integrating additional constitutional inputs, DeepSeek-V3 can optimize towards the constitutional direction.",
+     "target": "通过整合额外的宪法性输入，DeepSeek-V3 可以朝着宪法方向进行优化。",
+     "from": 118,
+     "to": 229,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.3451,
+       "y0": 0.1208,
+       "x1": 0.881,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1369,
+       "x1": 0.5,
+       "y1": 0.1499
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We believe that this paradigm, which combines supplementary information with LLMs as a feedback source, is of paramount importance.",
+     "target": "我们认为，这种将补充信息与大语言模型（LLM）作为反馈源相结合的范式至关重要。",
+     "from": 230,
+     "to": 361,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.5082,
+       "y0": 0.1369,
+       "x1": 0.8809,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.8468,
+       "y1": 0.166
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The LLM serves as a versatile processor capable of transforming unstructured information from diverse scenarios into rewards, ultimately facilitating the self-improvement of LLMs.",
+     "target": "大语言模型（LLM）充当多功能处理器，能够将来自多样化场景的非结构化信息转化为奖励，最终促进大语言模型（LLM）的自我改进。",
+     "from": 362,
+     "to": 541,
+     "line_from": 3,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.8553,
+       "y0": 0.153,
+       "x1": 0.881,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1691,
+       "x1": 0.881,
+       "y1": 0.1821
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1852,
+       "x1": 0.823,
+       "y1": 0.1981
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Beyond self-rewarding, we are also dedicated to uncovering other general and scalable rewarding methods to consistently advance the model capabilities in general scenarios.",
+     "target": "除自我奖励外，我们还致力于发掘其他通用且可扩展的奖励方法，以持续提升模型在通用场景中的能力。",
+     "from": 542,
+     "to": 714,
+     "line_from": 5,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.8313,
+       "y0": 0.1852,
+       "x1": 0.881,
+       "y1": 0.1981
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2013,
+       "x1": 0.881,
+       "y1": 0.2142
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2174,
+       "x1": 0.7349,
+       "y1": 0.2303
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "heading",
+   "col": -1,
+   "order": 1,
+   "line_from": 8,
+   "line_to": 8,
+   "char_start": 715,
+   "char_end": 755,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2533,
+    "x1": 0.4573,
+    "y1": 0.2663
+   },
+   "size": 10.9,
+   "source": "5.4.3. Multi-Token Prediction Evaluation",
+   "target": "5.4.3.\n多token预测评估",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.4.3.",
+     "target": "5.4.3.",
+     "from": 0,
+     "to": 6,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2533,
+       "x1": 0.1697,
+       "y1": 0.2663
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Multi-Token Prediction Evaluation",
+     "target": "多token预测评估",
+     "from": 7,
+     "to": 40,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1782,
+       "y0": 0.2533,
+       "x1": 0.4573,
+       "y1": 0.2663
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 9,
+   "line_to": 16,
+   "char_start": 756,
+   "char_end": 1445,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.2802,
+    "x1": 0.8832,
+    "y1": 0.4058
+   },
+   "size": 10.9,
+   "source": "Instead of predicting just the next single token, DeepSeek-V3 predicts the next 2 tokens through the MTP technique. Combined with the framework of speculative decoding (Leviathan et al., 2023; Xia et al., 2023), it can significantly accelerate the decoding speed of the model. A natural question arises concerning the acceptance rate of the additionally predicted token. Based on our evaluation, the acceptance rate of the second token prediction ranges between 85% and 90% across various generation topics, demonstrating consistent reliability. This high acceptance rate enables DeepSeek-V3 to achieve a significantly improved decoding speed, delivering 1.8 times TPS (Tokens Per Second).",
+   "target": "DeepSeek-V3 不再仅预测下一个单一token，而是通过多token预测（MTP）技术预测接下来的 2 个token。\n结合推测解码（speculative decoding）框架（Leviathan et al., 2023; Xia et al., 2023），它可以显著加速模型的解码速度。\n一个自然的问题随之而来：额外预测的token的接受率如何。\n根据我们的评估，第二个token预测的接受率在各种生成主题下介于 85% 和 90% 之间，展现出稳定的一致性。\n这一高接受率使 DeepSeek-V3 能够显著提升解码速度，达到 1.8 倍的 TPS（每秒token数）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Instead of predicting just the next single token, DeepSeek-V3 predicts the next 2 tokens through the MTP technique.",
+     "target": "DeepSeek-V3 不再仅预测下一个单一token，而是通过多token预测（MTP）技术预测接下来的 2 个token。",
+     "from": 0,
+     "to": 115,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2802,
+       "x1": 0.881,
+       "y1": 0.2931
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2963,
+       "x1": 0.2736,
+       "y1": 0.3092
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Combined with the framework of speculative decoding (Leviathan et al., 2023; Xia et al., 2023), it can significantly accelerate the decoding speed of the model.",
+     "target": "结合推测解码（speculative decoding）框架（Leviathan et al., 2023; Xia et al., 2023），它可以显著加速模型的解码速度。",
+     "from": 116,
+     "to": 276,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.2821,
+       "y0": 0.2963,
+       "x1": 0.8832,
+       "y1": 0.3092
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3124,
+       "x1": 0.804,
+       "y1": 0.3253
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "A natural question arises concerning the acceptance rate of the additionally predicted token.",
+     "target": "一个自然的问题随之而来：额外预测的token的接受率如何。",
+     "from": 277,
+     "to": 370,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.8117,
+       "y0": 0.3124,
+       "x1": 0.881,
+       "y1": 0.3253
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3285,
+       "x1": 0.8064,
+       "y1": 0.3414
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Based on our evaluation, the acceptance rate of the second token prediction ranges between 85% and 90% across various generation topics, demonstrating consistent reliability.",
+     "target": "根据我们的评估，第二个token预测的接受率在各种生成主题下介于 85% 和 90% 之间，展现出稳定的一致性。",
+     "from": 371,
+     "to": 545,
+     "line_from": 12,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.8147,
+       "y0": 0.3285,
+       "x1": 0.881,
+       "y1": 0.3414
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3446,
+       "x1": 0.8825,
+       "y1": 0.3575
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3607,
+       "x1": 0.6767,
+       "y1": 0.3736
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "This high acceptance rate enables DeepSeek-V3 to achieve a significantly improved decoding speed, delivering 1.8 times TPS (Tokens Per Second).",
+     "target": "这一高接受率使 DeepSeek-V3 能够显著提升解码速度，达到 1.8 倍的 TPS（每秒token数）。",
+     "from": 546,
+     "to": 689,
+     "line_from": 14,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.6845,
+       "y0": 0.3607,
+       "x1": 0.8809,
+       "y1": 0.3736
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3767,
+       "x1": 0.8809,
+       "y1": 0.3897
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3928,
+       "x1": 0.3234,
+       "y1": 0.4058
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 17,
+   "line_to": 28,
+   "char_start": 1446,
+   "char_end": 2526,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.4337,
+    "x1": 0.884,
+    "y1": 0.6396
+   },
+   "size": 13.0,
+   "source": "6. Conclusion, Limitations, and Future Directions In this paper, we introduce DeepSeek-V3, a large MoE language model with 671B total parameters and 37B activated parameters, trained on 14.8T tokens. In addition to the MLA and DeepSeekMoE architectures, it also pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance. The training of DeepSeek-V3 is cost-effective due to the support of FP8 training and meticulous engineering optimizations. The post-training also makes a success in distilling the reasoning capability from the DeepSeek-R1 series of models. Comprehensive evaluations demonstrate that DeepSeek-V3 has emerged as the strongest open-source model currently available, and achieves performance comparable to leading closed-source models like GPT-4o and Claude-3.5-Sonnet. Despite its strong performance, it also maintains economical training costs. It requires only 2.788M H800 GPU hours for its full training, including pre-training, context length extension, and post-training.",
+   "target": "6.\n结论、局限性与未来方向 本文介绍了 DeepSeek-V3，一个总参数 671B、激活参数 37B 的大规模 MoE 语言模型，在 14.8T token上训练。\n除 MLA 和 DeepSeekMoE 架构外，它还首创了无辅助损失的负载均衡策略，并设定了多token预测训练目标以获得更强性能。\n得益于 FP8训练的支持和细致的工程优化，DeepSeek-V3 的训练具有成本效益。\n后训练在从 DeepSeek-R1 系列模型蒸馏推理能力方面也取得了成功。\n综合评估表明，DeepSeek-V3 已成为当前可用的最强开源模型，并达到了与 GPT-4o 和 Claude-3.5-Sonnet 等领先闭源模型相当的性能。\n尽管性能强劲，它仍保持了经济的训练成本。\n其完整训练仅需 2.788M H800 GPU小时，包括预训练、上下文长度扩展和后训练。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6.",
+     "target": "6.",
+     "from": 0,
+     "to": 2,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4337,
+       "x1": 0.1392,
+       "y1": 0.4491
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Conclusion, Limitations, and Future Directions In this paper, we introduce DeepSeek-V3, a large MoE language model with 671B total parameters and 37B activated parameters, trained on 14.8T tokens.",
+     "target": "结论、局限性与未来方向 本文介绍了 DeepSeek-V3，一个总参数 671B、激活参数 37B 的大规模 MoE 语言模型，在 14.8T token上训练。",
+     "from": 3,
+     "to": 199,
+     "line_from": 17,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1493,
+       "y0": 0.4337,
+       "x1": 0.6139,
+       "y1": 0.4491
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4657,
+       "x1": 0.884,
+       "y1": 0.4787
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4818,
+       "x1": 0.6524,
+       "y1": 0.4948
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In addition to the MLA and DeepSeekMoE architectures, it also pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance.",
+     "target": "除 MLA 和 DeepSeekMoE 架构外，它还首创了无辅助损失的负载均衡策略，并设定了多token预测训练目标以获得更强性能。",
+     "from": 200,
+     "to": 400,
+     "line_from": 19,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.6609,
+       "y0": 0.4818,
+       "x1": 0.881,
+       "y1": 0.4948
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4979,
+       "x1": 0.8809,
+       "y1": 0.5109
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.514,
+       "x1": 0.7513,
+       "y1": 0.527
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The training of DeepSeek-V3 is cost-effective due to the support of FP8 training and meticulous engineering optimizations.",
+     "target": "得益于 FP8训练的支持和细致的工程优化，DeepSeek-V3 的训练具有成本效益。",
+     "from": 401,
+     "to": 523,
+     "line_from": 21,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.7594,
+       "y0": 0.514,
+       "x1": 0.881,
+       "y1": 0.527
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5301,
+       "x1": 0.884,
+       "y1": 0.5431
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5462,
+       "x1": 0.2114,
+       "y1": 0.5592
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "The post-training also makes a success in distilling the reasoning capability from the DeepSeek-R1 series of models.",
+     "target": "后训练在从 DeepSeek-R1 系列模型蒸馏推理能力方面也取得了成功。",
+     "from": 524,
+     "to": 640,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.219,
+       "y0": 0.5462,
+       "x1": 0.8809,
+       "y1": 0.5592
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5623,
+       "x1": 0.3701,
+       "y1": 0.5753
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Comprehensive evaluations demonstrate that DeepSeek-V3 has emerged as the strongest open-source model currently available, and achieves performance comparable to leading closed-source models like GPT-4o and Claude-3.5-Sonnet.",
+     "target": "综合评估表明，DeepSeek-V3 已成为当前可用的最强开源模型，并达到了与 GPT-4o 和 Claude-3.5-Sonnet 等领先闭源模型相当的性能。",
+     "from": 641,
+     "to": 866,
+     "line_from": 24,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.3788,
+       "y0": 0.5623,
+       "x1": 0.881,
+       "y1": 0.5753
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5784,
+       "x1": 0.884,
+       "y1": 0.5914
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.5945,
+       "x1": 0.7252,
+       "y1": 0.6075
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Despite its strong performance, it also maintains economical training costs.",
+     "target": "尽管性能强劲，它仍保持了经济的训练成本。",
+     "from": 867,
+     "to": 943,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.7334,
+       "y0": 0.5945,
+       "x1": 0.881,
+       "y1": 0.6075
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.6106,
+       "x1": 0.6014,
+       "y1": 0.6235
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "It requires only 2.788M H800 GPU hours for its full training, including pre-training, context length extension, and post-training.",
+     "target": "其完整训练仅需 2.788M H800 GPU小时，包括预训练、上下文长度扩展和后训练。",
+     "from": 944,
+     "to": 1074,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.6099,
+       "y0": 0.6106,
+       "x1": 0.881,
+       "y1": 0.6235
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6267,
+       "x1": 0.869,
+       "y1": 0.6396
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 29,
+   "line_to": 35,
+   "char_start": 2527,
+   "char_end": 3159,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.6508,
+    "x1": 0.884,
+    "y1": 0.7603
+   },
+   "size": 10.9,
+   "source": "While acknowledging its strong performance and cost-effectiveness, we also recognize that DeepSeek-V3 has some limitations, especially on the deployment. Firstly, to ensure efficient inference, the recommended deployment unit for DeepSeek-V3 is relatively large, which might pose a burden for small-sized teams. Secondly, although our deployment strategy for DeepSeek- V3 has achieved an end-to-end generation speed of more than two times that of DeepSeek-V2, there still remains potential for further enhancement. Fortunately, these limitations are expected to be naturally addressed with the development of more advanced hardware.",
+   "target": "在认可其强劲性能和成本效益的同时，我们也认识到 DeepSeek-V3 存在一些局限，尤其是在部署方面。\n首先，为确保高效推理，DeepSeek-V3 的推荐部署单元相对较大，这可能给小型团队带来负担。\n其次，尽管我们针对 DeepSeek-V3 的部署策略已实现超过 DeepSeek-V2 两倍的端到端生成速度，但仍有进一步提升的潜力。\n幸运的是，随着更先进硬件的发展，这些局限有望自然得到解决。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "While acknowledging its strong performance and cost-effectiveness, we also recognize that DeepSeek-V3 has some limitations, especially on the deployment.",
+     "target": "在认可其强劲性能和成本效益的同时，我们也认识到 DeepSeek-V3 存在一些局限，尤其是在部署方面。",
+     "from": 0,
+     "to": 153,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.6508,
+       "x1": 0.881,
+       "y1": 0.6638
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6669,
+       "x1": 0.6408,
+       "y1": 0.6799
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Firstly, to ensure efficient inference, the recommended deployment unit for DeepSeek-V3 is relatively large, which might pose a burden for small-sized teams.",
+     "target": "首先，为确保高效推理，DeepSeek-V3 的推荐部署单元相对较大，这可能给小型团队带来负担。",
+     "from": 154,
+     "to": 311,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.6491,
+       "y0": 0.6669,
+       "x1": 0.881,
+       "y1": 0.6799
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.683,
+       "x1": 0.881,
+       "y1": 0.696
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.6991,
+       "x1": 0.4148,
+       "y1": 0.7121
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Secondly, although our deployment strategy for DeepSeek- V3 has achieved an end-to-end generation speed of more than two times that of DeepSeek-V2, there still remains potential for further enhancement.",
+     "target": "其次，尽管我们针对 DeepSeek-V3 的部署策略已实现超过 DeepSeek-V2 两倍的端到端生成速度，但仍有进一步提升的潜力。",
+     "from": 312,
+     "to": 514,
+     "line_from": 32,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.4231,
+       "y0": 0.6991,
+       "x1": 0.884,
+       "y1": 0.7121
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.7152,
+       "x1": 0.8832,
+       "y1": 0.7282
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7313,
+       "x1": 0.5389,
+       "y1": 0.7442
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Fortunately, these limitations are expected to be naturally addressed with the development of more advanced hardware.",
+     "target": "幸运的是，随着更先进硬件的发展，这些局限有望自然得到解决。",
+     "from": 515,
+     "to": 632,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.5467,
+       "y0": 0.7313,
+       "x1": 0.881,
+       "y1": 0.7442
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7474,
+       "x1": 0.7457,
+       "y1": 0.7603
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "affiliation",
+   "col": -1,
+   "order": 5,
+   "line_from": 36,
+   "line_to": 38,
+   "char_start": 3160,
+   "char_end": 3422,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.7715,
+    "x1": 0.881,
+    "y1": 0.8167
+   },
+   "size": 10.9,
+   "source": "DeepSeek consistently adheres to the route of open-source models with longtermism, aiming to steadily approach the ultimate goal of AGI (Artificial General Intelligence). In the future, we plan to strategically invest in research across the following directions.",
+   "target": "DeepSeek 始终秉持长期主义，坚持开源模型路线，致力于稳步接近 AGI（通用人工智能）的终极目标。\n未来，我们计划在以下方向上进行战略性研究投入。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "DeepSeek consistently adheres to the route of open-source models with longtermism, aiming to steadily approach the ultimate goal of AGI (Artificial General Intelligence).",
+     "target": "DeepSeek 始终秉持长期主义，坚持开源模型路线，致力于稳步接近 AGI（通用人工智能）的终极目标。",
+     "from": 0,
+     "to": 170,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.7715,
+       "x1": 0.881,
+       "y1": 0.7845
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7876,
+       "x1": 0.741,
+       "y1": 0.8006
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In the future, we plan to strategically invest in research across the following directions.",
+     "target": "未来，我们计划在以下方向上进行战略性研究投入。",
+     "from": 171,
+     "to": 262,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.7488,
+       "y0": 0.7876,
+       "x1": 0.881,
+       "y1": 0.8006
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.8037,
+       "x1": 0.6806,
+       "y1": 0.8167
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 39,
+   "line_to": 42,
+   "char_start": 3423,
+   "char_end": 3775,
+   "rect": {
+    "x0": 0.1446,
+    "y0": 0.8385,
+    "x1": 0.881,
+    "y1": 0.8997
+   },
+   "size": 10.9,
+   "source": "• We will consistently study and refine our model architectures, aiming to further improve both the training and inference efficiency, striving to approach efficient support for infinite context length. Additionally, we will try to break through the architectural limitations of Transformer, thereby pushing the boundaries of its modeling capabilities.",
+   "target": "• 我们将持续研究和改进模型架构，旨在进一步提升训练和推理效率，努力实现对无限上下文长度的高效支持。\n此外，我们将尝试突破 Transformer 的架构局限，从而拓展其建模能力的边界。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "• We will consistently study and refine our model architectures, aiming to further improve both the training and inference efficiency, striving to approach efficient support for infinite context length.",
+     "target": "• 我们将持续研究和改进模型架构，旨在进一步提升训练和推理效率，努力实现对无限上下文长度的高效支持。",
+     "from": 0,
+     "to": 202,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1446,
+       "y0": 0.8385,
+       "x1": 0.8809,
+       "y1": 0.8515
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.8546,
+       "x1": 0.8809,
+       "y1": 0.8676
+      },
+      {
+       "x0": 0.1649,
+       "y0": 0.8707,
+       "x1": 0.2829,
+       "y1": 0.8836
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Additionally, we will try to break through the architectural limitations of Transformer, thereby pushing the boundaries of its modeling capabilities.",
+     "target": "此外，我们将尝试突破 Transformer 的架构局限，从而拓展其建模能力的边界。",
+     "from": 203,
+     "to": 352,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.2908,
+       "y0": 0.8707,
+       "x1": 0.881,
+       "y1": 0.8836
+      },
+      {
+       "x0": 0.1643,
+       "y0": 0.8868,
+       "x1": 0.7579,
+       "y1": 0.8997
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 7,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 28,
+  "sentences_translated": 28,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

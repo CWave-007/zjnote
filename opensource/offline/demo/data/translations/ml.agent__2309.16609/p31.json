@@ -1,0 +1,1582 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 31,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.235,
+  "gutter_score": 0.248,
+  "signals": {
+   "seg_ratio": 1.235,
+   "scan": 0.248,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.5,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "reference",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 158,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8241,
+    "y1": 0.1325
+   },
+   "size": 10.0,
+   "source": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. Proximal policy optimization algorithms. arXiv preprint arXiv:1707.06347, 2017.",
+   "target": "John Schulman、Filip Wolski、Prafulla Dhariwal、Alec Radford 和 Oleg Klimov。\n近端策略优化算法。\narXiv 预印本 arXiv:1707.06347，2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov.",
+     "target": "John Schulman、Filip Wolski、Prafulla Dhariwal、Alec Radford 和 Oleg Klimov。",
+     "from": 0,
+     "to": 78,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.7139,
+       "y1": 0.1187
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Proximal policy optimization algorithms.",
+     "target": "近端策略优化算法。",
+     "from": 79,
+     "to": 119,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.7208,
+       "y0": 0.1061,
+       "x1": 0.8241,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1196,
+       "x1": 0.3553,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1707.06347, 2017.",
+     "target": "arXiv 预印本 arXiv:1707.06347，2017。",
+     "from": 120,
+     "to": 158,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.362,
+       "y0": 0.1196,
+       "x1": 0.6194,
+       "y1": 0.1325
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "reference",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 2,
+   "char_start": 159,
+   "char_end": 246,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1457,
+    "x1": 0.7772,
+    "y1": 0.1585
+   },
+   "size": 10.0,
+   "source": "Noam Shazeer. GLU variants improve transformer. arXiv preprint arXiv:2002.05202 , 2020.",
+   "target": "Noam Shazeer。\nGLU 变体改进 transformer。\narXiv 预印本 arXiv:2002.05202，2020。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Noam Shazeer.",
+     "target": "Noam Shazeer。",
+     "from": 0,
+     "to": 13,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1457,
+       "x1": 0.2663,
+       "y1": 0.1585
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "GLU variants improve transformer.",
+     "target": "GLU 变体改进 transformer。",
+     "from": 14,
+     "to": 47,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.2732,
+       "y0": 0.1457,
+       "x1": 0.501,
+       "y1": 0.1585
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2002.05202 , 2020.",
+     "target": "arXiv 预印本 arXiv:2002.05202，2020。",
+     "from": 48,
+     "to": 87,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.5079,
+       "y0": 0.1457,
+       "x1": 0.7772,
+       "y1": 0.1585
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 3,
+   "line_to": 5,
+   "char_start": 247,
+   "char_end": 445,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.172,
+    "x1": 0.8262,
+    "y1": 0.2122
+   },
+   "size": 10.0,
+   "source": "Yongliang Shen, Kaitao Song, Xu Tan, Dongsheng Li, Weiming Lu, and Yueting Zhuang. HuggingGPT: Solving AI tasks with ChatGPT and its friends in HuggingFace. arXiv preprint arXiv:2303.17580 , 2023.",
+   "target": "Yongliang Shen、Kaitao Song、Xu Tan、Dongsheng Li、Weiming Lu 和 Yueting Zhuang。\nHuggingGPT：用 ChatGPT 及其 HuggingFace 中的伙伴解决 AI 任务。\narXiv 预印本 arXiv:2303.17580，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yongliang Shen, Kaitao Song, Xu Tan, Dongsheng Li, Weiming Lu, and Yueting Zhuang.",
+     "target": "Yongliang Shen、Kaitao Song、Xu Tan、Dongsheng Li、Weiming Lu 和 Yueting Zhuang。",
+     "from": 0,
+     "to": 82,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.172,
+       "x1": 0.7889,
+       "y1": 0.1846
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "HuggingGPT: Solving AI tasks with ChatGPT and its friends in HuggingFace.",
+     "target": "HuggingGPT：用 ChatGPT 及其 HuggingFace 中的伙伴解决 AI 任务。",
+     "from": 83,
+     "to": 156,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.7963,
+       "y0": 0.172,
+       "x1": 0.8262,
+       "y1": 0.1846
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1855,
+       "x1": 0.7122,
+       "y1": 0.1984
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2303.17580 , 2023.",
+     "target": "arXiv 预印本 arXiv:2303.17580，2023。",
+     "from": 157,
+     "to": 196,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.7196,
+       "y0": 0.1855,
+       "x1": 0.8235,
+       "y1": 0.1984
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1994,
+       "x1": 0.3564,
+       "y1": 0.2122
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 6,
+   "line_to": 7,
+   "char_start": 446,
+   "char_end": 634,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2257,
+    "x1": 0.8264,
+    "y1": 0.2521
+   },
+   "size": 10.0,
+   "source": "Mohammad Shoeybi, Mostofa Patwary, Raul Puri, Patrick LeGresley, Jared Casper, and Bryan Catanzaro. Megatron-LM: Training multi-billion parameter language models using model parallelism.",
+   "target": "Mohammad Shoeybi、Mostofa Patwary、Raul Puri、Patrick LeGresley、Jared Casper 和 Bryan Catanzaro。\nMegatron-LM：使用模型并行训练数十亿参数的语言模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Mohammad Shoeybi, Mostofa Patwary, Raul Puri, Patrick LeGresley, Jared Casper, and Bryan Catanzaro.",
+     "target": "Mohammad Shoeybi、Mostofa Patwary、Raul Puri、Patrick LeGresley、Jared Casper 和 Bryan Catanzaro。",
+     "from": 0,
+     "to": 99,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2257,
+       "x1": 0.8262,
+       "y1": 0.2383
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2395,
+       "x1": 0.2271,
+       "y1": 0.2521
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Megatron-LM: Training multi-billion parameter language models using model parallelism.",
+     "target": "Megatron-LM：使用模型并行训练数十亿参数的语言模型。",
+     "from": 100,
+     "to": 186,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.234,
+       "y0": 0.2395,
+       "x1": 0.8264,
+       "y1": 0.2521
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 8,
+   "line_to": 8,
+   "char_start": 635,
+   "char_end": 674,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.2531,
+    "x1": 0.4535,
+    "y1": 0.2659
+   },
+   "size": 10.0,
+   "source": "arXiv preprint arXiv:1909.08053 , 2019.",
+   "target": "arXiv 预印本 arXiv:1909.08053，2019。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:1909.08053 , 2019.",
+     "target": "arXiv 预印本 arXiv:1909.08053，2019。",
+     "from": 0,
+     "to": 39,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.2531,
+       "x1": 0.4535,
+       "y1": 0.2659
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "contact",
+   "col": -1,
+   "order": 5,
+   "line_from": 9,
+   "line_to": 16,
+   "char_start": 675,
+   "char_end": 931,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2794,
+    "x1": 0.8255,
+    "y1": 0.3856
+   },
+   "size": 10.0,
+   "source": "Qingyi Si, Tong Wang, Naibin Gu, Rui Liu, and Zheng Lin. Alpaca-CoT: An instruction-tuning platform with unified interface of instruction collection, parameter-efficient methods, and large language models, 2023. URL https://github.com/PhoebusSi/alpaca-CoT.\nURL https://huggingface.co/stabilityai/",
+   "target": "Qingyi Si、Tong Wang、Naibin Gu、Rui Liu 和 Zheng Lin。\nAlpaca-CoT：一个具有指令收集、参数高效方法和大语言模型统一接口的指令微调平台，2023。\nURL https://github.com/PhoebusSi/alpaca-CoT。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qingyi Si, Tong Wang, Naibin Gu, Rui Liu, and Zheng Lin.",
+     "target": "Qingyi Si、Tong Wang、Naibin Gu、Rui Liu 和 Zheng Lin。",
+     "from": 0,
+     "to": 56,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2794,
+       "x1": 0.5791,
+       "y1": 0.292
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Alpaca-CoT: An instruction-tuning platform with unified interface of instruction collection, parameter-efficient methods, and large language models, 2023.",
+     "target": "Alpaca-CoT：一个具有指令收集、参数高效方法和大语言模型统一接口的指令微调平台，2023。",
+     "from": 57,
+     "to": 211,
+     "line_from": 9,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.5863,
+       "y0": 0.2794,
+       "x1": 0.8235,
+       "y1": 0.292
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2932,
+       "x1": 0.8235,
+       "y1": 0.3058
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3062,
+       "x1": 0.3841,
+       "y1": 0.3196
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://github.com/PhoebusSi/alpaca-CoT.",
+     "target": "URL https://github.com/PhoebusSi/alpaca-CoT。",
+     "from": 212,
+     "to": 256,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.3928,
+       "y0": 0.3062,
+       "x1": 0.7757,
+       "y1": 0.3196
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "reference",
+   "col": -1,
+   "order": 6,
+   "line_from": 12,
+   "line_to": 13,
+   "char_start": 932,
+   "char_end": 1111,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3331,
+    "x1": 0.8264,
+    "y1": 0.3595
+   },
+   "size": 10.0,
+   "source": "Feifan Song, Bowen Yu, Minghao Li, Haiyang Yu, Fei Huang, Yongbin Li, and Houfeng Wang. Preference ranking optimization for human alignment. arXiv preprint arXiv:2306.17492, 2023.",
+   "target": "Feifan Song、Bowen Yu、Minghao Li、Haiyang Yu、Fei Huang、Yongbin Li 和 Houfeng Wang。\n面向人类对齐的偏好排序优化。\narXiv 预印本 arXiv:2306.17492，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Feifan Song, Bowen Yu, Minghao Li, Haiyang Yu, Fei Huang, Yongbin Li, and Houfeng Wang.",
+     "target": "Feifan Song、Bowen Yu、Minghao Li、Haiyang Yu、Fei Huang、Yongbin Li 和 Houfeng Wang。",
+     "from": 0,
+     "to": 87,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3331,
+       "x1": 0.8264,
+       "y1": 0.3457
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Preference ranking optimization for human alignment.",
+     "target": "面向人类对齐的偏好排序优化。",
+     "from": 88,
+     "to": 140,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.3466,
+       "x1": 0.5476,
+       "y1": 0.3595
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2306.17492, 2023.",
+     "target": "arXiv 预印本 arXiv:2306.17492，2023。",
+     "from": 141,
+     "to": 179,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.5544,
+       "y0": 0.3466,
+       "x1": 0.8138,
+       "y1": 0.3595
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 14,
+   "line_to": 14,
+   "char_start": 1112,
+   "char_end": 1125,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.373,
+    "x1": 0.262,
+    "y1": 0.3856
+   },
+   "size": 10.0,
+   "source": "Stability AI.",
+   "target": "Stability AI。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Stability AI.",
+     "target": "Stability AI。",
+     "from": 0,
+     "to": 13,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.373,
+       "x1": 0.262,
+       "y1": 0.3856
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 15,
+   "line_to": 15,
+   "char_start": 1126,
+   "char_end": 1146,
+   "rect": {
+    "x0": 0.2791,
+    "y0": 0.373,
+    "x1": 0.4258,
+    "y1": 0.3856
+   },
+   "size": 10.0,
+   "source": "StableBeluga2, 2023.",
+   "target": "StableBeluga2，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "StableBeluga2, 2023.",
+     "target": "StableBeluga2，2023。",
+     "from": 0,
+     "to": 20,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.2791,
+       "y0": 0.373,
+       "x1": 0.4258,
+       "y1": 0.3856
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 17,
+   "line_to": 17,
+   "char_start": 1187,
+   "char_end": 1202,
+   "rect": {
+    "x0": 0.1928,
+    "y0": 0.3859,
+    "x1": 0.3238,
+    "y1": 0.3994
+   },
+   "size": 10.0,
+   "source": "StableBeluga2 .",
+   "target": "StableBeluga2。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "StableBeluga2 .",
+     "target": "StableBeluga2。",
+     "from": 0,
+     "to": 15,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1928,
+       "y0": 0.3859,
+       "x1": 0.3238,
+       "y1": 0.3994
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 18,
+   "line_to": 20,
+   "char_start": 1203,
+   "char_end": 1450,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4128,
+    "x1": 0.8256,
+    "y1": 0.4531
+   },
+   "size": 10.0,
+   "source": "Nisan Stiennon, Long Ouyang, Jeffrey Wu, Daniel Ziegler, Ryan Lowe, Chelsea Voss, Alec Radford, Dario Amodei, and Paul F Christiano. Learning to summarize with human feedback. Advances in Neural Information Processing Systems , 33:3008–3021, 2020.",
+   "target": "Nisan Stiennon、Long Ouyang、Jeffrey Wu、Daniel Ziegler、Ryan Lowe、Chelsea Voss、Alec Radford、Dario Amodei 和 Paul F Christiano。\n通过人类反馈学习摘要生成。\n《神经信息处理系统进展》，33:3008–3021，2020。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Nisan Stiennon, Long Ouyang, Jeffrey Wu, Daniel Ziegler, Ryan Lowe, Chelsea Voss, Alec Radford, Dario Amodei, and Paul F Christiano.",
+     "target": "Nisan Stiennon、Long Ouyang、Jeffrey Wu、Daniel Ziegler、Ryan Lowe、Chelsea Voss、Alec Radford、Dario Amodei 和 Paul F Christiano。",
+     "from": 0,
+     "to": 132,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4128,
+       "x1": 0.8256,
+       "y1": 0.4254
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4264,
+       "x1": 0.4422,
+       "y1": 0.4393
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Learning to summarize with human feedback.",
+     "target": "通过人类反馈学习摘要生成。",
+     "from": 133,
+     "to": 175,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.4492,
+       "y0": 0.4264,
+       "x1": 0.7403,
+       "y1": 0.4393
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Advances in Neural Information Processing Systems , 33:3008–3021, 2020.",
+     "target": "《神经信息处理系统进展》，33:3008–3021，2020。",
+     "from": 176,
+     "to": 247,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.7472,
+       "y0": 0.4264,
+       "x1": 0.8235,
+       "y1": 0.4393
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.4402,
+       "x1": 0.5973,
+       "y1": 0.4531
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "contact",
+   "col": -1,
+   "order": 11,
+   "line_from": 21,
+   "line_to": 22,
+   "char_start": 1451,
+   "char_end": 1586,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4665,
+    "x1": 0.8243,
+    "y1": 0.493
+   },
+   "size": 10.0,
+   "source": "Jianlin Su. Improving transformer: Length extrapolation ability and position robustness, 2023a. URL https://spaces.ac.cn/archives/9444.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jianlin Su.",
+     "target": "Jianlin Su.",
+     "from": 0,
+     "to": 11,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4665,
+       "x1": 0.2485,
+       "y1": 0.4791
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Improving transformer: Length extrapolation ability and position robustness, 2023a.",
+     "target": "Improving transformer: Length extrapolation ability and position robustness, 2023a.",
+     "from": 12,
+     "to": 95,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.255,
+       "y0": 0.4665,
+       "x1": 0.7981,
+       "y1": 0.4791
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://spaces.ac.cn/archives/9444.",
+     "target": "URL https://spaces.ac.cn/archives/9444.",
+     "from": 96,
+     "to": 135,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.8047,
+       "y0": 0.4665,
+       "x1": 0.8243,
+       "y1": 0.4791
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4795,
+       "x1": 0.5289,
+       "y1": 0.493
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b12",
+   "role": "contact",
+   "col": -1,
+   "order": 12,
+   "line_from": 23,
+   "line_to": 24,
+   "char_start": 1587,
+   "char_end": 1725,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5064,
+    "x1": 0.8264,
+    "y1": 0.5328
+   },
+   "size": 10.0,
+   "source": "Jianlin Su. The magical effect of the Bias term: RoPE + Bias = better length extrapolation, 2023b. URL https://spaces.ac.cn/archives/9577.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jianlin Su.",
+     "target": "Jianlin Su.",
+     "from": 0,
+     "to": 11,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5064,
+       "x1": 0.2494,
+       "y1": 0.519
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The magical effect of the Bias term: RoPE + Bias = better length extrapolation, 2023b.",
+     "target": "The magical effect of the Bias term: RoPE + Bias = better length extrapolation, 2023b.",
+     "from": 12,
+     "to": 98,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.2561,
+       "y0": 0.5064,
+       "x1": 0.8264,
+       "y1": 0.519
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://spaces.ac.cn/archives/9577.",
+     "target": "URL https://spaces.ac.cn/archives/9577.",
+     "from": 99,
+     "to": 138,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.5194,
+       "x1": 0.5655,
+       "y1": 0.5328
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b13",
+   "role": "reference",
+   "col": -1,
+   "order": 13,
+   "line_from": 25,
+   "line_to": 26,
+   "char_start": 1726,
+   "char_end": 1903,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5463,
+    "x1": 0.8235,
+    "y1": 0.5727
+   },
+   "size": 10.0,
+   "source": "Jianlin Su, Yu Lu, Shengfeng Pan, Ahmed Murtadha, Bo Wen, and Yunfeng Liu. Roformer: Enhanced transformer with rotary position embedding. arXiv preprint arXiv:2104.09864 , 2021.",
+   "target": "Jianlin Su、Yu Lu、Shengfeng Pan、Ahmed Murtadha、Bo Wen 和 Yunfeng Liu。\nRoformer：采用旋转位置嵌入的增强型 transformer。\narXiv 预印本 arXiv:2104.09864，2021。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jianlin Su, Yu Lu, Shengfeng Pan, Ahmed Murtadha, Bo Wen, and Yunfeng Liu.",
+     "target": "Jianlin Su、Yu Lu、Shengfeng Pan、Ahmed Murtadha、Bo Wen 和 Yunfeng Liu。",
+     "from": 0,
+     "to": 74,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5463,
+       "x1": 0.6913,
+       "y1": 0.5589
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Roformer: Enhanced transformer with rotary position embedding.",
+     "target": "Roformer：采用旋转位置嵌入的增强型 transformer。",
+     "from": 75,
+     "to": 137,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.6983,
+       "y0": 0.5463,
+       "x1": 0.8235,
+       "y1": 0.5589
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5598,
+       "x1": 0.4805,
+       "y1": 0.5727
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2104.09864 , 2021.",
+     "target": "arXiv 预印本 arXiv:2104.09864，2021。",
+     "from": 138,
+     "to": 177,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.4872,
+       "y0": 0.5598,
+       "x1": 0.7483,
+       "y1": 0.5727
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 27,
+   "line_to": 30,
+   "char_start": 1904,
+   "char_end": 2266,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5862,
+    "x1": 0.8256,
+    "y1": 0.6402
+   },
+   "size": 10.0,
+   "source": "Tianxiang Sun, Xiaotian Zhang, Zhengfu He, Peng Li, Qinyuan Cheng, Hang Yan, Xiangyang Liu, Yunfan Shao, Qiong Tang, Xingjian Zhao, Ke Chen, Yining Zheng, Zhejian Zhou, Ruixiao Li, Jun Zhan, Yunhua Zhou, Linyang Li, Xiaogui Yang, Lingling Wu, Zhangyue Yin, Xuanjing Huang, and Xipeng Qiu. MOSS: Training conversational language models from synthetic data, 2023a.",
+   "target": "Tianxiang Sun、Xiaotian Zhang、Zhengfu He、Peng Li、Qinyuan Cheng、Hang Yan、Xiangyang Liu、Yunfan Shao、Qiong Tang、Xingjian Zhao、Ke Chen、Yining Zheng、Zhejian Zhou、Ruixiao Li、Jun Zhan、Yunhua Zhou、Linyang Li、Xiaogui Yang、Lingling Wu、Zhangyue Yin、Xuanjing Huang 和 Xipeng Qiu。\nMOSS：基于合成数据训练对话语言模型，2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Tianxiang Sun, Xiaotian Zhang, Zhengfu He, Peng Li, Qinyuan Cheng, Hang Yan, Xiangyang Liu, Yunfan Shao, Qiong Tang, Xingjian Zhao, Ke Chen, Yining Zheng, Zhejian Zhou, Ruixiao Li, Jun Zhan, Yunhua Zhou, Linyang Li, Xiaogui Yang, Lingling Wu, Zhangyue Yin, Xuanjing Huang, and Xipeng Qiu.",
+     "target": "Tianxiang Sun、Xiaotian Zhang、Zhengfu He、Peng Li、Qinyuan Cheng、Hang Yan、Xiangyang Liu、Yunfan Shao、Qiong Tang、Xingjian Zhao、Ke Chen、Yining Zheng、Zhejian Zhou、Ruixiao Li、Jun Zhan、Yunhua Zhou、Linyang Li、Xiaogui Yang、Lingling Wu、Zhangyue Yin、Xuanjing Huang 和 Xipeng Qiu。",
+     "from": 0,
+     "to": 288,
+     "line_from": 27,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5862,
+       "x1": 0.8256,
+       "y1": 0.5987
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.6,
+       "x1": 0.8235,
+       "y1": 0.6126
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6138,
+       "x1": 0.8256,
+       "y1": 0.6264
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6277,
+       "x1": 0.2966,
+       "y1": 0.6402
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "MOSS: Training conversational language models from synthetic data, 2023a.",
+     "target": "MOSS：基于合成数据训练对话语言模型，2023a。",
+     "from": 289,
+     "to": 362,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.3035,
+       "y0": 0.6277,
+       "x1": 0.8089,
+       "y1": 0.6402
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 15,
+   "line_from": 31,
+   "line_to": 33,
+   "char_start": 2267,
+   "char_end": 2512,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6537,
+    "x1": 0.8235,
+    "y1": 0.694
+   },
+   "size": 10.0,
+   "source": "Zhiqing Sun, Yikang Shen, Qinhong Zhou, Hongxin Zhang, Zhenfang Chen, David Cox, Yiming Yang, and Chuang Gan. Principle-driven self-alignment of language models from scratch with minimal human supervision. arXiv preprint arXiv:2305.03047, 2023b.",
+   "target": "Zhiqing Sun、Yikang Shen、Qinhong Zhou、Hongxin Zhang、Zhenfang Chen、David Cox、Yiming Yang 和 Chuang Gan。\n以最少人工监督从零开始实现语言模型的原则驱动自对齐。\narXiv 预印本 arXiv:2305.03047，2023b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Zhiqing Sun, Yikang Shen, Qinhong Zhou, Hongxin Zhang, Zhenfang Chen, David Cox, Yiming Yang, and Chuang Gan.",
+     "target": "Zhiqing Sun、Yikang Shen、Qinhong Zhou、Hongxin Zhang、Zhenfang Chen、David Cox、Yiming Yang 和 Chuang Gan。",
+     "from": 0,
+     "to": 109,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6537,
+       "x1": 0.8235,
+       "y1": 0.6663
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.6675,
+       "x1": 0.3392,
+       "y1": 0.6801
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Principle-driven self-alignment of language models from scratch with minimal human supervision.",
+     "target": "以最少人工监督从零开始实现语言模型的原则驱动自对齐。",
+     "from": 110,
+     "to": 205,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.3462,
+       "y0": 0.6675,
+       "x1": 0.8235,
+       "y1": 0.6801
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6811,
+       "x1": 0.3742,
+       "y1": 0.694
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2305.03047, 2023b.",
+     "target": "arXiv 预印本 arXiv:2305.03047，2023b。",
+     "from": 206,
+     "to": 245,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.3812,
+       "y0": 0.6811,
+       "x1": 0.6534,
+       "y1": 0.694
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "reference",
+   "col": -1,
+   "order": 16,
+   "line_from": 34,
+   "line_to": 36,
+   "char_start": 2513,
+   "char_end": 2779,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7073,
+    "x1": 0.8256,
+    "y1": 0.7477
+   },
+   "size": 10.0,
+   "source": "Mirac Suzgun, Nathan Scales, Nathanael Scha¨rli, Sebastian Gehrmann, Yi Tay, Hyung Won Chung, Aakanksha Chowdhery, Quoc V Le, Ed H Chi, Denny Zhou, et al. Challenging big-bench tasks and whether chain-of-thought can solve them. arXiv preprint arXiv:2210.09261, 2022.",
+   "target": "Mirac Suzgun、Nathan Scales、Nathanael Scha¨rli、Sebastian Gehrmann、Yi Tay、Hyung Won Chung、Aakanksha Chowdhery、Quoc V Le、Ed H Chi、Denny Zhou 等。挑战 big-bench 任务以及思维链能否解决它们。\narXiv 预印本 arXiv:2210.09261，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Mirac Suzgun, Nathan Scales, Nathanael Scha¨rli, Sebastian Gehrmann, Yi Tay, Hyung Won Chung, Aakanksha Chowdhery, Quoc V Le, Ed H Chi, Denny Zhou, et al. Challenging big-bench tasks and whether chain-of-thought can solve them.",
+     "target": "Mirac Suzgun、Nathan Scales、Nathanael Scha¨rli、Sebastian Gehrmann、Yi Tay、Hyung Won Chung、Aakanksha Chowdhery、Quoc V Le、Ed H Chi、Denny Zhou 等。挑战 big-bench 任务以及思维链能否解决它们。",
+     "from": 0,
+     "to": 227,
+     "line_from": 34,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7073,
+       "x1": 0.8256,
+       "y1": 0.72
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.7212,
+       "x1": 0.8235,
+       "y1": 0.7338
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7348,
+       "x1": 0.4926,
+       "y1": 0.7477
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2210.09261, 2022.",
+     "target": "arXiv 预印本 arXiv:2210.09261，2022。",
+     "from": 228,
+     "to": 266,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4994,
+       "y0": 0.7348,
+       "x1": 0.7584,
+       "y1": 0.7477
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b17",
+   "role": "reference",
+   "col": -1,
+   "order": 17,
+   "line_from": 37,
+   "line_to": 40,
+   "char_start": 2780,
+   "char_end": 3118,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7611,
+    "x1": 0.8262,
+    "y1": 0.8152
+   },
+   "size": 10.0,
+   "source": "Marc Szafraniec, Baptiste Rozie`re, Hugh Leather, Patrick Labatut, Franc¸ois Charton, and Gabriel Synnaeve. Code translation with compiler representations. In The Eleventh International Conference on Learning Representations, ICLR 2023, Kigali, Rwanda, May 1-5, 2023. OpenReview.net, 2023. URL https://openreview.net/pdf?id=XomEU3eNeSQ.",
+   "target": "Marc Szafraniec、Baptiste Rozie`re、Hugh Leather、Patrick Labatut、Franc¸ois Charton 和 Gabriel Synnaeve。\n使用编译器表示进行代码翻译。\n载于第十一届国际学习表征会议，ICLR 2023，卢旺达基加利，2023年5月1-5日。\nOpenReview.net，2023。\nURL https://openreview.net/pdf?id=XomEU3eNeSQ。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Marc Szafraniec, Baptiste Rozie`re, Hugh Leather, Patrick Labatut, Franc¸ois Charton, and Gabriel Synnaeve.",
+     "target": "Marc Szafraniec、Baptiste Rozie`re、Hugh Leather、Patrick Labatut、Franc¸ois Charton 和 Gabriel Synnaeve。",
+     "from": 0,
+     "to": 107,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7611,
+       "x1": 0.8235,
+       "y1": 0.7737
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7747,
+       "x1": 0.2527,
+       "y1": 0.7875
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Code translation with compiler representations.",
+     "target": "使用编译器表示进行代码翻译。",
+     "from": 108,
+     "to": 155,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.2594,
+       "y0": 0.7747,
+       "x1": 0.5728,
+       "y1": 0.7875
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In The Eleventh International Conference on Learning Representations, ICLR 2023, Kigali, Rwanda, May 1-5, 2023.",
+     "target": "载于第十一届国际学习表征会议，ICLR 2023，卢旺达基加利，2023年5月1-5日。",
+     "from": 156,
+     "to": 267,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.5795,
+       "y0": 0.7747,
+       "x1": 0.8262,
+       "y1": 0.7875
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7885,
+       "x1": 0.7143,
+       "y1": 0.8014
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "OpenReview.net, 2023.",
+     "target": "OpenReview.net，2023。",
+     "from": 268,
+     "to": 289,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.7213,
+       "y0": 0.7885,
+       "x1": 0.8256,
+       "y1": 0.8014
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8018,
+       "x1": 0.2392,
+       "y1": 0.8152
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "URL https://openreview.net/pdf?id=XomEU3eNeSQ.",
+     "target": "URL https://openreview.net/pdf?id=XomEU3eNeSQ。",
+     "from": 290,
+     "to": 336,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.2485,
+       "y0": 0.8018,
+       "x1": 0.6764,
+       "y1": 0.8152
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b18",
+   "role": "reference",
+   "col": -1,
+   "order": 18,
+   "line_from": 41,
+   "line_to": 46,
+   "char_start": 3119,
+   "char_end": 3622,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8287,
+    "x1": 0.826,
+    "y1": 0.9104
+   },
+   "size": 10.0,
+   "source": "Alon Talmor, Jonathan Herzig, Nicholas Lourie, and Jonathan Berant. CommonsenseQA: A question answering challenge targeting commonsense knowledge. In Jill Burstein, Christy Doran, and Thamar Solorio (eds.), Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA, June 2-7, 2019, Volume 1 (Long and Short Papers), pp. 4149– 4158. Association for Computational Linguistics, 2019.",
+   "target": "Alon Talmor、Jonathan Herzig、Nicholas Lourie 和 Jonathan Berant。\nCommonsenseQA：面向常识知识的问答挑战。\n载于 Jill Burstein、Christy Doran 和 Thamar Solorio（编）\n，《2019年北美计算语言学协会分会会议论文集：人类语言技术，NAACL-HLT 2019，美国明尼苏达州明尼阿波利斯，2019年6月2-7日，第1卷（长文与短文）》，第4149–4158页。\n计算语言学协会，2019。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Alon Talmor, Jonathan Herzig, Nicholas Lourie, and Jonathan Berant.",
+     "target": "Alon Talmor、Jonathan Herzig、Nicholas Lourie 和 Jonathan Berant。",
+     "from": 0,
+     "to": 67,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8287,
+       "x1": 0.6426,
+       "y1": 0.8412
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "CommonsenseQA: A question answering challenge targeting commonsense knowledge.",
+     "target": "CommonsenseQA：面向常识知识的问答挑战。",
+     "from": 68,
+     "to": 146,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.6496,
+       "y0": 0.8287,
+       "x1": 0.8235,
+       "y1": 0.8412
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8425,
+       "x1": 0.5613,
+       "y1": 0.8551
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Jill Burstein, Christy Doran, and Thamar Solorio (eds.)",
+     "target": "载于 Jill Burstein、Christy Doran 和 Thamar Solorio（编）",
+     "from": 147,
+     "to": 205,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.5683,
+       "y0": 0.8425,
+       "x1": 0.8235,
+       "y1": 0.8551
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.856,
+       "x1": 0.3395,
+       "y1": 0.8689
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA, June 2-7, 2019, Volume 1 (Long and Short Papers), pp. 4149– 4158.",
+     "target": "，《2019年北美计算语言学协会分会会议论文集：人类语言技术，NAACL-HLT 2019，美国明尼苏达州明尼阿波利斯，2019年6月2-7日，第1卷（长文与短文）》，第4149–4158页。",
+     "from": 205,
+     "to": 454,
+     "line_from": 43,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.3395,
+       "y0": 0.856,
+       "x1": 0.8235,
+       "y1": 0.8689
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8699,
+       "x1": 0.8235,
+       "y1": 0.8825
+      },
+      {
+       "x0": 0.1923,
+       "y0": 0.8837,
+       "x1": 0.826,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.8978,
+       "x1": 0.2275,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Association for Computational Linguistics, 2019.",
+     "target": "计算语言学协会，2019。",
+     "from": 455,
+     "to": 503,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.2345,
+       "y0": 0.8978,
+       "x1": 0.5733,
+       "y1": 0.9104
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b19",
+   "role": "body",
+   "col": -1,
+   "order": 19,
+   "line_from": 47,
+   "line_to": 47,
+   "char_start": 3623,
+   "char_end": 3649,
+   "rect": {
+    "x0": 0.5862,
+    "y0": 0.8978,
+    "x1": 0.7782,
+    "y1": 0.9104
+   },
+   "size": 10.0,
+   "source": "doi: 10.18653/v1/n19-1421.",
+   "target": "doi: 10.18653/v1/n19-1421。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "doi: 10.18653/v1/n19-1421.",
+     "target": "doi: 10.18653/v1/n19-1421。",
+     "from": 0,
+     "to": 26,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.5862,
+       "y0": 0.8978,
+       "x1": 0.7782,
+       "y1": 0.9104
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b20",
+   "role": "contact",
+   "col": -1,
+   "order": 20,
+   "line_from": 48,
+   "line_to": 49,
+   "char_start": 3650,
+   "char_end": 3691,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.8978,
+    "x1": 0.8243,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "URL https://doi.org/10.18653/v1/n19-1421.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://doi.org/10.18653/v1/n19-1421.",
+     "target": "URL https://doi.org/10.18653/v1/n19-1421.",
+     "from": 0,
+     "to": 41,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.7911,
+       "y0": 0.8978,
+       "x1": 0.8243,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.9108,
+       "x1": 0.5493,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  }
+ ],
+ "stats": {
+  "blocks": 21,
+  "translated": 18,
+  "cached": 3,
+  "failed": 0,
+  "override": 0,
+  "skipped": 3,
+  "skipped_zh": 0,
+  "sentences": 52,
+  "sentences_translated": 52,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

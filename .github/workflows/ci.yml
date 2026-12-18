@@ -1,0 +1,216 @@
+# zjnote CI（推送到 GitHub 后自动生效；tag / dispatch 时另跑发布阻断门）
+#
+# 设计原则（避免"首推即红"，同时不制造"假绿"）：
+#   1. **输入分级**：无真库也能跑的门进主 job；只对真库有意义的门（G-ISOLATE/G-TAIL/G-REPRO）
+#      先探测输入，缺输入时用独立的 skip 步骤在日志里**点名**（`::warning::`），绝不静默通过；
+#   2. **不因装不上重依赖而红**：测试依赖安装只在 `pyproject.toml` 存在时执行；装不上是配置问题，红是对的；
+#   3. **skip ≠ pass**：所有 skip 都有独立步骤 + 明确理由 + 补跑命令；日志里能一眼看出"这一轮少了哪条门"；
+#   4. 治理门复用 `scripts/repo_tool.py readiness`（零第三方依赖）。
+#
+# 八条硬门接线表（门 → 位置）：
+#   G-NOSILENT  `scripts/r48_silent_audit.py`              主 job；需 `tests/golden/r48/silent-baseline.json`（棘轮基线，已入库）
+#   G-PUBLISH   `scripts/r48_release_audit.py --json --no-write`  release job（tag/dispatch；发布阻断门）
+#   G-CONSIST   同上（版本/证据一致性在 release audit 内）
+#   G-TAIL      `scripts/r48_tails_audit.py --no-deep`     主 job；需真库（papers/ + data/index.sqlite）
+#   G-REPRO     `scripts/r48_reproduce.py --quick`         主 job；需真库 + 无并发写（8 分钟级）
+#   G-ISOLATE   `scripts/r48_isolate_probe.py --snapshot/--diff` 主 job；pytest 前后比对（pytest 门里也内嵌同一实现）
+#   G-GOLDEN    `pytest tests/test_round47_equivalence.py`  由 pytest 步骤覆盖（需快照基线，缺则红属真信号）
+#   G-PERF      `scripts/r48_perf_baseline.py --aa --compare-baseline`  需服务 + 正式基线；本地 `qa accept --subset release --only perf`
+#   G-PKG       `python -m zjnote qa accept --subset release --only pkg`  打包安装冒烟（本地/发布机跑；CI 等价物是下方 packaging 步骤）
+name: ci
+
+on:
+  push:
+    branches: [main, master]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  syntax-and-governance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 语法门（全部脚本可编译）
+        run: python -m compileall -q scripts zjnote
+
+      - name: 治理门（数据泄漏 / 密钥 / 超大文件 / 许可提示）
+        run: |
+          python scripts/repo_tool.py readiness --json > readiness.json
+          python - <<'PY'
+          import json, sys
+          r = json.load(open("readiness.json", encoding="utf-8"))
+          fatal = []
+          if r["data_leak"]:
+              fatal.append(f"数据泄漏: {r['data_leak'][:5]}")
+          if r["secrets"]:
+              fatal.append(f"疑似密钥: {r['secrets'][:5]}")
+          if r["oversized"]:
+              fatal.append(f"超大文件: {r['oversized'][:5]}")
+          print("readiness:", json.dumps({k: r[k] for k in
+                ('product_files','data_leak','secrets','personal_paths','oversized','checks')},
+                ensure_ascii=False, indent=1))
+          if fatal:
+              print("❌ FAIL:", *fatal, sep="\n  ")
+              sys.exit(1)
+          print("✅ readiness PASS")
+          PY
+
+      - name: README/文档链接检查（相对链接/图片存在）
+        run: python scripts/docs_link_check.py
+
+      - name: 生成物一致性门（子仓与主仓同源）
+        run: |
+          if [ -d opensource/repos ]; then
+            python opensource/build_repos.py --check
+          else
+            echo "::warning::G-CONSIST(生成物) SKIPPED：仓库里没有 opensource/repos（公开镜像仓形态）；" \
+                 "在发布机跑：python opensource/build_repos.py --check"
+          fi
+
+  tests-and-hard-gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 探测可选门输入（真库 / 硬门基线）——决定的只是"能不能跑"，不是"过不过"
+        run: |
+          if [ -f data/index.sqlite ]; then
+            echo "ZJNOTE_HAS_LIBRARY=true" >> "$GITHUB_ENV"
+            echo "真库存在 → G-ISOLATE / G-TAIL / G-REPRO 本轮启用"
+          else
+            echo "ZJNOTE_HAS_LIBRARY=false" >> "$GITHUB_ENV"
+            echo "::warning::缺真库 data/index.sqlite（公开仓/CI 形态）→ G-ISOLATE/G-TAIL/G-REPRO 将显式 skip（不是通过）"
+          fi
+          if [ -f tests/golden/r48/silent-baseline.json ]; then
+            echo "ZJNOTE_HAS_SILENT_BASELINE=true" >> "$GITHUB_ENV"
+            echo "G-NOSILENT 棘轮基线存在 → 本轮启用"
+          else
+            echo "ZJNOTE_HAS_SILENT_BASELINE=false" >> "$GITHUB_ENV"
+            echo "::warning::缺 tests/golden/r48/silent-baseline.json（该棘轮基线已入库）→ G-NOSILENT 显式 skip"
+          fi
+
+      - name: 安装测试依赖
+        if: hashFiles('pyproject.toml') != ''
+        run: python -m pip install -e ".[dev]"
+
+      - name: G-ISOLATE 前快照（真库）
+        if: env.ZJNOTE_HAS_LIBRARY == 'true'
+        run: python scripts/r48_isolate_probe.py --snapshot .work/ci/probe-before.json
+
+      - name: 公开测试子集（pytest；无真库也必过）
+        # `-m "not real_library"`：带该 marker 的用例要用户真库，公开仓/CI 不可得——
+        # 用 marker 显式排除（不是静默 skip）；仍未打 marker 的数据依赖用例会红，那是真信号。
+        # v1.50.0（F07）：`tests/test_round47_equivalence.py::test_fast_sections_equal_baseline`
+        # 已加 `real_library` marker —— 此前它无条件调 `round47_snapshot.py`（必须读真库），
+        # 在干净 checkout 上必红，把这一整条 pytest 门的真信号淹掉了。
+        # 公开可跑的 golden/manifest 完整性门在 `tests/test_v150_ci_public.py`（本步骤覆盖），
+        # 它只读 `tests/golden/round47/`，不调快照脚本、不碰真库。
+        run: python -m pytest tests -q -o addopts="" -m "not real_library" -rs
+
+      - name: 显式跳过 G-GOLDEN 重算门（需真库；skip ≠ pass）
+        if: env.ZJNOTE_HAS_LIBRARY != 'true'
+        run: |
+          echo "::warning::G-GOLDEN(重算) SKIPPED：缺真库 data/index.sqlite（公开仓/CI 形态）。" \
+               "被跳的是 tests/test_round47_equivalence.py 的 real_library 用例（S4 检索 / S6 推荐 / S7c 登记表现场重算）。" \
+               "注意：tests/test_v150_ci_public.py 全绿只证明**基线没被动过**，不等于重算门通过。" \
+               "补跑（有真库的机器）：python3 -m pytest tests/test_round47_equivalence.py -q -o addopts=\"\" -m real_library" \
+               "（等价：python3 scripts/round47_snapshot.py --check --only s4,s6,s7）
+
+      - name: 生成物一致性预检（v1.50.0 公开形态）
+        # 公开仓形态下 `opensource/repos` 不存在由上面的 G-CONSIST 步骤显式 skip；
+        # 这里补的是**公开仓自身**的生成物一致：web/ 前端资产与 wheel 清单同源（零第三方依赖的静态比对）。
+        run: |
+          python - <<'PY'
+          import sys, tomllib, pathlib
+          root = pathlib.Path('.')
+          py = tomllib.loads((root / 'pyproject.toml').read_text(encoding='utf-8'))
+          missing = []
+          for key, pats in (py.get('tool', {}).get('setuptools', {}).get('data-files') or {}).items():
+              for pat in pats:
+                  if not list(root.glob(pat)):
+                      missing.append(f'{key}: {pat}')
+          if missing:
+              print('❌ 打包资产清单声明的文件不存在：', *missing, sep='\n  ')
+              sys.exit(1)
+          print('✅ 打包资产清单与磁盘一致')
+          PY
+
+      - name: G-ISOLATE 后比对（真库，pytest 之后即使失败也要跑）
+        if: always() && env.ZJNOTE_HAS_LIBRARY == 'true'
+        run: |
+          python scripts/r48_isolate_probe.py --snapshot .work/ci/probe-after.json
+          python scripts/r48_isolate_probe.py --diff .work/ci/probe-before.json .work/ci/probe-after.json
+
+      - name: 显式跳过 G-ISOLATE（缺真库）
+        if: env.ZJNOTE_HAS_LIBRARY != 'true'
+        run: |
+          echo "::warning::G-ISOLATE SKIPPED：缺真库。补跑（本机）：python scripts/r48_isolate_probe.py --snapshot /tmp/b.json && <门> && python scripts/r48_isolate_probe.py --diff /tmp/b.json /tmp/a.json"
+
+      - name: G-NOSILENT（静默失败不许新增）
+        if: env.ZJNOTE_HAS_SILENT_BASELINE == 'true'
+        run: python scripts/r48_silent_audit.py --json -
+
+      - name: 显式跳过 G-NOSILENT（缺棘轮基线）
+        if: env.ZJNOTE_HAS_SILENT_BASELINE != 'true'
+        run: |
+          echo "::warning::G-NOSILENT SKIPPED：缺 tests/golden/r48/silent-baseline.json（棘轮基线已入库）；" \
+               "本机跑：python3 scripts/r48_silent_audit.py --json -"
+
+      - name: G-TAIL（尾巴绝对计数，便宜口径）
+        if: env.ZJNOTE_HAS_LIBRARY == 'true'
+        run: python scripts/r48_tails_audit.py --no-deep --json -
+
+      - name: 显式跳过 G-TAIL（缺真库）
+        if: env.ZJNOTE_HAS_LIBRARY != 'true'
+        run: |
+          echo "::warning::G-TAIL SKIPPED：缺真库（五项尾巴都从 papers/ + data/ 量测）。" \
+               "本机跑：python3 scripts/r48_tails_audit.py --no-deep --json -"
+
+      - name: G-REPRO（可复现：快照双跑 + 指纹）
+        # 8 分钟级且要求"无并发写"：CI 上只有带真库的自托管 runner 才具备条件
+        if: env.ZJNOTE_HAS_LIBRARY == 'true' && env.ZJNOTE_ENABLE_REPRO == 'true'
+        run: python scripts/r48_reproduce.py --quick
+
+      - name: 显式跳过 G-REPRO（缺真库或未开启）
+        if: env.ZJNOTE_HAS_LIBRARY != 'true' || env.ZJNOTE_ENABLE_REPRO != 'true'
+        run: |
+          echo "::warning::G-REPRO SKIPPED：需要真库且需无并发写窗口（本轮 ${{ env.ZJNOTE_HAS_LIBRARY == 'true' && '已设真库但未开 ZJNOTE_ENABLE_REPRO' || '缺真库' }}）。" \
+               "本机跑：python3 scripts/r48_reproduce.py --quick"
+
+  release-readiness:
+    # 发布阻断门：发布面审计（G-PUBLISH / G-CONSIST）在普通 push 上会因"在途改动未收口"变红
+    # ——它本来就是发布门，所以只在 tag / 手动 dispatch 跑；本地预检用 `qa accept --only publish`。
+    if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: G-PUBLISH / G-CONSIST（发布面审计：版本 / 证据 / 生成物 / 杂物 / 文档旧事实 / GitHub 就绪）
+        run: python scripts/r48_release_audit.py --json --no-write
+
+      - name: G-PKG（打包安装冒烟：wheel 内含 taxonomy/web + 隔离 PYTHONPATH 下 web_dir 可定位）
+        run: |
+          python -m pip install -e . --no-deps
+          python -m zjnote qa accept --subset release --only pkg --force --gap 0
+
+      - name: 子仓独立验收（G-08；需仓库内 .pylibs 依赖缓存，缺则显式 SKIP 并点名）
+        run: |
+          if [ -d .pylibs ]; then
+            python opensource/verify_repos.py --report opensource/audit/verify-ci.json
+          else
+            echo "::warning::G-08 子仓独立验收 SKIPPED：缺 .pylibs 依赖缓存（本地跑：python3 opensource/verify_repos.py；或先 pip install -r requirements.txt 再跑）"
+          fi

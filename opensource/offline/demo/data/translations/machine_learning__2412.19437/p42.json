@@ -1,0 +1,1283 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 42,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.905,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.905,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 2,
+   "char_start": 0,
+   "char_end": 208,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1047,
+    "x1": 0.8832,
+    "y1": 0.1499
+   },
+   "size": 10.9,
+   "source": "B. D. Rouhani, R. Zhao, A. More, M. Hall, A. Khodamoradi, S. Deng, D. Choudhary, M. Cornea, E. Dellinger, K. Denolf, et al. Microscaling data formats for deep learning. arXiv preprint arXiv:2310.10537, 2023b.",
+   "target": "B. D. Rouhani, R. Zhao, A. More, M. Hall, A. Khodamoradi, S. Deng, D. Choudhary, M. Cornea, E. Dellinger, K. Denolf, 等。面向深度学习的微缩放数据格式。\narXiv 预印本 arXiv:2310.10537, 2023b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "B. D. Rouhani, R. Zhao, A. More, M. Hall, A. Khodamoradi, S. Deng, D. Choudhary, M. Cornea, E. Dellinger, K. Denolf, et al. Microscaling data formats for deep learning.",
+     "target": "B. D. Rouhani, R. Zhao, A. More, M. Hall, A. Khodamoradi, S. Deng, D. Choudhary, M. Cornea, E. Dellinger, K. Denolf, 等。面向深度学习的微缩放数据格式。",
+     "from": 0,
+     "to": 168,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.8832,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1208,
+       "x1": 0.7584,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2310.10537, 2023b.",
+     "target": "arXiv 预印本 arXiv:2310.10537, 2023b。",
+     "from": 169,
+     "to": 208,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.7666,
+       "y0": 0.1208,
+       "x1": 0.881,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1369,
+       "x1": 0.3337,
+       "y1": 0.1499
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 3,
+   "line_to": 4,
+   "char_start": 209,
+   "char_end": 332,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1637,
+    "x1": 0.8809,
+    "y1": 0.1927
+   },
+   "size": 10.9,
+   "source": "K. Sakaguchi, R. L. Bras, C. Bhagavatula, and Y. Choi. Winogrande: An adversarial winograd schema challenge at scale, 2019.",
+   "target": "K. Sakaguchi, R. L. Bras, C. Bhagavatula, 和 Y. Choi。\nWinogrande：大规模对抗性 Winograd 模式挑战，2019。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "K. Sakaguchi, R. L. Bras, C. Bhagavatula, and Y. Choi.",
+     "target": "K. Sakaguchi, R. L. Bras, C. Bhagavatula, 和 Y. Choi。",
+     "from": 0,
+     "to": 54,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1637,
+       "x1": 0.5761,
+       "y1": 0.1766
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Winogrande: An adversarial winograd schema challenge at scale, 2019.",
+     "target": "Winogrande：大规模对抗性 Winograd 模式挑战，2019。",
+     "from": 55,
+     "to": 123,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.5846,
+       "y0": 0.1637,
+       "x1": 0.8809,
+       "y1": 0.1766
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1797,
+       "x1": 0.3935,
+       "y1": 0.1927
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 5,
+   "line_to": 7,
+   "char_start": 333,
+   "char_end": 533,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2065,
+    "x1": 0.8832,
+    "y1": 0.2516
+   },
+   "size": 10.9,
+   "source": "Z. Shao, P. Wang, Q. Zhu, R. Xu, J. Song, M. Zhang, Y. Li, Y. Wu, and D. Guo. Deepseekmath: Pushing the limits of mathematical reasoning in open language models. arXiv preprint arXiv:2402.03300, 2024.",
+   "target": "Z. Shao, P. Wang, Q. Zhu, R. Xu, J. Song, M. Zhang, Y. Li, Y. Wu, 和 D. Guo。\nDeepseekmath：在开放语言模型中突破数学推理的极限。\narXiv 预印本 arXiv:2402.03300, 2024。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Z. Shao, P. Wang, Q. Zhu, R. Xu, J. Song, M. Zhang, Y. Li, Y. Wu, and D. Guo.",
+     "target": "Z. Shao, P. Wang, Q. Zhu, R. Xu, J. Song, M. Zhang, Y. Li, Y. Wu, 和 D. Guo。",
+     "from": 0,
+     "to": 77,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2065,
+       "x1": 0.7656,
+       "y1": 0.2195
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Deepseekmath: Pushing the limits of mathematical reasoning in open language models.",
+     "target": "Deepseekmath：在开放语言模型中突破数学推理的极限。",
+     "from": 78,
+     "to": 161,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.774,
+       "y0": 0.2065,
+       "x1": 0.8832,
+       "y1": 0.2195
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2226,
+       "x1": 0.7482,
+       "y1": 0.2355
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2402.03300, 2024.",
+     "target": "arXiv 预印本 arXiv:2402.03300, 2024。",
+     "from": 162,
+     "to": 200,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.7571,
+       "y0": 0.2226,
+       "x1": 0.881,
+       "y1": 0.2355
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2387,
+       "x1": 0.3236,
+       "y1": 0.2516
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "reference",
+   "col": -1,
+   "order": 3,
+   "line_from": 8,
+   "line_to": 10,
+   "char_start": 534,
+   "char_end": 805,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2654,
+    "x1": 0.8862,
+    "y1": 0.3106
+   },
+   "size": 10.9,
+   "source": "N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. V. Le, G. E. Hinton, and J. Dean. Outrageously large neural networks: The sparsely-gated mixture-of-experts layer. In 5th International Conference on Learning Representations, ICLR 2017. OpenReview.net, 2017. URL https:",
+   "target": "N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. V. Le, G. E. Hinton, 和 J. Dean。\n超大规模神经网络：稀疏门控混合专家层。\n载于第 5 届国际学习表征会议，ICLR 2017。\nOpenReview.net, 2017。\nURL https:",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. V. Le, G. E. Hinton, and J. Dean.",
+     "target": "N. Shazeer, A. Mirhoseini, K. Maziarz, A. Davis, Q. V. Le, G. E. Hinton, 和 J. Dean。",
+     "from": 0,
+     "to": 85,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2654,
+       "x1": 0.7805,
+       "y1": 0.2784
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Outrageously large neural networks: The sparsely-gated mixture-of-experts layer.",
+     "target": "超大规模神经网络：稀疏门控混合专家层。",
+     "from": 86,
+     "to": 166,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.7883,
+       "y0": 0.2654,
+       "x1": 0.8817,
+       "y1": 0.2784
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2815,
+       "x1": 0.7035,
+       "y1": 0.2945
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In 5th International Conference on Learning Representations, ICLR 2017.",
+     "target": "载于第 5 届国际学习表征会议，ICLR 2017。",
+     "from": 167,
+     "to": 238,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.712,
+       "y0": 0.2815,
+       "x1": 0.881,
+       "y1": 0.2945
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2958,
+       "x1": 0.5884,
+       "y1": 0.3106
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "OpenReview.net, 2017.",
+     "target": "OpenReview.net, 2017。",
+     "from": 239,
+     "to": 260,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.5975,
+       "y0": 0.2958,
+       "x1": 0.7869,
+       "y1": 0.3106
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "URL https:",
+     "target": "URL https:",
+     "from": 261,
+     "to": 271,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.796,
+       "y0": 0.2958,
+       "x1": 0.8862,
+       "y1": 0.3106
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "formula",
+   "col": -1,
+   "order": 4,
+   "line_from": 11,
+   "line_to": 11,
+   "char_start": 806,
+   "char_end": 843,
+   "rect": {
+    "x0": 0.1362,
+    "y0": 0.3119,
+    "x1": 0.5112,
+    "y1": 0.3267
+   },
+   "size": 10.9,
+   "source": "//openreview.net/forum?id=B1ckMDqlg .",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "formula",
+   "skipped": true
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 12,
+   "line_to": 13,
+   "char_start": 844,
+   "char_end": 1029,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3404,
+    "x1": 0.8842,
+    "y1": 0.3695
+   },
+   "size": 10.9,
+   "source": "F. Shi, M. Suzgun, M. Freitag, X. Wang, S. Srivats, S. Vosoughi, H. W. Chung, Y. Tay, S. Ruder, D. Zhou, D. Das, and J. Wei. Language models are multilingual chain-of-thought reasoners.",
+   "target": "F. Shi, M. Suzgun, M. Freitag, X. Wang, S. Srivats, S. Vosoughi, H. W. Chung, Y. Tay, S. Ruder, D. Zhou, D. Das, 和 J. Wei。\n语言模型是多语言思维链推理器。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "F. Shi, M. Suzgun, M. Freitag, X. Wang, S. Srivats, S. Vosoughi, H. W. Chung, Y. Tay, S. Ruder, D. Zhou, D. Das, and J. Wei.",
+     "target": "F. Shi, M. Suzgun, M. Freitag, X. Wang, S. Srivats, S. Vosoughi, H. W. Chung, Y. Tay, S. Ruder, D. Zhou, D. Das, 和 J. Wei。",
+     "from": 0,
+     "to": 124,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3404,
+       "x1": 0.8832,
+       "y1": 0.3534
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3565,
+       "x1": 0.3723,
+       "y1": 0.3695
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Language models are multilingual chain-of-thought reasoners.",
+     "target": "语言模型是多语言思维链推理器。",
+     "from": 125,
+     "to": 185,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.3807,
+       "y0": 0.3565,
+       "x1": 0.8842,
+       "y1": 0.3695
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "contact",
+   "col": -1,
+   "order": 6,
+   "line_from": 14,
+   "line_to": 16,
+   "char_start": 1030,
+   "char_end": 1214,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.3726,
+    "x1": 0.8832,
+    "y1": 0.4178
+   },
+   "size": 10.9,
+   "source": "In The Eleventh International Conference on Learning Representations, ICLR 2023, Kigali, Rwanda, May 1-5, 2023. OpenReview.net, 2023. URL https://openreview.net/forum?i d=fR3wGCk-IXp .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In The Eleventh International Conference on Learning Representations, ICLR 2023, Kigali, Rwanda, May 1-5, 2023.",
+     "target": "In The Eleventh International Conference on Learning Representations, ICLR 2023, Kigali, Rwanda, May 1-5, 2023.",
+     "from": 0,
+     "to": 111,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.3726,
+       "x1": 0.8832,
+       "y1": 0.3856
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3869,
+       "x1": 0.3444,
+       "y1": 0.4017
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "OpenReview.net, 2023.",
+     "target": "OpenReview.net, 2023.",
+     "from": 112,
+     "to": 133,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.3538,
+       "y0": 0.3869,
+       "x1": 0.5515,
+       "y1": 0.4017
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://openreview.net/forum?i d=fR3wGCk-IXp .",
+     "target": "URL https://openreview.net/forum?i d=fR3wGCk-IXp .",
+     "from": 134,
+     "to": 184,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.5609,
+       "y0": 0.3869,
+       "x1": 0.881,
+       "y1": 0.4017
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.403,
+       "x1": 0.2803,
+       "y1": 0.4178
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b7",
+   "role": "reference",
+   "col": -1,
+   "order": 7,
+   "line_from": 17,
+   "line_to": 18,
+   "char_start": 1215,
+   "char_end": 1391,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4316,
+    "x1": 0.881,
+    "y1": 0.4606
+   },
+   "size": 10.9,
+   "source": "Y. Shibata, T. Kida, S. Fukamachi, M. Takeda, A. Shinohara, T. Shinohara, and S. Arikawa. Byte pair encoding: A text compression scheme that accelerates pattern matching. 1999.",
+   "target": "Y. Shibata, T. Kida, S. Fukamachi, M. Takeda, A. Shinohara, T. Shinohara, 和 S. Arikawa。\n字节对编码：一种加速模式匹配的文本压缩方案。\n1999。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y. Shibata, T. Kida, S. Fukamachi, M. Takeda, A. Shinohara, T. Shinohara, and S. Arikawa.",
+     "target": "Y. Shibata, T. Kida, S. Fukamachi, M. Takeda, A. Shinohara, T. Shinohara, 和 S. Arikawa。",
+     "from": 0,
+     "to": 89,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4316,
+       "x1": 0.8405,
+       "y1": 0.4445
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Byte pair encoding: A text compression scheme that accelerates pattern matching.",
+     "target": "字节对编码：一种加速模式匹配的文本压缩方案。",
+     "from": 90,
+     "to": 170,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.8486,
+       "y0": 0.4316,
+       "x1": 0.881,
+       "y1": 0.4445
+      },
+      {
+       "x0": 0.1367,
+       "y0": 0.4477,
+       "x1": 0.7557,
+       "y1": 0.4606
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "1999.",
+     "target": "1999。",
+     "from": 171,
+     "to": 176,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.7639,
+       "y0": 0.4477,
+       "x1": 0.8052,
+       "y1": 0.4606
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 19,
+   "line_to": 20,
+   "char_start": 1392,
+   "char_end": 1539,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4744,
+    "x1": 0.8817,
+    "y1": 0.5035
+   },
+   "size": 10.9,
+   "source": "J. Su, M. Ahmed, Y. Lu, S. Pan, W. Bo, and Y. Liu. Roformer: Enhanced transformer with rotary position embedding. Neurocomputing, 568:127063, 2024.",
+   "target": "J. Su、M. Ahmed、Y. Lu、S. Pan、W. Bo 和 Y. Liu。\nRoformer：带有旋转位置嵌入的增强型 Transformer。\nNeurocomputing，568:127063，2024。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "J. Su, M. Ahmed, Y. Lu, S. Pan, W. Bo, and Y. Liu.",
+     "target": "J. Su、M. Ahmed、Y. Lu、S. Pan、W. Bo 和 Y. Liu。",
+     "from": 0,
+     "to": 50,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4744,
+       "x1": 0.5291,
+       "y1": 0.4874
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Roformer: Enhanced transformer with rotary position embedding.",
+     "target": "Roformer：带有旋转位置嵌入的增强型 Transformer。",
+     "from": 51,
+     "to": 113,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.5373,
+       "y0": 0.4744,
+       "x1": 0.8817,
+       "y1": 0.4874
+      },
+      {
+       "x0": 0.1367,
+       "y0": 0.4905,
+       "x1": 0.3021,
+       "y1": 0.5035
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Neurocomputing, 568:127063, 2024.",
+     "target": "Neurocomputing，568:127063，2024。",
+     "from": 114,
+     "to": 147,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.3109,
+       "y0": 0.4905,
+       "x1": 0.5982,
+       "y1": 0.5035
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 21,
+   "line_to": 22,
+   "char_start": 1540,
+   "char_end": 1668,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5172,
+    "x1": 0.881,
+    "y1": 0.5463
+   },
+   "size": 10.9,
+   "source": "K. Sun, D. Yu, D. Yu, and C. Cardie. Investigating prior knowledge for challenging chinese machine reading comprehension, 2019a.",
+   "target": "K. Sun、D. Yu、D. Yu 和 C. Cardie。\n探究面向高难度中文机器阅读理解的先验知识，2019a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "K. Sun, D. Yu, D. Yu, and C. Cardie.",
+     "target": "K. Sun、D. Yu、D. Yu 和 C. Cardie。",
+     "from": 0,
+     "to": 36,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5172,
+       "x1": 0.4238,
+       "y1": 0.5302
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Investigating prior knowledge for challenging chinese machine reading comprehension, 2019a.",
+     "target": "探究面向高难度中文机器阅读理解的先验知识，2019a。",
+     "from": 37,
+     "to": 128,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.4323,
+       "y0": 0.5172,
+       "x1": 0.881,
+       "y1": 0.5302
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5333,
+       "x1": 0.4621,
+       "y1": 0.5463
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "reference",
+   "col": -1,
+   "order": 10,
+   "line_from": 23,
+   "line_to": 24,
+   "char_start": 1669,
+   "char_end": 1796,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5601,
+    "x1": 0.8815,
+    "y1": 0.5891
+   },
+   "size": 10.9,
+   "source": "M. Sun, X. Chen, J. Z. Kolter, and Z. Liu. Massive activations in large language models. arXiv preprint arXiv:2402.17762, 2024.",
+   "target": "M. Sun、X. Chen、J. Z. Kolter 和 Z. Liu。\n大语言模型中的大规模激活。\narXiv 预印本 arXiv:2402.17762，2024。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "M. Sun, X. Chen, J. Z. Kolter, and Z. Liu.",
+     "target": "M. Sun、X. Chen、J. Z. Kolter 和 Z. Liu。",
+     "from": 0,
+     "to": 42,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5601,
+       "x1": 0.4597,
+       "y1": 0.573
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Massive activations in large language models.",
+     "target": "大语言模型中的大规模激活。",
+     "from": 43,
+     "to": 88,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.4678,
+       "y0": 0.5601,
+       "x1": 0.8328,
+       "y1": 0.573
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2402.17762, 2024.",
+     "target": "arXiv 预印本 arXiv:2402.17762，2024。",
+     "from": 89,
+     "to": 127,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.8409,
+       "y0": 0.5601,
+       "x1": 0.8815,
+       "y1": 0.573
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5762,
+       "x1": 0.3951,
+       "y1": 0.5891
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 25,
+   "line_to": 27,
+   "char_start": 1797,
+   "char_end": 2057,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6029,
+    "x1": 0.881,
+    "y1": 0.6481
+   },
+   "size": 10.9,
+   "source": "X. Sun, J. Choi, C.-Y. Chen, N. Wang, S. Venkataramani, V. V. Srinivasan, X. Cui, W. Zhang, and K. Gopalakrishnan. Hybrid 8-bit floating point (HFP8) training and inference for deep neural networks. Advances in neural information processing systems, 32, 2019b.",
+   "target": "X. Sun、J. Choi、C.-Y.\nChen、N. Wang、S. Venkataramani、V. V. Srinivasan、X. Cui、W. Zhang 和 K. Gopalakrishnan。\n面向深度神经网络的混合 8 位浮点（HFP8）训练与推理。\n神经信息处理系统进展，32，2019b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "X. Sun, J. Choi, C.-Y.",
+     "target": "X. Sun、J. Choi、C.-Y.",
+     "from": 0,
+     "to": 22,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6029,
+       "x1": 0.2955,
+       "y1": 0.6159
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Chen, N. Wang, S. Venkataramani, V. V. Srinivasan, X. Cui, W. Zhang, and K. Gopalakrishnan.",
+     "target": "Chen、N. Wang、S. Venkataramani、V. V. Srinivasan、X. Cui、W. Zhang 和 K. Gopalakrishnan。",
+     "from": 23,
+     "to": 114,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.3035,
+       "y0": 0.6029,
+       "x1": 0.881,
+       "y1": 0.6159
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.619,
+       "x1": 0.2828,
+       "y1": 0.632
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Hybrid 8-bit floating point (HFP8) training and inference for deep neural networks.",
+     "target": "面向深度神经网络的混合 8 位浮点（HFP8）训练与推理。",
+     "from": 115,
+     "to": 198,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.2909,
+       "y0": 0.619,
+       "x1": 0.8809,
+       "y1": 0.632
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6351,
+       "x1": 0.2126,
+       "y1": 0.6481
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Advances in neural information processing systems, 32, 2019b.",
+     "target": "神经信息处理系统进展，32，2019b。",
+     "from": 199,
+     "to": 260,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.221,
+       "y0": 0.6351,
+       "x1": 0.7315,
+       "y1": 0.6481
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "reference",
+   "col": -1,
+   "order": 12,
+   "line_from": 28,
+   "line_to": 30,
+   "char_start": 2058,
+   "char_end": 2288,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6619,
+    "x1": 0.8832,
+    "y1": 0.707
+   },
+   "size": 10.9,
+   "source": "M. Suzgun, N. Scales, N. Schärli, S. Gehrmann, Y. Tay, H. W. Chung, A. Chowdhery, Q. V. Le, E. H. Chi, D. Zhou, et al. Challenging big-bench tasks and whether chain-of-thought can solve them. arXiv preprint arXiv:2210.09261, 2022.",
+   "target": "M. Suzgun、N. Scales、N. Schärli、S. Gehrmann、Y. Tay、H. W. Chung、A. Chowdhery、Q. V. Le、E. H. Chi、D. Zhou 等。挑战 BIG-bench 任务以及思维链能否解决它们。\narXiv 预印本 arXiv:2210.09261，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "M. Suzgun, N. Scales, N. Schärli, S. Gehrmann, Y. Tay, H. W. Chung, A. Chowdhery, Q. V. Le, E. H. Chi, D. Zhou, et al. Challenging big-bench tasks and whether chain-of-thought can solve them.",
+     "target": "M. Suzgun、N. Scales、N. Schärli、S. Gehrmann、Y. Tay、H. W. Chung、A. Chowdhery、Q. V. Le、E. H. Chi、D. Zhou 等。挑战 BIG-bench 任务以及思维链能否解决它们。",
+     "from": 0,
+     "to": 191,
+     "line_from": 28,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6619,
+       "x1": 0.8832,
+       "y1": 0.6748
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6779,
+       "x1": 0.881,
+       "y1": 0.6909
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.694,
+       "x1": 0.1782,
+       "y1": 0.707
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2210.09261, 2022.",
+     "target": "arXiv 预印本 arXiv:2210.09261，2022。",
+     "from": 192,
+     "to": 230,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.1863,
+       "y0": 0.694,
+       "x1": 0.4968,
+       "y1": 0.707
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "reference",
+   "col": -1,
+   "order": 13,
+   "line_from": 31,
+   "line_to": 33,
+   "char_start": 2289,
+   "char_end": 2550,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7208,
+    "x1": 0.8833,
+    "y1": 0.7659
+   },
+   "size": 10.9,
+   "source": "V. Thakkar, P. Ramani, C. Cecka, A. Shivam, H. Lu, E. Yan, J. Kosaian, M. Hoemmen, H. Wu, A. Kerr, M. Nicely, D. Merrill, D. Blasig, F. Qiao, P. Majcher, P. Springer, M. Hohnerbach, J. Wang, and M. Gupta. CUTLASS, Jan. 2023. URL https://github.com/NVIDIA/cutlas",
+   "target": "V. Thakkar、P. Ramani、C. Cecka、A. Shivam、H. Lu、E. Yan、J. Kosaian、M. Hoemmen、H. Wu、A. Kerr、M. Nicely、D. Merrill、D. Blasig、F. Qiao、P. Majcher、P. Springer、M. Hohnerbach、J. Wang 和 M. Gupta。\nCUTLASS，Jan.\n2023。\nURL https://github.com/NVIDIA/cutlas",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "V. Thakkar, P. Ramani, C. Cecka, A. Shivam, H. Lu, E. Yan, J. Kosaian, M. Hoemmen, H. Wu, A. Kerr, M. Nicely, D. Merrill, D. Blasig, F. Qiao, P. Majcher, P. Springer, M. Hohnerbach, J. Wang, and M. Gupta.",
+     "target": "V. Thakkar、P. Ramani、C. Cecka、A. Shivam、H. Lu、E. Yan、J. Kosaian、M. Hoemmen、H. Wu、A. Kerr、M. Nicely、D. Merrill、D. Blasig、F. Qiao、P. Majcher、P. Springer、M. Hohnerbach、J. Wang 和 M. Gupta。",
+     "from": 0,
+     "to": 204,
+     "line_from": 31,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7208,
+       "x1": 0.8832,
+       "y1": 0.7337
+      },
+      {
+       "x0": 0.1366,
+       "y0": 0.7369,
+       "x1": 0.8833,
+       "y1": 0.7498
+      },
+      {
+       "x0": 0.137,
+       "y0": 0.7512,
+       "x1": 0.3442,
+       "y1": 0.7659
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "CUTLASS, Jan.",
+     "target": "CUTLASS，Jan.",
+     "from": 205,
+     "to": 218,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.3536,
+       "y0": 0.7512,
+       "x1": 0.476,
+       "y1": 0.7659
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "2023.",
+     "target": "2023。",
+     "from": 219,
+     "to": 224,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.4855,
+       "y0": 0.7512,
+       "x1": 0.5325,
+       "y1": 0.7659
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "URL https://github.com/NVIDIA/cutlas",
+     "target": "URL https://github.com/NVIDIA/cutlas",
+     "from": 225,
+     "to": 261,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.542,
+       "y0": 0.7512,
+       "x1": 0.881,
+       "y1": 0.7659
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 35,
+   "line_to": 37,
+   "char_start": 2555,
+   "char_end": 2773,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7958,
+    "x1": 0.8832,
+    "y1": 0.841
+   },
+   "size": 10.9,
+   "source": "H. Touvron, T. Lavril, G. Izacard, X. Martinet, M.-A. Lachaux, T. Lacroix, B. Rozière, N. Goyal, E. Hambro, F. Azhar, et al. LLaMA: Open and efficient foundation language models. arXiv preprint arXiv:2302.13971, 2023a.",
+   "target": "H. Touvron, T. Lavril, G. Izacard, X. Martinet, M.-A.\nLachaux, T. Lacroix, B. Rozière, N. Goyal, E. Hambro, F. Azhar, et al. LLaMA：开放且高效的基础语言模型。\narXiv preprint arXiv:2302.13971, 2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "H. Touvron, T. Lavril, G. Izacard, X. Martinet, M.-A.",
+     "target": "H. Touvron, T. Lavril, G. Izacard, X. Martinet, M.-A.",
+     "from": 0,
+     "to": 53,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7958,
+       "x1": 0.5409,
+       "y1": 0.8088
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Lachaux, T. Lacroix, B. Rozière, N. Goyal, E. Hambro, F. Azhar, et al. LLaMA: Open and efficient foundation language models.",
+     "target": "Lachaux, T. Lacroix, B. Rozière, N. Goyal, E. Hambro, F. Azhar, et al. LLaMA：开放且高效的基础语言模型。",
+     "from": 54,
+     "to": 178,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.5489,
+       "y0": 0.7958,
+       "x1": 0.8832,
+       "y1": 0.8088
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8119,
+       "x1": 0.8302,
+       "y1": 0.8249
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2302.13971, 2023a.",
+     "target": "arXiv preprint arXiv:2302.13971, 2023a。",
+     "from": 179,
+     "to": 218,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.8387,
+       "y0": 0.8119,
+       "x1": 0.8815,
+       "y1": 0.8249
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.828,
+       "x1": 0.4043,
+       "y1": 0.841
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 15,
+   "line_from": 38,
+   "line_to": 40,
+   "char_start": 2774,
+   "char_end": 3060,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8547,
+    "x1": 0.8833,
+    "y1": 0.8999
+   },
+   "size": 10.9,
+   "source": "H. Touvron, L. Martin, K. Stone, P. Albert, A. Almahairi, Y. Babaei, N. Bashlykov, S. Batra, P. Bhargava, S. Bhosale, D. Bikel, L. Blecher, C. Canton-Ferrer, M. Chen, G. Cucurull, D. Esiobu, J. Fernandes, J. Fu, W. Fu, B. Fuller, C. Gao, V. Goswami, N. Goyal, A. Hartshorn, S. Hosseini,",
+   "target": "H. Touvron, L. Martin, K. Stone, P. Albert, A. Almahairi, Y. Babaei, N. Bashlykov, S. Batra, P. Bhargava, S. Bhosale, D. Bikel, L. Blecher, C. Canton-Ferrer, M. Chen, G. Cucurull, D. Esiobu, J. Fernandes, J. Fu, W. Fu, B. Fuller, C. Gao, V. Goswami, N. Goyal, A. Hartshorn, S. Hosseini,",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "H. Touvron, L. Martin, K. Stone, P. Albert, A. Almahairi, Y. Babaei, N. Bashlykov, S. Batra, P. Bhargava, S. Bhosale, D. Bikel, L. Blecher, C. Canton-Ferrer, M. Chen, G. Cucurull, D. Esiobu, J. Fernandes, J. Fu, W. Fu, B. Fuller, C. Gao, V. Goswami, N. Goyal, A. Hartshorn, S. Hosseini,",
+     "target": "H. Touvron, L. Martin, K. Stone, P. Albert, A. Almahairi, Y. Babaei, N. Bashlykov, S. Batra, P. Bhargava, S. Bhosale, D. Bikel, L. Blecher, C. Canton-Ferrer, M. Chen, G. Cucurull, D. Esiobu, J. Fernandes, J. Fu, W. Fu, B. Fuller, C. Gao, V. Goswami, N. Goyal, A. Hartshorn, S. Hosseini,",
+     "from": 0,
+     "to": 286,
+     "line_from": 38,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8547,
+       "x1": 0.8832,
+       "y1": 0.8677
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8708,
+       "x1": 0.8832,
+       "y1": 0.8838
+      },
+      {
+       "x0": 0.137,
+       "y0": 0.8869,
+       "x1": 0.8833,
+       "y1": 0.8999
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 16,
+  "translated": 14,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 0,
+  "sentences": 42,
+  "sentences_translated": 42,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

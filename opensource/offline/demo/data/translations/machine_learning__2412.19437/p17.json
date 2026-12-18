@@ -1,0 +1,832 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 17,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.114,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.114,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 5,
+   "char_start": 0,
+   "char_end": 449,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.1047,
+    "x1": 0.884,
+    "y1": 0.2062
+   },
+   "size": 10.9,
+   "source": "be efficiently implemented. Notably, our fine-grained quantization strategy is highly consistent with the idea of microscaling formats (Rouhani et al., 2023b), while the Tensor Cores of NVIDIA next-generation GPUs (Blackwell series) have announced the support for microscaling formats with smaller quantization granularity (NVIDIA, 2024a). We hope our design can serve as a reference for future work to keep pace with the latest GPU architectures.",
+   "target": "得以高效实现。\n值得注意的是，我们的细粒度量化策略与微缩放格式（microscaling formats）的思想高度一致（Rouhani et al., 2023b），而NVIDIA下一代GPU（Blackwell系列）的Tensor Cores已宣布支持具有更小量化粒度的微缩放格式（NVIDIA, 2024a）。\n我们希望我们的设计能为未来工作提供参考，以跟上最新GPU架构的步伐。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "be efficiently implemented.",
+     "target": "得以高效实现。",
+     "from": 0,
+     "to": 27,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.34,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Notably, our fine-grained quantization strategy is highly consistent with the idea of microscaling formats (Rouhani et al., 2023b), while the Tensor Cores of NVIDIA next-generation GPUs (Blackwell series) have announced the support for microscaling formats with smaller quantization granularity (NVIDIA, 2024a).",
+     "target": "值得注意的是，我们的细粒度量化策略与微缩放格式（microscaling formats）的思想高度一致（Rouhani et al., 2023b），而NVIDIA下一代GPU（Blackwell系列）的Tensor Cores已宣布支持具有更小量化粒度的微缩放格式（NVIDIA, 2024a）。",
+     "from": 28,
+     "to": 339,
+     "line_from": 1,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.1289,
+       "x1": 0.884,
+       "y1": 0.1418
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.145,
+       "x1": 0.8809,
+       "y1": 0.1579
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1611,
+       "x1": 0.8813,
+       "y1": 0.174
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.1771,
+       "x1": 0.4699,
+       "y1": 0.1901
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We hope our design can serve as a reference for future work to keep pace with the latest GPU architectures.",
+     "target": "我们希望我们的设计能为未来工作提供参考，以跟上最新GPU架构的步伐。",
+     "from": 340,
+     "to": 447,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.4785,
+       "y0": 0.1771,
+       "x1": 0.8813,
+       "y1": 0.1901
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1932,
+       "x1": 0.5978,
+       "y1": 0.2062
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 6,
+   "line_to": 17,
+   "char_start": 450,
+   "char_end": 1476,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.2353,
+    "x1": 0.884,
+    "y1": 0.4255
+   },
+   "size": 10.9,
+   "source": "Increasing Accumulation Precision. Low-precision GEMM operations often suffer from underflow issues, and their accuracy largely depends on high-precision accumulation, which is commonly performed in an FP32 precision (Kalamkar et al., 2019; Narang et al., 2017). However, we observe that the accumulation precision of FP8 GEMM on NVIDIA H800 GPUs is limited to retaining around 14 bits, which is significantly lower than FP32 accumulation precision. This problem will become more pronounced when the inner dimension K is large (Wortsman et al., 2023), a typical scenario in large-scale model training where the batch size and model width are increased. Taking GEMM operations of two random matrices with K = 4096 for example, in our preliminary test, the limited accumulation precision in Tensor Cores results in a maximum relative error of nearly 2%. Despite these problems, the limited accumulation precision is still the default option in a few FP8 frameworks (NVIDIA, 2024b), severely constraining the training accuracy.",
+   "target": "提高累加精度。\n低精度GEMM运算常常面临下溢问题，其精度在很大程度上取决于高精度累加，而高精度累加通常以FP32精度执行（Kalamkar et al., 2019; Narang et al., 2017）。\n然而，我们观察到，在NVIDIA H800 GPU上，FP8 GEMM的累加精度仅限于保留约14位，这显著低于FP32累加精度。\n当内维度K较大时，这一问题会变得更加明显（Wortsman et al., 2023），而这正是大规模模型训练中增大批大小和模型宽度时的典型场景。\n以两个随机矩阵在K = 4096时的GEMM运算为例，在我们的初步测试中，Tensor Cores中有限的累加精度导致最大相对误差接近2%。\n尽管存在这些问题，有限的累加精度仍是少数FP8框架中的默认选项（NVIDIA, 2024b），严重制约了训练精度。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Increasing Accumulation Precision.",
+     "target": "提高累加精度。",
+     "from": 0,
+     "to": 34,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2353,
+       "x1": 0.4214,
+       "y1": 0.2485
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Low-precision GEMM operations often suffer from underflow issues, and their accuracy largely depends on high-precision accumulation, which is commonly performed in an FP32 precision (Kalamkar et al., 2019; Narang et al., 2017).",
+     "target": "低精度GEMM运算常常面临下溢问题，其精度在很大程度上取决于高精度累加，而高精度累加通常以FP32精度执行（Kalamkar et al., 2019; Narang et al., 2017）。",
+     "from": 35,
+     "to": 262,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.4303,
+       "y0": 0.2353,
+       "x1": 0.884,
+       "y1": 0.2485
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2516,
+       "x1": 0.881,
+       "y1": 0.2646
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2677,
+       "x1": 0.81,
+       "y1": 0.2807
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "However, we observe that the accumulation precision of FP8 GEMM on NVIDIA H800 GPUs is limited to retaining around 14 bits, which is significantly lower than FP32 accumulation precision.",
+     "target": "然而，我们观察到，在NVIDIA H800 GPU上，FP8 GEMM的累加精度仅限于保留约14位，这显著低于FP32累加精度。",
+     "from": 263,
+     "to": 449,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.8182,
+       "y0": 0.2677,
+       "x1": 0.8832,
+       "y1": 0.2807
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.2838,
+       "x1": 0.881,
+       "y1": 0.2967
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2999,
+       "x1": 0.84,
+       "y1": 0.3128
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "This problem will become more pronounced when the inner dimension K is large (Wortsman et al., 2023), a typical scenario in large-scale model training where the batch size and model width are increased.",
+     "target": "当内维度K较大时，这一问题会变得更加明显（Wortsman et al., 2023），而这正是大规模模型训练中增大批大小和模型宽度时的典型场景。",
+     "from": 450,
+     "to": 652,
+     "line_from": 10,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.8482,
+       "y0": 0.2999,
+       "x1": 0.881,
+       "y1": 0.3128
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3142,
+       "x1": 0.8832,
+       "y1": 0.3289
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3321,
+       "x1": 0.881,
+       "y1": 0.345
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3464,
+       "x1": 0.2375,
+       "y1": 0.3611
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Taking GEMM operations of two random matrices with K = 4096 for example, in our preliminary test, the limited accumulation precision in Tensor Cores results in a maximum relative error of nearly 2%.",
+     "target": "以两个随机矩阵在K = 4096时的GEMM运算为例，在我们的初步测试中，Tensor Cores中有限的累加精度导致最大相对误差接近2%。",
+     "from": 653,
+     "to": 851,
+     "line_from": 13,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.246,
+       "y0": 0.3464,
+       "x1": 0.881,
+       "y1": 0.3611
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3643,
+       "x1": 0.8809,
+       "y1": 0.3772
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3804,
+       "x1": 0.3412,
+       "y1": 0.3933
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Despite these problems, the limited accumulation precision is still the default option in a few FP8 frameworks (NVIDIA, 2024b), severely constraining the training accuracy.",
+     "target": "尽管存在这些问题，有限的累加精度仍是少数FP8框架中的默认选项（NVIDIA, 2024b），严重制约了训练精度。",
+     "from": 852,
+     "to": 1024,
+     "line_from": 15,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.3492,
+       "y0": 0.3804,
+       "x1": 0.8809,
+       "y1": 0.3933
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3964,
+       "x1": 0.881,
+       "y1": 0.4094
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4125,
+       "x1": 0.1928,
+       "y1": 0.4255
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 18,
+   "line_to": 25,
+   "char_start": 1477,
+   "char_end": 2213,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4367,
+    "x1": 0.8832,
+    "y1": 0.5623
+   },
+   "size": 10.9,
+   "source": "In order to address this issue, we adopt the strategy of promotion to CUDA Cores for higher precision (Thakkar et al., 2023). The process is illustrated in Figure 7 (b). To be specific, during MMA (Matrix Multiply-Accumulate) execution on Tensor Cores, intermediate results are accumulated using the limited bit width. Once an interval of 𝑁 𝐶 is reached, these partial results will be copied to FP32 registers on CUDA Cores, where full-precision FP32 accumulation is performed. As mentioned before, our fine-grained quantization applies per-group scaling factors along the inner dimension K . These scaling factors can be efficiently multiplied on the CUDA Cores as the dequantization process with minimal additional computational cost.",
+   "target": "为了解决这一问题，我们采用将累加提升到CUDA Cores以获得更高精度的策略（Thakkar et al., 2023）。\n该过程如图7（b）所示。\n具体而言，在Tensor Cores上执行MMA（矩阵乘累加）期间，中间结果使用有限的位宽进行累加。\n一旦达到𝑁 𝐶的间隔，这些部分结果将被复制到CUDA Cores上的FP32寄存器中，在那里执行全精度FP32累加。\n如前所述，我们的细粒度量化沿内维度K应用逐组缩放因子。\n这些缩放因子可以在CUDA Cores上作为反量化过程高效相乘，额外计算开销极小。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In order to address this issue, we adopt the strategy of promotion to CUDA Cores for higher precision (Thakkar et al., 2023).",
+     "target": "为了解决这一问题，我们采用将累加提升到CUDA Cores以获得更高精度的策略（Thakkar et al., 2023）。",
+     "from": 0,
+     "to": 125,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.4367,
+       "x1": 0.8813,
+       "y1": 0.4496
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4528,
+       "x1": 0.4247,
+       "y1": 0.4657
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The process is illustrated in Figure 7 (b).",
+     "target": "该过程如图7（b）所示。",
+     "from": 126,
+     "to": 169,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.4323,
+       "y0": 0.4528,
+       "x1": 0.7609,
+       "y1": 0.4657
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "To be specific, during MMA (Matrix Multiply-Accumulate) execution on Tensor Cores, intermediate results are accumulated using the limited bit width.",
+     "target": "具体而言，在Tensor Cores上执行MMA（矩阵乘累加）期间，中间结果使用有限的位宽进行累加。",
+     "from": 170,
+     "to": 318,
+     "line_from": 19,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.7686,
+       "y0": 0.4528,
+       "x1": 0.8832,
+       "y1": 0.4657
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4689,
+       "x1": 0.881,
+       "y1": 0.4818
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4824,
+       "x1": 0.4757,
+       "y1": 0.4979
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Once an interval of 𝑁 𝐶 is reached, these partial results will be copied to FP32 registers on CUDA Cores, where full-precision FP32 accumulation is performed.",
+     "target": "一旦达到𝑁 𝐶的间隔，这些部分结果将被复制到CUDA Cores上的FP32寄存器中，在那里执行全精度FP32累加。",
+     "from": 319,
+     "to": 477,
+     "line_from": 21,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.4838,
+       "y0": 0.4824,
+       "x1": 0.881,
+       "y1": 0.4979
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5011,
+       "x1": 0.8809,
+       "y1": 0.514
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5171,
+       "x1": 0.2291,
+       "y1": 0.5301
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "As mentioned before, our fine-grained quantization applies per-group scaling factors along the inner dimension K .",
+     "target": "如前所述，我们的细粒度量化沿内维度K应用逐组缩放因子。",
+     "from": 478,
+     "to": 592,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.2375,
+       "y0": 0.5171,
+       "x1": 0.881,
+       "y1": 0.5301
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5315,
+       "x1": 0.4126,
+       "y1": 0.5462
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "These scaling factors can be efficiently multiplied on the CUDA Cores as the dequantization process with minimal additional computational cost.",
+     "target": "这些缩放因子可以在CUDA Cores上作为反量化过程高效相乘，额外计算开销极小。",
+     "from": 593,
+     "to": 736,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.4206,
+       "y0": 0.5315,
+       "x1": 0.8809,
+       "y1": 0.5462
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5493,
+       "x1": 0.8358,
+       "y1": 0.5623
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 26,
+   "line_to": 33,
+   "char_start": 2214,
+   "char_end": 2862,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.5735,
+    "x1": 0.8815,
+    "y1": 0.6991
+   },
+   "size": 10.9,
+   "source": "It is worth noting that this modification reduces the WGMMA (Warpgroup-level Matrix Multiply-Accumulate) instruction issue rate for a single warpgroup. However, on the H800 architecture, it is typical for two WGMMA to persist concurrently: while one warpgroup performs the promotion operation, the other is able to execute the MMA operation. This design enables overlapping of the two operations, maintaining high utilization of Tensor Cores. Based on our experiments, setting 𝑁 𝐶 = 128 elements, equivalent to 4 WGMMAs, represents the minimal accumulation interval that can significantly improve precision without introducing substantial overhead.",
+   "target": "值得注意的是，这一修改降低了单个warpgroup的WGMMA（Warpgroup级矩阵乘累加）指令发射速率。\n然而，在 H800 架构上，通常会有两个 WGMMA 并发持续执行：当一个 warpgroup 执行提升操作时，另一个能够执行 MMA 操作。\n这一设计使两种操作得以重叠，从而保持 Tensor Core 的高利用率。\n根据我们的实验，设置 𝑁 𝐶 = 128 个元素（相当于 4 个 WGMMA）是可显著提升精度且不引入大量额外开销的最小累加间隔。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "It is worth noting that this modification reduces the WGMMA (Warpgroup-level Matrix Multiply-Accumulate) instruction issue rate for a single warpgroup.",
+     "target": "值得注意的是，这一修改降低了单个warpgroup的WGMMA（Warpgroup级矩阵乘累加）指令发射速率。",
+     "from": 0,
+     "to": 151,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.5735,
+       "x1": 0.8814,
+       "y1": 0.5864
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5896,
+       "x1": 0.6992,
+       "y1": 0.6025
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "However, on the H800 architecture, it is typical for two WGMMA to persist concurrently: while one warpgroup performs the promotion operation, the other is able to execute the MMA operation.",
+     "target": "然而，在 H800 架构上，通常会有两个 WGMMA 并发持续执行：当一个 warpgroup 执行提升操作时，另一个能够执行 MMA 操作。",
+     "from": 152,
+     "to": 341,
+     "line_from": 27,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.7078,
+       "y0": 0.5896,
+       "x1": 0.881,
+       "y1": 0.6025
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6057,
+       "x1": 0.8815,
+       "y1": 0.6186
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.6218,
+       "x1": 0.7826,
+       "y1": 0.6347
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This design enables overlapping of the two operations, maintaining high utilization of Tensor Cores.",
+     "target": "这一设计使两种操作得以重叠，从而保持 Tensor Core 的高利用率。",
+     "from": 342,
+     "to": 442,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.7908,
+       "y0": 0.6218,
+       "x1": 0.881,
+       "y1": 0.6347
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6379,
+       "x1": 0.8324,
+       "y1": 0.6508
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Based on our experiments, setting 𝑁 𝐶 = 128 elements, equivalent to 4 WGMMAs, represents the minimal accumulation interval that can significantly improve precision without introducing substantial overhead.",
+     "target": "根据我们的实验，设置 𝑁 𝐶 = 128 个元素（相当于 4 个 WGMMA）是可显著提升精度且不引入大量额外开销的最小累加间隔。",
+     "from": 443,
+     "to": 648,
+     "line_from": 30,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.8405,
+       "y0": 0.6379,
+       "x1": 0.881,
+       "y1": 0.6508
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6514,
+       "x1": 0.8809,
+       "y1": 0.6669
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.67,
+       "x1": 0.881,
+       "y1": 0.683
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6861,
+       "x1": 0.2924,
+       "y1": 0.6991
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 34,
+   "line_to": 40,
+   "char_start": 2863,
+   "char_end": 3486,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.7282,
+    "x1": 0.8832,
+    "y1": 0.8379
+   },
+   "size": 10.9,
+   "source": "Mantissa over Exponents. In contrast to the hybrid FP8 format adopted by prior work (NVIDIA, 2024b; Peng et al., 2023b; Sun et al., 2019b), which uses E4M3 (4-bit exponent and 3-bit mantissa) in Fprop and E5M2 (5-bit exponent and 2-bit mantissa) in Dgrad and Wgrad , we adopt the E4M3 format on all tensors for higher precision. We attribute the feasibility of this approach to our fine-grained quantization strategy, i.e., tile and block-wise scaling. By operating on smaller element groups, our methodology effectively shares exponent bits among these grouped elements, mitigating the impact of the limited dynamic range.",
+   "target": "尾数优先于指数。\n与先前工作（NVIDIA, 2024b; Peng et al., 2023b; Sun et al., 2019b）采用的混合 FP8 格式不同——该格式在 Fprop 中使用 E4M3（4 位指数和 3 位尾数），在 Dgrad 和 Wgrad 中使用 E5M2（5 位指数和 2 位尾数）——我们在所有张量上采用 E4M3 格式以获得更高精度。\n我们将这一方法的可行性归因于我们的细粒度量化策略，即分块（tile）与块级（block-wise）缩放。\n通过在更小的元素组上进行操作，我们的方法有效地在这些分组元素之间共享指数位，从而缓解有限动态范围的影响。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Mantissa over Exponents.",
+     "target": "尾数优先于指数。",
+     "from": 0,
+     "to": 24,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7282,
+       "x1": 0.3395,
+       "y1": 0.7414
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In contrast to the hybrid FP8 format adopted by prior work (NVIDIA, 2024b; Peng et al., 2023b; Sun et al., 2019b), which uses E4M3 (4-bit exponent and 3-bit mantissa) in Fprop and E5M2 (5-bit exponent and 2-bit mantissa) in Dgrad and Wgrad , we adopt the E4M3 format on all tensors for higher precision.",
+     "target": "与先前工作（NVIDIA, 2024b; Peng et al., 2023b; Sun et al., 2019b）采用的混合 FP8 格式不同——该格式在 Fprop 中使用 E4M3（4 位指数和 3 位尾数），在 Dgrad 和 Wgrad 中使用 E5M2（5 位指数和 2 位尾数）——我们在所有张量上采用 E4M3 格式以获得更高精度。",
+     "from": 25,
+     "to": 328,
+     "line_from": 34,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.3487,
+       "y0": 0.7282,
+       "x1": 0.8815,
+       "y1": 0.7414
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.7427,
+       "x1": 0.881,
+       "y1": 0.7575
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7588,
+       "x1": 0.8832,
+       "y1": 0.7735
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.7749,
+       "x1": 0.6185,
+       "y1": 0.7896
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We attribute the feasibility of this approach to our fine-grained quantization strategy, i.e., tile and block-wise scaling.",
+     "target": "我们将这一方法的可行性归因于我们的细粒度量化策略，即分块（tile）与块级（block-wise）缩放。",
+     "from": 329,
+     "to": 452,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.6267,
+       "y0": 0.7749,
+       "x1": 0.8809,
+       "y1": 0.7896
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7928,
+       "x1": 0.8574,
+       "y1": 0.8057
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "By operating on smaller element groups, our methodology effectively shares exponent bits among these grouped elements, mitigating the impact of the limited dynamic range.",
+     "target": "通过在更小的元素组上进行操作，我们的方法有效地在这些分组元素之间共享指数位，从而缓解有限动态范围的影响。",
+     "from": 453,
+     "to": 623,
+     "line_from": 38,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.8655,
+       "y0": 0.7928,
+       "x1": 0.8817,
+       "y1": 0.8057
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8089,
+       "x1": 0.881,
+       "y1": 0.8218
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.825,
+       "x1": 0.7395,
+       "y1": 0.8379
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 41,
+   "line_to": 42,
+   "char_start": 3487,
+   "char_end": 3668,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.867,
+    "x1": 0.884,
+    "y1": 0.8963
+   },
+   "size": 10.9,
+   "source": "Online Quantization. Delayed quantization is employed in tensor-wise quantization frameworks (NVIDIA, 2024b; Peng et al., 2023b), which maintains a history of the maximum absolute",
+   "target": "在线量化。\n延迟量化被用于张量级量化框架（NVIDIA, 2024b; Peng et al., 2023b）中，该框架维护最大绝对值的记录",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Online Quantization.",
+     "target": "在线量化。",
+     "from": 0,
+     "to": 20,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.867,
+       "x1": 0.2929,
+       "y1": 0.8802
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Delayed quantization is employed in tensor-wise quantization frameworks (NVIDIA, 2024b; Peng et al., 2023b), which maintains a history of the maximum absolute",
+     "target": "延迟量化被用于张量级量化框架（NVIDIA, 2024b; Peng et al., 2023b）中，该框架维护最大绝对值的记录",
+     "from": 21,
+     "to": 179,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.3016,
+       "y0": 0.867,
+       "x1": 0.884,
+       "y1": 0.8802
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.8833,
+       "x1": 0.881,
+       "y1": 0.8963
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 6,
+  "translated": 6,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 25,
+  "sentences_translated": 25,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

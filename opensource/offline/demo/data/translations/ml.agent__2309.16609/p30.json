@@ -1,0 +1,1276 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 30,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.294,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.294,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 13,
+   "char_start": 0,
+   "char_end": 1111,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.106,
+    "x1": 0.8284,
+    "y1": 0.3399
+   },
+   "size": 10.0,
+   "source": "Denis Paperno, Germa´n Kruszewski, Angeliki Lazaridou, Quan Ngoc Pham, Raffaella Bernardi, Sandro Pezzelle, Marco Baroni, Gemma Boleda, and Raquel Ferna´ndez. The LAMBADA dataset: Word prediction requiring a broad discourse context. In Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics, ACL 2016, August 7-12, 2016, Berlin, Germany, Volume 1: Long Papers. The Association for Computer Linguistics, 2016. doi: 10.18653/v1/ p16-1144. URL https://doi.org/10.18653/v1/p16-1144. Bowen Peng, Jeffrey Quesnelle, Honglu Fan, and Enrico Shippole. YaRN: Efficient context window extension of large language models. arXiv preprint arXiv:2309.00071 , 2023a. Zhiliang Peng, Wenhui Wang, Li Dong, Yaru Hao, Shaohan Huang, Shuming Ma, and Furu Wei. Kosmos-2: Grounding multimodal large language models to the world. arXiv preprint arXiv:2306.14824 , 2023b. Qwen Team, Alibaba Group. Evaluation benchmark for code intepreter, 2023a. URL https: //github.com/QwenLM/Qwen-Agent/tree/main/benchmark. Qwen Team, Alibaba Group. Evaluation benchmark for tool usage through ReAct prompting, 2023b.",
+   "target": "Denis Paperno, Germán Kruszewski, Angeliki Lazaridou, Quan Ngoc Pham, Raffaella Bernardi, Sandro Pezzelle, Marco Baroni, Gemma Boleda, and Raquel Fernández.\nLAMBADA 数据集：需要广泛语篇上下文的词预测。\n载于第 54 届计算语言学协会年会论文集，ACL 2016，2016 年 8 月 7-12 日，德国柏林，第 1 卷：长论文。\n计算语言学协会，2016。\ndoi: 10.18653/v1/ p16-1144。\nURL https://doi.org/10.18653/v1/p16-1144。\nBowen Peng, Jeffrey Quesnelle, Honglu Fan, and Enrico Shippole.\nYaRN：大语言模型的高效上下文窗口扩展。\narXiv 预印本 arXiv:2309.00071，2023a。\nZhiliang Peng, Wenhui Wang, Li Dong, Yaru Hao, Shaohan Huang, Shuming Ma, and Furu Wei.\nKosmos-2：将多模态大语言模型锚定到现实世界。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Denis Paperno, Germa´n Kruszewski, Angeliki Lazaridou, Quan Ngoc Pham, Raffaella Bernardi, Sandro Pezzelle, Marco Baroni, Gemma Boleda, and Raquel Ferna´ndez.",
+     "target": "Denis Paperno, Germán Kruszewski, Angeliki Lazaridou, Quan Ngoc Pham, Raffaella Bernardi, Sandro Pezzelle, Marco Baroni, Gemma Boleda, and Raquel Fernández.",
+     "from": 0,
+     "to": 158,
+     "line_from": 0,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.106,
+       "x1": 0.8256,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1199,
+       "x1": 0.6747,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.192,
+       "y0": 0.1335,
+       "x1": 0.8235,
+       "y1": 0.1463
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1473,
+       "x1": 0.6129,
+       "y1": 0.1599
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.3023,
+       "x1": 0.685,
+       "y1": 0.3158
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3274,
+       "x1": 0.8264,
+       "y1": 0.3399
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The LAMBADA dataset: Word prediction requiring a broad discourse context.",
+     "target": "LAMBADA 数据集：需要广泛语篇上下文的词预测。",
+     "from": 159,
+     "to": 232,
+     "line_from": 1,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.6819,
+       "y0": 0.1199,
+       "x1": 0.8258,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.6196,
+       "y0": 0.1473,
+       "x1": 0.8264,
+       "y1": 0.1599
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.1611,
+       "x1": 0.4865,
+       "y1": 0.174
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics, ACL 2016, August 7-12, 2016, Berlin, Germany, Volume 1: Long Papers.",
+     "target": "载于第 54 届计算语言学协会年会论文集，ACL 2016，2016 年 8 月 7-12 日，德国柏林，第 1 卷：长论文。",
+     "from": 233,
+     "to": 393,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.4937,
+       "y0": 0.1611,
+       "x1": 0.8244,
+       "y1": 0.174
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1744,
+       "x1": 0.659,
+       "y1": 0.1878
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1995,
+       "x1": 0.5968,
+       "y1": 0.212
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The Association for Computer Linguistics, 2016.",
+     "target": "计算语言学协会，2016。",
+     "from": 394,
+     "to": 441,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.6036,
+       "y0": 0.1995,
+       "x1": 0.8241,
+       "y1": 0.212
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.213,
+       "x1": 0.2863,
+       "y1": 0.2259
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "doi: 10.18653/v1/ p16-1144.",
+     "target": "doi: 10.18653/v1/ p16-1144。",
+     "from": 442,
+     "to": 469,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.293,
+       "y0": 0.213,
+       "x1": 0.4734,
+       "y1": 0.2259
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://doi.org/10.18653/v1/p16-1144.",
+     "target": "URL https://doi.org/10.18653/v1/p16-1144。",
+     "from": 470,
+     "to": 511,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.4801,
+       "y0": 0.213,
+       "x1": 0.7007,
+       "y1": 0.2259
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2375,
+       "x1": 0.2317,
+       "y1": 0.2501
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Bowen Peng, Jeffrey Quesnelle, Honglu Fan, and Enrico Shippole.",
+     "target": "Bowen Peng, Jeffrey Quesnelle, Honglu Fan, and Enrico Shippole.",
+     "from": 512,
+     "to": 575,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.2396,
+       "y0": 0.2375,
+       "x1": 0.7367,
+       "y1": 0.2501
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "YaRN: Efficient context window extension of large language models.",
+     "target": "YaRN：大语言模型的高效上下文窗口扩展。",
+     "from": 576,
+     "to": 642,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.7446,
+       "y0": 0.2375,
+       "x1": 0.8235,
+       "y1": 0.2501
+      },
+      {
+       "x0": 0.192,
+       "y0": 0.251,
+       "x1": 0.5959,
+       "y1": 0.2639
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "arXiv preprint arXiv:2309.00071 , 2023a.",
+     "target": "arXiv 预印本 arXiv:2309.00071，2023a。",
+     "from": 643,
+     "to": 683,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.6032,
+       "y0": 0.251,
+       "x1": 0.8235,
+       "y1": 0.2639
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2649,
+       "x1": 0.2546,
+       "y1": 0.2777
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "Zhiliang Peng, Wenhui Wang, Li Dong, Yaru Hao, Shaohan Huang, Shuming Ma, and Furu Wei.",
+     "target": "Zhiliang Peng, Wenhui Wang, Li Dong, Yaru Hao, Shaohan Huang, Shuming Ma, and Furu Wei.",
+     "from": 684,
+     "to": 771,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.2615,
+       "y0": 0.2649,
+       "x1": 0.3646,
+       "y1": 0.2777
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2885,
+       "x1": 0.721,
+       "y1": 0.3019
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "Kosmos-2: Grounding multimodal large language models to the world.",
+     "target": "Kosmos-2：将多模态大语言模型锚定到现实世界。",
+     "from": 772,
+     "to": 838,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.7287,
+       "y0": 0.2885,
+       "x1": 0.8284,
+       "y1": 0.3019
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "contact",
+   "col": -1,
+   "order": 1,
+   "line_from": 14,
+   "line_to": 16,
+   "char_start": 1112,
+   "char_end": 1329,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3403,
+    "x1": 0.8235,
+    "y1": 0.3918
+   },
+   "size": 10.0,
+   "source": "URL https://github.com/QwenLM/Qwen-7B/tree/main/eval. Alec Radford, Karthik Narasimhan, Tim Salimans, Ilya Sutskever, et al. Improving language understanding by generative pre-training. Technical report, OpenAI, 2018.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://github.com/QwenLM/Qwen-7B/tree/main/eval.",
+     "target": "URL https://github.com/QwenLM/Qwen-7B/tree/main/eval.",
+     "from": 0,
+     "to": 53,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.3403,
+       "x1": 0.7031,
+       "y1": 0.3538
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Alec Radford, Karthik Narasimhan, Tim Salimans, Ilya Sutskever, et al. Improving language understanding by generative pre-training.",
+     "target": "Alec Radford, Karthik Narasimhan, Tim Salimans, Ilya Sutskever, et al. Improving language understanding by generative pre-training.",
+     "from": 54,
+     "to": 185,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3654,
+       "x1": 0.8235,
+       "y1": 0.378
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3792,
+       "x1": 0.4657,
+       "y1": 0.3918
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Technical report, OpenAI, 2018.",
+     "target": "Technical report, OpenAI, 2018.",
+     "from": 186,
+     "to": 217,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.4723,
+       "y0": 0.3792,
+       "x1": 0.6787,
+       "y1": 0.3918
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 17,
+   "line_to": 18,
+   "char_start": 1330,
+   "char_end": 1513,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4034,
+    "x1": 0.8258,
+    "y1": 0.4298
+   },
+   "size": 10.0,
+   "source": "Jack W Rae, Sebastian Borgeaud, Trevor Cai, Katie Millican, Jordan Hoffmann, Francis Song, John Aslanides, Sarah Henderson, Roman Ring, Susannah Young, et al. Scaling language models:",
+   "target": "Jack W Rae, Sebastian Borgeaud, Trevor Cai, Katie Millican, Jordan Hoffmann, Francis Song, John Aslanides, Sarah Henderson, Roman Ring, Susannah Young, et al. 扩展语言模型：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jack W Rae, Sebastian Borgeaud, Trevor Cai, Katie Millican, Jordan Hoffmann, Francis Song, John Aslanides, Sarah Henderson, Roman Ring, Susannah Young, et al. Scaling language models:",
+     "target": "Jack W Rae, Sebastian Borgeaud, Trevor Cai, Katie Millican, Jordan Hoffmann, Francis Song, John Aslanides, Sarah Henderson, Roman Ring, Susannah Young, et al. 扩展语言模型：",
+     "from": 0,
+     "to": 183,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4034,
+       "x1": 0.8235,
+       "y1": 0.416
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.4172,
+       "x1": 0.8258,
+       "y1": 0.4298
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "reference",
+   "col": -1,
+   "order": 3,
+   "line_from": 19,
+   "line_to": 22,
+   "char_start": 1514,
+   "char_end": 1827,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4308,
+    "x1": 0.8235,
+    "y1": 0.4955
+   },
+   "size": 10.0,
+   "source": "Methods, analysis & insights from training gopher. arXiv preprint arXiv:2112.11446 , 2021. Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D Manning, and Chelsea Finn. Direct preference optimization: Your language model is secretly a reward model. arXiv preprint arXiv:2305.18290 , 2023.",
+   "target": "来自训练 gopher 的方法、分析与洞见。\narXiv 预印本 arXiv:2112.11446，2021。\nRafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D Manning, and Chelsea Finn.\n直接偏好优化：你的语言模型暗地里是一个奖励模型。\narXiv 预印本 arXiv:2305.18290，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Methods, analysis & insights from training gopher.",
+     "target": "来自训练 gopher 的方法、分析与洞见。",
+     "from": 0,
+     "to": 50,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.4308,
+       "x1": 0.5253,
+       "y1": 0.4437
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2112.11446 , 2021.",
+     "target": "arXiv 预印本 arXiv:2112.11446，2021。",
+     "from": 51,
+     "to": 90,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.5319,
+       "y0": 0.4308,
+       "x1": 0.7913,
+       "y1": 0.4437
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D Manning, and Chelsea Finn.",
+     "target": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D Manning, and Chelsea Finn.",
+     "from": 91,
+     "to": 193,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4553,
+       "x1": 0.8235,
+       "y1": 0.4679
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4688,
+       "x1": 0.2274,
+       "y1": 0.4817
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Direct preference optimization: Your language model is secretly a reward model.",
+     "target": "直接偏好优化：你的语言模型暗地里是一个奖励模型。",
+     "from": 194,
+     "to": 273,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.2343,
+       "y0": 0.4688,
+       "x1": 0.7819,
+       "y1": 0.4817
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "arXiv preprint arXiv:2305.18290 , 2023.",
+     "target": "arXiv 预印本 arXiv:2305.18290，2023。",
+     "from": 274,
+     "to": 313,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.7888,
+       "y0": 0.4688,
+       "x1": 0.8235,
+       "y1": 0.4817
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4827,
+       "x1": 0.4133,
+       "y1": 0.4955
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 23,
+   "line_to": 34,
+   "char_start": 1828,
+   "char_end": 2858,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5071,
+    "x1": 0.8264,
+    "y1": 0.703
+   },
+   "size": 10.0,
+   "source": "Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J Liu. Exploring the limits of transfer learning with a unified text-to-text transformer. The Journal of Machine Learning Research , 21(1):5485–5551, 2020. Prajit Ramachandran, Barret Zoph, and Quoc V Le. Searching for activation functions. arXiv preprint arXiv:1710.05941 , 2017. Scott E. Reed, Konrad Zolna, Emilio Parisotto, Sergio G omez ´ Colmenarejo, Alexander Novikov, Gabriel Barth-Maron, Mai Gimenez, Yury Sulsky, Jackie Kay, Jost Tobias Springenberg, Tom Eccles, Jake Bruce, Ali Razavi, Ashley Edwards, Nicolas Heess, Yutian Chen, Raia Hadsell, Oriol Vinyals, Mahyar Bordbar, and Nando de Freitas. A generalist agent. Trans. Mach. Learn. Res. , 2022, 2022. URL https://openreview.net/forum?id=1ikK0kHjvj. Baptiste Rozi ere, ` Jonas Gehring, Fabian Gloeckle, Sten Sootla, Itai Gat, Xiaoqing Ellen Tan, Yossi Adi, Jingyu Liu, Tal Remez, Je´re´my Rapin, et al. Code Llama: Open foundation models for code.",
+   "target": "Colin Raffel、Noam Shazeer、Adam Roberts、Katherine Lee、Sharan Narang、Michael Matena、Yanqi Zhou、Wei Li 和 Peter J Liu。\n探索使用统一文本到文本转换器的迁移学习的极限。\n《机器学习研究杂志》，21(1):5485–5551，2020。\nPrajit Ramachandran、Barret Zoph 和 Quoc V Le。\n搜索激活函数。\narXiv 预印本 arXiv:1710.05941，2017。\nScott E. Reed、Konrad Zolna、Emilio Parisotto、Sergio Gómez Colmenarejo、Alexander Novikov、Gabriel Barth-Maron、Mai Gimenez、Yury Sulsky、Jackie Kay、Jost Tobias Springenberg、Tom Eccles、Jake Bruce、Ali Razavi、Ashley Edwards、Nicolas Heess、Yutian Chen、Raia Hadsell、Oriol Vinyals、Mahyar Bordbar 和 Nando de Freitas。\n一个通用智能体。\nTrans.\nMach.\nLearn.\nRes.\n，2022，2022。\nURL https://openreview.net/forum?id=1ikK0kHjvj。\nBaptiste Rozière、Jonas Gehring、Fabian Gloeckle、Sten Sootla、Itai Gat、Xiaoqing Ellen Tan、Yossi Adi、Jingyu Liu、Tal Remez、Jérémy Rapin 等。Code Llama：面向代码的开放基础模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J Liu.",
+     "target": "Colin Raffel、Noam Shazeer、Adam Roberts、Katherine Lee、Sharan Narang、Michael Matena、Yanqi Zhou、Wei Li 和 Peter J Liu。",
+     "from": 0,
+     "to": 124,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5071,
+       "x1": 0.8235,
+       "y1": 0.5197
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.521,
+       "x1": 0.3819,
+       "y1": 0.5336
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Exploring the limits of transfer learning with a unified text-to-text transformer.",
+     "target": "探索使用统一文本到文本转换器的迁移学习的极限。",
+     "from": 125,
+     "to": 207,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.3882,
+       "y0": 0.521,
+       "x1": 0.8235,
+       "y1": 0.5336
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5345,
+       "x1": 0.275,
+       "y1": 0.5474
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The Journal of Machine Learning Research , 21(1):5485–5551, 2020.",
+     "target": "《机器学习研究杂志》，21(1):5485–5551，2020。",
+     "from": 208,
+     "to": 273,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.2818,
+       "y0": 0.5345,
+       "x1": 0.7275,
+       "y1": 0.5474
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Prajit Ramachandran, Barret Zoph, and Quoc V Le.",
+     "target": "Prajit Ramachandran、Barret Zoph 和 Quoc V Le。",
+     "from": 274,
+     "to": 322,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5587,
+       "x1": 0.4902,
+       "y1": 0.5716
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Searching for activation functions.",
+     "target": "搜索激活函数。",
+     "from": 323,
+     "to": 358,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.4967,
+       "y0": 0.5587,
+       "x1": 0.7255,
+       "y1": 0.5716
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "arXiv preprint arXiv:1710.05941 , 2017.",
+     "target": "arXiv 预印本 arXiv:1710.05941，2017。",
+     "from": 359,
+     "to": 398,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.732,
+       "y0": 0.5587,
+       "x1": 0.8235,
+       "y1": 0.5716
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5725,
+       "x1": 0.3564,
+       "y1": 0.5854
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Scott E. Reed, Konrad Zolna, Emilio Parisotto, Sergio G omez ´ Colmenarejo, Alexander Novikov, Gabriel Barth-Maron, Mai Gimenez, Yury Sulsky, Jackie Kay, Jost Tobias Springenberg, Tom Eccles, Jake Bruce, Ali Razavi, Ashley Edwards, Nicolas Heess, Yutian Chen, Raia Hadsell, Oriol Vinyals, Mahyar Bordbar, and Nando de Freitas.",
+     "target": "Scott E. Reed、Konrad Zolna、Emilio Parisotto、Sergio Gómez Colmenarejo、Alexander Novikov、Gabriel Barth-Maron、Mai Gimenez、Yury Sulsky、Jackie Kay、Jost Tobias Springenberg、Tom Eccles、Jake Bruce、Ali Razavi、Ashley Edwards、Nicolas Heess、Yutian Chen、Raia Hadsell、Oriol Vinyals、Mahyar Bordbar 和 Nando de Freitas。",
+     "from": 399,
+     "to": 725,
+     "line_from": 28,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.597,
+       "x1": 0.8256,
+       "y1": 0.6096
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6109,
+       "x1": 0.8235,
+       "y1": 0.6234
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6247,
+       "x1": 0.8235,
+       "y1": 0.6373
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.6382,
+       "x1": 0.5055,
+       "y1": 0.6511
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "A generalist agent.",
+     "target": "一个通用智能体。",
+     "from": 726,
+     "to": 745,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.5123,
+       "y0": 0.6382,
+       "x1": 0.6417,
+       "y1": 0.6511
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "Trans.",
+     "target": "Trans.",
+     "from": 746,
+     "to": 752,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.6485,
+       "y0": 0.6382,
+       "x1": 0.6894,
+       "y1": 0.6511
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "Mach.",
+     "target": "Mach.",
+     "from": 753,
+     "to": 758,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.6962,
+       "y0": 0.6382,
+       "x1": 0.7302,
+       "y1": 0.6511
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "Learn.",
+     "target": "Learn.",
+     "from": 759,
+     "to": 765,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.7371,
+       "y0": 0.6382,
+       "x1": 0.7779,
+       "y1": 0.6511
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "Res.",
+     "target": "Res.",
+     "from": 766,
+     "to": 770,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.7847,
+       "y0": 0.6382,
+       "x1": 0.812,
+       "y1": 0.6511
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "source": ", 2022, 2022.",
+     "target": "，2022，2022。",
+     "from": 771,
+     "to": 784,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.8188,
+       "y0": 0.6382,
+       "x1": 0.8256,
+       "y1": 0.6511
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6515,
+       "x1": 0.2923,
+       "y1": 0.665
+      }
+     ]
+    },
+    {
+     "i": 13,
+     "source": "URL https://openreview.net/forum?id=1ikK0kHjvj.",
+     "target": "URL https://openreview.net/forum?id=1ikK0kHjvj。",
+     "from": 785,
+     "to": 832,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.3014,
+       "y0": 0.6515,
+       "x1": 0.7269,
+       "y1": 0.665
+      }
+     ]
+    },
+    {
+     "i": 14,
+     "source": "Baptiste Rozi ere, ` Jonas Gehring, Fabian Gloeckle, Sten Sootla, Itai Gat, Xiaoqing Ellen Tan, Yossi Adi, Jingyu Liu, Tal Remez, Je´re´my Rapin, et al. Code Llama: Open foundation models for code.",
+     "target": "Baptiste Rozière、Jonas Gehring、Fabian Gloeckle、Sten Sootla、Itai Gat、Xiaoqing Ellen Tan、Yossi Adi、Jingyu Liu、Tal Remez、Jérémy Rapin 等。Code Llama：面向代码的开放基础模型。",
+     "from": 833,
+     "to": 1030,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6765,
+       "x1": 0.8235,
+       "y1": 0.6891
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.6903,
+       "x1": 0.8264,
+       "y1": 0.703
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "reference",
+   "col": -1,
+   "order": 5,
+   "line_from": 35,
+   "line_to": 40,
+   "char_start": 2859,
+   "char_end": 3297,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7039,
+    "x1": 0.8262,
+    "y1": 0.8067
+   },
+   "size": 10.0,
+   "source": "arXiv preprint arXiv:2308.12950 , 2023. Victor Sanh, Albert Webson, Colin Raffel, Stephen H Bach, Lintang Sutawika, Zaid Alyafeai, Antoine Chaffin, Arnaud Stiegler, Teven Le Scao, Arun Raja, et al. Multitask prompted training enables zero-shot task generalization. arXiv preprint arXiv:2110.08207 , 2021. Maarten Sap, Hannah Rashkin, Derek Chen, Ronan Le Bras, and Yejin Choi. SocialIQA: Commonsense reasoning about social interactions.",
+   "target": "arXiv 预印本 arXiv:2308.12950，2023。\nVictor Sanh, Albert Webson, Colin Raffel, Stephen H Bach, Lintang Sutawika, Zaid Alyafeai, Antoine Chaffin, Arnaud Stiegler, Teven Le Scao, Arun Raja, et al. 多任务提示训练实现零样本任务泛化。\narXiv 预印本 arXiv:2110.08207，2021。\nMaarten Sap, Hannah Rashkin, Derek Chen, Ronan Le Bras, and Yejin Choi.\nSocialIQA：关于社会互动的常识推理。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:2308.12950 , 2023.",
+     "target": "arXiv 预印本 arXiv:2308.12950，2023。",
+     "from": 0,
+     "to": 39,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.7039,
+       "x1": 0.4535,
+       "y1": 0.7168
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Victor Sanh, Albert Webson, Colin Raffel, Stephen H Bach, Lintang Sutawika, Zaid Alyafeai, Antoine Chaffin, Arnaud Stiegler, Teven Le Scao, Arun Raja, et al. Multitask prompted training enables zero-shot task generalization.",
+     "target": "Victor Sanh, Albert Webson, Colin Raffel, Stephen H Bach, Lintang Sutawika, Zaid Alyafeai, Antoine Chaffin, Arnaud Stiegler, Teven Le Scao, Arun Raja, et al. 多任务提示训练实现零样本任务泛化。",
+     "from": 40,
+     "to": 264,
+     "line_from": 36,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7284,
+       "x1": 0.8235,
+       "y1": 0.741
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7423,
+       "x1": 0.8235,
+       "y1": 0.7548
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7558,
+       "x1": 0.3889,
+       "y1": 0.7687
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2110.08207 , 2021.",
+     "target": "arXiv 预印本 arXiv:2110.08207，2021。",
+     "from": 265,
+     "to": 304,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.3955,
+       "y0": 0.7558,
+       "x1": 0.6506,
+       "y1": 0.7687
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Maarten Sap, Hannah Rashkin, Derek Chen, Ronan Le Bras, and Yejin Choi.",
+     "target": "Maarten Sap, Hannah Rashkin, Derek Chen, Ronan Le Bras, and Yejin Choi.",
+     "from": 305,
+     "to": 376,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7803,
+       "x1": 0.7067,
+       "y1": 0.7929
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "SocialIQA: Commonsense reasoning about social interactions.",
+     "target": "SocialIQA：关于社会互动的常识推理。",
+     "from": 377,
+     "to": 436,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.7142,
+       "y0": 0.7803,
+       "x1": 0.8262,
+       "y1": 0.7929
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7941,
+       "x1": 0.5066,
+       "y1": 0.8067
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 41,
+   "line_to": 41,
+   "char_start": 3298,
+   "char_end": 3325,
+   "rect": {
+    "x0": 0.5207,
+    "y0": 0.7938,
+    "x1": 0.7256,
+    "y1": 0.8067
+   },
+   "size": 10.0,
+   "source": "CoRR, abs/1904.09728, 2019.",
+   "target": "CoRR, abs/1904.09728, 2019。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "CoRR, abs/1904.09728, 2019.",
+     "target": "CoRR, abs/1904.09728, 2019。",
+     "from": 0,
+     "to": 27,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.5207,
+       "y0": 0.7938,
+       "x1": 0.7256,
+       "y1": 0.8067
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 42,
+   "line_to": 42,
+   "char_start": 3326,
+   "char_end": 3335,
+   "rect": {
+    "x0": 0.7397,
+    "y0": 0.7933,
+    "x1": 0.8284,
+    "y1": 0.8067
+   },
+   "size": 10.0,
+   "source": "URL http:",
+   "target": "URL http:",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL http:",
+     "target": "URL http:",
+     "from": 0,
+     "to": 9,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.7397,
+       "y0": 0.7933,
+       "x1": 0.8284,
+       "y1": 0.8067
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "reference",
+   "col": -1,
+   "order": 8,
+   "line_from": 43,
+   "line_to": 49,
+   "char_start": 3336,
+   "char_end": 3881,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8071,
+    "x1": 0.8262,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "//arxiv.org/abs/1904.09728. Teven Le Scao, Angela Fan, Christopher Akiki, Ellie Pavlick, Suzana Ili c, ´ Daniel Hesslow, Roman Castagne´, Alexandra Sasha Luccioni, Franc¸ois Yvon, Matthias Galle´, et al. BLOOM: A 176Bparameter open-access multilingual language model. arXiv preprint arXiv:2211.05100 , 2022. Timo Schick, Jane Dwivedi-Yu, Roberto Dess`ı, Roberta Raileanu, Maria Lomeli, Luke Zettlemoyer, Nicola Cancedda, and Thomas Scialom. Toolformer: Language models can teach themselves to use tools. arXiv preprint arXiv:2302.04761 , 2023.",
+   "target": "//arxiv.org/abs/1904.09728。\nTeven Le Scao, Angela Fan, Christopher Akiki, Ellie Pavlick, Suzana Ili c, ´ Daniel Hesslow, Roman Castagne´, Alexandra Sasha Luccioni, Franc¸ois Yvon, Matthias Galle´, et al. BLOOM：一个176B参数的开源多语言语言模型。\narXiv 预印本 arXiv:2211.05100，2022。\nTimo Schick, Jane Dwivedi-Yu, Roberto Dess`ı, Roberta Raileanu, Maria Lomeli, Luke Zettlemoyer, Nicola Cancedda, and Thomas Scialom.\nToolformer：语言模型可以自学使用工具。\narXiv 预印本 arXiv:2302.04761，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "//arxiv.org/abs/1904.09728.",
+     "target": "//arxiv.org/abs/1904.09728。",
+     "from": 0,
+     "to": 27,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1918,
+       "y0": 0.8071,
+       "x1": 0.4498,
+       "y1": 0.8205
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Teven Le Scao, Angela Fan, Christopher Akiki, Ellie Pavlick, Suzana Ili c, ´ Daniel Hesslow, Roman Castagne´, Alexandra Sasha Luccioni, Franc¸ois Yvon, Matthias Galle´, et al. BLOOM: A 176Bparameter open-access multilingual language model.",
+     "target": "Teven Le Scao, Angela Fan, Christopher Akiki, Ellie Pavlick, Suzana Ili c, ´ Daniel Hesslow, Roman Castagne´, Alexandra Sasha Luccioni, Franc¸ois Yvon, Matthias Galle´, et al. BLOOM：一个176B参数的开源多语言语言模型。",
+     "from": 28,
+     "to": 267,
+     "line_from": 44,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8321,
+       "x1": 0.8235,
+       "y1": 0.8447
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8459,
+       "x1": 0.8262,
+       "y1": 0.8586
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8595,
+       "x1": 0.5315,
+       "y1": 0.8724
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2211.05100 , 2022.",
+     "target": "arXiv 预印本 arXiv:2211.05100，2022。",
+     "from": 268,
+     "to": 307,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.5383,
+       "y0": 0.8595,
+       "x1": 0.8025,
+       "y1": 0.8724
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Timo Schick, Jane Dwivedi-Yu, Roberto Dess`ı, Roberta Raileanu, Maria Lomeli, Luke Zettlemoyer, Nicola Cancedda, and Thomas Scialom.",
+     "target": "Timo Schick, Jane Dwivedi-Yu, Roberto Dess`ı, Roberta Raileanu, Maria Lomeli, Luke Zettlemoyer, Nicola Cancedda, and Thomas Scialom.",
+     "from": 308,
+     "to": 440,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8839,
+       "x1": 0.8256,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8978,
+       "x1": 0.4508,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Toolformer: Language models can teach themselves to use tools.",
+     "target": "Toolformer：语言模型可以自学使用工具。",
+     "from": 441,
+     "to": 503,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.4579,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.9114,
+       "x1": 0.2583,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "arXiv preprint arXiv:2302.04761 , 2023.",
+     "target": "arXiv 预印本 arXiv:2302.04761，2023。",
+     "from": 504,
+     "to": 543,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.2649,
+       "y0": 0.9114,
+       "x1": 0.5209,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 9,
+  "translated": 8,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 48,
+  "sentences_translated": 48,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

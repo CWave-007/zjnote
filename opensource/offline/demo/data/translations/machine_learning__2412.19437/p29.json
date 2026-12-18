@@ -1,0 +1,932 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 29,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.053,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.053,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 97,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1047,
+    "x1": 0.8819,
+    "y1": 0.1338
+   },
+   "size": 10.9,
+   "source": "alongside the problem and the R1 response in the format of <system prompt, problem, R1 response>.",
+   "target": "与问题以及 R1 回答一起，按 <system prompt, problem, R1 response> 的格式排列。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "alongside the problem and the R1 response in the format of <system prompt, problem, R1 response>.",
+     "target": "与问题以及 R1 回答一起，按 <system prompt, problem, R1 response> 的格式排列。",
+     "from": 0,
+     "to": 97,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.8819,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1208,
+       "x1": 0.2064,
+       "y1": 0.1338
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 7,
+   "char_start": 98,
+   "char_end": 619,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.145,
+    "x1": 0.881,
+    "y1": 0.2384
+   },
+   "size": 10.9,
+   "source": "The system prompt is meticulously designed to include instructions that guide the model toward producing responses enriched with mechanisms for reflection and verification. During the RL phase, the model leverages high-temperature sampling to generate responses that integrate patterns from both the R1-generated and original data, even in the absence of explicit system prompts. After hundreds of RL steps, the intermediate RL model learns to incorporate R1 patterns, thereby enhancing overall performance strategically.",
+   "target": "系统提示词经过精心设计，包含引导模型生成富含反思与验证机制的回答的指令。\n在强化学习阶段，模型利用高温采样生成融合 R1 生成数据与原始数据模式的回答，即使在没有显式系统提示词的情况下也是如此。\n经过数百步强化学习后，中间强化学习模型学会融入 R1 模式，从而在策略上提升整体性能。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The system prompt is meticulously designed to include instructions that guide the model toward producing responses enriched with mechanisms for reflection and verification.",
+     "target": "系统提示词经过精心设计，包含引导模型生成富含反思与验证机制的回答的指令。",
+     "from": 0,
+     "to": 172,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.145,
+       "x1": 0.881,
+       "y1": 0.1579
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1611,
+       "x1": 0.8223,
+       "y1": 0.174
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "During the RL phase, the model leverages high-temperature sampling to generate responses that integrate patterns from both the R1-generated and original data, even in the absence of explicit system prompts.",
+     "target": "在强化学习阶段，模型利用高温采样生成融合 R1 生成数据与原始数据模式的回答，即使在没有显式系统提示词的情况下也是如此。",
+     "from": 173,
+     "to": 379,
+     "line_from": 3,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.8307,
+       "y0": 0.1611,
+       "x1": 0.8809,
+       "y1": 0.174
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1771,
+       "x1": 0.881,
+       "y1": 0.1901
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1932,
+       "x1": 0.881,
+       "y1": 0.2062
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2093,
+       "x1": 0.2446,
+       "y1": 0.2223
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "After hundreds of RL steps, the intermediate RL model learns to incorporate R1 patterns, thereby enhancing overall performance strategically.",
+     "target": "经过数百步强化学习后，中间强化学习模型学会融入 R1 模式，从而在策略上提升整体性能。",
+     "from": 380,
+     "to": 521,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.253,
+       "y0": 0.2093,
+       "x1": 0.8809,
+       "y1": 0.2223
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2254,
+       "x1": 0.6454,
+       "y1": 0.2384
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 8,
+   "line_to": 11,
+   "char_start": 620,
+   "char_end": 949,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.2496,
+    "x1": 0.884,
+    "y1": 0.3108
+   },
+   "size": 10.9,
+   "source": "Upon completing the RL training phase, we implement rejection sampling to curate highquality SFT data for the final model, where the expert models are used as data generation sources. This method ensures that the final training data retains the strengths of DeepSeek-R1 while producing responses that are concise and effective.",
+   "target": "完成强化学习训练阶段后，我们采用拒绝采样为最终模型筛选高质量 SFT 数据，其中专家模型被用作数据生成来源。\n该方法确保最终训练数据保留 DeepSeek-R1 的优势，同时生成简洁有效的回答。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Upon completing the RL training phase, we implement rejection sampling to curate highquality SFT data for the final model, where the expert models are used as data generation sources.",
+     "target": "完成强化学习训练阶段后，我们采用拒绝采样为最终模型筛选高质量 SFT 数据，其中专家模型被用作数据生成来源。",
+     "from": 0,
+     "to": 183,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.2496,
+       "x1": 0.884,
+       "y1": 0.2625
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.2657,
+       "x1": 0.881,
+       "y1": 0.2786
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2818,
+       "x1": 0.1839,
+       "y1": 0.2947
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This method ensures that the final training data retains the strengths of DeepSeek-R1 while producing responses that are concise and effective.",
+     "target": "该方法确保最终训练数据保留 DeepSeek-R1 的优势，同时生成简洁有效的回答。",
+     "from": 184,
+     "to": 327,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.192,
+       "y0": 0.2818,
+       "x1": 0.8819,
+       "y1": 0.2947
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.2978,
+       "x1": 0.5788,
+       "y1": 0.3108
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 12,
+   "line_to": 14,
+   "char_start": 950,
+   "char_end": 1190,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.3399,
+    "x1": 0.884,
+    "y1": 0.3853
+   },
+   "size": 10.9,
+   "source": "Non-Reasoning Data. For non-reasoning data, such as creative writing, role-play, and simple question answering, we utilize DeepSeek-V2.5 to generate responses and enlist human annotators to verify the accuracy and correctness of the data.",
+   "target": "非推理数据。\n对于非推理数据，如创意写作、角色扮演和简单问答，我们利用 DeepSeek-V2.5 生成回答，并安排人工标注员核验数据的准确性与正确性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Non-Reasoning Data.",
+     "target": "非推理数据。",
+     "from": 0,
+     "to": 19,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3399,
+       "x1": 0.2823,
+       "y1": 0.3531
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "For non-reasoning data, such as creative writing, role-play, and simple question answering, we utilize DeepSeek-V2.5 to generate responses and enlist human annotators to verify the accuracy and correctness of the data.",
+     "target": "对于非推理数据，如创意写作、角色扮演和简单问答，我们利用 DeepSeek-V2.5 生成回答，并安排人工标注员核验数据的准确性与正确性。",
+     "from": 20,
+     "to": 238,
+     "line_from": 12,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.2909,
+       "y0": 0.3399,
+       "x1": 0.884,
+       "y1": 0.3531
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3562,
+       "x1": 0.881,
+       "y1": 0.3692
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3723,
+       "x1": 0.6103,
+       "y1": 0.3853
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 15,
+   "line_to": 18,
+   "char_start": 1191,
+   "char_end": 1568,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4144,
+    "x1": 0.8842,
+    "y1": 0.4758
+   },
+   "size": 10.9,
+   "source": "SFT Settings. We fine-tune DeepSeek-V3-Base for two epochs using the SFT dataset, using the cosine decay learning rate scheduling that starts at 5 × 10− 6 and gradually decreases to 1 × 10− 6. During training, each single sequence is packed from multiple samples. However, we adopt a sample masking strategy to ensure that these examples remain isolated and mutually invisible.",
+   "target": "SFT 设置。\n我们使用 SFT 数据集对 DeepSeek-V3-Base 微调两个 epoch，采用余弦衰减学习率调度，初始学习率为 5 × 10− 6，并逐渐降至 1 × 10− 6。\n训练过程中，每个单一序列由多个样本打包而成。\n然而，我们采用样本掩码策略，以确保这些样本彼此隔离、互不可见。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "SFT Settings.",
+     "target": "SFT 设置。",
+     "from": 0,
+     "to": 13,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4144,
+       "x1": 0.2278,
+       "y1": 0.4275
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We fine-tune DeepSeek-V3-Base for two epochs using the SFT dataset, using the cosine decay learning rate scheduling that starts at 5 × 10− 6 and gradually decreases to 1 × 10− 6.",
+     "target": "我们使用 SFT 数据集对 DeepSeek-V3-Base 微调两个 epoch，采用余弦衰减学习率调度，初始学习率为 5 × 10− 6，并逐渐降至 1 × 10− 6。",
+     "from": 14,
+     "to": 192,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.2362,
+       "y0": 0.4144,
+       "x1": 0.8809,
+       "y1": 0.4275
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4272,
+       "x1": 0.8842,
+       "y1": 0.4436
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "During training, each single sequence is packed from multiple samples.",
+     "target": "训练过程中，每个单一序列由多个样本打包而成。",
+     "from": 193,
+     "to": 263,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4468,
+       "x1": 0.7117,
+       "y1": 0.4597
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "However, we adopt a sample masking strategy to ensure that these examples remain isolated and mutually invisible.",
+     "target": "然而，我们采用样本掩码策略，以确保这些样本彼此隔离、互不可见。",
+     "from": 264,
+     "to": 377,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.7201,
+       "y0": 0.4468,
+       "x1": 0.881,
+       "y1": 0.4597
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4629,
+       "x1": 0.8838,
+       "y1": 0.4758
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 19,
+   "line_to": 19,
+   "char_start": 1569,
+   "char_end": 1596,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.502,
+    "x1": 0.3598,
+    "y1": 0.5149
+   },
+   "size": 10.9,
+   "source": "5.2. Reinforcement Learning",
+   "target": "5.2.\n强化学习",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.2.",
+     "target": "5.2.",
+     "from": 0,
+     "to": 4,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.502,
+       "x1": 0.1547,
+       "y1": 0.5149
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Reinforcement Learning",
+     "target": "强化学习",
+     "from": 5,
+     "to": 27,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1636,
+       "y0": 0.502,
+       "x1": 0.3598,
+       "y1": 0.5149
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "heading",
+   "col": -1,
+   "order": 6,
+   "line_from": 20,
+   "line_to": 20,
+   "char_start": 1597,
+   "char_end": 1616,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5284,
+    "x1": 0.2901,
+    "y1": 0.5413
+   },
+   "size": 10.9,
+   "source": "5.2.1. Reward Model",
+   "target": "5.2.1.\n奖励模型",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.2.1.",
+     "target": "5.2.1.",
+     "from": 0,
+     "to": 6,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5284,
+       "x1": 0.173,
+       "y1": 0.5413
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Reward Model",
+     "target": "奖励模型",
+     "from": 7,
+     "to": 19,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.182,
+       "y0": 0.5284,
+       "x1": 0.2901,
+       "y1": 0.5413
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 21,
+   "line_to": 21,
+   "char_start": 1617,
+   "char_end": 1697,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.5552,
+    "x1": 0.8289,
+    "y1": 0.5682
+   },
+   "size": 10.9,
+   "source": "We employ a rule-based Reward Model (RM) and a model-based RM in our RL process.",
+   "target": "我们在强化学习过程中同时采用基于规则的奖励模型（RM）和基于模型的奖励模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We employ a rule-based Reward Model (RM) and a model-based RM in our RL process.",
+     "target": "我们在强化学习过程中同时采用基于规则的奖励模型（RM）和基于模型的奖励模型。",
+     "from": 0,
+     "to": 80,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1181,
+       "y0": 0.5552,
+       "x1": 0.8289,
+       "y1": 0.5682
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 22,
+   "line_to": 28,
+   "char_start": 1698,
+   "char_end": 2311,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.5973,
+    "x1": 0.884,
+    "y1": 0.707
+   },
+   "size": 10.9,
+   "source": "Rule-Based RM. For questions that can be validated using specific rules, we adopt a rulebased reward system to determine the feedback. For instance, certain math problems have deterministic results, and we require the model to provide the final answer within a designated format (e.g., in a box), allowing us to apply rules to verify the correctness. Similarly, for LeetCode problems, we can utilize a compiler to generate feedback based on test cases. By leveraging rule-based validation wherever possible, we ensure a higher level of reliability, as this approach is resistant to manipulation or exploitation.",
+   "target": "基于规则的奖励模型。\n对于可以用特定规则验证的问题，我们采用基于规则的奖励系统来确定反馈。\n例如，某些数学问题具有确定性结果，我们要求模型以指定格式提供最终答案（例如\n，放在方框中），从而使我们能够应用规则验证其正确性。\n同样，对于LeetCode问题，我们可以利用编译器根据测试用例生成反馈。\n通过尽可能利用基于规则的验证，我们确保了更高水平的可靠性，因为这种方法不易被操纵或利用。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Rule-Based RM.",
+     "target": "基于规则的奖励模型。",
+     "from": 0,
+     "to": 14,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5973,
+       "x1": 0.2393,
+       "y1": 0.6104
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "For questions that can be validated using specific rules, we adopt a rulebased reward system to determine the feedback.",
+     "target": "对于可以用特定规则验证的问题，我们采用基于规则的奖励系统来确定反馈。",
+     "from": 15,
+     "to": 134,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.2479,
+       "y0": 0.5973,
+       "x1": 0.884,
+       "y1": 0.6104
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6136,
+       "x1": 0.5219,
+       "y1": 0.6265
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "For instance, certain math problems have deterministic results, and we require the model to provide the final answer within a designated format (e.g.",
+     "target": "例如，某些数学问题具有确定性结果，我们要求模型以指定格式提供最终答案（例如",
+     "from": 135,
+     "to": 284,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.5307,
+       "y0": 0.6136,
+       "x1": 0.881,
+       "y1": 0.6265
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6297,
+       "x1": 0.881,
+       "y1": 0.6426
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6458,
+       "x1": 0.2086,
+       "y1": 0.6587
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", in a box), allowing us to apply rules to verify the correctness.",
+     "target": "，放在方框中），从而使我们能够应用规则验证其正确性。",
+     "from": 284,
+     "to": 350,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.2086,
+       "y0": 0.6458,
+       "x1": 0.7016,
+       "y1": 0.6587
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Similarly, for LeetCode problems, we can utilize a compiler to generate feedback based on test cases.",
+     "target": "同样，对于LeetCode问题，我们可以利用编译器根据测试用例生成反馈。",
+     "from": 351,
+     "to": 452,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.7091,
+       "y0": 0.6458,
+       "x1": 0.8809,
+       "y1": 0.6587
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.6618,
+       "x1": 0.7637,
+       "y1": 0.6748
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "By leveraging rule-based validation wherever possible, we ensure a higher level of reliability, as this approach is resistant to manipulation or exploitation.",
+     "target": "通过尽可能利用基于规则的验证，我们确保了更高水平的可靠性，因为这种方法不易被操纵或利用。",
+     "from": 453,
+     "to": 611,
+     "line_from": 26,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.7721,
+       "y0": 0.6618,
+       "x1": 0.881,
+       "y1": 0.6748
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6779,
+       "x1": 0.881,
+       "y1": 0.6909
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.694,
+       "x1": 0.4681,
+       "y1": 0.707
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 29,
+   "line_to": 36,
+   "char_start": 2312,
+   "char_end": 2991,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.7361,
+    "x1": 0.8813,
+    "y1": 0.8619
+   },
+   "size": 10.9,
+   "source": "Model-Based RM. For questions with free-form ground-truth answers, we rely on the reward model to determine whether the response matches the expected ground-truth. Conversely, for questions without a definitive ground-truth, such as those involving creative writing, the reward model is tasked with providing feedback based on the question and the corresponding answer as inputs. The reward model is trained from the DeepSeek-V3 SFT checkpoints. To enhance its reliability, we construct preference data that not only provides the final reward but also includes the chain-of-thought leading to the reward. This approach helps mitigate the risk of reward hacking in specific tasks.",
+   "target": "基于模型的奖励模型。\n对于具有自由形式标准答案的问题，我们依赖奖励模型来判断回答是否与预期标准答案匹配。\n相反，对于没有确定标准答案的问题，例如涉及创意写作的问题，奖励模型的任务是以问题和相应答案为输入来提供反馈。\n奖励模型由DeepSeek-V3 SFT检查点训练而来。\n为增强其可靠性，我们构建了偏好数据，不仅提供最终奖励，还包含通向该奖励的思维链。\n这种方法有助于降低特定任务中奖励黑客（reward hacking）的风险。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Model-Based RM.",
+     "target": "基于模型的奖励模型。",
+     "from": 0,
+     "to": 15,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7361,
+       "x1": 0.2489,
+       "y1": 0.7493
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "For questions with free-form ground-truth answers, we rely on the reward model to determine whether the response matches the expected ground-truth.",
+     "target": "对于具有自由形式标准答案的问题，我们依赖奖励模型来判断回答是否与预期标准答案匹配。",
+     "from": 16,
+     "to": 163,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.2575,
+       "y0": 0.7361,
+       "x1": 0.881,
+       "y1": 0.7493
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7524,
+       "x1": 0.7458,
+       "y1": 0.7654
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Conversely, for questions without a definitive ground-truth, such as those involving creative writing, the reward model is tasked with providing feedback based on the question and the corresponding answer as inputs.",
+     "target": "相反，对于没有确定标准答案的问题，例如涉及创意写作的问题，奖励模型的任务是以问题和相应答案为输入来提供反馈。",
+     "from": 164,
+     "to": 379,
+     "line_from": 30,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.7542,
+       "y0": 0.7524,
+       "x1": 0.8813,
+       "y1": 0.7654
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.7685,
+       "x1": 0.881,
+       "y1": 0.7814
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7846,
+       "x1": 0.8813,
+       "y1": 0.7975
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8007,
+       "x1": 0.2027,
+       "y1": 0.8136
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The reward model is trained from the DeepSeek-V3 SFT checkpoints.",
+     "target": "奖励模型由DeepSeek-V3 SFT检查点训练而来。",
+     "from": 380,
+     "to": 445,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.2111,
+       "y0": 0.8007,
+       "x1": 0.7553,
+       "y1": 0.8136
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "To enhance its reliability, we construct preference data that not only provides the final reward but also includes the chain-of-thought leading to the reward.",
+     "target": "为增强其可靠性，我们构建了偏好数据，不仅提供最终奖励，还包含通向该奖励的思维链。",
+     "from": 446,
+     "to": 604,
+     "line_from": 33,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.7637,
+       "y0": 0.8007,
+       "x1": 0.8809,
+       "y1": 0.8136
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8168,
+       "x1": 0.8809,
+       "y1": 0.8297
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8329,
+       "x1": 0.4791,
+       "y1": 0.8458
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "This approach helps mitigate the risk of reward hacking in specific tasks.",
+     "target": "这种方法有助于降低特定任务中奖励黑客（reward hacking）的风险。",
+     "from": 605,
+     "to": 679,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4874,
+       "y0": 0.8329,
+       "x1": 0.881,
+       "y1": 0.8458
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.849,
+       "x1": 0.3188,
+       "y1": 0.8619
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 10,
+  "translated": 10,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 29,
+  "sentences_translated": 29,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,755 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 15,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.44,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.44,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": 348.84000000000003,
+  "body_gutter_band": [
+   0.16,
+   0.41
+  ],
+  "split_gutter": 0.57
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "affiliation",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 6,
+   "char_start": 0,
+   "char_end": 67,
+   "rect": {
+    "x0": 0.2636,
+    "y0": 0.1032,
+    "x1": 0.7913,
+    "y1": 0.1642
+   },
+   "size": 10.0,
+   "source": "Table 9: Results of QWEN -Chat on the Hugging Face Agent benchmark.\nMetric\nTool Used ↑ Code Correctness ↑",
+   "target": "表 9：QWEN-Chat 在 Hugging Face Agent 基准上的结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 9: Results of QWEN -Chat on the Hugging Face Agent benchmark.",
+     "target": "表 9：QWEN-Chat 在 Hugging Face Agent 基准上的结果。",
+     "from": 0,
+     "to": 67,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.2636,
+       "y0": 0.1032,
+       "x1": 0.7359,
+       "y1": 0.1158
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.2087,
+    "y0": 0.1342,
+    "x1": 0.7913,
+    "y1": 0.4014
+   },
+   "size": 10.0,
+   "source": "Task | Model | Params | Tool Selection ↑ | Metric Tool Used ↑ | Code Correctness ↑\n | GPT-4 | - | 100 | 100 | 97.4\n | GPT-3.5 | - | 95.4 | 96.3 | 87.0\nRun Mode | Starcoder-Base | 15B | 86.1 | 87.0 | 68.9\n | Starcoder | 15B | 87.0 | 88.0 | 68.9\n |  | 1.8B | 85.2 | 84.3 | 61.1\n | QWEN-CHAT | 7B | 87.0 | 87.0 | 71.5\n |  | 14B | 93.5 | 94.4 | 87.0\n | GPT-4 | - | 97.9 | 97.9 | 98.5\n | GPT-3.5 | - | 97.3 | 96.8 | 89.6\nChat Mode | Starcoder-Base | 15B | 97.9 | 97.9 | 91.1\n | Starcoder | 15B | 97.9 | 97.9 | 89.6\n |  | 1.8B | 93.6 | 93.6 | 73.2\n | QWEN-CHAT | 7B | 94.7 | 94.7 | 85.1\n |  | 14B | 97.9 | 97.9 | 95.5",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 35,
+   "line_to": 43,
+   "char_start": 516,
+   "char_end": 1372,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.4344,
+    "x1": 0.8256,
+    "y1": 0.5576
+   },
+   "size": 10.0,
+   "source": "To enhance QWEN ’s capabilities as an agent or copilot, we employ the self-instruct (Wang et al., 2023c) strategy for SFT. Specifically, we utilize the in-context learning capability of QWEN for self-instruction. By providing a few examples, we can prompt QWEN to generate more relevant queries and generate outputs that follow a specific format, such as ReAct (Yao et al., 2022). We then apply rules and involve human annotators to filter out any noisy samples. Afterwards, the samples are incorporated into QWEN ’s training data, resulting in an updated version of QWEN that is more dependable for self-instruction. We iterate through this process multiple times until we gather an ample number of samples that possess both exceptional quality and a wide range of diversity. As a result, our final collection consists of around 2000 high-quality samples.",
+   "target": "为增强 QWEN 作为智能体或助手的能力，我们采用自指导（self-instruct）（Wang et al., 2023c）策略进行监督微调。\n具体而言，我们利用 QWEN 的上下文学习能力进行自指导。\n通过提供少量示例，我们可以提示 QWEN 生成更相关的查询，并生成遵循特定格式的输出，例如 ReAct（Yao et al., 2022）。\n随后我们应用规则并引入人工标注员来过滤掉任何噪声样本。\n之后，这些样本被纳入 QWEN 的训练数据，从而得到更可靠的用于自指导的 QWEN 更新版本。\n我们多次迭代这一过程，直到收集到足够数量且兼具卓越质量和广泛多样性的样本。\n最终，我们的最终集合包含约 2000 个高质量样本。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To enhance QWEN ’s capabilities as an agent or copilot, we employ the self-instruct (Wang et al., 2023c) strategy for SFT.",
+     "target": "为增强 QWEN 作为智能体或助手的能力，我们采用自指导（self-instruct）（Wang et al., 2023c）策略进行监督微调。",
+     "from": 0,
+     "to": 122,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.4344,
+       "x1": 0.8256,
+       "y1": 0.4469
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4482,
+       "x1": 0.3383,
+       "y1": 0.4608
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Specifically, we utilize the in-context learning capability of QWEN for self-instruction.",
+     "target": "具体而言，我们利用 QWEN 的上下文学习能力进行自指导。",
+     "from": 123,
+     "to": 212,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.3451,
+       "y0": 0.4482,
+       "x1": 0.8238,
+       "y1": 0.4608
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.462,
+       "x1": 0.2974,
+       "y1": 0.4746
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "By providing a few examples, we can prompt QWEN to generate more relevant queries and generate outputs that follow a specific format, such as ReAct (Yao et al., 2022).",
+     "target": "通过提供少量示例，我们可以提示 QWEN 生成更相关的查询，并生成遵循特定格式的输出，例如 ReAct（Yao et al., 2022）。",
+     "from": 213,
+     "to": 380,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.3045,
+       "y0": 0.462,
+       "x1": 0.8235,
+       "y1": 0.4746
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4759,
+       "x1": 0.7723,
+       "y1": 0.4884
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "We then apply rules and involve human annotators to filter out any noisy samples.",
+     "target": "随后我们应用规则并引入人工标注员来过滤掉任何噪声样本。",
+     "from": 381,
+     "to": 462,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.7787,
+       "y0": 0.4759,
+       "x1": 0.8235,
+       "y1": 0.4884
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4897,
+       "x1": 0.6634,
+       "y1": 0.5023
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Afterwards, the samples are incorporated into QWEN ’s training data, resulting in an updated version of QWEN that is more dependable for self-instruction.",
+     "target": "之后，这些样本被纳入 QWEN 的训练数据，从而得到更可靠的用于自指导的 QWEN 更新版本。",
+     "from": 463,
+     "to": 617,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.6701,
+       "y0": 0.4897,
+       "x1": 0.8235,
+       "y1": 0.5023
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5035,
+       "x1": 0.8235,
+       "y1": 0.5161
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5174,
+       "x1": 0.3878,
+       "y1": 0.53
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "We iterate through this process multiple times until we gather an ample number of samples that possess both exceptional quality and a wide range of diversity.",
+     "target": "我们多次迭代这一过程，直到收集到足够数量且兼具卓越质量和广泛多样性的样本。",
+     "from": 618,
+     "to": 776,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.3944,
+       "y0": 0.5174,
+       "x1": 0.8235,
+       "y1": 0.53
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5312,
+       "x1": 0.7901,
+       "y1": 0.5438
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "As a result, our final collection consists of around 2000 high-quality samples.",
+     "target": "最终，我们的最终集合包含约 2000 个高质量样本。",
+     "from": 777,
+     "to": 856,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.7968,
+       "y0": 0.5312,
+       "x1": 0.8235,
+       "y1": 0.5438
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5448,
+       "x1": 0.6472,
+       "y1": 0.5576
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 44,
+   "line_to": 46,
+   "char_start": 1373,
+   "char_end": 1674,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5664,
+    "x1": 0.8235,
+    "y1": 0.6067
+   },
+   "size": 10.0,
+   "source": "During the finetuning process, we mix these high-quality samples with all the other general-purpose SFT samples, rather than introducing an additional training stage. By doing so, we are able to retain essential general-purpose capabilities that are also pertinent for constructing agent applications.",
+   "target": "在微调过程中，我们将这些高质量样本与所有其他通用监督微调样本混合，而不是引入额外的训练阶段。\n通过这样做，我们能够保留对构建智能体应用同样相关的基本通用能力。",
+   "sentences": [
+    {
+     "i": 7,
+     "source": "During the finetuning process, we mix these high-quality samples with all the other general-purpose SFT samples, rather than introducing an additional training stage.",
+     "target": "在微调过程中，我们将这些高质量样本与所有其他通用监督微调样本混合，而不是引入额外的训练阶段。",
+     "from": 857,
+     "to": 1023,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5664,
+       "x1": 0.8235,
+       "y1": 0.579
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5803,
+       "x1": 0.5993,
+       "y1": 0.5929
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "By doing so, we are able to retain essential general-purpose capabilities that are also pertinent for constructing agent applications.",
+     "target": "通过这样做，我们能够保留对构建智能体应用同样相关的基本通用能力。",
+     "from": 1024,
+     "to": 1158,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.6057,
+       "y0": 0.5803,
+       "x1": 0.8235,
+       "y1": 0.5929
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5941,
+       "x1": 0.7981,
+       "y1": 0.6067
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 47,
+   "line_to": 54,
+   "char_start": 1675,
+   "char_end": 2391,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.6245,
+    "x1": 0.8241,
+    "y1": 0.734
+   },
+   "size": 10.0,
+   "source": "Using Tools via ReAct Prompting We have created and made publicly available a benchmark for evaluating QWEN ’s ability to call plugins, tools, functions, or APIs using ReAct Prompting (see Qwen Team, Alibaba Group, 2023b). To ensure fair evaluation, we have excluded any plugins that were included in QWEN ’s training set from the evaluation set. The benchmark assesses the model’s accuracy in selecting the correct plugin from a pool of up to five candidates, as well as the plausibility of the parameters passed into the plugin and the frequency of false positives. In this evaluation, a false positive occurs when the model incorrectly invokes a plugin in response to a query, despite not being required to do so.",
+   "target": "通过 ReAct 提示词使用工具 我们创建并公开了一个基准，用于评估 QWEN 使用 ReAct 提示词（见 Qwen Team, Alibaba Group, 2023b）调用插件、工具、函数或 API 的能力。\n为确保公平评估，我们从评估集中排除了任何包含在 QWEN 训练集中的插件。\n该基准评估模型从最多五个候选插件中选出正确插件的准确率，以及传入插件的参数的合理性以及误报的频率。\n在此评估中，误报是指模型在查询并不需要调用插件的情况下，错误地调用了插件。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Using Tools via ReAct Prompting We have created and made publicly available a benchmark for evaluating QWEN ’s ability to call plugins, tools, functions, or APIs using ReAct Prompting (see Qwen Team, Alibaba Group, 2023b).",
+     "target": "通过 ReAct 提示词使用工具 我们创建并公开了一个基准，用于评估 QWEN 使用 ReAct 提示词（见 Qwen Team, Alibaba Group, 2023b）调用插件、工具、函数或 API 的能力。",
+     "from": 0,
+     "to": 222,
+     "line_from": 47,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6245,
+       "x1": 0.8239,
+       "y1": 0.6372
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6384,
+       "x1": 0.8235,
+       "y1": 0.651
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6523,
+       "x1": 0.4036,
+       "y1": 0.6648
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To ensure fair evaluation, we have excluded any plugins that were included in QWEN ’s training set from the evaluation set.",
+     "target": "为确保公平评估，我们从评估集中排除了任何包含在 QWEN 训练集中的插件。",
+     "from": 223,
+     "to": 346,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.4105,
+       "y0": 0.6523,
+       "x1": 0.8235,
+       "y1": 0.6648
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.6661,
+       "x1": 0.5898,
+       "y1": 0.6787
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The benchmark assesses the model’s accuracy in selecting the correct plugin from a pool of up to five candidates, as well as the plausibility of the parameters passed into the plugin and the frequency of false positives.",
+     "target": "该基准评估模型从最多五个候选插件中选出正确插件的准确率，以及传入插件的参数的合理性以及误报的频率。",
+     "from": 347,
+     "to": 567,
+     "line_from": 50,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.5965,
+       "y0": 0.6661,
+       "x1": 0.8235,
+       "y1": 0.6787
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6799,
+       "x1": 0.8241,
+       "y1": 0.6925
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6938,
+       "x1": 0.6812,
+       "y1": 0.7064
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In this evaluation, a false positive occurs when the model incorrectly invokes a plugin in response to a query, despite not being required to do so.",
+     "target": "在此评估中，误报是指模型在查询并不需要调用插件的情况下，错误地调用了插件。",
+     "from": 568,
+     "to": 716,
+     "line_from": 52,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.6876,
+       "y0": 0.6938,
+       "x1": 0.8235,
+       "y1": 0.7064
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7076,
+       "x1": 0.8235,
+       "y1": 0.7202
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7214,
+       "x1": 0.3306,
+       "y1": 0.734
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 55,
+   "line_to": 64,
+   "char_start": 2392,
+   "char_end": 3342,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.7428,
+    "x1": 0.8256,
+    "y1": 0.8799
+   },
+   "size": 10.0,
+   "source": "The results presented in Table 6 demonstrate that QWEN consistently achieves higher accuracy in identifying the relevance of a query to the available tools as the model size increases. However, the table also highlights that beyond a certain point, there is little improvement in performance when it comes to selecting the appropriate tool and providing relevant arguments. This suggests that the current preliminary benchmark may be relatively easy and may require further enhancement in future iterations. It is worth noting that GPT-3.5 stands out as an exception, displaying suboptimal performance on this particular benchmark. This could potentially be attributed to the fact that the benchmark primarily focuses on the Chinese language, which may not align well with GPT-3.5’s capabilities. Additionally, we observe that GPT-3.5 tends to attempt to use at least one tool, even if the query cannot be effectively addressed by the provided tools.",
+   "target": "表 6 中呈现的结果表明，随着模型规模增大，QWEN 在识别查询与可用工具的相关性方面始终取得更高的准确率。\n然而，该表也突出表明，超过某一点后，在选择合适工具并提供相关参数方面的性能几乎没有提升。\n这表明当前的初步基准可能相对简单，未来迭代中可能需要进一步增强。\n值得注意的是，GPT-3.5 是一个例外，在该特定基准上表现欠佳。\n这可能归因于该基准主要聚焦中文，而中文可能与 GPT-3.5 的能力不太匹配。\n此外，我们观察到 GPT-3.5 倾向于至少尝试使用一个工具，即使所提供的工具无法有效处理该查询。",
+   "sentences": [
+    {
+     "i": 4,
+     "source": "The results presented in Table 6 demonstrate that QWEN consistently achieves higher accuracy in identifying the relevance of a query to the available tools as the model size increases.",
+     "target": "表 6 中呈现的结果表明，随着模型规模增大，QWEN 在识别查询与可用工具的相关性方面始终取得更高的准确率。",
+     "from": 717,
+     "to": 901,
+     "line_from": 55,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.7428,
+       "x1": 0.8235,
+       "y1": 0.7554
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7567,
+       "x1": 0.7654,
+       "y1": 0.7692
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "However, the table also highlights that beyond a certain point, there is little improvement in performance when it comes to selecting the appropriate tool and providing relevant arguments.",
+     "target": "然而，该表也突出表明，超过某一点后，在选择合适工具并提供相关参数方面的性能几乎没有提升。",
+     "from": 902,
+     "to": 1090,
+     "line_from": 56,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.7721,
+       "y0": 0.7567,
+       "x1": 0.8256,
+       "y1": 0.7692
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7705,
+       "x1": 0.8235,
+       "y1": 0.7831
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.7843,
+       "x1": 0.7005,
+       "y1": 0.7969
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "This suggests that the current preliminary benchmark may be relatively easy and may require further enhancement in future iterations.",
+     "target": "这表明当前的初步基准可能相对简单，未来迭代中可能需要进一步增强。",
+     "from": 1091,
+     "to": 1224,
+     "line_from": 58,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.7069,
+       "y0": 0.7843,
+       "x1": 0.8235,
+       "y1": 0.7969
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7982,
+       "x1": 0.8235,
+       "y1": 0.8108
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.812,
+       "x1": 0.293,
+       "y1": 0.8246
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "It is worth noting that GPT-3.5 stands out as an exception, displaying suboptimal performance on this particular benchmark.",
+     "target": "值得注意的是，GPT-3.5 是一个例外，在该特定基准上表现欠佳。",
+     "from": 1225,
+     "to": 1348,
+     "line_from": 60,
+     "line_to": 61,
+     "rects": [
+      {
+       "x0": 0.2994,
+       "y0": 0.812,
+       "x1": 0.8235,
+       "y1": 0.8246
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8259,
+       "x1": 0.4444,
+       "y1": 0.8384
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "This could potentially be attributed to the fact that the benchmark primarily focuses on the Chinese language, which may not align well with GPT-3.5’s capabilities.",
+     "target": "这可能归因于该基准主要聚焦中文，而中文可能与 GPT-3.5 的能力不太匹配。",
+     "from": 1349,
+     "to": 1513,
+     "line_from": 61,
+     "line_to": 63,
+     "rects": [
+      {
+       "x0": 0.451,
+       "y0": 0.8259,
+       "x1": 0.8235,
+       "y1": 0.8384
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8397,
+       "x1": 0.8235,
+       "y1": 0.8523
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8535,
+       "x1": 0.259,
+       "y1": 0.8661
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "Additionally, we observe that GPT-3.5 tends to attempt to use at least one tool, even if the query cannot be effectively addressed by the provided tools.",
+     "target": "此外，我们观察到 GPT-3.5 倾向于至少尝试使用一个工具，即使所提供的工具无法有效处理该查询。",
+     "from": 1514,
+     "to": 1667,
+     "line_from": 63,
+     "line_to": 64,
+     "rects": [
+      {
+       "x0": 0.2653,
+       "y0": 0.8535,
+       "x1": 0.8235,
+       "y1": 0.8661
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8674,
+       "x1": 0.5911,
+       "y1": 0.8799
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 65,
+   "line_to": 66,
+   "char_start": 3343,
+   "char_end": 3523,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8978,
+    "x1": 0.8238,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "Using Code Interpreter for Math Reasoning and Data Analysis The Python code interpreter is widely regarded as a powerful tool for augmenting the capabilities of an LLM agent. It is",
+   "target": "使用代码解释器进行数学推理与数据分析：Python 代码解释器被广泛视为增强大语言模型（LLM）智能体能力的强大工具。\n它是",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Using Code Interpreter for Math Reasoning and Data Analysis The Python code interpreter is widely regarded as a powerful tool for augmenting the capabilities of an LLM agent.",
+     "target": "使用代码解释器进行数学推理与数据分析：Python 代码解释器被广泛视为增强大语言模型（LLM）智能体能力的强大工具。",
+     "from": 0,
+     "to": 174,
+     "line_from": 65,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.8238,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9117,
+       "x1": 0.7813,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "It is",
+     "target": "它是",
+     "from": 175,
+     "to": 180,
+     "line_from": 66,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.7883,
+       "y0": 0.9117,
+       "x1": 0.8235,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 6,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 22,
+  "sentences_translated": 22,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

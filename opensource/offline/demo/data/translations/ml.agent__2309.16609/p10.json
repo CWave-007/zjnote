@@ -1,0 +1,1169 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 10,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.333,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.333,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 9,
+   "char_start": 0,
+   "char_end": 844,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.1061,
+    "x1": 0.8256,
+    "y1": 0.2539
+   },
+   "size": 10.0,
+   "source": "3.1.1 DATA To enhance the capabilities of our supervised finetuning datasets, we have annotated conversations in multiple styles. While conventional datasets (Wei et al., 2022a) contain a vast amount of data prompted with questions, instructions, and answers in natural language, our approach takes it a step further by annotating human-style conversations. This practice, inspired by Ouyang et al. (2022), aims at improving the model’s helpfulness by focusing on natural language generation for diverse tasks. To ensure the model’s ability to generalize to a wide range of scenarios, we specifically excluded data formatted in prompt templates that could potentially limit its capabilities. Furthermore, we have prioritized the safety of the language model by annotating data related to safety concerns such as violence, bias, and pornography.",
+   "target": "3.1.1 数据 为增强我们监督微调数据集的能力，我们以多种风格标注了对话。\n传统数据集（Wei et al., 2022a）包含大量以自然语言形式给出问题、指令和答案提示的数据，而我们的方法更进一步，标注了人类风格的对话。\n这一做法受 Ouyang et al. (2022) 启发，旨在通过聚焦于面向多样任务的自然语言生成来提升模型的有用性。\n为确保模型能够泛化到广泛的场景，我们特意排除了以提示词模板格式化的数据，因为这类数据可能限制模型的能力。\n此外，我们优先考虑语言模型的安全性，标注了与暴力、偏见和色情等安全关切相关的数据。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.1.1 DATA To enhance the capabilities of our supervised finetuning datasets, we have annotated conversations in multiple styles.",
+     "target": "3.1.1 数据 为增强我们监督微调数据集的能力，我们以多种风格标注了对话。",
+     "from": 0,
+     "to": 129,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.1061,
+       "x1": 0.2675,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.176,
+       "y0": 0.1307,
+       "x1": 0.8235,
+       "y1": 0.1433
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1445,
+       "x1": 0.3032,
+       "y1": 0.1571
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "While conventional datasets (Wei et al., 2022a) contain a vast amount of data prompted with questions, instructions, and answers in natural language, our approach takes it a step further by annotating human-style conversations.",
+     "target": "传统数据集（Wei et al., 2022a）包含大量以自然语言形式给出问题、指令和答案提示的数据，而我们的方法更进一步，标注了人类风格的对话。",
+     "from": 130,
+     "to": 357,
+     "line_from": 2,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.3099,
+       "y0": 0.1445,
+       "x1": 0.8235,
+       "y1": 0.1571
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1583,
+       "x1": 0.8235,
+       "y1": 0.1709
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1722,
+       "x1": 0.4977,
+       "y1": 0.1848
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This practice, inspired by Ouyang et al. (2022), aims at improving the model’s helpfulness by focusing on natural language generation for diverse tasks.",
+     "target": "这一做法受 Ouyang et al. (2022) 启发，旨在通过聚焦于面向多样任务的自然语言生成来提升模型的有用性。",
+     "from": 358,
+     "to": 510,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.5044,
+       "y0": 0.1722,
+       "x1": 0.8256,
+       "y1": 0.1848
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.186,
+       "x1": 0.8235,
+       "y1": 0.1986
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1999,
+       "x1": 0.217,
+       "y1": 0.2124
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "To ensure the model’s ability to generalize to a wide range of scenarios, we specifically excluded data formatted in prompt templates that could potentially limit its capabilities.",
+     "target": "为确保模型能够泛化到广泛的场景，我们特意排除了以提示词模板格式化的数据，因为这类数据可能限制模型的能力。",
+     "from": 511,
+     "to": 691,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.2237,
+       "y0": 0.1999,
+       "x1": 0.8241,
+       "y1": 0.2124
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2137,
+       "x1": 0.7437,
+       "y1": 0.2263
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Furthermore, we have prioritized the safety of the language model by annotating data related to safety concerns such as violence, bias, and pornography.",
+     "target": "此外，我们优先考虑语言模型的安全性，标注了与暴力、偏见和色情等安全关切相关的数据。",
+     "from": 692,
+     "to": 844,
+     "line_from": 7,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.75,
+       "y0": 0.2137,
+       "x1": 0.8256,
+       "y1": 0.2263
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.2275,
+       "x1": 0.8235,
+       "y1": 0.2401
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2414,
+       "x1": 0.4394,
+       "y1": 0.2539
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 10,
+   "line_to": 16,
+   "char_start": 845,
+   "char_end": 1459,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2628,
+    "x1": 0.8256,
+    "y1": 0.3584
+   },
+   "size": 10.0,
+   "source": "In addition to data quality, we have observed that the training method can significantly impact the final performance of the model. To achieve this, we utilized the ChatML-style format (OpenAI, 2022), which is a versatile meta language capable of describing both the metadata (such as roles) and the content of a turn. This format enables the model to effectively distinguish between various types of information, including system setup, user inputs, and assistant outputs, among others. By leveraging this approach, we can enhance the model’s ability to accurately process and analyze complex conversational data.",
+   "target": "除数据质量外，我们观察到训练方法也会显著影响模型的最终性能。\n为此，我们采用了 ChatML 风格的格式（OpenAI, 2022），这是一种通用的元语言，能够描述元数据（如角色）以及一轮对话的内容。\n该格式使模型能够有效区分各类信息，包括系统设置、用户输入和助手输出等。\n借助这一方法，我们可以增强模型准确处理和分析复杂对话数据的能力。",
+   "sentences": [
+    {
+     "i": 5,
+     "source": "In addition to data quality, we have observed that the training method can significantly impact the final performance of the model.",
+     "target": "除数据质量外，我们观察到训练方法也会显著影响模型的最终性能。",
+     "from": 845,
+     "to": 976,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2628,
+       "x1": 0.8235,
+       "y1": 0.2753
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2766,
+       "x1": 0.3929,
+       "y1": 0.2892
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "To achieve this, we utilized the ChatML-style format (OpenAI, 2022), which is a versatile meta language capable of describing both the metadata (such as roles) and the content of a turn.",
+     "target": "为此，我们采用了 ChatML 风格的格式（OpenAI, 2022），这是一种通用的元语言，能够描述元数据（如角色）以及一轮对话的内容。",
+     "from": 977,
+     "to": 1163,
+     "line_from": 11,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.3998,
+       "y0": 0.2766,
+       "x1": 0.8256,
+       "y1": 0.2892
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2904,
+       "x1": 0.8246,
+       "y1": 0.303
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3043,
+       "x1": 0.3464,
+       "y1": 0.3168
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "This format enables the model to effectively distinguish between various types of information, including system setup, user inputs, and assistant outputs, among others.",
+     "target": "该格式使模型能够有效区分各类信息，包括系统设置、用户输入和助手输出等。",
+     "from": 1164,
+     "to": 1332,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.353,
+       "y0": 0.3043,
+       "x1": 0.8235,
+       "y1": 0.3168
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3181,
+       "x1": 0.8043,
+       "y1": 0.3307
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "By leveraging this approach, we can enhance the model’s ability to accurately process and analyze complex conversational data.",
+     "target": "借助这一方法，我们可以增强模型准确处理和分析复杂对话数据的能力。",
+     "from": 1333,
+     "to": 1459,
+     "line_from": 14,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.8109,
+       "y0": 0.3181,
+       "x1": 0.8241,
+       "y1": 0.3307
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3319,
+       "x1": 0.8235,
+       "y1": 0.3445
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3458,
+       "x1": 0.3657,
+       "y1": 0.3584
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "heading",
+   "col": -1,
+   "order": 2,
+   "line_from": 17,
+   "line_to": 17,
+   "char_start": 1460,
+   "char_end": 1474,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.3766,
+    "x1": 0.3003,
+    "y1": 0.3892
+   },
+   "size": 10.0,
+   "source": "3.1.2 TRAINING",
+   "target": "3.1.2 训练",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.1.2 TRAINING",
+     "target": "3.1.2 训练",
+     "from": 0,
+     "to": 14,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.3766,
+       "x1": 0.3003,
+       "y1": 0.3892
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 18,
+   "line_to": 19,
+   "char_start": 1475,
+   "char_end": 1673,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4012,
+    "x1": 0.8262,
+    "y1": 0.4276
+   },
+   "size": 10.0,
+   "source": "Consistent with pretraining, we also apply next-token prediction as the training task for SFT. We apply the loss masks for the system and user inputs. More details are demonstrated in Section A.1.1.",
+   "target": "与预训练一致，我们同样将下一词元预测作为监督微调的训练任务。\n我们对系统输入和用户输入应用损失掩码。\n更多细节见第 A.1.1 节。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Consistent with pretraining, we also apply next-token prediction as the training task for SFT.",
+     "target": "与预训练一致，我们同样将下一词元预测作为监督微调的训练任务。",
+     "from": 0,
+     "to": 94,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4012,
+       "x1": 0.8035,
+       "y1": 0.4138
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We apply the loss masks for the system and user inputs.",
+     "target": "我们对系统输入和用户输入应用损失掩码。",
+     "from": 95,
+     "to": 150,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.8102,
+       "y0": 0.4012,
+       "x1": 0.8235,
+       "y1": 0.4138
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.415,
+       "x1": 0.5143,
+       "y1": 0.4276
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "More details are demonstrated in Section A.1.1.",
+     "target": "更多细节见第 A.1.1 节。",
+     "from": 151,
+     "to": 198,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.5208,
+       "y0": 0.415,
+       "x1": 0.8262,
+       "y1": 0.4276
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 20,
+   "line_to": 24,
+   "char_start": 1674,
+   "char_end": 2190,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.4361,
+    "x1": 0.824,
+    "y1": 0.5043
+   },
+   "size": 10.0,
+   "source": "The model’s training process utilizes the AdamW optimizer, with the following hyperparameters: β1 set to 0 . 9 , β2 set to 0 . 95, and ϵ set to 10− 8. The sequence length is limited to 2048 , and the batch size is 128. The model undergoes a total of 4000 steps, with the learning rate gradually increased over the first 1430 steps, reaching a peak of 2 × 10− 6. To prevent overfitting, weight decay is applied with a value of 0. 1 , dropout is set to 0 . 1 , and gradient clipping is enforced with a limit of 1 . 0 .",
+   "target": "模型的训练过程使用 AdamW 优化器，超参数如下：β1 设为 0 。\n9，β2 设为 0 。\n95，ϵ 设为 10− 8。\n序列长度限制为 2048，批大小为 128。\n模型总共训练 4000 步，学习率在前 1430 步逐渐升高，达到峰值 2 × 10−6。\n为防止过拟合，应用权重衰减，其值为 0。\n1，dropout 设为 0。\n1，并施加梯度裁剪，上限为 1。\n0。",
+   "sentences": [
+    {
+     "i": 3,
+     "source": "The model’s training process utilizes the AdamW optimizer, with the following hyperparameters: β1 set to 0 .",
+     "target": "模型的训练过程使用 AdamW 优化器，超参数如下：β1 设为 0 。",
+     "from": 199,
+     "to": 307,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.4361,
+       "x1": 0.824,
+       "y1": 0.4499
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4485,
+       "x1": 0.237,
+       "y1": 0.4637
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "9 , β2 set to 0 .",
+     "target": "9，β2 设为 0 。",
+     "from": 308,
+     "to": 325,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.243,
+       "y0": 0.4485,
+       "x1": 0.3458,
+       "y1": 0.4637
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "95, and ϵ set to 10− 8.",
+     "target": "95，ϵ 设为 10− 8。",
+     "from": 326,
+     "to": 349,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.3519,
+       "y0": 0.4485,
+       "x1": 0.4909,
+       "y1": 0.4637
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "The sequence length is limited to 2048 , and the batch size is 128.",
+     "target": "序列长度限制为 2048，批大小为 128。",
+     "from": 350,
+     "to": 417,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.497,
+       "y0": 0.4485,
+       "x1": 0.8235,
+       "y1": 0.4637
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4638,
+       "x1": 0.2557,
+       "y1": 0.4767
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "The model undergoes a total of 4000 steps, with the learning rate gradually increased over the first 1430 steps, reaching a peak of 2 × 10− 6.",
+     "target": "模型总共训练 4000 步，学习率在前 1430 步逐渐升高，达到峰值 2 × 10−6。",
+     "from": 418,
+     "to": 560,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.2623,
+       "y0": 0.4638,
+       "x1": 0.8235,
+       "y1": 0.4767
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4761,
+       "x1": 0.5249,
+       "y1": 0.4905
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "To prevent overfitting, weight decay is applied with a value of 0.",
+     "target": "为防止过拟合，应用权重衰减，其值为 0。",
+     "from": 561,
+     "to": 627,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.5311,
+       "y0": 0.4761,
+       "x1": 0.8235,
+       "y1": 0.4905
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.4915,
+       "x1": 0.279,
+       "y1": 0.5043
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "1 , dropout is set to 0 .",
+     "target": "1，dropout 设为 0。",
+     "from": 628,
+     "to": 653,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.2848,
+       "y0": 0.4915,
+       "x1": 0.428,
+       "y1": 0.5043
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "1 , and gradient clipping is enforced with a limit of 1 .",
+     "target": "1，并施加梯度裁剪，上限为 1。",
+     "from": 654,
+     "to": 711,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.4337,
+       "y0": 0.4915,
+       "x1": 0.7603,
+       "y1": 0.5043
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "0 .",
+     "target": "0。",
+     "from": 712,
+     "to": 715,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.766,
+       "y0": 0.4915,
+       "x1": 0.7832,
+       "y1": 0.5043
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 25,
+   "line_to": 25,
+   "char_start": 2191,
+   "char_end": 2237,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.5243,
+    "x1": 0.5995,
+    "y1": 0.5369
+   },
+   "size": 8.0,
+   "source": "3.2 REINFORCEMENT LEARNING FROM HUMAN FEEDBACK",
+   "target": "3.2 基于人类反馈的强化学习",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.2 REINFORCEMENT LEARNING FROM HUMAN FEEDBACK",
+     "target": "3.2 基于人类反馈的强化学习",
+     "from": 0,
+     "to": 46,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.5243,
+       "x1": 0.5995,
+       "y1": 0.5369
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 26,
+   "line_to": 31,
+   "char_start": 2238,
+   "char_end": 2756,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.5506,
+    "x1": 0.8262,
+    "y1": 0.6324
+   },
+   "size": 10.0,
+   "source": "While SFT has proven to be effective, we acknowledge that its generalization and creativity capabilities may be limited, and it is prone to overfitting. To address this issue, we have implemented Reinforcement Learning from Human Feedback (RLHF) to further align SFT models with human preferences, following the approaches of Ouyang et al. (2022); Christiano et al. (2017). This process involves training a reward model and using Proximal Policy Optimization (PPO) (Schulman et al., 2017) to conduct policy training.",
+   "target": "尽管监督微调已被证明有效，但我们认识到其泛化能力和创造力可能有限，且容易过拟合。\n为解决这一问题，我们参照 Ouyang et al. (2022); Christiano et al. (2017) 的方法，采用基于人类反馈的强化学习（RLHF）使监督微调模型进一步与人类偏好对齐。\n该过程包括训练奖励模型，并使用近端策略优化（PPO）（Schulman et al., 2017）进行策略训练。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "While SFT has proven to be effective, we acknowledge that its generalization and creativity capabilities may be limited, and it is prone to overfitting.",
+     "target": "尽管监督微调已被证明有效，但我们认识到其泛化能力和创造力可能有限，且容易过拟合。",
+     "from": 0,
+     "to": 152,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.5506,
+       "x1": 0.8262,
+       "y1": 0.5632
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5644,
+       "x1": 0.5425,
+       "y1": 0.577
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To address this issue, we have implemented Reinforcement Learning from Human Feedback (RLHF) to further align SFT models with human preferences, following the approaches of Ouyang et al. (2022); Christiano et al. (2017).",
+     "target": "为解决这一问题，我们参照 Ouyang et al. (2022); Christiano et al. (2017) 的方法，采用基于人类反馈的强化学习（RLHF）使监督微调模型进一步与人类偏好对齐。",
+     "from": 153,
+     "to": 373,
+     "line_from": 27,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.549,
+       "y0": 0.5644,
+       "x1": 0.8235,
+       "y1": 0.577
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5783,
+       "x1": 0.8235,
+       "y1": 0.5908
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5921,
+       "x1": 0.7402,
+       "y1": 0.6047
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This process involves training a reward model and using Proximal Policy Optimization (PPO) (Schulman et al., 2017) to conduct policy training.",
+     "target": "该过程包括训练奖励模型，并使用近端策略优化（PPO）（Schulman et al., 2017）进行策略训练。",
+     "from": 374,
+     "to": 516,
+     "line_from": 29,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.7466,
+       "y0": 0.5921,
+       "x1": 0.8235,
+       "y1": 0.6047
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6059,
+       "x1": 0.8256,
+       "y1": 0.6185
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6198,
+       "x1": 0.3901,
+       "y1": 0.6324
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "heading",
+   "col": -1,
+   "order": 7,
+   "line_from": 32,
+   "line_to": 32,
+   "char_start": 2757,
+   "char_end": 2775,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.6506,
+    "x1": 0.3481,
+    "y1": 0.6632
+   },
+   "size": 10.0,
+   "source": "3.2.1 REWARD MODEL",
+   "target": "3.2.1 奖励模型",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.2.1 REWARD MODEL",
+     "target": "3.2.1 奖励模型",
+     "from": 0,
+     "to": 18,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.6506,
+       "x1": 0.3481,
+       "y1": 0.6632
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 33,
+   "line_to": 38,
+   "char_start": 2776,
+   "char_end": 3341,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.6752,
+    "x1": 0.8256,
+    "y1": 0.757
+   },
+   "size": 10.0,
+   "source": "To create a successful reward model, like building a large language model (LLM), it is crucial to first undergo pretraining and then finetuning. This pretraining process, also known as preference model pretraining (PMP) (Bai et al., 2022b), necessitates a vast dataset of comparison data. This dataset consists of sample pairs, each containing two distinct responses for a single query and their corresponding preferences. Similarly, finetuning is also conducted on this type of comparison data, but with a higher quality due to the presence of quality annotations.",
+   "target": "要构建一个成功的奖励模型，如同构建大语言模型（LLM）一样，关键在于先进行预训练，再进行微调。\n这一预训练过程也称为偏好模型预训练（PMP）（Bai et al., 2022b），需要海量的比较数据。\n该数据集由样本对组成，每个样本对包含针对同一查询的两个不同回复及其对应的偏好。\n同样，微调也在此类比较数据上进行，但由于存在质量标注，其质量更高。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To create a successful reward model, like building a large language model (LLM), it is crucial to first undergo pretraining and then finetuning.",
+     "target": "要构建一个成功的奖励模型，如同构建大语言模型（LLM）一样，关键在于先进行预训练，再进行微调。",
+     "from": 0,
+     "to": 144,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.6752,
+       "x1": 0.8235,
+       "y1": 0.6878
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.689,
+       "x1": 0.4833,
+       "y1": 0.7016
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This pretraining process, also known as preference model pretraining (PMP) (Bai et al., 2022b), necessitates a vast dataset of comparison data.",
+     "target": "这一预训练过程也称为偏好模型预训练（PMP）（Bai et al., 2022b），需要海量的比较数据。",
+     "from": 145,
+     "to": 288,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.49,
+       "y0": 0.689,
+       "x1": 0.8235,
+       "y1": 0.7016
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7029,
+       "x1": 0.7901,
+       "y1": 0.7154
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This dataset consists of sample pairs, each containing two distinct responses for a single query and their corresponding preferences.",
+     "target": "该数据集由样本对组成，每个样本对包含针对同一查询的两个不同回复及其对应的偏好。",
+     "from": 289,
+     "to": 422,
+     "line_from": 35,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.7968,
+       "y0": 0.7029,
+       "x1": 0.8235,
+       "y1": 0.7154
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7167,
+       "x1": 0.8238,
+       "y1": 0.7293
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7305,
+       "x1": 0.347,
+       "y1": 0.7431
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Similarly, finetuning is also conducted on this type of comparison data, but with a higher quality due to the presence of quality annotations.",
+     "target": "同样，微调也在此类比较数据上进行，但由于存在质量标注，其质量更高。",
+     "from": 423,
+     "to": 565,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.3535,
+       "y0": 0.7305,
+       "x1": 0.8256,
+       "y1": 0.7431
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7444,
+       "x1": 0.6156,
+       "y1": 0.757
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 39,
+   "line_to": 47,
+   "char_start": 3342,
+   "char_end": 4186,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7658,
+    "x1": 0.8256,
+    "y1": 0.889
+   },
+   "size": 10.0,
+   "source": "During the fine-tuning phase, we gather a variety of prompts and adjust the reward model based on human feedback for responses from the QWEN models. To ensure the diversity and complexity of user prompts are properly taken into account, we have created a classification system with around 6600 detailed tags and implemented a balanced sampling algorithm that considers both diversity and complexity when selecting prompts for annotation by the reward model (Lu et al., 2023). To generate a wide range of responses, we have utilized QWEN models of different sizes and sampling strategies, as diverse responses can help reduce annotation difficulties and enhance the performance of the reward model. These responses are then evaluated by annotators following a standard annotation guideline, and comparison pairs are formed based on their scores.",
+   "target": "在微调阶段，我们收集各种提示词，并根据人类对 QWEN 模型回复的反馈来调整奖励模型。\n为确保用户提示词的多样性和复杂性得到充分考虑，我们构建了一个包含约6600个详细标签的分类系统，并实现了一种平衡采样算法，在选取提示词供奖励模型标注时同时兼顾多样性与复杂性（Lu et al., 2023）。\n为生成范围广泛的回复，我们使用了不同规模的QWEN模型和采样策略，因为多样化的回复有助于降低标注难度并提升奖励模型的性能。\n随后，标注人员按照标准标注指南对这些回复进行评估，并根据其得分构建比较对。",
+   "sentences": [
+    {
+     "i": 4,
+     "source": "During the fine-tuning phase, we gather a variety of prompts and adjust the reward model based on human feedback for responses from the QWEN models.",
+     "target": "在微调阶段，我们收集各种提示词，并根据人类对 QWEN 模型回复的反馈来调整奖励模型。",
+     "from": 566,
+     "to": 714,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7658,
+       "x1": 0.8235,
+       "y1": 0.7783
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7796,
+       "x1": 0.5281,
+       "y1": 0.7922
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "To ensure the diversity and complexity of user prompts are properly taken into account, we have created a classification system with around 6600 detailed tags and implemented a balanced sampling algorithm that considers both diversity and complexity when selecting prompts for annotation by the reward model (Lu et al., 2023).",
+     "target": "为确保用户提示词的多样性和复杂性得到充分考虑，我们构建了一个包含约6600个详细标签的分类系统，并实现了一种平衡采样算法，在选取提示词供奖励模型标注时同时兼顾多样性与复杂性（Lu et al., 2023）。",
+     "from": 715,
+     "to": 1041,
+     "line_from": 40,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.5352,
+       "y0": 0.7796,
+       "x1": 0.8235,
+       "y1": 0.7922
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7934,
+       "x1": 0.8235,
+       "y1": 0.806
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.807,
+       "x1": 0.8235,
+       "y1": 0.8199
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8211,
+       "x1": 0.7451,
+       "y1": 0.8337
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "To generate a wide range of responses, we have utilized QWEN models of different sizes and sampling strategies, as diverse responses can help reduce annotation difficulties and enhance the performance of the reward model.",
+     "target": "为生成范围广泛的回复，我们使用了不同规模的QWEN模型和采样策略，因为多样化的回复有助于降低标注难度并提升奖励模型的性能。",
+     "from": 1042,
+     "to": 1263,
+     "line_from": 43,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.7516,
+       "y0": 0.8211,
+       "x1": 0.8235,
+       "y1": 0.8337
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8349,
+       "x1": 0.8256,
+       "y1": 0.8475
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8488,
+       "x1": 0.8235,
+       "y1": 0.8614
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8626,
+       "x1": 0.266,
+       "y1": 0.8752
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "These responses are then evaluated by annotators following a standard annotation guideline, and comparison pairs are formed based on their scores.",
+     "target": "随后，标注人员按照标准标注指南对这些回复进行评估，并根据其得分构建比较对。",
+     "from": 1264,
+     "to": 1410,
+     "line_from": 46,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.2729,
+       "y0": 0.8626,
+       "x1": 0.8235,
+       "y1": 0.8752
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8765,
+       "x1": 0.6037,
+       "y1": 0.889
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 48,
+   "line_to": 49,
+   "char_start": 4187,
+   "char_end": 4386,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8978,
+    "x1": 0.8235,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "In creating the reward model, we utilize the same-sized pre-trained language model QWEN to initiate the process. It is important to mention that we have incorporated a pooling layer into the original",
+   "target": "在构建奖励模型时，我们使用同等规模的预训练语言模型QWEN来启动这一过程。\n需要说明的是，我们在原始",
+   "sentences": [
+    {
+     "i": 8,
+     "source": "In creating the reward model, we utilize the same-sized pre-trained language model QWEN to initiate the process.",
+     "target": "在构建奖励模型时，我们使用同等规模的预训练语言模型QWEN来启动这一过程。",
+     "from": 1411,
+     "to": 1523,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9117,
+       "x1": 0.2549,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "It is important to mention that we have incorporated a pooling layer into the original",
+     "target": "需要说明的是，我们在原始",
+     "from": 1524,
+     "to": 1610,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.2615,
+       "y0": 0.9117,
+       "x1": 0.8235,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 11,
+  "translated": 11,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 37,
+  "sentences_translated": 37,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,959 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 20,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.22,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.22,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 4,
+   "char_start": 0,
+   "char_end": 444,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8235,
+    "y1": 0.174
+   },
+   "size": 10.0,
+   "source": "format and it is meaningless for the model to predict the input condition and numbers which could be random. Thus, we mask the inputs of the system and user to avoid loss computation on them and find masking them accelerates the convergence during our preliminary experiments. For optimization, we use the AdamW optimizer with the same hyperparameters of SFT except that we use a peak learning rate of 2 × 10 − 5 and a training step of 50 000 .",
+   "target": "格式，并且模型预测可能是随机的输入条件和数字是没有意义的。\n因此，我们对系统和用户的输入进行掩码，以避免对它们计算损失，并且在我们的初步实验中发现，对它们进行掩码可以加速收敛。\n对于优化，我们使用 AdamW 优化器，其超参数与 SFT 相同，只是我们使用 2 × 10 − 5 的峰值学习率和 50 000 的训练步数。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "format and it is meaningless for the model to predict the input condition and numbers which could be random.",
+     "target": "格式，并且模型预测可能是随机的输入条件和数字是没有意义的。",
+     "from": 0,
+     "to": 108,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.8235,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1199,
+       "x1": 0.2227,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Thus, we mask the inputs of the system and user to avoid loss computation on them and find masking them accelerates the convergence during our preliminary experiments.",
+     "target": "因此，我们对系统和用户的输入进行掩码，以避免对它们计算损失，并且在我们的初步实验中发现，对它们进行掩码可以加速收敛。",
+     "from": 109,
+     "to": 276,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.2293,
+       "y0": 0.1199,
+       "x1": 0.8235,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1338,
+       "x1": 0.6834,
+       "y1": 0.1463
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "For optimization, we use the AdamW optimizer with the same hyperparameters of SFT except that we use a peak learning rate of 2 × 10 − 5 and a training step of 50 000 .",
+     "target": "对于优化，我们使用 AdamW 优化器，其超参数与 SFT 相同，只是我们使用 2 × 10 − 5 的峰值学习率和 50 000 的训练步数。",
+     "from": 277,
+     "to": 444,
+     "line_from": 2,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.6901,
+       "y0": 0.1338,
+       "x1": 0.8235,
+       "y1": 0.1463
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1476,
+       "x1": 0.8235,
+       "y1": 0.1602
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1596,
+       "x1": 0.4774,
+       "y1": 0.174
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "heading",
+   "col": -1,
+   "order": 1,
+   "line_from": 5,
+   "line_to": 5,
+   "char_start": 445,
+   "char_end": 459,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.1948,
+    "x1": 0.3061,
+    "y1": 0.2073
+   },
+   "size": 10.0,
+   "source": "5.2 EVALUATION",
+   "target": "5.2 评估",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.2 EVALUATION",
+     "target": "5.2 评估",
+     "from": 0,
+     "to": 14,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.1948,
+       "x1": 0.3061,
+       "y1": 0.2073
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 6,
+   "line_to": 15,
+   "char_start": 460,
+   "char_end": 1366,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.2214,
+    "x1": 0.8262,
+    "y1": 0.3585
+   },
+   "size": 10.0,
+   "source": "We evaluate models on the test sets of GSM8K (Grade school math) (Cobbe et al., 2021), MATH (Challenging competition math problems) (Hendrycks et al., 2021), Math401 (Arithmetic ability) (Yuan et al., 2023b), and Math23K (Chinese grade school math) (Wang et al., 2017). We compare MATH -QWEN -CHAT with proprietary models ChatGPT and Minerva (Lewkowycz et al., 2022) and open-sourced math-specialized model RFT (Yuan et al., 2023a), WizardMath (Luo et al., 2023a), and GAIRMath-Abel (Chern et al., 2023a) in Table 12. MATH -QWEN -CHAT models show better math reasoning and arithmetic abilities compared to open-sourced models and QWEN -CHAT models of similar sizes. Compared to proprietary models, MATH -QWEN -7B-CHAT outperforms Minerva-8B in MATH. MATH -QWEN -14B-CHAT is chasing Minerva-62B and GPT-3.5 in GSM8K and MATH and delivers better performance on arithmetic ability and Chinese math problems.",
+   "target": "我们在 GSM8K（小学数学）（Cobbe et al., 2021）、MATH（具有挑战性的竞赛数学题）（Hendrycks et al., 2021）、Math401（算术能力）（Yuan et al., 2023b）和 Math23K（中国小学数学）（Wang et al., 2017）的测试集上评估模型。\n我们在表 12 中将 MATH -QWEN -CHAT 与闭源模型 ChatGPT 和 Minerva（Lewkowycz et al., 2022）以及开源数学专用模型 RFT（Yuan et al., 2023a）、WizardMath（Luo et al., 2023a）和 GAIRMath-Abel（Chern et al., 2023a）进行比较。\n与开源模型和相近规模的 QWEN -CHAT 模型相比，MATH -QWEN -CHAT 模型展现出更好的数学推理和算术能力。\n与闭源模型相比，MATH -QWEN -7B-CHAT 在 MATH 上优于 Minerva-8B。\nMATH -QWEN -14B-CHAT 在 GSM8K 和 MATH 上追赶 Minerva-62B 和 GPT-3.5，并在算术能力和中国数学问题上表现更好。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We evaluate models on the test sets of GSM8K (Grade school math) (Cobbe et al., 2021), MATH (Challenging competition math problems) (Hendrycks et al., 2021), Math401 (Arithmetic ability) (Yuan et al., 2023b), and Math23K (Chinese grade school math) (Wang et al., 2017).",
+     "target": "我们在 GSM8K（小学数学）（Cobbe et al., 2021）、MATH（具有挑战性的竞赛数学题）（Hendrycks et al., 2021）、Math401（算术能力）（Yuan et al., 2023b）和 Math23K（中国小学数学）（Wang et al., 2017）的测试集上评估模型。",
+     "from": 0,
+     "to": 269,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.2214,
+       "x1": 0.8235,
+       "y1": 0.2339
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.2352,
+       "x1": 0.8262,
+       "y1": 0.2478
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.249,
+       "x1": 0.7509,
+       "y1": 0.2616
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We compare MATH -QWEN -CHAT with proprietary models ChatGPT and Minerva (Lewkowycz et al., 2022) and open-sourced math-specialized model RFT (Yuan et al., 2023a), WizardMath (Luo et al., 2023a), and GAIRMath-Abel (Chern et al., 2023a) in Table 12.",
+     "target": "我们在表 12 中将 MATH -QWEN -CHAT 与闭源模型 ChatGPT 和 Minerva（Lewkowycz et al., 2022）以及开源数学专用模型 RFT（Yuan et al., 2023a）、WizardMath（Luo et al., 2023a）和 GAIRMath-Abel（Chern et al., 2023a）进行比较。",
+     "from": 270,
+     "to": 517,
+     "line_from": 8,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.7575,
+       "y0": 0.249,
+       "x1": 0.8235,
+       "y1": 0.2616
+      },
+      {
+       "x0": 0.1769,
+       "y0": 0.2629,
+       "x1": 0.8235,
+       "y1": 0.2755
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2767,
+       "x1": 0.8235,
+       "y1": 0.2893
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2905,
+       "x1": 0.5254,
+       "y1": 0.3031
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "MATH -QWEN -CHAT models show better math reasoning and arithmetic abilities compared to open-sourced models and QWEN -CHAT models of similar sizes.",
+     "target": "与开源模型和相近规模的 QWEN -CHAT 模型相比，MATH -QWEN -CHAT 模型展现出更好的数学推理和算术能力。",
+     "from": 518,
+     "to": 665,
+     "line_from": 11,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.5327,
+       "y0": 0.2905,
+       "x1": 0.8235,
+       "y1": 0.3031
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3044,
+       "x1": 0.8235,
+       "y1": 0.317
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3182,
+       "x1": 0.275,
+       "y1": 0.3308
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Compared to proprietary models, MATH -QWEN -7B-CHAT outperforms Minerva-8B in MATH.",
+     "target": "与闭源模型相比，MATH -QWEN -7B-CHAT 在 MATH 上优于 Minerva-8B。",
+     "from": 666,
+     "to": 749,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.282,
+       "y0": 0.3182,
+       "x1": 0.8235,
+       "y1": 0.3308
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3321,
+       "x1": 0.2155,
+       "y1": 0.3446
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "MATH -QWEN -14B-CHAT is chasing Minerva-62B and GPT-3.5 in GSM8K and MATH and delivers better performance on arithmetic ability and Chinese math problems.",
+     "target": "MATH -QWEN -14B-CHAT 在 GSM8K 和 MATH 上追赶 Minerva-62B 和 GPT-3.5，并在算术能力和中国数学问题上表现更好。",
+     "from": 750,
+     "to": 904,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.2233,
+       "y0": 0.3321,
+       "x1": 0.8235,
+       "y1": 0.3446
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3459,
+       "x1": 0.6804,
+       "y1": 0.3585
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 16,
+   "line_to": 16,
+   "char_start": 1367,
+   "char_end": 1381,
+   "rect": {
+    "x0": 0.177,
+    "y0": 0.3822,
+    "x1": 0.3451,
+    "y1": 0.3972
+   },
+   "size": 12.0,
+   "source": "6 RELATED WORK",
+   "target": "6 相关工作",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6 RELATED WORK",
+     "target": "6 相关工作",
+     "from": 0,
+     "to": 14,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.177,
+       "y0": 0.3822,
+       "x1": 0.3451,
+       "y1": 0.3972
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "heading",
+   "col": -1,
+   "order": 4,
+   "line_from": 17,
+   "line_to": 17,
+   "char_start": 1382,
+   "char_end": 1407,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.4151,
+    "x1": 0.4137,
+    "y1": 0.4276
+   },
+   "size": 10.0,
+   "source": "6.1 LARGE LANGUAGE MODELS",
+   "target": "6.1 大语言模型",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6.1 LARGE LANGUAGE MODELS",
+     "target": "6.1 大语言模型",
+     "from": 0,
+     "to": 25,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.4151,
+       "x1": 0.4137,
+       "y1": 0.4276
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 18,
+   "line_to": 22,
+   "char_start": 1408,
+   "char_end": 1835,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.4417,
+    "x1": 0.8264,
+    "y1": 0.5096
+   },
+   "size": 10.0,
+   "source": "The excitement of LLM began with the introduction of the Transformer architecture (Vaswani et al., 2017), which was then applied to pretraining large-scale data by researchers such as Radford et al. (2018); Devlin et al. (2018); Liu et al. (2019). These efforts led to significant success in transfer learning, with model sizes growing from 100 million to over 10 billion parameters (Raffel et al., 2020; Shoeybi et al., 2019).",
+   "target": "大语言模型的热潮始于 Transformer 模型架构（Vaswani et al., 2017）的提出，随后被 Radford et al. (2018)、Devlin et al. (2018)、Liu et al. (2019) 等研究者应用于大规模数据的预训练。\n这些努力在迁移学习上取得了显著成功，模型规模从 1 亿参数增长到超过 100 亿参数（Raffel et al., 2020; Shoeybi et al., 2019）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The excitement of LLM began with the introduction of the Transformer architecture (Vaswani et al., 2017), which was then applied to pretraining large-scale data by researchers such as Radford et al. (2018); Devlin et al. (2018); Liu et al. (2019).",
+     "target": "大语言模型的热潮始于 Transformer 模型架构（Vaswani et al., 2017）的提出，随后被 Radford et al. (2018)、Devlin et al. (2018)、Liu et al. (2019) 等研究者应用于大规模数据的预训练。",
+     "from": 0,
+     "to": 247,
+     "line_from": 18,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.4417,
+       "x1": 0.8256,
+       "y1": 0.4542
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4555,
+       "x1": 0.8264,
+       "y1": 0.4681
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.4693,
+       "x1": 0.4838,
+       "y1": 0.4819
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "These efforts led to significant success in transfer learning, with model sizes growing from 100 million to over 10 billion parameters (Raffel et al., 2020; Shoeybi et al., 2019).",
+     "target": "这些努力在迁移学习上取得了显著成功，模型规模从 1 亿参数增长到超过 100 亿参数（Raffel et al., 2020; Shoeybi et al., 2019）。",
+     "from": 248,
+     "to": 427,
+     "line_from": 20,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.4902,
+       "y0": 0.4693,
+       "x1": 0.8238,
+       "y1": 0.4819
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4829,
+       "x1": 0.8256,
+       "y1": 0.4958
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.497,
+       "x1": 0.3566,
+       "y1": 0.5096
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 23,
+   "line_to": 30,
+   "char_start": 1836,
+   "char_end": 2602,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5181,
+    "x1": 0.8256,
+    "y1": 0.6278
+   },
+   "size": 10.0,
+   "source": "In 2020, the release of GPT-3, a massive language model that is 10 times larger than T5, demonstrated the incredible potential of few-shot and zero-shot learning through prompt engineering and in-context learning, and later chain-of-thought prompting (Wei et al., 2022c). This success has led to a number of studies exploring the possibilities of further scaling these models (Scao et al., 2022; Zhang et al., 2022; Du et al., 2021; Zeng et al., 2022; Lepikhin et al., 2020; Fedus et al., 2022; Du et al., 2022; Black et al., 2022; Rae et al., 2021; Hoffmann et al., 2022; Chowdhery et al., 2022; Thoppilan et al., 2022). As a result, the community has come to view these large language models as essential foundations for downstream models (Bommasani et al., 2021).",
+   "target": "2020 年，GPT-3 的发布——一个比 T5 大 10 倍的巨型语言模型——通过提示词工程和上下文学习，以及后来的思维链提示（Wei et al., 2022c），展示了少样本和零样本学习的惊人潜力。\n这一成功引出了大量研究，探索进一步扩展这些模型的可能性（Scao et al., 2022; Zhang et al., 2022; Du et al., 2021; Zeng et al., 2022; Lepikhin et al., 2020; Fedus et al., 2022; Du et al., 2022; Black et al., 2022; Rae et al., 2021; Hoffmann et al., 2022; Chowdhery et al., 2022; Thoppilan et al., 2022）。\n因此，社区已将这些大语言模型视为下游模型的重要基础（Bommasani et al., 2021）。",
+   "sentences": [
+    {
+     "i": 2,
+     "source": "In 2020, the release of GPT-3, a massive language model that is 10 times larger than T5, demonstrated the incredible potential of few-shot and zero-shot learning through prompt engineering and in-context learning, and later chain-of-thought prompting (Wei et al., 2022c).",
+     "target": "2020 年，GPT-3 的发布——一个比 T5 大 10 倍的巨型语言模型——通过提示词工程和上下文学习，以及后来的思维链提示（Wei et al., 2022c），展示了少样本和零样本学习的惊人潜力。",
+     "from": 428,
+     "to": 699,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5181,
+       "x1": 0.8235,
+       "y1": 0.531
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5322,
+       "x1": 0.8235,
+       "y1": 0.5448
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5461,
+       "x1": 0.6102,
+       "y1": 0.5587
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "This success has led to a number of studies exploring the possibilities of further scaling these models (Scao et al., 2022; Zhang et al., 2022; Du et al., 2021; Zeng et al., 2022; Lepikhin et al., 2020; Fedus et al., 2022; Du et al., 2022; Black et al., 2022; Rae et al., 2021; Hoffmann et al., 2022; Chowdhery et al., 2022; Thoppilan et al., 2022).",
+     "target": "这一成功引出了大量研究，探索进一步扩展这些模型的可能性（Scao et al., 2022; Zhang et al., 2022; Du et al., 2021; Zeng et al., 2022; Lepikhin et al., 2020; Fedus et al., 2022; Du et al., 2022; Black et al., 2022; Rae et al., 2021; Hoffmann et al., 2022; Chowdhery et al., 2022; Thoppilan et al., 2022）。",
+     "from": 700,
+     "to": 1049,
+     "line_from": 25,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.6167,
+       "y0": 0.5461,
+       "x1": 0.8238,
+       "y1": 0.5587
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5599,
+       "x1": 0.8256,
+       "y1": 0.5725
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5737,
+       "x1": 0.8249,
+       "y1": 0.5863
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5876,
+       "x1": 0.8235,
+       "y1": 0.6002
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6014,
+       "x1": 0.268,
+       "y1": 0.614
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "As a result, the community has come to view these large language models as essential foundations for downstream models (Bommasani et al., 2021).",
+     "target": "因此，社区已将这些大语言模型视为下游模型的重要基础（Bommasani et al., 2021）。",
+     "from": 1050,
+     "to": 1194,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.2745,
+       "y0": 0.6014,
+       "x1": 0.8235,
+       "y1": 0.614
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6153,
+       "x1": 0.5839,
+       "y1": 0.6278
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 31,
+   "line_to": 36,
+   "char_start": 2603,
+   "char_end": 3133,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.6366,
+    "x1": 0.8235,
+    "y1": 0.7184
+   },
+   "size": 10.0,
+   "source": "The birth of ChatGPT (OpenAI, 2022) and the subsequent launch of GPT-4 (OpenAI, 2023) marked two historic moments in the field of artificial intelligence, demonstrating that large language models (LLMs) can serve as effective AI assistants capable of communicating with humans. These events have sparked interests among researchers and developers in building language models that are aligned with human values and potentially even capable of achieving artificial general intelligence (AGI) (Anil et al., 2023; Anthropic, 2023a;b).",
+   "target": "ChatGPT（OpenAI，2022）的诞生以及随后GPT-4（OpenAI，2023）的发布，标志着人工智能领域的两个历史性时刻，表明大语言模型（LLM）可以作为能够与人类交流的有效AI助手。\n这些事件激发了研究人员和开发者构建与人类价值观对齐、甚至有可能实现通用人工智能（AGI）的语言模型的兴趣（Anil et al., 2023; Anthropic, 2023a;b）。",
+   "sentences": [
+    {
+     "i": 5,
+     "source": "The birth of ChatGPT (OpenAI, 2022) and the subsequent launch of GPT-4 (OpenAI, 2023) marked two historic moments in the field of artificial intelligence, demonstrating that large language models (LLMs) can serve as effective AI assistants capable of communicating with humans.",
+     "target": "ChatGPT（OpenAI，2022）的诞生以及随后GPT-4（OpenAI，2023）的发布，标志着人工智能领域的两个历史性时刻，表明大语言模型（LLM）可以作为能够与人类交流的有效AI助手。",
+     "from": 1195,
+     "to": 1472,
+     "line_from": 31,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.6366,
+       "x1": 0.8235,
+       "y1": 0.6492
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6505,
+       "x1": 0.8235,
+       "y1": 0.6631
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.6643,
+       "x1": 0.7339,
+       "y1": 0.6769
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "These events have sparked interests among researchers and developers in building language models that are aligned with human values and potentially even capable of achieving artificial general intelligence (AGI) (Anil et al., 2023; Anthropic, 2023a;b).",
+     "target": "这些事件激发了研究人员和开发者构建与人类价值观对齐、甚至有可能实现通用人工智能（AGI）的语言模型的兴趣（Anil et al., 2023; Anthropic, 2023a;b）。",
+     "from": 1473,
+     "to": 1725,
+     "line_from": 33,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.7408,
+       "y0": 0.6643,
+       "x1": 0.8235,
+       "y1": 0.6769
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6782,
+       "x1": 0.8235,
+       "y1": 0.6907
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.692,
+       "x1": 0.8235,
+       "y1": 0.7046
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7058,
+       "x1": 0.3935,
+       "y1": 0.7184
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 37,
+   "line_to": 42,
+   "char_start": 3134,
+   "char_end": 3668,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7272,
+    "x1": 0.8249,
+    "y1": 0.809
+   },
+   "size": 10.0,
+   "source": "One notable development in this area is the emergence of open-source LLMs, specifically LLaMA (Touvron et al., 2023a) and LLAMA 2 (Touvron et al., 2023b), which have been recognized as the most powerful open-source language models ever created. This has led to a surge of activity in the open-source community (Wolf et al., 2019), with a series of large language models being developed collaboratively to build upon this progress (Mosaic ML, 2023; Almazrouei et al., 2023; ChatGLM2 Team, 2023; Yang et al., 2023; InternLM Team, 2023).",
+   "target": "该领域一个值得注意的进展是开源大语言模型的出现，特别是LLaMA（Touvron et al., 2023a）和LLAMA 2（Touvron et al., 2023b），它们被公认为有史以来最强大的开源语言模型。\n这引发了开源社区（Wolf et al., 2019）的活动激增，一系列大语言模型被协作开发以在这一进展的基础上继续推进（Mosaic ML, 2023; Almazrouei et al., 2023; ChatGLM2 Team, 2023; Yang et al., 2023; InternLM Team, 2023）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "One notable development in this area is the emergence of open-source LLMs, specifically LLaMA (Touvron et al., 2023a) and LLAMA 2 (Touvron et al., 2023b), which have been recognized as the most powerful open-source language models ever created.",
+     "target": "该领域一个值得注意的进展是开源大语言模型的出现，特别是LLaMA（Touvron et al., 2023a）和LLAMA 2（Touvron et al., 2023b），它们被公认为有史以来最强大的开源语言模型。",
+     "from": 0,
+     "to": 244,
+     "line_from": 37,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7272,
+       "x1": 0.8241,
+       "y1": 0.7398
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.741,
+       "x1": 0.8235,
+       "y1": 0.7536
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7549,
+       "x1": 0.5862,
+       "y1": 0.7675
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This has led to a surge of activity in the open-source community (Wolf et al., 2019), with a series of large language models being developed collaboratively to build upon this progress (Mosaic ML, 2023; Almazrouei et al., 2023; ChatGLM2 Team, 2023; Yang et al., 2023; InternLM Team, 2023).",
+     "target": "这引发了开源社区（Wolf et al., 2019）的活动激增，一系列大语言模型被协作开发以在这一进展的基础上继续推进（Mosaic ML, 2023; Almazrouei et al., 2023; ChatGLM2 Team, 2023; Yang et al., 2023; InternLM Team, 2023）。",
+     "from": 245,
+     "to": 534,
+     "line_from": 39,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.5928,
+       "y0": 0.7549,
+       "x1": 0.8241,
+       "y1": 0.7675
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7687,
+       "x1": 0.8235,
+       "y1": 0.7813
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7826,
+       "x1": 0.8249,
+       "y1": 0.7951
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7964,
+       "x1": 0.6129,
+       "y1": 0.809
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "heading",
+   "col": -1,
+   "order": 9,
+   "line_from": 43,
+   "line_to": 43,
+   "char_start": 3669,
+   "char_end": 3682,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.8297,
+    "x1": 0.3021,
+    "y1": 0.8423
+   },
+   "size": 10.0,
+   "source": "6.2 ALIGNMENT",
+   "target": "6.2 对齐",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6.2 ALIGNMENT",
+     "target": "6.2 对齐",
+     "from": 0,
+     "to": 13,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.8297,
+       "x1": 0.3021,
+       "y1": 0.8423
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 44,
+   "line_to": 48,
+   "char_start": 3683,
+   "char_end": 4161,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.8563,
+    "x1": 0.8256,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "The community was impressed by the surprising effectiveness of alignment on LLMs. Previously, LLMs without alignment often struggle with issues such as repetitive generation, hallucination, and deviation from human preferences. Since 2021, researchers have been diligently working on developing methods to enhance the performance of LLMs in downstream tasks (Wei et al., 2022a; Sanh et al., 2021; Longpre et al., 2023; Chung et al., 2022; Muennighoff et al., 2022). Furthermore,",
+   "target": "社区对大语言模型上对齐的惊人效果印象深刻。\n此前，未经对齐的大语言模型常常在重复生成、幻觉以及与人类偏好偏离等问题上表现不佳。\n自2021年以来，研究人员一直致力于开发提升大语言模型在下游任务中性能的方法（Wei et al., 2022a; Sanh et al., 2021; Longpre et al., 2023; Chung et al., 2022; Muennighoff et al., 2022）。\n此外，",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The community was impressed by the surprising effectiveness of alignment on LLMs.",
+     "target": "社区对大语言模型上对齐的惊人效果印象深刻。",
+     "from": 0,
+     "to": 81,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.8563,
+       "x1": 0.7418,
+       "y1": 0.8689
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Previously, LLMs without alignment often struggle with issues such as repetitive generation, hallucination, and deviation from human preferences.",
+     "target": "此前，未经对齐的大语言模型常常在重复生成、幻觉以及与人类偏好偏离等问题上表现不佳。",
+     "from": 82,
+     "to": 227,
+     "line_from": 44,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.7488,
+       "y0": 0.8563,
+       "x1": 0.8256,
+       "y1": 0.8689
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8702,
+       "x1": 0.8256,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.4339,
+       "y1": 0.8966
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Since 2021, researchers have been diligently working on developing methods to enhance the performance of LLMs in downstream tasks (Wei et al., 2022a; Sanh et al., 2021; Longpre et al., 2023; Chung et al., 2022; Muennighoff et al., 2022).",
+     "target": "自2021年以来，研究人员一直致力于开发提升大语言模型在下游任务中性能的方法（Wei et al., 2022a; Sanh et al., 2021; Longpre et al., 2023; Chung et al., 2022; Muennighoff et al., 2022）。",
+     "from": 228,
+     "to": 465,
+     "line_from": 46,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.4409,
+       "y0": 0.884,
+       "x1": 0.8235,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.8249,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9117,
+       "x1": 0.7412,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Furthermore,",
+     "target": "此外，",
+     "from": 466,
+     "to": 478,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.7477,
+       "y0": 0.9117,
+       "x1": 0.8256,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 11,
+  "translated": 11,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 25,
+  "sentences_translated": 25,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

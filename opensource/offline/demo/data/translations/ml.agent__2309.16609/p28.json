@@ -1,0 +1,1261 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 28,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.196,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.196,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 282,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8241,
+    "y1": 0.1602
+   },
+   "size": 10.0,
+   "source": "Aitor Lewkowycz, Anders Andreassen, David Dohan, Ethan Dyer, Henryk Michalewski, Vinay Ramasesh, Ambrose Slone, Cem Anil, Imanol Schlag, Theo Gutman-Solo, Yuhuai Wu, Behnam Neyshabur, Guy Gur-Ari, and Vedant Misra. Solving quantitative reasoning problems with language models, 2022.",
+   "target": "Aitor Lewkowycz、Anders Andreassen、David Dohan、Ethan Dyer、Henryk Michalewski、Vinay Ramasesh、Ambrose Slone、Cem Anil、Imanol Schlag、Theo Gutman-Solo、Yuhuai Wu、Behnam Neyshabur、Guy Gur-Ari 和 Vedant Misra。\n用语言模型求解定量推理问题，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Aitor Lewkowycz, Anders Andreassen, David Dohan, Ethan Dyer, Henryk Michalewski, Vinay Ramasesh, Ambrose Slone, Cem Anil, Imanol Schlag, Theo Gutman-Solo, Yuhuai Wu, Behnam Neyshabur, Guy Gur-Ari, and Vedant Misra.",
+     "target": "Aitor Lewkowycz、Anders Andreassen、David Dohan、Ethan Dyer、Henryk Michalewski、Vinay Ramasesh、Ambrose Slone、Cem Anil、Imanol Schlag、Theo Gutman-Solo、Yuhuai Wu、Behnam Neyshabur、Guy Gur-Ari 和 Vedant Misra。",
+     "from": 0,
+     "to": 214,
+     "line_from": 0,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.8241,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1199,
+       "x1": 0.8235,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1338,
+       "x1": 0.4649,
+       "y1": 0.1463
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Solving quantitative reasoning problems with language models, 2022.",
+     "target": "用语言模型求解定量推理问题，2022。",
+     "from": 215,
+     "to": 282,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.4716,
+       "y0": 0.1338,
+       "x1": 0.8235,
+       "y1": 0.1463
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1476,
+       "x1": 0.2845,
+       "y1": 0.1602
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 6,
+   "char_start": 283,
+   "char_end": 557,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1742,
+    "x1": 0.8256,
+    "y1": 0.2144
+   },
+   "size": 10.0,
+   "source": "Chenliang Li, Hehong Chen, Ming Yan, Weizhou Shen, Haiyang Xu, Zhikai Wu, Zhicheng Zhang, Wenmeng Zhou, Yingda Chen, Chen Cheng, et al. ModelScope-Agent: Building your customizable agent system with open-source large language models. arXiv preprint arXiv:2309.00986 , 2023a.",
+   "target": "Chenliang Li、Hehong Chen、Ming Yan、Weizhou Shen、Haiyang Xu、Zhikai Wu、Zhicheng Zhang、Wenmeng Zhou、Yingda Chen、Chen Cheng 等。ModelScope-Agent：用开源大语言模型构建你的可定制智能体系统。\narXiv 预印本 arXiv:2309.00986，2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Chenliang Li, Hehong Chen, Ming Yan, Weizhou Shen, Haiyang Xu, Zhikai Wu, Zhicheng Zhang, Wenmeng Zhou, Yingda Chen, Chen Cheng, et al. ModelScope-Agent: Building your customizable agent system with open-source large language models.",
+     "target": "Chenliang Li、Hehong Chen、Ming Yan、Weizhou Shen、Haiyang Xu、Zhikai Wu、Zhicheng Zhang、Wenmeng Zhou、Yingda Chen、Chen Cheng 等。ModelScope-Agent：用开源大语言模型构建你的可定制智能体系统。",
+     "from": 0,
+     "to": 233,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1742,
+       "x1": 0.8256,
+       "y1": 0.1868
+      },
+      {
+       "x0": 0.192,
+       "y0": 0.188,
+       "x1": 0.8235,
+       "y1": 0.2006
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2016,
+       "x1": 0.5446,
+       "y1": 0.2144
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2309.00986 , 2023a.",
+     "target": "arXiv 预印本 arXiv:2309.00986，2023a。",
+     "from": 234,
+     "to": 274,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.5514,
+       "y0": 0.2016,
+       "x1": 0.8221,
+       "y1": 0.2144
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 7,
+   "line_to": 9,
+   "char_start": 558,
+   "char_end": 780,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2285,
+    "x1": 0.8264,
+    "y1": 0.2687
+   },
+   "size": 10.0,
+   "source": "Guohao Li, Hasan Abed Al Kader Hammoud, Hani Itani, Dmitrii Khizbullin, and Bernard Ghanem. Camel: Communicative agents for “mind” exploration of large scale language model society. arXiv preprint arXiv:2303.17760 , 2023b.",
+   "target": "Guohao Li、Hasan Abed Al Kader Hammoud、Hani Itani、Dmitrii Khizbullin 和 Bernard Ghanem。\nCamel：面向大规模语言模型社会“心智”探索的交流型智能体。\narXiv 预印本 arXiv:2303.17760，2023b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Guohao Li, Hasan Abed Al Kader Hammoud, Hani Itani, Dmitrii Khizbullin, and Bernard Ghanem.",
+     "target": "Guohao Li、Hasan Abed Al Kader Hammoud、Hani Itani、Dmitrii Khizbullin 和 Bernard Ghanem。",
+     "from": 0,
+     "to": 91,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2285,
+       "x1": 0.8264,
+       "y1": 0.241
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Camel: Communicative agents for “mind” exploration of large scale language model society.",
+     "target": "Camel：面向大规模语言模型社会“心智”探索的交流型智能体。",
+     "from": 92,
+     "to": 181,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.242,
+       "x1": 0.7837,
+       "y1": 0.2549
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2303.17760 , 2023b.",
+     "target": "arXiv 预印本 arXiv:2303.17760，2023b。",
+     "from": 182,
+     "to": 222,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.7903,
+       "y0": 0.242,
+       "x1": 0.8235,
+       "y1": 0.2549
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2558,
+       "x1": 0.4214,
+       "y1": 0.2687
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 10,
+   "line_to": 12,
+   "char_start": 781,
+   "char_end": 993,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2827,
+    "x1": 0.8241,
+    "y1": 0.323
+   },
+   "size": 10.0,
+   "source": "Haonan Li, Yixuan Zhang, Fajri Koto, Yifei Yang, Hai Zhao, Yeyun Gong, Nan Duan, and Timothy Baldwin. CMMLU: Measuring massive multitask language understanding in Chinese. arXiv preprint arXiv:2306.09212 , 2023c.",
+   "target": "Haonan Li、Yixuan Zhang、Fajri Koto、Yifei Yang、Hai Zhao、Yeyun Gong、Nan Duan 和 Timothy Baldwin。\nCMMLU：衡量中文大规模多任务语言理解能力。\narXiv 预印本 arXiv:2306.09212，2023c。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Haonan Li, Yixuan Zhang, Fajri Koto, Yifei Yang, Hai Zhao, Yeyun Gong, Nan Duan, and Timothy Baldwin.",
+     "target": "Haonan Li、Yixuan Zhang、Fajri Koto、Yifei Yang、Hai Zhao、Yeyun Gong、Nan Duan 和 Timothy Baldwin。",
+     "from": 0,
+     "to": 101,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2827,
+       "x1": 0.8241,
+       "y1": 0.2953
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2963,
+       "x1": 0.2528,
+       "y1": 0.3091
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "CMMLU: Measuring massive multitask language understanding in Chinese.",
+     "target": "CMMLU：衡量中文大规模多任务语言理解能力。",
+     "from": 102,
+     "to": 171,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.2603,
+       "y0": 0.2963,
+       "x1": 0.7784,
+       "y1": 0.3091
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2306.09212 , 2023c.",
+     "target": "arXiv 预印本 arXiv:2306.09212，2023c。",
+     "from": 172,
+     "to": 212,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.786,
+       "y0": 0.2963,
+       "x1": 0.8235,
+       "y1": 0.3091
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3101,
+       "x1": 0.4205,
+       "y1": 0.323
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 13,
+   "line_to": 24,
+   "char_start": 994,
+   "char_end": 2066,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.337,
+    "x1": 0.8258,
+    "y1": 0.5018
+   },
+   "size": 10.0,
+   "source": "Raymond Li, Loubna Ben Allal, Yangtian Zi, Niklas Muennighoff, Denis Kocetkov, Chenghao Mou, Marc Marone, Christopher Akiki, Jia Li, Jenny Chim, Qian Liu, Evgenii Zheltonozhskii, Terry Yue Zhuo, Thomas Wang, Olivier Dehaene, Mishig Davaadorj, Joel Lamy-Poirier, Joa˜o Monteiro, Oleh Shliazhko, Nicolas Gontier, Nicholas Meade, Armel Zebaze, Ming-Ho Yee, Logesh Kumar Umapathi, Jian Zhu, Benjamin Lipkin, Muhtasham Oblokulov, Zhiruo Wang, Rudra Murthy V, Jason Stillerman, Siva Sankalp Patel, Dmitry Abulkhanov, Marco Zocca, Manan Dey, Zhihan Zhang, Nour Moustafa-Fahmy, Urvashi Bhattacharyya, Wenhao Yu, Swayam Singh, Sasha Luccioni, Paulo Villegas, Maxim Kunakov, Fedor Zhdanov, Manuel Romero, Tony Lee, Nadav Timor, Jennifer Ding, Claire Schlesinger, Hailey Schoelkopf, Jan Ebert, Tri Dao, Mayank Mishra, Alex Gu, Jennifer Robinson, Carolyn Jane Anderson, Brendan Dolan-Gavitt, Danish Contractor, Siva Reddy, Daniel Fried, Dzmitry Bahdanau, Yacine Jernite, Carlos Mu noz ˜ Ferrandis, Sean Hughes, Thomas Wolf, Arjun Guha, Leandro von Werra, and Harm de Vries. StarCoder:",
+   "target": "Raymond Li、Loubna Ben Allal、Yangtian Zi、Niklas Muennighoff、Denis Kocetkov、Chenghao Mou、Marc Marone、Christopher Akiki、Jia Li、Jenny Chim、Qian Liu、Evgenii Zheltonozhskii、Terry Yue Zhuo、Thomas Wang、Olivier Dehaene、Mishig Davaadorj、Joel Lamy-Poirier、João Monteiro、Oleh Shliazhko、Nicolas Gontier、Nicholas Meade、Armel Zebaze、Ming-Ho Yee、Logesh Kumar Umapathi、Jian Zhu、Benjamin Lipkin、Muhtasham Oblokulov、Zhiruo Wang、Rudra Murthy V、Jason Stillerman、Siva Sankalp Patel、Dmitry Abulkhanov、Marco Zocca、Manan Dey、Zhihan Zhang、Nour Moustafa-Fahmy、Urvashi Bhattacharyya、Wenhao Yu、Swayam Singh、Sasha Luccioni、Paulo Villegas、Maxim Kunakov、Fedor Zhdanov、Manuel Romero、Tony Lee、Nadav Timor、Jennifer Ding、Claire Schlesinger、Hailey Schoelkopf、Jan Ebert、Tri Dao、Mayank Mishra、Alex Gu、Jennifer Robinson、Carolyn Jane Anderson、Brendan Dolan-Gavitt、Danish Contractor、Siva Reddy、Daniel Fried、Dzmitry Bahdanau、Yacine Jernite、Carlos Muñoz Ferrandis、Sean Hughes、Thomas Wolf、Arjun Guha、Leandro von Werra 和 Harm de Vries。\nStarCoder：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Raymond Li, Loubna Ben Allal, Yangtian Zi, Niklas Muennighoff, Denis Kocetkov, Chenghao Mou, Marc Marone, Christopher Akiki, Jia Li, Jenny Chim, Qian Liu, Evgenii Zheltonozhskii, Terry Yue Zhuo, Thomas Wang, Olivier Dehaene, Mishig Davaadorj, Joel Lamy-Poirier, Joa˜o Monteiro, Oleh Shliazhko, Nicolas Gontier, Nicholas Meade, Armel Zebaze, Ming-Ho Yee, Logesh Kumar Umapathi, Jian Zhu, Benjamin Lipkin, Muhtasham Oblokulov, Zhiruo Wang, Rudra Murthy V, Jason Stillerman, Siva Sankalp Patel, Dmitry Abulkhanov, Marco Zocca, Manan Dey, Zhihan Zhang, Nour Moustafa-Fahmy, Urvashi Bhattacharyya, Wenhao Yu, Swayam Singh, Sasha Luccioni, Paulo Villegas, Maxim Kunakov, Fedor Zhdanov, Manuel Romero, Tony Lee, Nadav Timor, Jennifer Ding, Claire Schlesinger, Hailey Schoelkopf, Jan Ebert, Tri Dao, Mayank Mishra, Alex Gu, Jennifer Robinson, Carolyn Jane Anderson, Brendan Dolan-Gavitt, Danish Contractor, Siva Reddy, Daniel Fried, Dzmitry Bahdanau, Yacine Jernite, Carlos Mu noz ˜ Ferrandis, Sean Hughes, Thomas Wolf, Arjun Guha, Leandro von Werra, and Harm de Vries.",
+     "target": "Raymond Li、Loubna Ben Allal、Yangtian Zi、Niklas Muennighoff、Denis Kocetkov、Chenghao Mou、Marc Marone、Christopher Akiki、Jia Li、Jenny Chim、Qian Liu、Evgenii Zheltonozhskii、Terry Yue Zhuo、Thomas Wang、Olivier Dehaene、Mishig Davaadorj、Joel Lamy-Poirier、João Monteiro、Oleh Shliazhko、Nicolas Gontier、Nicholas Meade、Armel Zebaze、Ming-Ho Yee、Logesh Kumar Umapathi、Jian Zhu、Benjamin Lipkin、Muhtasham Oblokulov、Zhiruo Wang、Rudra Murthy V、Jason Stillerman、Siva Sankalp Patel、Dmitry Abulkhanov、Marco Zocca、Manan Dey、Zhihan Zhang、Nour Moustafa-Fahmy、Urvashi Bhattacharyya、Wenhao Yu、Swayam Singh、Sasha Luccioni、Paulo Villegas、Maxim Kunakov、Fedor Zhdanov、Manuel Romero、Tony Lee、Nadav Timor、Jennifer Ding、Claire Schlesinger、Hailey Schoelkopf、Jan Ebert、Tri Dao、Mayank Mishra、Alex Gu、Jennifer Robinson、Carolyn Jane Anderson、Brendan Dolan-Gavitt、Danish Contractor、Siva Reddy、Daniel Fried、Dzmitry Bahdanau、Yacine Jernite、Carlos Muñoz Ferrandis、Sean Hughes、Thomas Wolf、Arjun Guha、Leandro von Werra 和 Harm de Vries。",
+     "from": 0,
+     "to": 1061,
+     "line_from": 13,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.337,
+       "x1": 0.8235,
+       "y1": 0.3496
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3508,
+       "x1": 0.8256,
+       "y1": 0.3634
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.3646,
+       "x1": 0.8235,
+       "y1": 0.3772
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3785,
+       "x1": 0.8256,
+       "y1": 0.3911
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3923,
+       "x1": 0.8256,
+       "y1": 0.4049
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4062,
+       "x1": 0.8235,
+       "y1": 0.4188
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.42,
+       "x1": 0.8256,
+       "y1": 0.4326
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4339,
+       "x1": 0.8256,
+       "y1": 0.4464
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4477,
+       "x1": 0.8239,
+       "y1": 0.4603
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4615,
+       "x1": 0.8235,
+       "y1": 0.4741
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4753,
+       "x1": 0.8256,
+       "y1": 0.4879
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4892,
+       "x1": 0.7448,
+       "y1": 0.5018
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "StarCoder:",
+     "target": "StarCoder：",
+     "from": 1062,
+     "to": 1072,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.7522,
+       "y0": 0.4892,
+       "x1": 0.8258,
+       "y1": 0.5018
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "contact",
+   "col": -1,
+   "order": 5,
+   "line_from": 25,
+   "line_to": 26,
+   "char_start": 2067,
+   "char_end": 2202,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.5027,
+    "x1": 0.8264,
+    "y1": 0.5295
+   },
+   "size": 10.0,
+   "source": "May the source be with you! CoRR, abs/2305.06161, 2023d. doi: 10.48550/arXiv.2305.06161. URL https://doi.org/10.48550/arXiv.2305.06161.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "May the source be with you!",
+     "target": "May the source be with you!",
+     "from": 0,
+     "to": 27,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.5027,
+       "x1": 0.3871,
+       "y1": 0.5156
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "CoRR, abs/2305.06161, 2023d.",
+     "target": "CoRR, abs/2305.06161, 2023d.",
+     "from": 28,
+     "to": 56,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.3943,
+       "y0": 0.5027,
+       "x1": 0.596,
+       "y1": 0.5156
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "doi: 10.48550/arXiv.",
+     "target": "doi: 10.48550/arXiv.",
+     "from": 57,
+     "to": 77,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.6032,
+       "y0": 0.5027,
+       "x1": 0.7472,
+       "y1": 0.5156
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "2305.06161.",
+     "target": "2305.06161.",
+     "from": 77,
+     "to": 88,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.7472,
+       "y0": 0.5027,
+       "x1": 0.8264,
+       "y1": 0.5156
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv.",
+     "from": 89,
+     "to": 124,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.516,
+       "x1": 0.5284,
+       "y1": 0.5295
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "2305.06161.",
+     "target": "2305.06161.",
+     "from": 124,
+     "to": 135,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.5284,
+       "y0": 0.516,
+       "x1": 0.6339,
+       "y1": 0.5295
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 27,
+   "line_to": 32,
+   "char_start": 2203,
+   "char_end": 2710,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5434,
+    "x1": 0.8256,
+    "y1": 0.6252
+   },
+   "size": 10.0,
+   "source": "Yujia Li, David H. Choi, Junyoung Chung, Nate Kushman, Julian Schrittwieser, R emi ´ Leblond, Tom Eccles, James Keeling, Felix Gimeno, Agustin Dal Lago, Thomas Hubert, Peter Choy, Cyprien de Masson d’Autume, Igor Babuschkin, Xinyun Chen, Po-Sen Huang, Johannes Welbl, Sven Gowal, Alexey Cherepanov, James Molloy, Daniel J. Mankowitz, Esme Sutherland Robson, Pushmeet Kohli, Nando de Freitas, Koray Kavukcuoglu, and Oriol Vinyals. Competition-level code generation with AlphaCode. CoRR, abs/2203.07814, 2022.",
+   "target": "Yujia Li、David H. Choi、Junyoung Chung、Nate Kushman、Julian Schrittwieser、Rémi Leblond、Tom Eccles、James Keeling、Felix Gimeno、Agustin Dal Lago、Thomas Hubert、Peter Choy、Cyprien de Masson d’Autume、Igor Babuschkin、Xinyun Chen、Po-Sen Huang、Johannes Welbl、Sven Gowal、Alexey Cherepanov、James Molloy、Daniel J. Mankowitz、Esme Sutherland Robson、Pushmeet Kohli、Nando de Freitas、Koray Kavukcuoglu 和 Oriol Vinyals。\n用 AlphaCode 进行竞赛级代码生成。\nCoRR，abs/2203.07814，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yujia Li, David H. Choi, Junyoung Chung, Nate Kushman, Julian Schrittwieser, R emi ´ Leblond, Tom Eccles, James Keeling, Felix Gimeno, Agustin Dal Lago, Thomas Hubert, Peter Choy, Cyprien de Masson d’Autume, Igor Babuschkin, Xinyun Chen, Po-Sen Huang, Johannes Welbl, Sven Gowal, Alexey Cherepanov, James Molloy, Daniel J. Mankowitz, Esme Sutherland Robson, Pushmeet Kohli, Nando de Freitas, Koray Kavukcuoglu, and Oriol Vinyals.",
+     "target": "Yujia Li、David H. Choi、Junyoung Chung、Nate Kushman、Julian Schrittwieser、Rémi Leblond、Tom Eccles、James Keeling、Felix Gimeno、Agustin Dal Lago、Thomas Hubert、Peter Choy、Cyprien de Masson d’Autume、Igor Babuschkin、Xinyun Chen、Po-Sen Huang、Johannes Welbl、Sven Gowal、Alexey Cherepanov、James Molloy、Daniel J. Mankowitz、Esme Sutherland Robson、Pushmeet Kohli、Nando de Freitas、Koray Kavukcuoglu 和 Oriol Vinyals。",
+     "from": 0,
+     "to": 429,
+     "line_from": 27,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5434,
+       "x1": 0.8256,
+       "y1": 0.5561
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.5573,
+       "x1": 0.8256,
+       "y1": 0.5699
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5711,
+       "x1": 0.8256,
+       "y1": 0.5837
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.585,
+       "x1": 0.8256,
+       "y1": 0.5976
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5988,
+       "x1": 0.6959,
+       "y1": 0.6114
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Competition-level code generation with AlphaCode.",
+     "target": "用 AlphaCode 进行竞赛级代码生成。",
+     "from": 430,
+     "to": 479,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.703,
+       "y0": 0.5988,
+       "x1": 0.8235,
+       "y1": 0.6114
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6124,
+       "x1": 0.4134,
+       "y1": 0.6252
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2203.07814, 2022.",
+     "target": "CoRR，abs/2203.07814，2022。",
+     "from": 480,
+     "to": 507,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.4206,
+       "y0": 0.6124,
+       "x1": 0.6128,
+       "y1": 0.6252
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "reference",
+   "col": -1,
+   "order": 7,
+   "line_from": 33,
+   "line_to": 35,
+   "char_start": 2711,
+   "char_end": 2920,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6393,
+    "x1": 0.8235,
+    "y1": 0.6795
+   },
+   "size": 10.0,
+   "source": "Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, and Karl Cobbe. Let’s verify step by step. arXiv preprint arXiv:2305.20050 , 2023.",
+   "target": "Hunter Lightman、Vineet Kosaraju、Yura Burda、Harri Edwards、Bowen Baker、Teddy Lee、Jan Leike、John Schulman、Ilya Sutskever 和 Karl Cobbe。\n让我们逐步验证。\narXiv preprint arXiv:2305.20050 , 2023.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, and Karl Cobbe.",
+     "target": "Hunter Lightman、Vineet Kosaraju、Yura Burda、Harri Edwards、Bowen Baker、Teddy Lee、Jan Leike、John Schulman、Ilya Sutskever 和 Karl Cobbe。",
+     "from": 0,
+     "to": 142,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6393,
+       "x1": 0.8235,
+       "y1": 0.6518
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6528,
+       "x1": 0.5446,
+       "y1": 0.6657
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Let’s verify step by step.",
+     "target": "让我们逐步验证。",
+     "from": 143,
+     "to": 169,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.5513,
+       "y0": 0.6528,
+       "x1": 0.7239,
+       "y1": 0.6657
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2305.20050 , 2023.",
+     "target": "arXiv preprint arXiv:2305.20050 , 2023.",
+     "from": 170,
+     "to": 209,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.7305,
+       "y0": 0.6528,
+       "x1": 0.8235,
+       "y1": 0.6657
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6666,
+       "x1": 0.3564,
+       "y1": 0.6795
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 36,
+   "line_to": 41,
+   "char_start": 2921,
+   "char_end": 3411,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6935,
+    "x1": 0.8262,
+    "y1": 0.7753
+   },
+   "size": 10.0,
+   "source": "Chenxiao Liu and Xiaojun Wan. CodeQA: A question answering dataset for source code comprehension. In Marie-Francine Moens, Xuanjing Huang, Lucia Specia, and Scott Wen-tau Yih (eds.), Findings of the Association for Computational Linguistics: EMNLP 2021, Virtual Event / Punta Cana, Dominican Republic, 16-20 November, 2021, pp. 2618–2632. Association for Computational Linguistics, 2021. doi: 10.18653/v1/2021.findings-emnlp.223. URL https://doi.org/10.18653/v1/2021.findings-emnlp.223.",
+   "target": "Chenxiao Liu 和 Xiaojun Wan。\nCodeQA：一个用于源代码理解的问题回答数据集。\nIn Marie-Francine Moens, Xuanjing Huang, Lucia Specia, and Scott Wen-tau Yih (eds.)\n《计算语言学协会发现：EMNLP 2021》，虚拟会议 / 多米尼加共和国蓬塔卡纳，2021年11月16-20日，第2618–2632页。\n计算语言学协会，2021。\ndoi: 10.18653/v1/2021.findings-emnlp.\n223.\nURL https://doi.org/10.18653/v1/2021.findings-emnlp.\n223.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Chenxiao Liu and Xiaojun Wan.",
+     "target": "Chenxiao Liu 和 Xiaojun Wan。",
+     "from": 0,
+     "to": 29,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6935,
+       "x1": 0.3931,
+       "y1": 0.7061
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "CodeQA: A question answering dataset for source code comprehension.",
+     "target": "CodeQA：一个用于源代码理解的问题回答数据集。",
+     "from": 30,
+     "to": 97,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.4005,
+       "y0": 0.6935,
+       "x1": 0.8262,
+       "y1": 0.7061
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7074,
+       "x1": 0.2753,
+       "y1": 0.7199
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Marie-Francine Moens, Xuanjing Huang, Lucia Specia, and Scott Wen-tau Yih (eds.)",
+     "target": "In Marie-Francine Moens, Xuanjing Huang, Lucia Specia, and Scott Wen-tau Yih (eds.)",
+     "from": 98,
+     "to": 181,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.2828,
+       "y0": 0.7074,
+       "x1": 0.8235,
+       "y1": 0.7199
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.7209,
+       "x1": 0.262,
+       "y1": 0.7338
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", Findings of the Association for Computational Linguistics: EMNLP 2021, Virtual Event / Punta Cana, Dominican Republic, 16-20 November, 2021, pp. 2618–2632.",
+     "target": "《计算语言学协会发现：EMNLP 2021》，虚拟会议 / 多米尼加共和国蓬塔卡纳，2021年11月16-20日，第2618–2632页。",
+     "from": 181,
+     "to": 338,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.262,
+       "y0": 0.7209,
+       "x1": 0.8235,
+       "y1": 0.7338
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.7347,
+       "x1": 0.7591,
+       "y1": 0.7476
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Association for Computational Linguistics, 2021.",
+     "target": "计算语言学协会，2021。",
+     "from": 339,
+     "to": 387,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.7665,
+       "y0": 0.7347,
+       "x1": 0.8262,
+       "y1": 0.7476
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7489,
+       "x1": 0.4904,
+       "y1": 0.7614
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "doi: 10.18653/v1/2021.findings-emnlp.",
+     "target": "doi: 10.18653/v1/2021.findings-emnlp.",
+     "from": 388,
+     "to": 425,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.4976,
+       "y0": 0.7489,
+       "x1": 0.7662,
+       "y1": 0.7614
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "223.",
+     "target": "223.",
+     "from": 425,
+     "to": 429,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.7662,
+       "y0": 0.7489,
+       "x1": 0.7953,
+       "y1": 0.7614
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "URL https://doi.org/10.18653/v1/2021.findings-emnlp.",
+     "target": "URL https://doi.org/10.18653/v1/2021.findings-emnlp.",
+     "from": 430,
+     "to": 482,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.8025,
+       "y0": 0.7489,
+       "x1": 0.8243,
+       "y1": 0.7614
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7618,
+       "x1": 0.6571,
+       "y1": 0.7753
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "223.",
+     "target": "223.",
+     "from": 482,
+     "to": 486,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.6571,
+       "y0": 0.7618,
+       "x1": 0.6958,
+       "y1": 0.7753
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 42,
+   "line_to": 43,
+   "char_start": 3412,
+   "char_end": 3536,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.789,
+    "x1": 0.8235,
+    "y1": 0.8157
+   },
+   "size": 10.0,
+   "source": "Haotian Liu, Chunyuan Li, Qingyang Wu, and Yong Jae Lee. Visual instruction tuning. arXiv preprint arXiv:2304.08485 , 2023a.",
+   "target": "Haotian Liu、Chunyuan Li、Qingyang Wu 和 Yong Jae Lee。\n视觉指令微调。\narXiv preprint arXiv:2304.08485 , 2023a.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Haotian Liu, Chunyuan Li, Qingyang Wu, and Yong Jae Lee.",
+     "target": "Haotian Liu、Chunyuan Li、Qingyang Wu 和 Yong Jae Lee。",
+     "from": 0,
+     "to": 56,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.789,
+       "x1": 0.5836,
+       "y1": 0.8019
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Visual instruction tuning.",
+     "target": "视觉指令微调。",
+     "from": 57,
+     "to": 83,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.5909,
+       "y0": 0.789,
+       "x1": 0.7799,
+       "y1": 0.8019
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2304.08485 , 2023a.",
+     "target": "arXiv preprint arXiv:2304.08485 , 2023a.",
+     "from": 84,
+     "to": 124,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.7872,
+       "y0": 0.789,
+       "x1": 0.8235,
+       "y1": 0.8019
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8029,
+       "x1": 0.4205,
+       "y1": 0.8157
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 44,
+   "line_to": 46,
+   "char_start": 3537,
+   "char_end": 3773,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8297,
+    "x1": 0.8256,
+    "y1": 0.87
+   },
+   "size": 10.0,
+   "source": "Xiao Liu, Hanyu Lai, Hao Yu, Yifan Xu, Aohan Zeng, Zhengxiao Du, Peng Zhang, Yuxiao Dong, and Jie Tang. WebGLM: Towards an efficient web-enhanced question answering system with human preferences. arXiv preprint arXiv:2306.07906 , 2023b.",
+   "target": "Xiao Liu、Hanyu Lai、Hao Yu、Yifan Xu、Aohan Zeng、Zhengxiao Du、Peng Zhang、Yuxiao Dong 和 Jie Tang。\nWebGLM：面向一种高效且符合人类偏好的网络增强问答系统。\narXiv preprint arXiv:2306.07906 , 2023b.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Xiao Liu, Hanyu Lai, Hao Yu, Yifan Xu, Aohan Zeng, Zhengxiao Du, Peng Zhang, Yuxiao Dong, and Jie Tang.",
+     "target": "Xiao Liu、Hanyu Lai、Hao Yu、Yifan Xu、Aohan Zeng、Zhengxiao Du、Peng Zhang、Yuxiao Dong 和 Jie Tang。",
+     "from": 0,
+     "to": 103,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8297,
+       "x1": 0.8256,
+       "y1": 0.8423
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8436,
+       "x1": 0.2881,
+       "y1": 0.8562
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "WebGLM: Towards an efficient web-enhanced question answering system with human preferences.",
+     "target": "WebGLM：面向一种高效且符合人类偏好的网络增强问答系统。",
+     "from": 104,
+     "to": 195,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.2954,
+       "y0": 0.8436,
+       "x1": 0.8235,
+       "y1": 0.8562
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8571,
+       "x1": 0.3154,
+       "y1": 0.87
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2306.07906 , 2023b.",
+     "target": "arXiv preprint arXiv:2306.07906 , 2023b.",
+     "from": 196,
+     "to": 236,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.3223,
+       "y0": 0.8571,
+       "x1": 0.595,
+       "y1": 0.87
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "reference",
+   "col": -1,
+   "order": 11,
+   "line_from": 47,
+   "line_to": 49,
+   "char_start": 3774,
+   "char_end": 4006,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.884,
+    "x1": 0.8256,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis, Luke Zettlemoyer, and Veselin Stoyanov. RoBERTa: A robustly optimized BERT pretraining approach. arXiv preprint arXiv:1907.11692 , 2019.",
+   "target": "Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis, Luke Zettlemoyer, and Veselin Stoyanov.\nRoBERTa：一种稳健优化的BERT预训练方法。\narXiv preprint arXiv:1907.11692 , 2019.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis, Luke Zettlemoyer, and Veselin Stoyanov.",
+     "target": "Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis, Luke Zettlemoyer, and Veselin Stoyanov.",
+     "from": 0,
+     "to": 135,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.8256,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8978,
+       "x1": 0.4788,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "RoBERTa: A robustly optimized BERT pretraining approach.",
+     "target": "RoBERTa：一种稳健优化的BERT预训练方法。",
+     "from": 136,
+     "to": 192,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.4861,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.9114,
+       "x1": 0.2534,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1907.11692 , 2019.",
+     "target": "arXiv preprint arXiv:1907.11692 , 2019.",
+     "from": 193,
+     "to": 232,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.2601,
+       "y0": 0.9114,
+       "x1": 0.5231,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 12,
+  "translated": 11,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 42,
+  "sentences_translated": 42,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

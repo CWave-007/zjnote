@@ -1,0 +1,564 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 52,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.157,
+  "gutter_score": 0.243,
+  "signals": {
+   "seg_ratio": 1.157,
+   "scan": 0.243,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.43,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "line_from": 0,
+   "line_to": 20,
+   "char_start": 0,
+   "char_end": 520,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.107,
+    "x1": 0.7889,
+    "y1": 0.4407
+   },
+   "role": "junk",
+   "source": "Qwen-14B-Chat (RLHF) 可 以 使 用 Python 的 re 模 块 来 实 现 正 则 表 达 式 匹 配 。 以下 是 一 1090 个 示 例 代 码 ： print (’ 匹 配 失 败 ’) 其 中 ， ˆ 表 示 匹 配 字 符 串 的 开 头 ， d 表 示 匹 配 数 字 ， 9 表 示 匹 配 9 个 数 字 ， $ 表 示 匹 配 字 符 串 的 结 尾 。 将 这 些 符 号 组 合 在 一 起 ， 就 可 以 得 到 一个 匹 配 11 位 数 字 的 正 则 表 达 式 。",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 16,
+   "char_start": 91,
+   "char_end": 348,
+   "rect": {
+    "x0": 0.1951,
+    "x1": 0.7889,
+    "y0": 0.107,
+    "y1": 0.4407
+   },
+   "size": 9.0,
+   "source": "import re pattern = r’ˆ139d9$’ # 测 试 匹 配 text = ’13912345678’ match = re.match(pattern , text ) if match: print (’ 匹 配 成 功 ’) else : print (’ 匹 配 失 败 ’) # 测 试 不 匹 配 text = ’139123456780’ match = re.match(pattern , text ) if match: print (’ 匹 配 成 功 ’) else :",
+   "target": "import re pattern = r'ˆ139d9$' # 测 试 匹 配 text = '13912345678' match = re.match(pattern , text ) if match: print (' 匹 配 成 功 ') else : print (' 匹 配 失 败 ') # 测 试 不 匹 配 text = '139123456780' match = re.match(pattern , text ) if match: print (' 匹 配 成 功 ') else :",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "import re pattern = r’ˆ139d9$’ # 测 试 匹 配 text = ’13912345678’ match = re.match(pattern , text ) if match: print (’ 匹 配 成 功 ’) else : print (’ 匹 配 失 败 ’) # 测 试 不 匹 配 text = ’139123456780’ match = re.match(pattern , text ) if match: print (’ 匹 配 成 功 ’) else :",
+     "target": "import re pattern = r'ˆ139d9$' # 测 试 匹 配 text = '13912345678' match = re.match(pattern , text ) if match: print (' 匹 配 成 功 ') else : print (' 匹 配 失 败 ') # 测 试 不 匹 配 text = '139123456780' match = re.match(pattern , text ) if match: print (' 匹 配 成 功 ') else :",
+     "from": 0,
+     "to": 257,
+     "line_from": 2,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1471,
+       "x1": 0.4121,
+       "y1": 0.1585
+      },
+      {
+       "x0": 0.3561,
+       "y0": 0.1724,
+       "x1": 0.4861,
+       "y1": 0.1837
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1959,
+       "x1": 0.4229,
+       "y1": 0.2096
+      },
+      {
+       "x0": 0.3556,
+       "y0": 0.2109,
+       "x1": 0.4915,
+       "y1": 0.2222
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2235,
+       "x1": 0.5568,
+       "y1": 0.2348
+      },
+      {
+       "x0": 0.3554,
+       "y0": 0.236,
+       "x1": 0.413,
+       "y1": 0.2474
+      },
+      {
+       "x0": 0.3832,
+       "y0": 0.2469,
+       "x1": 0.4997,
+       "y1": 0.2607
+      },
+      {
+       "x0": 0.3551,
+       "y0": 0.2619,
+       "x1": 0.385,
+       "y1": 0.2733
+      },
+      {
+       "x0": 0.3832,
+       "y0": 0.2728,
+       "x1": 0.4997,
+       "y1": 0.2866
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2988,
+       "x1": 0.4376,
+       "y1": 0.3125
+      },
+      {
+       "x0": 0.3556,
+       "y0": 0.3138,
+       "x1": 0.4989,
+       "y1": 0.3251
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3264,
+       "x1": 0.5568,
+       "y1": 0.3377
+      },
+      {
+       "x0": 0.3554,
+       "y0": 0.3389,
+       "x1": 0.413,
+       "y1": 0.3503
+      },
+      {
+       "x0": 0.3832,
+       "y0": 0.3499,
+       "x1": 0.4997,
+       "y1": 0.3636
+      },
+      {
+       "x0": 0.3551,
+       "y0": 0.3648,
+       "x1": 0.385,
+       "y1": 0.3762
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 21,
+   "line_to": 23,
+   "char_start": 521,
+   "char_end": 665,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.4528,
+    "x1": 0.7388,
+    "y1": 0.4903
+   },
+   "size": 9.0,
+   "source": "在 测 试 匹 配 时 ， 使 用 re.match() 函 数 来 尝 试 匹 配 文 本 ， 如 果 匹 配 成 功 ， 返 回 一个 Match 对 象 ， 否 则 返 回 None 。 在 本 例 中 ， 第 一个 测 试 匹 配 成 功 ， 第 二个 测 试 匹 配 失 败 。",
+   "target": "在 测 试 匹 配 时 ， 使 用 re.match() 函 数 来 尝 试 匹 配 文 本 ， 如 果 匹 配 成 功 ， 返 回 一个 Match 对 象 ， 否 则 返 回 None 。\n在 本 例 中 ， 第 一个 测 试 匹 配 成 功 ， 第 二个 测 试 匹 配 失 败 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "在 测 试 匹 配 时 ， 使 用 re.match() 函 数 来 尝 试 匹 配 文 本 ， 如 果 匹 配 成 功 ， 返 回 一个 Match 对 象 ， 否 则 返 回 None 。",
+     "target": "在 测 试 匹 配 时 ， 使 用 re.match() 函 数 来 尝 试 匹 配 文 本 ， 如 果 匹 配 成 功 ， 返 回 一个 Match 对 象 ， 否 则 返 回 None 。",
+     "from": 0,
+     "to": 96,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.4528,
+       "x1": 0.7388,
+       "y1": 0.4666
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4654,
+       "x1": 0.6916,
+       "y1": 0.4792
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "在 本 例 中 ， 第 一个 测 试 匹 配 成 功 ， 第 二个 测 试 匹 配 失 败 。",
+     "target": "在 本 例 中 ， 第 一个 测 试 匹 配 成 功 ， 第 二个 测 试 匹 配 失 败 。",
+     "from": 97,
+     "to": 144,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.6995,
+       "y0": 0.4654,
+       "x1": 0.7388,
+       "y1": 0.4792
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.478,
+       "x1": 0.6756,
+       "y1": 0.4903
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 24,
+   "line_to": 45,
+   "char_start": 666,
+   "char_end": 1295,
+   "rect": {
+    "x0": 0.3528,
+    "y0": 0.493,
+    "x1": 0.7413,
+    "y1": 0.8314
+   },
+   "size": 9.0,
+   "source": "You can use the re module in Python to implement regular expression matching. Here is an example code: print (’Fail’) Among them, ˆ represents matching the beginning of a string, d represents matching a digit, 9 represents matching 9 digits, and $ represents matching the end of a string. Combining these symbols, we can obtain a regular expression that matches 11 digits.",
+   "target": "你可以使用 Python 中的 re 模块来实现正则表达式匹配。\n以下是一个示例代码：print ('Fail') 其中，ˆ 表示匹配字符串的开头，d 表示匹配一个数字，9 表示匹配 9 个数字，$ 表示匹配字符串的结尾。组合这些符号，我们可以得到一个匹配 11 位数字的正则表达式。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "You can use the re module in Python to implement regular expression matching.",
+     "target": "你可以使用 Python 中的 re 模块来实现正则表达式匹配。",
+     "from": 0,
+     "to": 77,
+     "line_from": 24,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.493,
+       "x1": 0.7413,
+       "y1": 0.5043
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5056,
+       "x1": 0.439,
+       "y1": 0.5169
+      },
+      {
+       "x0": 0.3832,
+       "y0": 0.7571,
+       "x1": 0.4637,
+       "y1": 0.7685
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7823,
+       "x1": 0.7388,
+       "y1": 0.7936
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Here is an example code: print (’Fail’) Among them, ˆ represents matching the beginning of a string, d represents matching a digit, 9 represents matching 9 digits, and $ represents matching the end of a string. Combining these symbols, we can obtain a regular expression that matches 11 digits.",
+     "target": "以下是一个示例代码：print ('Fail') 其中，ˆ 表示匹配字符串的开头，d 表示匹配一个数字，9 表示匹配 9 个数字，$ 表示匹配字符串的结尾。组合这些符号，我们可以得到一个匹配 11 位数字的正则表达式。",
+     "from": 78,
+     "to": 372,
+     "line_from": 25,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.4451,
+       "y0": 0.5056,
+       "x1": 0.592,
+       "y1": 0.5169
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7949,
+       "x1": 0.7388,
+       "y1": 0.8062
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8075,
+       "x1": 0.7407,
+       "y1": 0.8188
+      },
+      {
+       "x0": 0.3528,
+       "y0": 0.8201,
+       "x1": 0.6909,
+       "y1": 0.8314
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 26,
+   "line_to": 40,
+   "char_start": 771,
+   "char_end": 1025,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.5307,
+    "x1": 0.5568,
+    "y1": 0.7559
+   },
+   "size": 9.0,
+   "source": "import re pattern = r’ˆ139d9$’ # Match Test text = ’13912345678’ match = re.match(pattern , text ) if match: print (’Success’) else : print (’Fail’) # Unmatch Test text = ’139123456780’ match = re.match(pattern , text ) if match: print (’Success’) else :",
+   "target": "import re pattern = r'ˆ139d9$' # 匹配测试 text = '13912345678' match = re.match(pattern , text ) if match: print ('Success') else : print ('Fail') # 不匹配测试 text = '139123456780' match = re.match(pattern , text ) if match: print ('Success') else :",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "import re pattern = r’ˆ139d9$’ # Match Test text = ’13912345678’ match = re.match(pattern , text ) if match: print (’Success’) else : print (’Fail’) # Unmatch Test text = ’139123456780’ match = re.match(pattern , text ) if match: print (’Success’) else :",
+     "target": "import re pattern = r'ˆ139d9$' # 匹配测试 text = '13912345678' match = re.match(pattern , text ) if match: print ('Success') else : print ('Fail') # 不匹配测试 text = '139123456780' match = re.match(pattern , text ) if match: print ('Success') else :",
+     "from": 0,
+     "to": 254,
+     "line_from": 26,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.5307,
+       "x1": 0.4121,
+       "y1": 0.5421
+      },
+      {
+       "x0": 0.3561,
+       "y0": 0.5559,
+       "x1": 0.4861,
+       "y1": 0.5672
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5811,
+       "x1": 0.4296,
+       "y1": 0.5924
+      },
+      {
+       "x0": 0.3556,
+       "y0": 0.5936,
+       "x1": 0.4915,
+       "y1": 0.605
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6062,
+       "x1": 0.5568,
+       "y1": 0.6175
+      },
+      {
+       "x0": 0.3554,
+       "y0": 0.6187,
+       "x1": 0.413,
+       "y1": 0.6301
+      },
+      {
+       "x0": 0.3832,
+       "y0": 0.6313,
+       "x1": 0.4875,
+       "y1": 0.6427
+      },
+      {
+       "x0": 0.3551,
+       "y0": 0.6439,
+       "x1": 0.385,
+       "y1": 0.6553
+      },
+      {
+       "x0": 0.3832,
+       "y0": 0.6565,
+       "x1": 0.4637,
+       "y1": 0.6679
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6817,
+       "x1": 0.4459,
+       "y1": 0.693
+      },
+      {
+       "x0": 0.3556,
+       "y0": 0.6943,
+       "x1": 0.4989,
+       "y1": 0.7056
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7069,
+       "x1": 0.5568,
+       "y1": 0.7182
+      },
+      {
+       "x0": 0.3554,
+       "y0": 0.7194,
+       "x1": 0.413,
+       "y1": 0.7308
+      },
+      {
+       "x0": 0.3832,
+       "y0": 0.7319,
+       "x1": 0.4875,
+       "y1": 0.7433
+      },
+      {
+       "x0": 0.3551,
+       "y0": 0.7445,
+       "x1": 0.385,
+       "y1": 0.7559
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 46,
+   "line_to": 49,
+   "char_start": 1296,
+   "char_end": 1542,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.8326,
+    "x1": 0.7401,
+    "y1": 0.8817
+   },
+   "size": 9.0,
+   "source": "When testing for a match, use the re.match() function to attempt to match the text. A successful match returns a Match object; otherwise, it returns None. In this example, the first test matches successfully, while the second test fails to match.",
+   "target": "在测试匹配时，使用 re.match() 函数来尝试匹配文本。\n匹配成功返回一个 Match 对象；否则返回 None。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "When testing for a match, use the re.match() function to attempt to match the text.",
+     "target": "在测试匹配时，使用 re.match() 函数来尝试匹配文本。",
+     "from": 0,
+     "to": 83,
+     "line_from": 46,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.8326,
+       "x1": 0.7388,
+       "y1": 0.844
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8452,
+       "x1": 0.4674,
+       "y1": 0.8565
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8578,
+       "x1": 0.7389,
+       "y1": 0.8691
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8704,
+       "x1": 0.4378,
+       "y1": 0.8817
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "A successful match returns a Match object; otherwise, it returns None.",
+     "target": "匹配成功返回一个 Match 对象；否则返回 None。",
+     "from": 84,
+     "to": 154,
+     "line_from": 47,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.4738,
+       "y0": 0.8452,
+       "x1": 0.7401,
+       "y1": 0.8565
+      },
+      {
+       "x0": 0.4435,
+       "y0": 0.8704,
+       "x1": 0.6407,
+       "y1": 0.8817
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 6,
+  "translated": 5,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 8,
+  "sentences_translated": 8,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

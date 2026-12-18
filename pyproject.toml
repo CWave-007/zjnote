@@ -1,0 +1,103 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zjnote"
+version = "1.54.0"
+description = "本地优先的科研阅读与问答工作台：带页码锚定的 RAG 问答 + 章节级增量提案式综述维护"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "AGPL-3.0-or-later" }   # v1.53.0 L1-B：组合分发（含 PyMuPDF 阅读器）按 AGPL；原始代码另见 LICENSE (MIT)
+authors = [{ name = "Bowen Chen" }]
+license-files = ["LICENSE", "LICENSE-AGPL-3.0-or-later.txt", "NOTICE"]   # wheel/sdist 里必须带上的法务件
+keywords = ["research", "literature-review", "rag", "citation", "local-first", "pdf"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: GNU Affero General Public License v3",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering",
+]
+
+# 运行依赖：只放真正必需的，且全部为宽松许可（MIT/BSD/Apache）
+#
+# v1.50.0（F06 依赖审计）：`numpy` 补进核心依赖。依据——`zjnote/reading/figfind.py:27`
+# 是**模块级** `import numpy as np`，而 figfind 被 `zjnote/reading/figbind.py:25` 以
+# `from zjnote.reading import figfind, figscore` **无条件导入** → 图区提议层在干净安装下
+# 直接 ImportError，不是可选增强。Pillow 跟随 numpy 一起进核心：`zjnote/reading/render.py`
+# 的页面渲染（`from PIL import Image`）是所有图区/阅读路径的前置。
+# 其余重依赖保持可选（见 [project.optional-dependencies].ocr / network）。
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "pdfplumber>=0.11",     # MIT —— 版面/字符级 bbox（替代 AGPL 的 PyMuPDF）
+  "pypdfium2>=4.30",      # BSD-3/Apache-2.0 —— 页面与图区渲染
+  "pypdf>=5.0",           # BSD —— 纯文本兜底
+  "numpy>=1.26",          # BSD-3 —— figfind 顶层 import（图区提议层的像素运算）
+  "pillow>=10.0",         # MIT-CMU —— render/pdfsrc/figures 的位图转换与量测
+  # PyMuPDF（AGPL-3.0-or-later）：图区真值层/高保真读取（v1.53.0 L1-B；组合分发按 AGPL）
+  "PyMuPDF>=1.24",
+]
+
+[project.optional-dependencies]
+# 内置 OCR（离线）：`labels.py` 三级定位链里的 `ocr` 一级。**缺了照样能跑**——
+# `labels._engine()` 是 try/except ImportError 的延迟导入，返回 None 后 `ocr_available()`
+# 为 False，定位链降级到 `words`（PDF 词层）或 `pixels`（cv2 形态学行带），最后才是 `vlm` 估算框。
+ocr = [
+  "opencv-python>=4.9",          # Apache-2.0 —— ink_boxes / figfind 的连通域与形态学
+  "rapidocr-onnxruntime>=1.2",   # Apache-2.0 —— 内置 OCR 引擎（模型随轮子发布）
+  "onnxruntime>=1.16",           # MIT —— rapidocr 的后端；VC++ 运行库见离线包 NOTICE
+]
+# 联网增强（除 `network` 之外的**一切功能都不需要网络**）：
+#   · requests —— bibverify 的 HTTP 连接池/重试；缺了自动退回 urllib（`bibverify.py:_session`）
+#   · pyyaml   —— taxonomy 的 YAML 解析；缺了退回内置 `_mini_parse`（`taxonomy.py:load`）
+network = [
+  "requests>=2.28",
+  "PyYAML>=6.0",
+]
+desktop = ["pywebview>=5.0"]        # BSD-3 —— 桌面窗口壳（M6）
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.urls]
+Homepage = "https://github.com/CWave-007/zjnote"
+Repository = "https://github.com/CWave-007/zjnote"
+Issues = "https://github.com/CWave-007/zjnote/issues"
+Documentation = "https://github.com/CWave-007/zjnote#readme"
+
+[project.scripts]
+zjnote = "zjnote.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["zjnote*"]
+
+[tool.setuptools.package-data]
+# `data/*.yaml` = 门类数据 taxonomy.yaml（R48-P1-0：漏声明 → pip install 后
+# `taxonomy.load()` FileNotFoundError，分类/推荐/切片/W19 全废）
+zjnote = ["core/migrations/*.sql", "llm/prompts/*.txt", "data/*.yaml"]
+
+# 前端资产在仓库根 `web/`（不是 Python 包）：用 data-files 装到
+# `<prefix>/share/zjnote/web`，运行时由 `zjnote/webdir.py: web_dir()` 定位。
+# 只列**被 git 跟踪**的 22 个文件（web/vendor 的 pdf.js 未入库，见 P4 许可审计）。
+# 注意：pyproject 的 data-files glob **不支持递归 `**`**，因此逐目录列举。
+[tool.setuptools.data-files]
+"share/zjnote/web" = ["web/index.html"]
+"share/zjnote/web/css" = ["web/css/*.css"]
+"share/zjnote/web/js" = ["web/js/*.js"]
+"share/zjnote/web/js/reader" = ["web/js/reader/*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "slow: 需要真实语料或网络的慢测试",
+  "real_library: 只读访问用户真实库的回归测试（带只读开关，不写真库）",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+exclude = [".pylibs", "web/vendor", "archive", "papers", "new", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501", "B008"]

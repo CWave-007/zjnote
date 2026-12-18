@@ -1,0 +1,968 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 22,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.045,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.045,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 4,
+   "char_start": 0,
+   "char_end": 401,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.1047,
+    "x1": 0.8817,
+    "y1": 0.1821
+   },
+   "size": 10.9,
+   "source": "English and Chinese. Also, our data processing pipeline is refined to minimize redundancy while maintaining corpus diversity. Inspired by Ding et al. (2024), we implement the document packing method for data integrity but do not incorporate cross-sample attention masking during training. Finally, the training corpus for DeepSeek-V3 consists of 14.8T high-quality and diverse tokens in our tokenizer.",
+   "target": "英文和中文。\n此外，我们对数据处理流程进行了优化，在保持语料多样性的同时尽量减少冗余。\n受 Ding et al. (2024) 启发，我们采用文档打包方法以保证数据完整性，但在训练过程中未引入跨样本注意力掩码。\n最终，DeepSeek-V3 的训练语料由 14.8T 个高质量、多样化的 token 组成（基于我们的分词器）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "English and Chinese.",
+     "target": "英文和中文。",
+     "from": 0,
+     "to": 20,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.2904,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Also, our data processing pipeline is refined to minimize redundancy while maintaining corpus diversity.",
+     "target": "此外，我们对数据处理流程进行了优化，在保持语料多样性的同时尽量减少冗余。",
+     "from": 21,
+     "to": 125,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.299,
+       "y0": 0.1047,
+       "x1": 0.8817,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.1208,
+       "x1": 0.4053,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Inspired by Ding et al. (2024), we implement the document packing method for data integrity but do not incorporate cross-sample attention masking during training.",
+     "target": "受 Ding et al. (2024) 启发，我们采用文档打包方法以保证数据完整性，但在训练过程中未引入跨样本注意力掩码。",
+     "from": 126,
+     "to": 288,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.4135,
+       "y0": 0.1208,
+       "x1": 0.881,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.1369,
+       "x1": 0.881,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.1897,
+       "y1": 0.166
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Finally, the training corpus for DeepSeek-V3 consists of 14.8T high-quality and diverse tokens in our tokenizer.",
+     "target": "最终，DeepSeek-V3 的训练语料由 14.8T 个高质量、多样化的 token 组成（基于我们的分词器）。",
+     "from": 289,
+     "to": 401,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1976,
+       "y0": 0.153,
+       "x1": 0.881,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1691,
+       "x1": 0.3098,
+       "y1": 0.1821
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 5,
+   "line_to": 12,
+   "char_start": 402,
+   "char_end": 1102,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.1932,
+    "x1": 0.881,
+    "y1": 0.3449
+   },
+   "size": 10.9,
+   "source": "In the training process of DeepSeekCoder-V2 (DeepSeek-AI, 2024a), we observe that the Fill-in-Middle (FIM) strategy does not compromise the next-token prediction capability while enabling the model to accurately predict middle text based on contextual cues. In alignment with DeepSeekCoder-V2, we also incorporate the FIM strategy in the pre-training of DeepSeek-V3. To be specific, we employ the Prefix-Suffix-Middle (PSM) framework to structure data as follows: <|fim_begin|>𝑓pre <|fim_hole|>𝑓suf <|fim_end|>𝑓middle <|eos_token|> . This structure is applied at the document level as a part of the pre-packing process. The FIM strategy is applied at a rate of 0.1, consistent with the PSM framework.",
+   "target": "在 DeepSeekCoder-V2（DeepSeek-AI, 2024a）的训练过程中，我们观察到填充中间（FIM）策略不会损害下一 token 预测能力，同时使模型能够根据上下文线索准确预测中间文本。\n与 DeepSeekCoder-V2 保持一致，我们也在 DeepSeek-V3 的预训练中引入了 FIM 策略。\n具体而言，我们采用前缀-后缀-中间（PSM）框架将数据组织如下：<|fim_begin|>𝑓pre <|fim_hole|>𝑓suf <|fim_end|>𝑓middle <|eos_token|> 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In the training process of DeepSeekCoder-V2 (DeepSeek-AI, 2024a), we observe that the Fill-in-Middle (FIM) strategy does not compromise the next-token prediction capability while enabling the model to accurately predict middle text based on contextual cues.",
+     "target": "在 DeepSeekCoder-V2（DeepSeek-AI, 2024a）的训练过程中，我们观察到填充中间（FIM）策略不会损害下一 token 预测能力，同时使模型能够根据上下文线索准确预测中间文本。",
+     "from": 0,
+     "to": 257,
+     "line_from": 5,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.1932,
+       "x1": 0.881,
+       "y1": 0.2062
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2093,
+       "x1": 0.881,
+       "y1": 0.2223
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2254,
+       "x1": 0.738,
+       "y1": 0.2384
+      },
+      {
+       "x0": 0.1856,
+       "y0": 0.2842,
+       "x1": 0.8144,
+       "y1": 0.301
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3158,
+       "x1": 0.881,
+       "y1": 0.3288
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3319,
+       "x1": 0.6898,
+       "y1": 0.3449
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In alignment with DeepSeekCoder-V2, we also incorporate the FIM strategy in the pre-training of DeepSeek-V3.",
+     "target": "与 DeepSeekCoder-V2 保持一致，我们也在 DeepSeek-V3 的预训练中引入了 FIM 策略。",
+     "from": 258,
+     "to": 366,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.746,
+       "y0": 0.2254,
+       "x1": 0.8809,
+       "y1": 0.2384
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2415,
+       "x1": 0.8563,
+       "y1": 0.2545
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "To be specific, we employ the Prefix-Suffix-Middle (PSM) framework to structure data as follows: <|fim_begin|>𝑓pre <|fim_hole|>𝑓suf <|fim_end|>𝑓middle <|eos_token|> .",
+     "target": "具体而言，我们采用前缀-后缀-中间（PSM）框架将数据组织如下：<|fim_begin|>𝑓pre <|fim_hole|>𝑓suf <|fim_end|>𝑓middle <|eos_token|> 。",
+     "from": 367,
+     "to": 533,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.8645,
+       "y0": 0.2415,
+       "x1": 0.8809,
+       "y1": 0.2545
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2576,
+       "x1": 0.8804,
+       "y1": 0.2706
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 13,
+   "line_to": 20,
+   "char_start": 1103,
+   "char_end": 1840,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.3561,
+    "x1": 0.8842,
+    "y1": 0.4817
+   },
+   "size": 10.9,
+   "source": "The tokenizer for DeepSeek-V3 employs Byte-level BPE (Shibata et al., 1999) with an extended vocabulary of 128K tokens. The pretokenizer and training data for our tokenizer are modified to optimize multilingual compression efficiency. In addition, compared with DeepSeek-V2, the new pretokenizer introduces tokens that combine punctuations and line breaks. However, this trick may introduce the token boundary bias (Lundberg, 2023) when the model processes multi-line prompts without terminal line breaks, particularly for few-shot evaluation prompts. To address this issue, we randomly split a certain proportion of such combined tokens during training, which exposes the model to a wider array of special cases and mitigates this bias.",
+   "target": "DeepSeek-V3 的分词器采用字节级 BPE（Shibata et al., 1999），词表扩展至 128K 个 token。\n我们分词器的预分词器和训练数据经过修改，以优化多语言压缩效率。\n此外，与 DeepSeek-V2 相比，新的预分词器引入了将标点与换行符组合的 token。\n然而，当模型处理没有末尾换行符的多行提示时，这一技巧可能引入 token 边界偏差（Lundberg, 2023），尤其是在少样本评估提示中。\n为解决这一问题，我们在训练过程中随机拆分一定比例的此类组合 token，使模型接触到更广泛的特殊情况，从而缓解这一偏差。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The tokenizer for DeepSeek-V3 employs Byte-level BPE (Shibata et al., 1999) with an extended vocabulary of 128K tokens.",
+     "target": "DeepSeek-V3 的分词器采用字节级 BPE（Shibata et al., 1999），词表扩展至 128K 个 token。",
+     "from": 0,
+     "to": 119,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.3561,
+       "x1": 0.881,
+       "y1": 0.369
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.3722,
+       "x1": 0.334,
+       "y1": 0.3851
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The pretokenizer and training data for our tokenizer are modified to optimize multilingual compression efficiency.",
+     "target": "我们分词器的预分词器和训练数据经过修改，以优化多语言压缩效率。",
+     "from": 120,
+     "to": 234,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.3423,
+       "y0": 0.3722,
+       "x1": 0.881,
+       "y1": 0.3851
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3883,
+       "x1": 0.5358,
+       "y1": 0.4012
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In addition, compared with DeepSeek-V2, the new pretokenizer introduces tokens that combine punctuations and line breaks.",
+     "target": "此外，与 DeepSeek-V2 相比，新的预分词器引入了将标点与换行符组合的 token。",
+     "from": 235,
+     "to": 356,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.5445,
+       "y0": 0.3883,
+       "x1": 0.8832,
+       "y1": 0.4012
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4044,
+       "x1": 0.8068,
+       "y1": 0.4173
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "However, this trick may introduce the token boundary bias (Lundberg, 2023) when the model processes multi-line prompts without terminal line breaks, particularly for few-shot evaluation prompts.",
+     "target": "然而，当模型处理没有末尾换行符的多行提示时，这一技巧可能引入 token 边界偏差（Lundberg, 2023），尤其是在少样本评估提示中。",
+     "from": 357,
+     "to": 551,
+     "line_from": 16,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.8153,
+       "y0": 0.4044,
+       "x1": 0.8832,
+       "y1": 0.4173
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4204,
+       "x1": 0.881,
+       "y1": 0.4334
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4365,
+       "x1": 0.8842,
+       "y1": 0.4495
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "To address this issue, we randomly split a certain proportion of such combined tokens during training, which exposes the model to a wider array of special cases and mitigates this bias.",
+     "target": "为解决这一问题，我们在训练过程中随机拆分一定比例的此类组合 token，使模型接触到更广泛的特殊情况，从而缓解这一偏差。",
+     "from": 552,
+     "to": 737,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.4526,
+       "x1": 0.881,
+       "y1": 0.4656
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4687,
+       "x1": 0.8492,
+       "y1": 0.4817
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 21,
+   "line_to": 21,
+   "char_start": 1841,
+   "char_end": 1862,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5079,
+    "x1": 0.3071,
+    "y1": 0.5208
+   },
+   "size": 10.9,
+   "source": "4.2. Hyper-Parameters",
+   "target": "4.2.\n超参数",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "4.2.",
+     "target": "4.2.",
+     "from": 0,
+     "to": 4,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5079,
+       "x1": 0.1548,
+       "y1": 0.5208
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Hyper-Parameters",
+     "target": "超参数",
+     "from": 5,
+     "to": 21,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1638,
+       "y0": 0.5079,
+       "x1": 0.3071,
+       "y1": 0.5208
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 22,
+   "line_to": 34,
+   "char_start": 1863,
+   "char_end": 3079,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.5344,
+    "x1": 0.8832,
+    "y1": 0.7407
+   },
+   "size": 10.9,
+   "source": "Model Hyper-Parameters. We set the number of Transformer layers to 61 and the hidden dimension to 7168. All learnable parameters are randomly initialized with a standard deviation of 0.006. In MLA, we set the number of attention heads 𝑛ℎ to 128 and the per-head dimension 𝑑ℎ to 128. The KV compression dimension 𝑑𝑐 is set to 512, and the query compression dimension 𝑑𝑐 ′ is set to 1536. For the decoupled queries and key, we set the per-head dimension 𝑑ℎ 𝑅 to 64. We substitute all FFNs except for the first three layers with MoE layers. Each MoE layer consists of 1 shared expert and 256 routed experts, where the intermediate hidden dimension of each expert is 2048. Among the routed experts, 8 experts will be activated for each token, and each token will be ensured to be sent to at most 4 nodes. The multi-token prediction depth 𝐷 is set to 1, i.e., besides the exact next token, each token will predict one additional token. As DeepSeek-V2, DeepSeek-V3 also employs additional RMSNorm layers after the compressed latent vectors, and multiplies additional scaling factors at the width bottlenecks. Under this configuration, DeepSeek-V3 comprises 671B total parameters, of which 37B are activated for each token.",
+   "target": "模型超参数。\n我们将 Transformer 层数设为 61，隐藏维度设为 7168。\n所有可学习参数均以0.006的标准差随机初始化。\n在MLA中，我们将注意力头数𝑛ℎ设为128，每个头的维度𝑑ℎ设为128。\nKV压缩维度𝑑𝑐设为512，查询压缩维度𝑑𝑐 ′设为1536。\n对于解耦的查询和键，我们将每个头的维度𝑑ℎ 𝑅设为64。\n除前三层外，我们将所有FFN替换为MoE层。\n每个MoE层由1个共享专家和256个路由专家组成，其中每个专家的中间隐藏维度为2048。\n在路由专家中，每个token将激活8个专家，并确保每个token最多被发送到4个节点。\n多token预测深度𝐷设为1，即除精确的下一个token外，每个token还将预测一个额外的token。\n与DeepSeek-V2一样，DeepSeek-V3也在压缩的潜在向量之后采用额外的RMSNorm层，并在宽度瓶颈处乘以额外的缩放因子。\n在此配置下，DeepSeek-V3共包含671B总参数，其中每个token激活37B参数。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Model Hyper-Parameters.",
+     "target": "模型超参数。",
+     "from": 0,
+     "to": 23,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5344,
+       "x1": 0.3276,
+       "y1": 0.5475
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We set the number of Transformer layers to 61 and the hidden dimension to 7168.",
+     "target": "我们将 Transformer 层数设为 61，隐藏维度设为 7168。",
+     "from": 24,
+     "to": 103,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.3367,
+       "y0": 0.5344,
+       "x1": 0.8809,
+       "y1": 0.5475
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5507,
+       "x1": 0.2649,
+       "y1": 0.5636
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "All learnable parameters are randomly initialized with a standard deviation of 0.006.",
+     "target": "所有可学习参数均以0.006的标准差随机初始化。",
+     "from": 104,
+     "to": 189,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.273,
+       "y0": 0.5507,
+       "x1": 0.881,
+       "y1": 0.5636
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5642,
+       "x1": 0.1919,
+       "y1": 0.5797
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In MLA, we set the number of attention heads 𝑛ℎ to 128 and the per-head dimension 𝑑ℎ to 128.",
+     "target": "在MLA中，我们将注意力头数𝑛ℎ设为128，每个头的维度𝑑ℎ设为128。",
+     "from": 190,
+     "to": 282,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.2,
+       "y0": 0.5642,
+       "x1": 0.8801,
+       "y1": 0.5797
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5794,
+       "x1": 0.1751,
+       "y1": 0.5958
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "The KV compression dimension 𝑑𝑐 is set to 512, and the query compression dimension 𝑑𝑐 ′ is set to 1536.",
+     "target": "KV压缩维度𝑑𝑐设为512，查询压缩维度𝑑𝑐 ′设为1536。",
+     "from": 283,
+     "to": 386,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.1831,
+       "y0": 0.5794,
+       "x1": 0.88,
+       "y1": 0.5958
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5949,
+       "x1": 0.2393,
+       "y1": 0.613
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "For the decoupled queries and key, we set the per-head dimension 𝑑ℎ 𝑅 to 64.",
+     "target": "对于解耦的查询和键，我们将每个头的维度𝑑ℎ 𝑅设为64。",
+     "from": 387,
+     "to": 463,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2473,
+       "y0": 0.5949,
+       "x1": 0.8569,
+       "y1": 0.613
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "We substitute all FFNs except for the first three layers with MoE layers.",
+     "target": "除前三层外，我们将所有FFN替换为MoE层。",
+     "from": 464,
+     "to": 537,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.865,
+       "y0": 0.5949,
+       "x1": 0.881,
+       "y1": 0.613
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.615,
+       "x1": 0.6584,
+       "y1": 0.628
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Each MoE layer consists of 1 shared expert and 256 routed experts, where the intermediate hidden dimension of each expert is 2048.",
+     "target": "每个MoE层由1个共享专家和256个路由专家组成，其中每个专家的中间隐藏维度为2048。",
+     "from": 538,
+     "to": 668,
+     "line_from": 27,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.6661,
+       "y0": 0.615,
+       "x1": 0.8819,
+       "y1": 0.628
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6311,
+       "x1": 0.8809,
+       "y1": 0.6441
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6472,
+       "x1": 0.1845,
+       "y1": 0.6602
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "Among the routed experts, 8 experts will be activated for each token, and each token will be ensured to be sent to at most 4 nodes.",
+     "target": "在路由专家中，每个token将激活8个专家，并确保每个token最多被发送到4个节点。",
+     "from": 669,
+     "to": 800,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.6472,
+       "x1": 0.881,
+       "y1": 0.6602
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.6608,
+       "x1": 0.4702,
+       "y1": 0.6763
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "The multi-token prediction depth 𝐷 is set to 1, i.e., besides the exact next token, each token will predict one additional token.",
+     "target": "多token预测深度𝐷设为1，即除精确的下一个token外，每个token还将预测一个额外的token。",
+     "from": 801,
+     "to": 930,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.4778,
+       "y0": 0.6608,
+       "x1": 0.8832,
+       "y1": 0.6763
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6794,
+       "x1": 0.7488,
+       "y1": 0.6924
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "As DeepSeek-V2, DeepSeek-V3 also employs additional RMSNorm layers after the compressed latent vectors, and multiplies additional scaling factors at the width bottlenecks.",
+     "target": "与DeepSeek-V2一样，DeepSeek-V3也在压缩的潜在向量之后采用额外的RMSNorm层，并在宽度瓶颈处乘以额外的缩放因子。",
+     "from": 931,
+     "to": 1102,
+     "line_from": 31,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.7572,
+       "y0": 0.6794,
+       "x1": 0.8832,
+       "y1": 0.6924
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6955,
+       "x1": 0.8832,
+       "y1": 0.7085
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7116,
+       "x1": 0.6696,
+       "y1": 0.7246
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "Under this configuration, DeepSeek-V3 comprises 671B total parameters, of which 37B are activated for each token.",
+     "target": "在此配置下，DeepSeek-V3共包含671B总参数，其中每个token激活37B参数。",
+     "from": 1103,
+     "to": 1216,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.6778,
+       "y0": 0.7116,
+       "x1": 0.8832,
+       "y1": 0.7246
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7277,
+       "x1": 0.8408,
+       "y1": 0.7407
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 35,
+   "line_to": 42,
+   "char_start": 3080,
+   "char_end": 3840,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.7698,
+    "x1": 0.8833,
+    "y1": 0.8956
+   },
+   "size": 10.9,
+   "source": "Training Hyper-Parameters. We employ the AdamW optimizer (Loshchilov and Hutter, 2017) with hyper-parameters set to 𝛽1 = 0.9, 𝛽2 = 0.95, and weight_decay = 0.1. We set the maximum sequence length to 4K during pre-training, and pre-train DeepSeek-V3 on 14.8T tokens. As for the learning rate scheduling, we first linearly increase it from 0 to 2.2 × 10− 4 during the first 2K steps. Then, we keep a constant learning rate of 2.2 × 10− 4 until the model consumes 10T training tokens. Subsequently, we gradually decay the learning rate to 2.2 × 10− 5 in 4.3T tokens, following a cosine decay curve. During the training of the final 500B tokens, we keep a constant learning rate of 2.2 × 10− 5 in the first 333B tokens, and switch to another constant learning rate",
+   "target": "训练超参数。\n我们采用AdamW优化器（Loshchilov and Hutter, 2017），超参数设为𝛽1 = 0.9、𝛽2 = 0.95、weight_decay = 0.1。\n预训练时我们将最大序列长度设为4K，并在14.8T token上预训练DeepSeek-V3。\n在学习率调度方面，我们首先在前2K步内将其从0线性增加到2.2 × 10− 4。\n然后，我们保持2.2 × 10− 4的恒定学习率，直到模型消耗10T训练token。\n随后，我们按照余弦衰减曲线，在4.3T token内将学习率逐渐衰减至2.2 × 10− 5。\n在最后 500B tokens 的训练过程中，我们在前 333B tokens 保持 2.2 × 10−5 的恒定学习率，随后切换到另一个恒定学习率",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Training Hyper-Parameters.",
+     "target": "训练超参数。",
+     "from": 0,
+     "to": 26,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7698,
+       "x1": 0.3499,
+       "y1": 0.7829
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We employ the AdamW optimizer (Loshchilov and Hutter, 2017) with hyper-parameters set to 𝛽1 = 0.9, 𝛽2 = 0.95, and weight_decay = 0.1.",
+     "target": "我们采用AdamW优化器（Loshchilov and Hutter, 2017），超参数设为𝛽1 = 0.9、𝛽2 = 0.95、weight_decay = 0.1。",
+     "from": 27,
+     "to": 160,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.3588,
+       "y0": 0.7698,
+       "x1": 0.8828,
+       "y1": 0.7829
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.7835,
+       "x1": 0.7234,
+       "y1": 0.8001
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We set the maximum sequence length to 4K during pre-training, and pre-train DeepSeek-V3 on 14.8T tokens.",
+     "target": "预训练时我们将最大序列长度设为4K，并在14.8T token上预训练DeepSeek-V3。",
+     "from": 161,
+     "to": 265,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.7317,
+       "y0": 0.7835,
+       "x1": 0.8809,
+       "y1": 0.8001
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8021,
+       "x1": 0.8233,
+       "y1": 0.8151
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "As for the learning rate scheduling, we first linearly increase it from 0 to 2.2 × 10− 4 during the first 2K steps.",
+     "target": "在学习率调度方面，我们首先在前2K步内将其从0线性增加到2.2 × 10− 4。",
+     "from": 266,
+     "to": 381,
+     "line_from": 37,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.8316,
+       "y0": 0.8021,
+       "x1": 0.8813,
+       "y1": 0.8151
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8148,
+       "x1": 0.881,
+       "y1": 0.8312
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8309,
+       "x1": 0.1936,
+       "y1": 0.8473
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Then, we keep a constant learning rate of 2.2 × 10− 4 until the model consumes 10T training tokens.",
+     "target": "然后，我们保持2.2 × 10− 4的恒定学习率，直到模型消耗10T训练token。",
+     "from": 382,
+     "to": 481,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.2019,
+       "y0": 0.8309,
+       "x1": 0.8815,
+       "y1": 0.8473
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.847,
+       "x1": 0.2438,
+       "y1": 0.8634
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Subsequently, we gradually decay the learning rate to 2.2 × 10− 5 in 4.3T tokens, following a cosine decay curve.",
+     "target": "随后，我们按照余弦衰减曲线，在4.3T token内将学习率逐渐衰减至2.2 × 10− 5。",
+     "from": 482,
+     "to": 595,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.2516,
+       "y0": 0.847,
+       "x1": 0.8833,
+       "y1": 0.8634
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8665,
+       "x1": 0.3651,
+       "y1": 0.8795
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "During the training of the final 500B tokens, we keep a constant learning rate of 2.2 × 10− 5 in the first 333B tokens, and switch to another constant learning rate",
+     "target": "在最后 500B tokens 的训练过程中，我们在前 333B tokens 保持 2.2 × 10−5 的恒定学习率，随后切换到另一个恒定学习率",
+     "from": 596,
+     "to": 760,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.373,
+       "y0": 0.8665,
+       "x1": 0.881,
+       "y1": 0.8795
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8792,
+       "x1": 0.881,
+       "y1": 0.8956
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 6,
+  "translated": 6,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 33,
+  "sentences_translated": 33,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

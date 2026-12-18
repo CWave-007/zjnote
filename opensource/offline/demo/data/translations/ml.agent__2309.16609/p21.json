@@ -1,0 +1,960 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 21,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.056,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.056,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 360,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8256,
+    "y1": 0.1602
+   },
+   "size": 10.0,
+   "source": "researchers have been actively exploring ways to align LLMs with human instructions (Ouyang et al., 2022; Askell et al., 2021; Bai et al., 2022b;c). One major challenge in alignment research is the difficulty of collecting data. While OpenAI has utilized its platform to gather human prompts or instructions, it is not feasible for others to collect such data.",
+   "target": "研究者们一直在积极探索使大语言模型与人类指令对齐的方法（Ouyang et al., 2022; Askell et al., 2021; Bai et al., 2022b;c）。\n对齐研究中的一大挑战是数据收集的困难。\n尽管OpenAI利用其平台收集了人类提示词或指令，但其他机构难以收集此类数据。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "researchers have been actively exploring ways to align LLMs with human instructions (Ouyang et al., 2022; Askell et al., 2021; Bai et al., 2022b;c).",
+     "target": "研究者们一直在积极探索使大语言模型与人类指令对齐的方法（Ouyang et al., 2022; Askell et al., 2021; Bai et al., 2022b;c）。",
+     "from": 0,
+     "to": 148,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.8256,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1199,
+       "x1": 0.4967,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "One major challenge in alignment research is the difficulty of collecting data.",
+     "target": "对齐研究中的一大挑战是数据收集的困难。",
+     "from": 149,
+     "to": 228,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.5033,
+       "y0": 0.1199,
+       "x1": 0.8235,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1338,
+       "x1": 0.3788,
+       "y1": 0.1463
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "While OpenAI has utilized its platform to gather human prompts or instructions, it is not feasible for others to collect such data.",
+     "target": "尽管OpenAI利用其平台收集了人类提示词或指令，但其他机构难以收集此类数据。",
+     "from": 229,
+     "to": 360,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3855,
+       "y0": 0.1338,
+       "x1": 0.8238,
+       "y1": 0.1463
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1476,
+       "x1": 0.5644,
+       "y1": 0.1602
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 12,
+   "char_start": 361,
+   "char_end": 1205,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.169,
+    "x1": 0.8256,
+    "y1": 0.2922
+   },
+   "size": 10.0,
+   "source": "However, there has been some progress in this area, such as the self-instruct approach proposed in Wang et al. (2023c). This innovative work offers a potential solution to the data collection problem in alignment research. As a result, there has been a surge in open-source chat data, including Alpaca (Taori et al., 2023), MOSS (Sun et al., 2023a), Dolly (Conover et al., 2023), Evol-Instruct (Xu et al., 2023b), and others (Sun et al., 2023b; Xu et al., 2023a;c; Chen et al., 2023c; Ding et al., 2023; Ji et al., 2023; Yang, 2023). Similarly, there has been an increase in open-source chat models, such as Alpaca (Taori et al., 2023), Vicuna (Chiang et al., 2023), Guanaco (Dettmers et al., 2023), MOSS (Sun et al., 2023a), WizardLM (Xu et al., 2023b), and others (Xu et al., 2023c; Chen et al., 2023c; Ding et al., 2023; Wang et al., 2023b).",
+   "target": "然而，该领域已取得一些进展，例如Wang et al. (2023c)提出的self-instruct方法。\n这项创新工作为对齐研究中的数据收集问题提供了一种潜在解决方案。\n因此，开源对话数据激增，包括Alpaca（Taori et al., 2023）、MOSS（Sun et al., 2023a）、Dolly（Conover et al., 2023）、Evol-Instruct（Xu et al., 2023b）等（Sun et al., 2023b; Xu et al., 2023a;c; Chen et al., 2023c; Ding et al., 2023; Ji et al., 2023; Yang, 2023）。\n同样，开源对话模型也有所增加，如Alpaca（Taori et al., 2023）、Vicuna（Chiang et al., 2023）、Guanaco（Dettmers et al., 2023）、MOSS（Sun et al., 2023a）、WizardLM（Xu et al., 2023b）等（Xu et al., 2023c; Chen et al., 2023c; Ding et al., 2023; Wang et al., 2023b）。",
+   "sentences": [
+    {
+     "i": 3,
+     "source": "However, there has been some progress in this area, such as the self-instruct approach proposed in Wang et al. (2023c).",
+     "target": "然而，该领域已取得一些进展，例如Wang et al. (2023c)提出的self-instruct方法。",
+     "from": 361,
+     "to": 480,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.169,
+       "x1": 0.8235,
+       "y1": 0.1816
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1828,
+       "x1": 0.321,
+       "y1": 0.1954
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "This innovative work offers a potential solution to the data collection problem in alignment research.",
+     "target": "这项创新工作为对齐研究中的数据收集问题提供了一种潜在解决方案。",
+     "from": 481,
+     "to": 583,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.3273,
+       "y0": 0.1828,
+       "x1": 0.8235,
+       "y1": 0.1954
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1966,
+       "x1": 0.3279,
+       "y1": 0.2092
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "As a result, there has been a surge in open-source chat data, including Alpaca (Taori et al., 2023), MOSS (Sun et al., 2023a), Dolly (Conover et al., 2023), Evol-Instruct (Xu et al., 2023b), and others (Sun et al., 2023b; Xu et al., 2023a;c; Chen et al., 2023c; Ding et al., 2023; Ji et al., 2023; Yang, 2023).",
+     "target": "因此，开源对话数据激增，包括Alpaca（Taori et al., 2023）、MOSS（Sun et al., 2023a）、Dolly（Conover et al., 2023）、Evol-Instruct（Xu et al., 2023b）等（Sun et al., 2023b; Xu et al., 2023a;c; Chen et al., 2023c; Ding et al., 2023; Ji et al., 2023; Yang, 2023）。",
+     "from": 584,
+     "to": 894,
+     "line_from": 6,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.3348,
+       "y0": 0.1966,
+       "x1": 0.8235,
+       "y1": 0.2092
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.2105,
+       "x1": 0.8235,
+       "y1": 0.2231
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2243,
+       "x1": 0.8256,
+       "y1": 0.2369
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2382,
+       "x1": 0.4014,
+       "y1": 0.2507
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Similarly, there has been an increase in open-source chat models, such as Alpaca (Taori et al., 2023), Vicuna (Chiang et al., 2023), Guanaco (Dettmers et al., 2023), MOSS (Sun et al., 2023a), WizardLM (Xu et al., 2023b), and others (Xu et al., 2023c; Chen et al., 2023c; Ding et al., 2023; Wang et al., 2023b).",
+     "target": "同样，开源对话模型也有所增加，如Alpaca（Taori et al., 2023）、Vicuna（Chiang et al., 2023）、Guanaco（Dettmers et al., 2023）、MOSS（Sun et al., 2023a）、WizardLM（Xu et al., 2023b）等（Xu et al., 2023c; Chen et al., 2023c; Ding et al., 2023; Wang et al., 2023b）。",
+     "from": 895,
+     "to": 1205,
+     "line_from": 9,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.4079,
+       "y0": 0.2382,
+       "x1": 0.8256,
+       "y1": 0.2507
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.252,
+       "x1": 0.8256,
+       "y1": 0.2646
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2658,
+       "x1": 0.8256,
+       "y1": 0.2784
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2797,
+       "x1": 0.474,
+       "y1": 0.2922
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 13,
+   "line_to": 24,
+   "char_start": 1206,
+   "char_end": 2344,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.3011,
+    "x1": 0.8256,
+    "y1": 0.4658
+   },
+   "size": 10.0,
+   "source": "To train an effective chat model, available solutions are mostly based on SFT and RLHF (Ouyang et al., 2022). While SFT is similar to pretraining, it focuses on instruction following using the aforementioned data. However, for many developers, the limited memory capacity is a major obstacle to further research in SFT. As a result, parameter-efficient tuning methods, such as LoRA (Hu et al., 2021) and Q-LoRA (Dettmers et al., 2023), have gained popularity in the community. LoRA tunes only low-rank adapters, while Q-LoRA builds on LoRA and utilizes 4-bit quantized LLMs and paged attention (Dettmers et al., 2022; Frantar et al., 2022; Kwon et al., 2023). In terms of RLHF, recent methods such as PPO (Schulman et al., 2017; Touvron et al., 2023b) have been adopted, but there are also alternative techniques aimed at addressing the complexity of optimization, such as RRHF (Yuan et al., 2023c), DPO (Rafailov et al., 2023), and PRO (Song et al., 2023). Despite the ongoing debate about the effectiveness of RLHF, more evidence is needed to understand how it enhances the intelligence of LLMs and what potential drawbacks it may have.",
+   "target": "为训练有效的对话模型，现有方案大多基于监督微调（SFT）和基于人类反馈的强化学习（RLHF）（Ouyang et al., 2022）。\n监督微调与预训练类似，但侧重于利用上述数据实现指令遵循。\n然而，对许多开发者而言，有限的内存容量是进一步开展监督微调研究的主要障碍。\n因此，参数高效调优方法，如LoRA（Hu et al., 2021）和Q-LoRA（Dettmers et al., 2023），在社区中广受欢迎。\nLoRA仅调优低秩适配器，而Q-LoRA在LoRA基础上利用4比特量化的大语言模型和分页注意力（Dettmers et al., 2022; Frantar et al., 2022; Kwon et al., 2023）。\n在基于人类反馈的强化学习方面，近期采用了PPO（Schulman et al., 2017; Touvron et al., 2023b）等方法，但也有旨在解决优化复杂性的替代技术，如RRHF（Yuan et al., 2023c）、DPO（Rafailov et al., 2023）和PRO（Song et al., 2023）。\n尽管关于基于人类反馈的强化学习有效性的争论仍在持续，但仍需更多证据来理解它如何提升大语言模型的智能以及可能存在的潜在缺陷。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To train an effective chat model, available solutions are mostly based on SFT and RLHF (Ouyang et al., 2022).",
+     "target": "为训练有效的对话模型，现有方案大多基于监督微调（SFT）和基于人类反馈的强化学习（RLHF）（Ouyang et al., 2022）。",
+     "from": 0,
+     "to": 109,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.3011,
+       "x1": 0.8235,
+       "y1": 0.3136
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3149,
+       "x1": 0.2699,
+       "y1": 0.3275
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "While SFT is similar to pretraining, it focuses on instruction following using the aforementioned data.",
+     "target": "监督微调与预训练类似，但侧重于利用上述数据实现指令遵循。",
+     "from": 110,
+     "to": 213,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.2766,
+       "y0": 0.3149,
+       "x1": 0.8235,
+       "y1": 0.3275
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3287,
+       "x1": 0.3085,
+       "y1": 0.3413
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "However, for many developers, the limited memory capacity is a major obstacle to further research in SFT.",
+     "target": "然而，对许多开发者而言，有限的内存容量是进一步开展监督微调研究的主要障碍。",
+     "from": 214,
+     "to": 319,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.3151,
+       "y0": 0.3287,
+       "x1": 0.8235,
+       "y1": 0.3413
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3426,
+       "x1": 0.35,
+       "y1": 0.3551
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "As a result, parameter-efficient tuning methods, such as LoRA (Hu et al., 2021) and Q-LoRA (Dettmers et al., 2023), have gained popularity in the community.",
+     "target": "因此，参数高效调优方法，如LoRA（Hu et al., 2021）和Q-LoRA（Dettmers et al., 2023），在社区中广受欢迎。",
+     "from": 320,
+     "to": 476,
+     "line_from": 16,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.3564,
+       "y0": 0.3426,
+       "x1": 0.8256,
+       "y1": 0.3551
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3564,
+       "x1": 0.747,
+       "y1": 0.369
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "LoRA tunes only low-rank adapters, while Q-LoRA builds on LoRA and utilizes 4-bit quantized LLMs and paged attention (Dettmers et al., 2022; Frantar et al., 2022; Kwon et al., 2023).",
+     "target": "LoRA仅调优低秩适配器，而Q-LoRA在LoRA基础上利用4比特量化的大语言模型和分页注意力（Dettmers et al., 2022; Frantar et al., 2022; Kwon et al., 2023）。",
+     "from": 477,
+     "to": 659,
+     "line_from": 17,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.7539,
+       "y0": 0.3564,
+       "x1": 0.8235,
+       "y1": 0.369
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3702,
+       "x1": 0.8235,
+       "y1": 0.3828
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3841,
+       "x1": 0.7076,
+       "y1": 0.3967
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "In terms of RLHF, recent methods such as PPO (Schulman et al., 2017; Touvron et al., 2023b) have been adopted, but there are also alternative techniques aimed at addressing the complexity of optimization, such as RRHF (Yuan et al., 2023c), DPO (Rafailov et al., 2023), and PRO (Song et al., 2023).",
+     "target": "在基于人类反馈的强化学习方面，近期采用了PPO（Schulman et al., 2017; Touvron et al., 2023b）等方法，但也有旨在解决优化复杂性的替代技术，如RRHF（Yuan et al., 2023c）、DPO（Rafailov et al., 2023）和PRO（Song et al., 2023）。",
+     "from": 660,
+     "to": 957,
+     "line_from": 19,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.7141,
+       "y0": 0.3841,
+       "x1": 0.8256,
+       "y1": 0.3967
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3979,
+       "x1": 0.8235,
+       "y1": 0.4105
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4118,
+       "x1": 0.8235,
+       "y1": 0.4243
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4256,
+       "x1": 0.7426,
+       "y1": 0.4382
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Despite the ongoing debate about the effectiveness of RLHF, more evidence is needed to understand how it enhances the intelligence of LLMs and what potential drawbacks it may have.",
+     "target": "尽管关于基于人类反馈的强化学习有效性的争论仍在持续，但仍需更多证据来理解它如何提升大语言模型的智能以及可能存在的潜在缺陷。",
+     "from": 958,
+     "to": 1138,
+     "line_from": 22,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.7494,
+       "y0": 0.4256,
+       "x1": 0.8235,
+       "y1": 0.4382
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4394,
+       "x1": 0.8235,
+       "y1": 0.452
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4533,
+       "x1": 0.6838,
+       "y1": 0.4658
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 25,
+   "line_to": 25,
+   "char_start": 2345,
+   "char_end": 2368,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.4889,
+    "x1": 0.385,
+    "y1": 0.5015
+   },
+   "size": 8.0,
+   "source": "6.3 TOOL USE AND AGENTS",
+   "target": "6.3 工具使用与智能体",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6.3 TOOL USE AND AGENTS",
+     "target": "6.3 工具使用与智能体",
+     "from": 0,
+     "to": 23,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.4889,
+       "x1": 0.385,
+       "y1": 0.5015
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 26,
+   "line_to": 38,
+   "char_start": 2369,
+   "char_end": 3579,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.5164,
+    "x1": 0.8264,
+    "y1": 0.6951
+   },
+   "size": 10.0,
+   "source": "LLM’s planning function allows for the invocation of tools, such as APIs or agent capabilities, through in-context learning, as demonstrated by Schick et al. (2023). Yao et al. (2022) introduced ReAct, a generation format that enables the model to generate thoughts on which tool to use, accept input from API observations, and generate a response. GPT-3.5 and GPT-4, when prompted with few shots, have shown consistent and impressive performance. In addition to tool usage, LLMs can utilize external memory sources like knowledge bases (Hu et al., 2023; Zhong et al., 2023b) or search engines (Nakano et al., 2021; Liu et al., 2023b) to generate more accurate and informative answers. This has led to the popularity of frameworks like LangChain (LangChain, Inc., 2023). The research on LLMs for tool use has also sparked interest in building agents with LLM capabilities, such as agents that can call different AI models (Shen et al., 2023; Li et al., 2023a), embodied lifelong learning or multimodal agents (Wang et al., 2023a; Driess et al., 2023), and multiple agents interacting with each other and even building a micro-society (Chen et al., 2023b; Li et al., 2023b; Xu et al., 2023d; Hong et al., 2023).",
+   "target": "大语言模型的规划功能允许通过上下文学习调用工具，如API或智能体能力，如Schick et al. (2023)所示。\nYao 等人（2022）提出了 ReAct，这是一种生成格式，使模型能够生成关于使用哪个工具的想法、接受来自 API 观测的输入并生成响应。\nGPT-3.5 和 GPT-4 在少样本提示下表现出一致且令人印象深刻的性能。\n除工具使用外，大语言模型还可利用知识库（Hu 等，2023；Zhong 等，2023b）或搜索引擎（Nakano 等，2021；Liu 等，2023b）等外部记忆来源，以生成更准确、信息更丰富的答案。\n这促成了 LangChain（LangChain, Inc., 2023）等框架的流行。\n面向工具使用的大语言模型研究也激发了构建具备大语言模型能力的智能体的兴趣，例如可调用不同 AI 模型的智能体（Shen 等，2023；Li 等，2023a）、具身终身学习或多模态智能体（Wang 等，2023a；Driess 等，2023），以及多个智能体相互交互甚至构建微型社会（Chen 等，2023b；Li 等，2023b；Xu 等，2023d；Hong 等，2023）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "LLM’s planning function allows for the invocation of tools, such as APIs or agent capabilities, through in-context learning, as demonstrated by Schick et al. (2023).",
+     "target": "大语言模型的规划功能允许通过上下文学习调用工具，如API或智能体能力，如Schick et al. (2023)所示。",
+     "from": 0,
+     "to": 165,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5164,
+       "x1": 0.8256,
+       "y1": 0.529
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5303,
+       "x1": 0.632,
+       "y1": 0.5428
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Yao et al. (2022) introduced ReAct, a generation format that enables the model to generate thoughts on which tool to use, accept input from API observations, and generate a response.",
+     "target": "Yao 等人（2022）提出了 ReAct，这是一种生成格式，使模型能够生成关于使用哪个工具的想法、接受来自 API 观测的输入并生成响应。",
+     "from": 166,
+     "to": 348,
+     "line_from": 27,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.6386,
+       "y0": 0.5303,
+       "x1": 0.8235,
+       "y1": 0.5428
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5441,
+       "x1": 0.8235,
+       "y1": 0.5567
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5579,
+       "x1": 0.5533,
+       "y1": 0.5705
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "GPT-3.5 and GPT-4, when prompted with few shots, have shown consistent and impressive performance.",
+     "target": "GPT-3.5 和 GPT-4 在少样本提示下表现出一致且令人印象深刻的性能。",
+     "from": 349,
+     "to": 447,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.5604,
+       "y0": 0.5579,
+       "x1": 0.8235,
+       "y1": 0.5705
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5718,
+       "x1": 0.5809,
+       "y1": 0.5844
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In addition to tool usage, LLMs can utilize external memory sources like knowledge bases (Hu et al., 2023; Zhong et al., 2023b) or search engines (Nakano et al., 2021; Liu et al., 2023b) to generate more accurate and informative answers.",
+     "target": "除工具使用外，大语言模型还可利用知识库（Hu 等，2023；Zhong 等，2023b）或搜索引擎（Nakano 等，2021；Liu 等，2023b）等外部记忆来源，以生成更准确、信息更丰富的答案。",
+     "from": 448,
+     "to": 685,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.5876,
+       "y0": 0.5718,
+       "x1": 0.8235,
+       "y1": 0.5844
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5856,
+       "x1": 0.8235,
+       "y1": 0.5982
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5994,
+       "x1": 0.8264,
+       "y1": 0.612
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "This has led to the popularity of frameworks like LangChain (LangChain, Inc., 2023).",
+     "target": "这促成了 LangChain（LangChain, Inc., 2023）等框架的流行。",
+     "from": 686,
+     "to": 770,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.6133,
+       "x1": 0.7199,
+       "y1": 0.6259
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "The research on LLMs for tool use has also sparked interest in building agents with LLM capabilities, such as agents that can call different AI models (Shen et al., 2023; Li et al., 2023a), embodied lifelong learning or multimodal agents (Wang et al., 2023a; Driess et al., 2023), and multiple agents interacting with each other and even building a micro-society (Chen et al., 2023b; Li et al., 2023b; Xu et al., 2023d; Hong et al., 2023).",
+     "target": "面向工具使用的大语言模型研究也激发了构建具备大语言模型能力的智能体的兴趣，例如可调用不同 AI 模型的智能体（Shen 等，2023；Li 等，2023a）、具身终身学习或多模态智能体（Wang 等，2023a；Driess 等，2023），以及多个智能体相互交互甚至构建微型社会（Chen 等，2023b；Li 等，2023b；Xu 等，2023d；Hong 等，2023）。",
+     "from": 771,
+     "to": 1210,
+     "line_from": 33,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.7264,
+       "y0": 0.6133,
+       "x1": 0.8235,
+       "y1": 0.6259
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6271,
+       "x1": 0.8235,
+       "y1": 0.6397
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.641,
+       "x1": 0.8238,
+       "y1": 0.6535
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6548,
+       "x1": 0.8235,
+       "y1": 0.6674
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6686,
+       "x1": 0.8235,
+       "y1": 0.6812
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6825,
+       "x1": 0.2583,
+       "y1": 0.6951
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 39,
+   "line_to": 39,
+   "char_start": 3580,
+   "char_end": 3598,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.7181,
+    "x1": 0.3455,
+    "y1": 0.7307
+   },
+   "size": 10.0,
+   "source": "6.4 LLM FOR CODING",
+   "target": "6.4 用于编程的大语言模型",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6.4 LLM FOR CODING",
+     "target": "6.4 用于编程的大语言模型",
+     "from": 0,
+     "to": 18,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.7181,
+       "x1": 0.3455,
+       "y1": 0.7307
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 40,
+   "line_to": 52,
+   "char_start": 3599,
+   "char_end": 4884,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.7456,
+    "x1": 0.8262,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "Previous research has demonstrated that LLMs possess remarkable capabilities in code understanding and generation, particularly those with massive numbers of parameters (Chowdhery et al., 2022; Anil et al., 2023; Rae et al., 2021; Hoffmann et al., 2022). Moreover, several LLMs have been pretrained, continued pre-trained, or fine-tuned on coding-related data, which has resulted in significantly improved performance compared to general-purpose LLMs. These models include Codex Chen et al. (2021), AlphaCode (Li et al., 2022), SantaCoder (Allal et al., 2023), Starcoder-Base (Li et al., 2023d), InCoder (Fried et al., 2022), CodeT5 (Wang et al., 2021), CodeGeeX (Zheng et al., 2023), and CODE LLA MA (Rozie`re et al., 2023). In addition to these models, recent studies have focused on developing specialized alignment techniques for coding, such as Code Llama-Instruct (Rozie`re et al., 2023) and StarCoder (Li et al., 2023d). These models can assist developers in various code-related tasks, including code generation (Chen et al., 2021; Austin et al., 2021), code completion (Zhang et al., 2023a), code translation (Szafraniec et al., 2023), bug fixing (Muennighoff et al., 2023), code refinement (Liu et al., 2023c), and code question answering (Liu & Wan, 2021). In a word, LLMs",
+   "target": "已有研究表明，大语言模型在代码理解与生成方面具有卓越能力，尤其是那些参数量巨大的模型（Chowdhery 等，2022；Anil 等，2023；Rae 等，2021；Hoffmann 等，2022）。\n此外，若干大语言模型已在编程相关数据上进行了预训练、继续预训练或微调，相比通用大语言模型，其性能得到显著提升。\n这些模型包括 Codex Chen 等（2021）、AlphaCode（Li 等，2022）、SantaCoder（Allal 等，2023）、Starcoder-Base（Li 等，2023d）、InCoder（Fried 等，2022）、CodeT5（Wang 等，2021）、CodeGeeX（Zheng 等，2023）和 CODE LLA MA（Rozie`re 等，2023）。\n除这些模型外，近期研究还专注于为编程开发专门的对齐技术，例如 Code Llama-Instruct（Rozie`re 等，2023）和 StarCoder（Li 等，2023d）。\n这些模型可协助开发者完成各类代码相关任务，包括代码生成（Chen 等，2021；Austin 等，2021）、代码补全（Zhang 等，2023a）、代码翻译（Szafraniec 等，2023）、缺陷修复（Muennighoff 等，2023）、代码改进（Liu 等，2023c）和代码问答（Liu & Wan, 2021）。\n总之，大语言模型",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Previous research has demonstrated that LLMs possess remarkable capabilities in code understanding and generation, particularly those with massive numbers of parameters (Chowdhery et al., 2022; Anil et al., 2023; Rae et al., 2021; Hoffmann et al., 2022).",
+     "target": "已有研究表明，大语言模型在代码理解与生成方面具有卓越能力，尤其是那些参数量巨大的模型（Chowdhery 等，2022；Anil 等，2023；Rae 等，2021；Hoffmann 等，2022）。",
+     "from": 0,
+     "to": 254,
+     "line_from": 40,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7456,
+       "x1": 0.8235,
+       "y1": 0.7582
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7595,
+       "x1": 0.8249,
+       "y1": 0.7721
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.7733,
+       "x1": 0.574,
+       "y1": 0.7859
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Moreover, several LLMs have been pretrained, continued pre-trained, or fine-tuned on coding-related data, which has resulted in significantly improved performance compared to general-purpose LLMs.",
+     "target": "此外，若干大语言模型已在编程相关数据上进行了预训练、继续预训练或微调，相比通用大语言模型，其性能得到显著提升。",
+     "from": 255,
+     "to": 451,
+     "line_from": 42,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.5807,
+       "y0": 0.7733,
+       "x1": 0.8262,
+       "y1": 0.7859
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7871,
+       "x1": 0.8241,
+       "y1": 0.7997
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.801,
+       "x1": 0.5828,
+       "y1": 0.8136
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "These models include Codex Chen et al. (2021), AlphaCode (Li et al., 2022), SantaCoder (Allal et al., 2023), Starcoder-Base (Li et al., 2023d), InCoder (Fried et al., 2022), CodeT5 (Wang et al., 2021), CodeGeeX (Zheng et al., 2023), and CODE LLA MA (Rozie`re et al., 2023).",
+     "target": "这些模型包括 Codex Chen 等（2021）、AlphaCode（Li 等，2022）、SantaCoder（Allal 等，2023）、Starcoder-Base（Li 等，2023d）、InCoder（Fried 等，2022）、CodeT5（Wang 等，2021）、CodeGeeX（Zheng 等，2023）和 CODE LLA MA（Rozie`re 等，2023）。",
+     "from": 452,
+     "to": 725,
+     "line_from": 44,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.5903,
+       "y0": 0.801,
+       "x1": 0.8235,
+       "y1": 0.8136
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8148,
+       "x1": 0.8256,
+       "y1": 0.8274
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8287,
+       "x1": 0.8256,
+       "y1": 0.8412
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8424,
+       "x1": 0.4353,
+       "y1": 0.8551
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In addition to these models, recent studies have focused on developing specialized alignment techniques for coding, such as Code Llama-Instruct (Rozie`re et al., 2023) and StarCoder (Li et al., 2023d).",
+     "target": "除这些模型外，近期研究还专注于为编程开发专门的对齐技术，例如 Code Llama-Instruct（Rozie`re 等，2023）和 StarCoder（Li 等，2023d）。",
+     "from": 726,
+     "to": 927,
+     "line_from": 47,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.4418,
+       "y0": 0.8424,
+       "x1": 0.8235,
+       "y1": 0.8551
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8563,
+       "x1": 0.8256,
+       "y1": 0.8689
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8702,
+       "x1": 0.434,
+       "y1": 0.8827
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "These models can assist developers in various code-related tasks, including code generation (Chen et al., 2021; Austin et al., 2021), code completion (Zhang et al., 2023a), code translation (Szafraniec et al., 2023), bug fixing (Muennighoff et al., 2023), code refinement (Liu et al., 2023c), and code question answering (Liu & Wan, 2021).",
+     "target": "这些模型可协助开发者完成各类代码相关任务，包括代码生成（Chen 等，2021；Austin 等，2021）、代码补全（Zhang 等，2023a）、代码翻译（Szafraniec 等，2023）、缺陷修复（Muennighoff 等，2023）、代码改进（Liu 等，2023c）和代码问答（Liu & Wan, 2021）。",
+     "from": 928,
+     "to": 1267,
+     "line_from": 49,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.4406,
+       "y0": 0.8702,
+       "x1": 0.8235,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.8235,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9117,
+       "x1": 0.7134,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "In a word, LLMs",
+     "target": "总之，大语言模型",
+     "from": 1268,
+     "to": 1283,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.7203,
+       "y0": 0.9117,
+       "x1": 0.8235,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 7,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 28,
+  "sentences_translated": 28,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

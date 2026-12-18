@@ -1,0 +1,1116 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 43,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.203,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.203,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 12,
+   "char_start": 0,
+   "char_end": 1158,
+   "rect": {
+    "x0": 0.1921,
+    "y0": 0.1076,
+    "x1": 0.8075,
+    "y1": 0.2698
+   },
+   "size": 9.0,
+   "source": "Father: Have you already decided which universities you want to apply to? Son: Yes, I plan to apply to several top-ranked universities. I have done a lot of research, and I am ready to improve myself in academics, social life, and career planning. Father: That’s great! You have always been hardworking and your mom and I are proud of you. Going to college is a new starting point, and you will face more challenges and opportunities. What are your plans? Son: I plan to adapt to college life as soon as possible and participate in various clubs and extracurricular activities to broaden my horizons and social circle. At the same time, I will study my major knowledge and skills seriously, strive for good grades, and try to win scholarships and other honors. Father: Very good! Your plans are wise. Dad believes that you will have a fulfilling and meaningful college life. Dad will always support your decisions and hopes you achieve good results, laying a solid foundation for your future. Son: Thank you, Dad! I will work even harder and not let your expectations down. What are the son’s plans and intentions after going to college in this conversation?",
+   "target": "父亲：你已经决定好要申请哪些大学了吗？\n儿子：是的，我打算申请几所排名靠前的大学。\n我已经做了很多研究，并且准备好在学业、社交生活和职业规划方面提升自己。\n父亲：那太好了！\n你一直都很努力，你妈妈和我都为你感到骄傲。\n上大学是一个新的起点，你将会面临更多的挑战和机遇。\n你有什么计划？\n儿子：我计划尽快适应大学生活，参加各种社团和课外活动，以拓宽视野和社交圈。\n同时，我会认真学习专业知识和技能，争取取得好成绩，努力赢得奖学金和其他荣誉。\n父亲：非常好！\n你的计划很明智。\n爸爸相信你会拥有充实而有意义的大学生活。\n爸爸会一直支持你的决定，希望你能取得好成绩，为你的未来打下坚实的基础。\n儿子：谢谢爸爸！\n我会更加努力，不辜负你们的期望。\n在这段对话中，儿子上大学后的计划和打算是什么？",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Father: Have you already decided which universities you want to apply to?",
+     "target": "父亲：你已经决定好要申请哪些大学了吗？",
+     "from": 0,
+     "to": 73,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.1076,
+       "x1": 0.6312,
+       "y1": 0.1189
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Son: Yes, I plan to apply to several top-ranked universities.",
+     "target": "儿子：是的，我打算申请几所排名靠前的大学。",
+     "from": 74,
+     "to": 135,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.1202,
+       "x1": 0.5335,
+       "y1": 0.1315
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "I have done a lot of research, and I am ready to improve myself in academics, social life, and career planning.",
+     "target": "我已经做了很多研究，并且准备好在学业、社交生活和职业规划方面提升自己。",
+     "from": 136,
+     "to": 247,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.5391,
+       "y0": 0.1202,
+       "x1": 0.8073,
+       "y1": 0.1315
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1327,
+       "x1": 0.5557,
+       "y1": 0.1441
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Father: That’s great!",
+     "target": "父亲：那太好了！",
+     "from": 248,
+     "to": 269,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.1453,
+       "x1": 0.3218,
+       "y1": 0.1566
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "You have always been hardworking and your mom and I are proud of you.",
+     "target": "你一直都很努力，你妈妈和我都为你感到骄傲。",
+     "from": 270,
+     "to": 339,
+     "line_from": 3,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.3279,
+       "y0": 0.1453,
+       "x1": 0.752,
+       "y1": 0.1566
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Going to college is a new starting point, and you will face more challenges and opportunities.",
+     "target": "上大学是一个新的起点，你将会面临更多的挑战和机遇。",
+     "from": 340,
+     "to": 434,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.7581,
+       "y0": 0.1453,
+       "x1": 0.8073,
+       "y1": 0.1566
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1579,
+       "x1": 0.6855,
+       "y1": 0.1692
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "What are your plans?",
+     "target": "你有什么计划？",
+     "from": 435,
+     "to": 455,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.6913,
+       "y0": 0.1579,
+       "x1": 0.8072,
+       "y1": 0.1692
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Son: I plan to adapt to college life as soon as possible and participate in various clubs and extracurricular activities to broaden my horizons and social circle.",
+     "target": "儿子：我计划尽快适应大学生活，参加各种社团和课外活动，以拓宽视野和社交圈。",
+     "from": 456,
+     "to": 618,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.1705,
+       "x1": 0.8075,
+       "y1": 0.1818
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.183,
+       "x1": 0.506,
+       "y1": 0.1944
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "At the same time, I will study my major knowledge and skills seriously, strive for good grades, and try to win scholarships and other honors.",
+     "target": "同时，我会认真学习专业知识和技能，争取取得好成绩，努力赢得奖学金和其他荣誉。",
+     "from": 619,
+     "to": 760,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.512,
+       "y0": 0.183,
+       "x1": 0.8072,
+       "y1": 0.1944
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1956,
+       "x1": 0.71,
+       "y1": 0.2069
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "Father: Very good!",
+     "target": "父亲：非常好！",
+     "from": 761,
+     "to": 779,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.2082,
+       "x1": 0.2961,
+       "y1": 0.2195
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "Your plans are wise.",
+     "target": "你的计划很明智。",
+     "from": 780,
+     "to": 800,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.3018,
+       "y0": 0.2082,
+       "x1": 0.4167,
+       "y1": 0.2195
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "Dad believes that you will have a fulfilling and meaningful college life.",
+     "target": "爸爸相信你会拥有充实而有意义的大学生活。",
+     "from": 801,
+     "to": 874,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.4225,
+       "y0": 0.2082,
+       "x1": 0.8073,
+       "y1": 0.2195
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2208,
+       "x1": 0.2217,
+       "y1": 0.2321
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "source": "Dad will always support your decisions and hopes you achieve good results, laying a solid foundation for your future.",
+     "target": "爸爸会一直支持你的决定，希望你能取得好成绩，为你的未来打下坚实的基础。",
+     "from": 875,
+     "to": 992,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.2275,
+       "y0": 0.2208,
+       "x1": 0.8073,
+       "y1": 0.2321
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2334,
+       "x1": 0.2827,
+       "y1": 0.2447
+      }
+     ]
+    },
+    {
+     "i": 13,
+     "source": "Son: Thank you, Dad!",
+     "target": "儿子：谢谢爸爸！",
+     "from": 993,
+     "to": 1013,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.2459,
+       "x1": 0.3139,
+       "y1": 0.2573
+      }
+     ]
+    },
+    {
+     "i": 14,
+     "source": "I will work even harder and not let your expectations down.",
+     "target": "我会更加努力，不辜负你们的期望。",
+     "from": 1014,
+     "to": 1073,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.3199,
+       "y0": 0.2459,
+       "x1": 0.6774,
+       "y1": 0.2573
+      }
+     ]
+    },
+    {
+     "i": 15,
+     "source": "What are the son’s plans and intentions after going to college in this conversation?",
+     "target": "在这段对话中，儿子上大学后的计划和打算是什么？",
+     "from": 1074,
+     "to": 1158,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.1921,
+       "y0": 0.2585,
+       "x1": 0.674,
+       "y1": 0.2698
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "affiliation",
+   "col": -1,
+   "order": 1,
+   "line_from": 13,
+   "line_to": 26,
+   "char_start": 1159,
+   "char_end": 1168,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.2779,
+    "x1": 0.7848,
+    "y1": 0.4306
+   },
+   "size": 12.0,
+   "source": "Responses\nModel Response\nElo\nThe son plans to adapt to university life as soon as possible, participate in various clubs and extracurricular activities, and expand his horizons and social circle. At the same time, he will study professional knowledge and skills seriously, work hard to achieve good grades, and strive to obtain scholarships and other honors.",
+   "target": "儿子计划尽快适应大学生活，参加各种社团和课外活动，拓展视野和社交圈。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Responses\nModel Response\nElo\nThe son plans to adapt to university life as soon as possible, participate in various clubs and extracurricular activities, and expand his horizons and social circle.",
+     "target": "儿子计划尽快适应大学生活，参加各种社团和课外活动，拓展视野和社交圈。",
+     "from": 0,
+     "to": 195,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.2779,
+       "x1": 0.2785,
+       "y1": 0.293
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 17,
+   "line_to": 21,
+   "char_start": 1188,
+   "char_end": 1356,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.3287,
+    "x1": 0.7388,
+    "y1": 0.3663
+   },
+   "size": 9.0,
+   "source": "Qwen-7B-Chat (SFT) 儿 子 打 算 尽 早 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。 同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+   "target": "Qwen-7B-Chat (SFT) 儿 子 打 算 尽 早 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。 同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-7B-Chat (SFT) 儿 子 打 算 尽 早 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。",
+     "target": "Qwen-7B-Chat (SFT) 儿 子 打 算 尽 早 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。",
+     "from": 0,
+     "to": 91,
+     "line_from": 17,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.3311,
+       "x1": 0.3298,
+       "y1": 0.3424
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3287,
+       "x1": 0.7388,
+       "y1": 0.3411
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3413,
+       "x1": 0.5185,
+       "y1": 0.3537
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "target": "同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "from": 92,
+     "to": 164,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.5264,
+       "y0": 0.3413,
+       "x1": 0.7388,
+       "y1": 0.3537
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3539,
+       "x1": 0.6903,
+       "y1": 0.3663
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 27,
+   "line_to": 32,
+   "char_start": 1689,
+   "char_end": 1901,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.4465,
+    "x1": 0.7388,
+    "y1": 0.4967
+   },
+   "size": 9.0,
+   "source": "Qwen-14B-Chat (SFT) 儿 子 打 算 在 学 业 、 社 交 和 职 业 规 划 等 方 面 全 面 提 升 自 己 ， 尽 早 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。 同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+   "target": "Qwen-14B-Chat (SFT) 儿 子 打 算 在 学 业 、 社 交 和 职 业 规 划 等 方 面 全 面 提 升 自 己 ， 尽 早 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。 同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-14B-Chat (SFT) 儿 子 打 算 在 学 业 、 社 交 和 职 业 规 划 等 方 面 全 面 提 升 自 己 ， 尽 早 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。",
+     "target": "Qwen-14B-Chat (SFT) 儿 子 打 算 在 学 业 、 社 交 和 职 业 规 划 等 方 面 全 面 提 升 自 己 ， 尽 早 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。",
+     "from": 0,
+     "to": 134,
+     "line_from": 27,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.4489,
+       "x1": 0.3371,
+       "y1": 0.4602
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4465,
+       "x1": 0.7388,
+       "y1": 0.4589
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4591,
+       "x1": 0.7388,
+       "y1": 0.4714
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4717,
+       "x1": 0.4416,
+       "y1": 0.4841
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "target": "同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "from": 135,
+     "to": 207,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.4497,
+       "y0": 0.4717,
+       "x1": 0.7388,
+       "y1": 0.4841
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4843,
+       "x1": 0.617,
+       "y1": 0.4967
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 33,
+   "line_to": 39,
+   "char_start": 1902,
+   "char_end": 2319,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.4993,
+    "x1": 0.7407,
+    "y1": 0.5861
+   },
+   "size": 9.0,
+   "source": "The son plans to comprehensively improve himself in his academic, social, and career planning aspects to adapt to university life as early as possible. He will participate in various clubs and extracurricular activities to broaden his horizons and expand his social circle. At the same time, he will diligently study professional knowledge and skills, strive for good grades, and obtain scholarships and other honors.",
+   "target": "儿子计划在学业、社交和职业规划方面全面提升自己，以尽早适应大学生活。\n他将参加各种社团和课外活动，以拓宽视野并扩大社交圈。\n同时，他将勤奋学习专业知识和技能，争取取得好成绩，并获得奖学金和其他荣誉。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The son plans to comprehensively improve himself in his academic, social, and career planning aspects to adapt to university life as early as possible.",
+     "target": "儿子计划在学业、社交和职业规划方面全面提升自己，以尽早适应大学生活。",
+     "from": 0,
+     "to": 151,
+     "line_from": 33,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.4993,
+       "x1": 0.7407,
+       "y1": 0.5106
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5119,
+       "x1": 0.7394,
+       "y1": 0.5232
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5245,
+       "x1": 0.4204,
+       "y1": 0.5358
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "He will participate in various clubs and extracurricular activities to broaden his horizons and expand his social circle.",
+     "target": "他将参加各种社团和课外活动，以拓宽视野并扩大社交圈。",
+     "from": 152,
+     "to": 273,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.426,
+       "y0": 0.5245,
+       "x1": 0.7391,
+       "y1": 0.5358
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.537,
+       "x1": 0.7215,
+       "y1": 0.5484
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "At the same time, he will diligently study professional knowledge and skills, strive for good grades, and obtain scholarships and other honors.",
+     "target": "同时，他将勤奋学习专业知识和技能，争取取得好成绩，并获得奖学金和其他荣誉。",
+     "from": 274,
+     "to": 417,
+     "line_from": 36,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.7273,
+       "y0": 0.537,
+       "x1": 0.7388,
+       "y1": 0.5484
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5496,
+       "x1": 0.7388,
+       "y1": 0.5609
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5622,
+       "x1": 0.7391,
+       "y1": 0.5735
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5748,
+       "x1": 0.3969,
+       "y1": 0.5861
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 40,
+   "line_to": 43,
+   "char_start": 2320,
+   "char_end": 2539,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.6021,
+    "x1": 0.7852,
+    "y1": 0.6521
+   },
+   "size": 9.0,
+   "source": "Qwen-14B-Chat (RLHF) 儿 子 打 算 在 大 学 生 活 中 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 975 的 视 野 和 人 际 圈 。 同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努 力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。 他 的目 标 是 尽 早 适 应 大 学 生 活 ， 为 自 己 的 未来 打 下 坚 实 的 基 础 。",
+   "target": "Qwen-14B-Chat (RLHF) 儿 子 打 算 在 大 学 生 活 中 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 975 的 视 野 和 人 际 圈 。 同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努 力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。 他 的目 标 是 尽 早 适 应 大 学 生 活 ， 为 自 己 的 未来 打 下 坚 实 的 基 础 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-14B-Chat (RLHF) 儿 子 打 算 在 大 学 生 活 中 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 975 的 视 野 和 人 际 圈 。",
+     "target": "Qwen-14B-Chat (RLHF) 儿 子 打 算 在 大 学 生 活 中 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 975 的 视 野 和 人 际 圈 。",
+     "from": 0,
+     "to": 91,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.6021,
+       "x1": 0.7852,
+       "y1": 0.6158
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6147,
+       "x1": 0.4713,
+       "y1": 0.6271
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努 力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "target": "同 时 ， 他 会 认 真 学 习专业 知 识 和 技 能 ， 努 力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "from": 92,
+     "to": 165,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.4792,
+       "y0": 0.6147,
+       "x1": 0.7388,
+       "y1": 0.6271
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6272,
+       "x1": 0.654,
+       "y1": 0.6396
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "他 的目 标 是 尽 早 适 应 大 学 生 活 ， 为 自 己 的 未来 打 下 坚 实 的 基 础 。",
+     "target": "他 的目 标 是 尽 早 适 应 大 学 生 活 ， 为 自 己 的 未来 打 下 坚 实 的 基 础 。",
+     "from": 166,
+     "to": 219,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.6617,
+       "y0": 0.6272,
+       "x1": 0.7388,
+       "y1": 0.6396
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6398,
+       "x1": 0.6756,
+       "y1": 0.6521
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 44,
+   "line_to": 50,
+   "char_start": 2540,
+   "char_end": 2954,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.6548,
+    "x1": 0.7407,
+    "y1": 0.7416
+   },
+   "size": 9.0,
+   "source": "The son plans to participate in various clubs and extracurricular activities during his college life, in order to broaden his horizons and expand his social circle. At the same time, he will study professional knowledge and skills seriously, strive for good grades, and aim to obtain scholarships and other honors. His goal is to adapt to college life as soon as possible and lay a solid foundation for his future.",
+   "target": "儿子计划在大学期间参加各种社团和课外活动，以拓宽视野并扩大社交圈。\n同时，他会认真学习专业知识和技能，争取取得好成绩，并力争获得奖学金和其他荣誉。\n他的目标是尽快适应大学生活，为未来打下坚实的基础。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The son plans to participate in various clubs and extracurricular activities during his college life, in order to broaden his horizons and expand his social circle.",
+     "target": "儿子计划在大学期间参加各种社团和课外活动，以拓宽视野并扩大社交圈。",
+     "from": 0,
+     "to": 164,
+     "line_from": 44,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.6548,
+       "x1": 0.7391,
+       "y1": 0.6662
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6674,
+       "x1": 0.7388,
+       "y1": 0.6787
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.68,
+       "x1": 0.5369,
+       "y1": 0.6913
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "At the same time, he will study professional knowledge and skills seriously, strive for good grades, and aim to obtain scholarships and other honors.",
+     "target": "同时，他会认真学习专业知识和技能，争取取得好成绩，并力争获得奖学金和其他荣誉。",
+     "from": 165,
+     "to": 314,
+     "line_from": 46,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.5432,
+       "y0": 0.68,
+       "x1": 0.7394,
+       "y1": 0.6913
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6926,
+       "x1": 0.7407,
+       "y1": 0.7039
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7052,
+       "x1": 0.647,
+       "y1": 0.7165
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "His goal is to adapt to college life as soon as possible and lay a solid foundation for his future.",
+     "target": "他的目标是尽快适应大学生活，为未来打下坚实的基础。",
+     "from": 315,
+     "to": 414,
+     "line_from": 48,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.6531,
+       "y0": 0.7052,
+       "x1": 0.7388,
+       "y1": 0.7165
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7177,
+       "x1": 0.7389,
+       "y1": 0.7291
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7303,
+       "x1": 0.4335,
+       "y1": 0.7416
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "line_from": 51,
+   "line_to": 51,
+   "char_start": 2955,
+   "char_end": 2962,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.76,
+    "x1": 0.247,
+    "y1": 0.7713
+   },
+   "role": "junk",
+   "source": "GPT-3.5",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 52,
+   "line_to": 56,
+   "char_start": 2963,
+   "char_end": 3161,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.7576,
+    "x1": 0.7388,
+    "y1": 0.8077
+   },
+   "size": 9.0,
+   "source": "儿 子 计 划 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。 同 时 ， 他 还 计 划 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。 他 希 望 在 大 学 打 下 坚 实 的 基 础 ， 为 自 己 的 未来 打 好 基 础 。",
+   "target": "儿 子 计 划 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。 同 时 ， 他 还 计 划 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。 他 希 望 在 大 学 打 下 坚 实 的 基 础 ， 为 自 己 的 未来 打 好 基 础 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "儿 子 计 划 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。",
+     "target": "儿 子 计 划 适 应 大 学 生 活 ， 参 加 各 种社 团 和 课 外 活 动 ， 拓 宽 自 己 的 视 野 和 人 际 圈 。",
+     "from": 0,
+     "to": 68,
+     "line_from": 52,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.7576,
+       "x1": 0.7388,
+       "y1": 0.7699
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7702,
+       "x1": 0.487,
+       "y1": 0.7826
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "同 时 ， 他 还 计 划 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "target": "同 时 ， 他 还 计 划 认 真 学 习专业 知 识 和 技 能 ， 努力 取 得 好 成 绩 ， 争 取 获 得 奖 学 金 和 其 他 荣 誉 。",
+     "from": 69,
+     "to": 145,
+     "line_from": 54,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.4949,
+       "y0": 0.7702,
+       "x1": 0.7388,
+       "y1": 0.7826
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7828,
+       "x1": 0.6925,
+       "y1": 0.7952
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "他 希 望 在 大 学 打 下 坚 实 的 基 础 ， 为 自 己 的 未来 打 好 基 础 。",
+     "target": "他 希 望 在 大 学 打 下 坚 实 的 基 础 ， 为 自 己 的 未来 打 好 基 础 。",
+     "from": 146,
+     "to": 194,
+     "line_from": 55,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.7003,
+       "y0": 0.7828,
+       "x1": 0.7388,
+       "y1": 0.7952
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7954,
+       "x1": 0.6756,
+       "y1": 0.8077
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b9",
+   "role": "affiliation",
+   "col": -1,
+   "order": 9,
+   "line_from": 57,
+   "line_to": 62,
+   "char_start": 3162,
+   "char_end": 3540,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.8104,
+    "x1": 0.7389,
+    "y1": 0.8846
+   },
+   "size": 9.0,
+   "source": "The son plans to adapt to college life participate in various clubs and extracurricular activities to broaden his horizons and social circle. At the same time, he plans to study professional knowledge and skills seriously, strive for good grades, and obtain scholarships and other honors. He hopes to lay a solid foundation in college and build a good foundation for his future.",
+   "target": "儿子计划适应大学生活，参加各种社团和课外活动，以开阔视野、扩大社交圈。\n同时，他计划认真学习专业知识和技能，争取取得好成绩，并获得奖学金和其他荣誉。\n他希望在大学打下坚实的基础，为未来奠定良好的基础。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The son plans to adapt to college life participate in various clubs and extracurricular activities to broaden his horizons and social circle.",
+     "target": "儿子计划适应大学生活，参加各种社团和课外活动，以开阔视野、扩大社交圈。",
+     "from": 0,
+     "to": 141,
+     "line_from": 57,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.8104,
+       "x1": 0.7388,
+       "y1": 0.8217
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.823,
+       "x1": 0.7388,
+       "y1": 0.8343
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8355,
+       "x1": 0.3942,
+       "y1": 0.8469
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "At the same time, he plans to study professional knowledge and skills seriously, strive for good grades, and obtain scholarships and other honors.",
+     "target": "同时，他计划认真学习专业知识和技能，争取取得好成绩，并获得奖学金和其他荣誉。",
+     "from": 142,
+     "to": 288,
+     "line_from": 59,
+     "line_to": 61,
+     "rects": [
+      {
+       "x0": 0.4,
+       "y0": 0.8355,
+       "x1": 0.7389,
+       "y1": 0.8469
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8481,
+       "x1": 0.7388,
+       "y1": 0.8594
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8607,
+       "x1": 0.4511,
+       "y1": 0.872
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "He hopes to lay a solid foundation in college and build a good foundation for his future.",
+     "target": "他希望在大学打下坚实的基础，为未来奠定良好的基础。",
+     "from": 289,
+     "to": 378,
+     "line_from": 61,
+     "line_to": 62,
+     "rects": [
+      {
+       "x0": 0.4569,
+       "y0": 0.8607,
+       "x1": 0.7388,
+       "y1": 0.872
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8733,
+       "x1": 0.5772,
+       "y1": 0.8846
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 10,
+  "translated": 9,
+  "cached": 5,
+  "failed": 0,
+  "override": 0,
+  "skipped": 5,
+  "skipped_zh": 4,
+  "sentences": 36,
+  "sentences_translated": 36,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,87 @@
+{
+ "_说明": "G-NOSILENT 白名单。每条必须写清 reason（≥12 字）与 approved_at；「必须修」类别不许进白名单（脚本会拒绝）。",
+ "items": [
+  {
+   "file": "zjnote/reading/figtruth.py",
+   "func": "page_truth",
+   "kind": "return_empty",
+   "anchor": "fitz_open",
+   "reason": "A4（p1-scan-a 判「合理」）：page_truth 顶层契约就是「PDF 打不开 → 返 []」，缺失/损坏 PDF 属正常分支，调用方按空真值兜底；已由 docstring 固化。",
+   "approved_at": "2026-12-07"
+  },
+  {
+   "file": "zjnote/reading/tables.py",
+   "func": "_note_timeout",
+   "kind": "pass",
+   "reason": "A8（合理）：table-timeouts.json 是纯诊断登记，主流程不依赖；写不进只影响事后排障统计。",
+   "approved_at": "2026-12-07"
+  },
+  {
+   "file": "zjnote/reading/pdfguard.py",
+   "func": "mark",
+   "kind": "pass",
+   "reason": "A9（合理）：doc_id 已先进进程内 `_FLAGGED`，磁盘 registry 丢失可由重抽再次登记，不是数据丢失。",
+   "approved_at": "2026-12-07"
+  },
+  {
+   "file": "zjnote/core/memo.py",
+   "func": "_bg_refresh._run",
+   "kind": "pass",
+   "anchor": "",
+   "reason": "A10（合理）：SWR 后台刷新失败**保留旧值**是文档化语义（等下次机会），不是静默错误。",
+   "approved_at": "2026-12-07"
+  },
+  {
+   "file": "zjnote/reading/cropfit.py",
+   "func": "_ink_put",
+   "kind": "pass",
+   "anchor": "",
+   "reason": "A13（合理）：页面墨迹缓存 put 失败 → 下次重算，纯性能，无数据语义。",
+   "approved_at": "2026-12-07"
+  },
+  {
+   "file": "zjnote/reading/cropfit.py",
+   "func": "_page_ink",
+   "kind": "pass",
+   "anchor": "",
+   "reason": "A13 同族（合理）：_PAGE_INK_CACHE 填充失败 → 下次重算，纯性能。",
+   "approved_at": "2026-12-07"
+  },
+  {
+   "file": "zjnote/api/app.py",
+   "func": "_memo_load",
+   "kind": "pass",
+   "reason": "A14（合理）：data/diag/memo/*.json 是诊断文件，读失败按未命中处理。",
+   "approved_at": "2026-12-07"
+  },
+  {
+   "file": "zjnote/api/app.py",
+   "func": "_memo_save",
+   "kind": "pass",
+   "reason": "A14（合理）：data/diag/memo/*.json 诊断文件，写失败不影响用户可见结果。",
+   "approved_at": "2026-12-07"
+  },
+  {
+   "file": "zjnote/reading/figures.py",
+   "func": "_fig_trace",
+   "kind": "pass",
+   "anchor": "",
+   "reason": "诊断链：`_fig_trace` 只在 `figure.trace` 打开时写 trace 文件，失败不该影响图区主流程（与 A8 同为诊断类）。",
+   "approved_at": "2026-12-07"
+  },
+  {
+   "file": "zjnote/webdir.py",
+   "func": "_metadata_web_dir",
+   "kind": "return_none",
+   "reason": "R48-P1-0 新增模块（另一代理产出）：`importlib.metadata`/`locate_file` 属**能力探测**，未安装/元数据损坏/某候选位置不适用都是正常分支；模块 docstring 明文「绝不抛异常」，前端目录缺失走 web_dir()=None 显式降级（不是数据丢失、无写路径）。由 p1-11a 代登记（无 anchor：函数仍被作者改写），作者/lead 可复议。",
+   "approved_at": "2026-12-07"
+  },
+  {
+   "file": "zjnote/webdir.py",
+   "func": "_metadata_web_dir",
+   "kind": "continue",
+   "reason": "R48-P1-0 新增模块（另一代理产出）：`importlib.metadata`/`locate_file` 属**能力探测**，未安装/元数据损坏/某候选位置不适用都是正常分支；模块 docstring 明文「绝不抛异常」，前端目录缺失走 web_dir()=None 显式降级（不是数据丢失、无写路径）。由 p1-11a 代登记（无 anchor：函数仍被作者改写），作者/lead 可复议。",
+   "approved_at": "2026-12-07"
+  }
+ ]
+}

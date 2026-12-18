@@ -1,0 +1,1124 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 11,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.935,
+  "gutter_score": 0.264,
+  "signals": {
+   "seg_ratio": 0.935,
+   "scan": 0.264,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.48,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 135,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.1032,
+    "x1": 0.8235,
+    "y1": 0.1296
+   },
+   "size": 10.0,
+   "source": "Table 4: Test Accuracy of QWEN preference model pretraining (PMP) and reward model (RM) on diverse human preference benchmark datasets.",
+   "target": "表 4：QWEN 偏好模型预训练（PMP）与奖励模型（RM）在多样化人类偏好基准数据集上的测试准确率。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 4: Test Accuracy of QWEN preference model pretraining (PMP) and reward model (RM) on diverse human preference benchmark datasets.",
+     "target": "表 4：QWEN 偏好模型预训练（PMP）与奖励模型（RM）在多样化人类偏好基准数据集上的测试准确率。",
+     "from": 0,
+     "to": 135,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.1032,
+       "x1": 0.8235,
+       "y1": 0.1158
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.117,
+       "x1": 0.48,
+       "y1": 0.1296
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1767,
+    "y0": 0.1356,
+    "x1": 0.8196171779258579,
+    "y1": 0.2034
+   },
+   "size": 10.0,
+   "source": " | QWEN | QWEN | Anthropic | Anthropic | OpenAI | Stanford | OpenAI\nDataset\n | Helpful-base | Helpful-online | Helpful-base | Helpful-online |  | SHP | PRM800K\nPMP | 62.68 | 61.62 | 76.52 | 65.43 | 69.60 | 60.05 | 70.59\nRM | 74.78 | 69.71 | 73.98 | 64.57 | 69.99 | 60.10 | 70.52",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 33,
+   "line_to": 35,
+   "char_start": 362,
+   "char_end": 650,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.236,
+    "x1": 0.8238,
+    "y1": 0.2763
+   },
+   "size": 10.0,
+   "source": "QWEN model to extract the reward for a sentence based on a specific end token. The learning rate for this process has been set to a constant value of 3 × 10 − 6, and the batch size is 64. Additionally, the sequence length is set to 2048, and the training process lasts for a single epoch.",
+   "target": "QWEN 模型基于特定结束 token 为句子提取奖励。\n该过程的学习率设为恒定值 3 × 10 − 6，批大小为 64。\n此外，序列长度设为 2048，训练过程持续一个 epoch。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "QWEN model to extract the reward for a sentence based on a specific end token.",
+     "target": "QWEN 模型基于特定结束 token 为句子提取奖励。",
+     "from": 0,
+     "to": 78,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.236,
+       "x1": 0.6815,
+       "y1": 0.2486
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The learning rate for this process has been set to a constant value of 3 × 10 − 6, and the batch size is 64.",
+     "target": "该过程的学习率设为恒定值 3 × 10 − 6，批大小为 64。",
+     "from": 79,
+     "to": 187,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.688,
+       "y0": 0.236,
+       "x1": 0.8238,
+       "y1": 0.2486
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.248,
+       "x1": 0.7115,
+       "y1": 0.2624
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Additionally, the sequence length is set to 2048, and the training process lasts for a single epoch.",
+     "target": "此外，序列长度设为 2048，训练过程持续一个 epoch。",
+     "from": 188,
+     "to": 288,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.7177,
+       "y0": 0.248,
+       "x1": 0.8235,
+       "y1": 0.2624
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2634,
+       "x1": 0.6919,
+       "y1": 0.2763
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 36,
+   "line_to": 43,
+   "char_start": 651,
+   "char_end": 1406,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.2851,
+    "x1": 0.8241,
+    "y1": 0.3945
+   },
+   "size": 10.0,
+   "source": "We adopted the accuracy on the test dataset as an important but not exclusive evaluation metric for the reward model. In Table 4, we report the test pairwise accuracy of PMP and reward models on diverse human preference benchmark datasets (Bai et al., 2022b; Stiennon et al., 2020; Ethayarajh et al., 2022; Lightman et al., 2023). Specifically, QWEN Helpful-base and QWEN Helpful-online are our proprietary datasets. The responses in QWEN Helpful-base are generated from QWEN without RLHF, whereas QWEN Helpful-online includes responses from QWEN with RLHF. The results show that the PMP model demonstrates high generalization capabilities on out-of-distribution data, and the reward model demonstrates significant improvement on our QWEN reward datasets.",
+   "target": "我们采用测试数据集上的准确率作为奖励模型的重要但非唯一评估指标。\n在表 4 中，我们报告了 PMP 与奖励模型在多样化人类偏好基准数据集（Bai et al., 2022b; Stiennon et al., 2020; Ethayarajh et al., 2022; Lightman et al., 2023）上的测试成对准确率。\n具体而言，QWEN Helpful-base 和 QWEN Helpful-online 是我们的专有数据集。\nQWEN Helpful-base 中的回复由未经基于人类反馈的强化学习的 QWEN 生成，而 QWEN Helpful-online 包含经过基于人类反馈的强化学习的 QWEN 的回复。\n结果表明，PMP 模型在分布外数据上展现出高泛化能力，而奖励模型在我们的 QWEN 奖励数据集上展现出显著提升。",
+   "sentences": [
+    {
+     "i": 3,
+     "source": "We adopted the accuracy on the test dataset as an important but not exclusive evaluation metric for the reward model.",
+     "target": "我们采用测试数据集上的准确率作为奖励模型的重要但非唯一评估指标。",
+     "from": 289,
+     "to": 406,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.2851,
+       "x1": 0.8238,
+       "y1": 0.2976
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2989,
+       "x1": 0.2935,
+       "y1": 0.3115
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "In Table 4, we report the test pairwise accuracy of PMP and reward models on diverse human preference benchmark datasets (Bai et al., 2022b; Stiennon et al., 2020; Ethayarajh et al., 2022; Lightman et al., 2023).",
+     "target": "在表 4 中，我们报告了 PMP 与奖励模型在多样化人类偏好基准数据集（Bai et al., 2022b; Stiennon et al., 2020; Ethayarajh et al., 2022; Lightman et al., 2023）上的测试成对准确率。",
+     "from": 407,
+     "to": 619,
+     "line_from": 37,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.3004,
+       "y0": 0.2989,
+       "x1": 0.8235,
+       "y1": 0.3115
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3127,
+       "x1": 0.8235,
+       "y1": 0.3253
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3266,
+       "x1": 0.4233,
+       "y1": 0.3391
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Specifically, QWEN Helpful-base and QWEN Helpful-online are our proprietary datasets.",
+     "target": "具体而言，QWEN Helpful-base 和 QWEN Helpful-online 是我们的专有数据集。",
+     "from": 620,
+     "to": 705,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.43,
+       "y0": 0.3266,
+       "x1": 0.8235,
+       "y1": 0.3391
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3404,
+       "x1": 0.3523,
+       "y1": 0.353
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "The responses in QWEN Helpful-base are generated from QWEN without RLHF, whereas QWEN Helpful-online includes responses from QWEN with RLHF.",
+     "target": "QWEN Helpful-base 中的回复由未经基于人类反馈的强化学习的 QWEN 生成，而 QWEN Helpful-online 包含经过基于人类反馈的强化学习的 QWEN 的回复。",
+     "from": 706,
+     "to": 846,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.3593,
+       "y0": 0.3404,
+       "x1": 0.8235,
+       "y1": 0.353
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3542,
+       "x1": 0.7018,
+       "y1": 0.3668
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "The results show that the PMP model demonstrates high generalization capabilities on out-of-distribution data, and the reward model demonstrates significant improvement on our QWEN reward datasets.",
+     "target": "结果表明，PMP 模型在分布外数据上展现出高泛化能力，而奖励模型在我们的 QWEN 奖励数据集上展现出显著提升。",
+     "from": 847,
+     "to": 1044,
+     "line_from": 41,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.709,
+       "y0": 0.3542,
+       "x1": 0.8241,
+       "y1": 0.3668
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3681,
+       "x1": 0.8235,
+       "y1": 0.3807
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3819,
+       "x1": 0.7213,
+       "y1": 0.3945
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "heading",
+   "col": -1,
+   "order": 4,
+   "line_from": 44,
+   "line_to": 44,
+   "char_start": 1407,
+   "char_end": 1435,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.412,
+    "x1": 0.4299,
+    "y1": 0.4246
+   },
+   "size": 10.0,
+   "source": "3.2.2 REINFORCEMENT LEARNING",
+   "target": "3.2.2 强化学习",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.2.2 REINFORCEMENT LEARNING",
+     "target": "3.2.2 强化学习",
+     "from": 0,
+     "to": 28,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.412,
+       "x1": 0.4299,
+       "y1": 0.4246
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 45,
+   "line_to": 48,
+   "char_start": 1436,
+   "char_end": 1793,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4363,
+    "x1": 0.8241,
+    "y1": 0.4904
+   },
+   "size": 10.0,
+   "source": "Our Proximal Policy Optimization (PPO) process involves four models: the policy model, value model, reference model, and reward model. Before starting the PPO procedure, we pause the policy model’s updates and focus solely on updating the value model for 50 steps. This approach ensures that the value model can adapt to different reward models effectively.",
+   "target": "我们的近端策略优化（PPO）过程涉及四个模型：策略模型、价值模型、参考模型和奖励模型。\n在启动 PPO 流程之前，我们暂停策略模型的更新，仅专注于更新价值模型 50 步。\n该方法确保价值模型能够有效适应不同的奖励模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Our Proximal Policy Optimization (PPO) process involves four models: the policy model, value model, reference model, and reward model.",
+     "target": "我们的近端策略优化（PPO）过程涉及四个模型：策略模型、价值模型、参考模型和奖励模型。",
+     "from": 0,
+     "to": 134,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4363,
+       "x1": 0.8235,
+       "y1": 0.4489
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4501,
+       "x1": 0.4531,
+       "y1": 0.4627
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Before starting the PPO procedure, we pause the policy model’s updates and focus solely on updating the value model for 50 steps.",
+     "target": "在启动 PPO 流程之前，我们暂停策略模型的更新，仅专注于更新价值模型 50 步。",
+     "from": 135,
+     "to": 264,
+     "line_from": 46,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.4598,
+       "y0": 0.4501,
+       "x1": 0.8241,
+       "y1": 0.4627
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4637,
+       "x1": 0.6752,
+       "y1": 0.4765
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This approach ensures that the value model can adapt to different reward models effectively.",
+     "target": "该方法确保价值模型能够有效适应不同的奖励模型。",
+     "from": 265,
+     "to": 357,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.682,
+       "y0": 0.4637,
+       "x1": 0.8235,
+       "y1": 0.4765
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4778,
+       "x1": 0.6264,
+       "y1": 0.4904
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 49,
+   "line_to": 51,
+   "char_start": 1794,
+   "char_end": 2086,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.4992,
+    "x1": 0.8264,
+    "y1": 0.5394
+   },
+   "size": 10.0,
+   "source": "During the PPO operation, we use a strategy of sampling two responses for each query simultaneously. This strategy has proven to be more effective based on our internal benchmarking evaluations. We set the KL divergence coefficient to 0. 04 and normalize the reward based on the running mean.",
+   "target": "在 PPO 运行期间，我们采用对每个查询同时采样两个回复的策略。\n根据我们的内部基准评估，该策略已被证明更为有效。\n我们将 KL 散度系数设为 0。\n04，并基于运行均值对奖励进行归一化。",
+   "sentences": [
+    {
+     "i": 3,
+     "source": "During the PPO operation, we use a strategy of sampling two responses for each query simultaneously.",
+     "target": "在 PPO 运行期间，我们采用对每个查询同时采样两个回复的策略。",
+     "from": 358,
+     "to": 458,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4992,
+       "x1": 0.8264,
+       "y1": 0.5118
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "This strategy has proven to be more effective based on our internal benchmarking evaluations.",
+     "target": "根据我们的内部基准评估，该策略已被证明更为有效。",
+     "from": 459,
+     "to": 552,
+     "line_from": 50,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.513,
+       "x1": 0.7782,
+       "y1": 0.5256
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "We set the KL divergence coefficient to 0.",
+     "target": "我们将 KL 散度系数设为 0。",
+     "from": 553,
+     "to": 595,
+     "line_from": 50,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.7846,
+       "y0": 0.513,
+       "x1": 0.8235,
+       "y1": 0.5256
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5266,
+       "x1": 0.408,
+       "y1": 0.5394
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "04 and normalize the reward based on the running mean.",
+     "target": "04，并基于运行均值对奖励进行归一化。",
+     "from": 596,
+     "to": 650,
+     "line_from": 51,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.4146,
+       "y0": 0.5266,
+       "x1": 0.7717,
+       "y1": 0.5394
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 52,
+   "line_to": 56,
+   "char_start": 2087,
+   "char_end": 2542,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.5464,
+    "x1": 0.8241,
+    "y1": 0.6162
+   },
+   "size": 10.0,
+   "source": "The policy and value models have learning rates of 1 × 10− 6 and 5 × 10− 6, respectively. To enhance training stability, we utilize value loss clipping with a clip value of 0 . 15. For inference, the policy top-p is set to 0 . 9. Our findings indicate that although the entropy is slightly lower than when top-p is set to 1. 0 , there is a faster increase in reward, ultimately resulting in consistently higher evaluation rewards under similar conditions.",
+   "target": "策略模型和价值模型的学习率分别为 1 × 10−6 和 5 × 10−6。\n为增强训练稳定性，我们采用价值损失裁剪，裁剪值为 0。\n15。\n在推理时，策略的 top-p 设置为 0。\n9。\n我们的研究结果表明，尽管熵略低于 top-p 设置为 1 时。\n0，但奖励增长更快，最终在相似条件下导致持续更高的评估奖励。",
+   "sentences": [
+    {
+     "i": 7,
+     "source": "The policy and value models have learning rates of 1 × 10− 6 and 5 × 10− 6, respectively.",
+     "target": "策略模型和价值模型的学习率分别为 1 × 10−6 和 5 × 10−6。",
+     "from": 651,
+     "to": 740,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.5464,
+       "x1": 0.7523,
+       "y1": 0.5608
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "To enhance training stability, we utilize value loss clipping with a clip value of 0 .",
+     "target": "为增强训练稳定性，我们采用价值损失裁剪，裁剪值为 0。",
+     "from": 741,
+     "to": 827,
+     "line_from": 52,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.7588,
+       "y0": 0.5464,
+       "x1": 0.8235,
+       "y1": 0.5608
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5618,
+       "x1": 0.6391,
+       "y1": 0.5747
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "15.",
+     "target": "15。",
+     "from": 828,
+     "to": 831,
+     "line_from": 53,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.6452,
+       "y0": 0.5618,
+       "x1": 0.6637,
+       "y1": 0.5747
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "For inference, the policy top-p is set to 0 .",
+     "target": "在推理时，策略的 top-p 设置为 0。",
+     "from": 832,
+     "to": 877,
+     "line_from": 53,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.6699,
+       "y0": 0.5618,
+       "x1": 0.8241,
+       "y1": 0.5747
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5756,
+       "x1": 0.2914,
+       "y1": 0.5885
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "9.",
+     "target": "9。",
+     "from": 878,
+     "to": 880,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.2974,
+       "y0": 0.5756,
+       "x1": 0.3095,
+       "y1": 0.5885
+      }
+     ]
+    },
+    {
+     "i": 12,
+     "source": "Our findings indicate that although the entropy is slightly lower than when top-p is set to 1.",
+     "target": "我们的研究结果表明，尽管熵略低于 top-p 设置为 1 时。",
+     "from": 881,
+     "to": 975,
+     "line_from": 54,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.3156,
+       "y0": 0.5756,
+       "x1": 0.8235,
+       "y1": 0.5885
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5895,
+       "x1": 0.2314,
+       "y1": 0.6023
+      }
+     ]
+    },
+    {
+     "i": 13,
+     "source": "0 , there is a faster increase in reward, ultimately resulting in consistently higher evaluation rewards under similar conditions.",
+     "target": "0，但奖励增长更快，最终在相似条件下导致持续更高的评估奖励。",
+     "from": 976,
+     "to": 1106,
+     "line_from": 55,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.2375,
+       "y0": 0.5895,
+       "x1": 0.8235,
+       "y1": 0.6023
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6036,
+       "x1": 0.3938,
+       "y1": 0.6162
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 57,
+   "line_to": 65,
+   "char_start": 2543,
+   "char_end": 3353,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.625,
+    "x1": 0.8241,
+    "y1": 0.7482
+   },
+   "size": 10.0,
+   "source": "Additionally, we have implemented a pretrained gradient to mitigate the alignment tax. Empirical findings indicate that, with this specific reward model, the KL penalty is adequately robust to counteract the alignment tax in benchmarks that are not strictly code or math in nature, such as those that test common sense knowledge and reading comprehension. It is imperative to utilize a significantly larger volume of the pretrained data in comparison to the PPO data to ensure the effectiveness of the pretrained gradient. Additionally, our empirical study suggests that an overly large value for this coefficient can considerably impede the alignment to the reward model, eventually compromising the ultimate alignment, while an overly small value would only have a marginal effect on alignment tax reduction.",
+   "target": "此外，我们引入了预训练梯度以缓解对齐税（alignment tax，对齐训练导致通用能力下降的代价）。\n实证结果表明，在该特定奖励模型下，KL 惩罚足够稳健，能够在并非严格属于代码或数学性质的基准（例如测试常识知识和阅读理解能力的基准）中抵消对齐税。\n为确保预训练梯度的有效性，必须使用相比 PPO 数据显著更大量的预训练数据。\n此外，我们的实证研究表明，该系数取值过大可能显著阻碍对奖励模型的对齐，最终损害最终对齐效果，而取值过小则只会对减少对齐税产生边际效果。",
+   "sentences": [
+    {
+     "i": 14,
+     "source": "Additionally, we have implemented a pretrained gradient to mitigate the alignment tax.",
+     "target": "此外，我们引入了预训练梯度以缓解对齐税（alignment tax，对齐训练导致通用能力下降的代价）。",
+     "from": 1107,
+     "to": 1193,
+     "line_from": 57,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.1759,
+       "y0": 0.625,
+       "x1": 0.756,
+       "y1": 0.6376
+      }
+     ]
+    },
+    {
+     "i": 15,
+     "source": "Empirical findings indicate that, with this specific reward model, the KL penalty is adequately robust to counteract the alignment tax in benchmarks that are not strictly code or math in nature, such as those that test common sense knowledge and reading comprehension.",
+     "target": "实证结果表明，在该特定奖励模型下，KL 惩罚足够稳健，能够在并非严格属于代码或数学性质的基准（例如测试常识知识和阅读理解能力的基准）中抵消对齐税。",
+     "from": 1194,
+     "to": 1462,
+     "line_from": 57,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.7628,
+       "y0": 0.625,
+       "x1": 0.8235,
+       "y1": 0.6376
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6388,
+       "x1": 0.8235,
+       "y1": 0.6514
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6526,
+       "x1": 0.8235,
+       "y1": 0.6652
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6665,
+       "x1": 0.6287,
+       "y1": 0.6791
+      }
+     ]
+    },
+    {
+     "i": 16,
+     "source": "It is imperative to utilize a significantly larger volume of the pretrained data in comparison to the PPO data to ensure the effectiveness of the pretrained gradient.",
+     "target": "为确保预训练梯度的有效性，必须使用相比 PPO 数据显著更大量的预训练数据。",
+     "from": 1463,
+     "to": 1629,
+     "line_from": 60,
+     "line_to": 62,
+     "rects": [
+      {
+       "x0": 0.6357,
+       "y0": 0.6665,
+       "x1": 0.8235,
+       "y1": 0.6791
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6803,
+       "x1": 0.8235,
+       "y1": 0.6929
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6942,
+       "x1": 0.4447,
+       "y1": 0.7067
+      }
+     ]
+    },
+    {
+     "i": 17,
+     "source": "Additionally, our empirical study suggests that an overly large value for this coefficient can considerably impede the alignment to the reward model, eventually compromising the ultimate alignment, while an overly small value would only have a marginal effect on alignment tax reduction.",
+     "target": "此外，我们的实证研究表明，该系数取值过大可能显著阻碍对奖励模型的对齐，最终损害最终对齐效果，而取值过小则只会对减少对齐税产生边际效果。",
+     "from": 1630,
+     "to": 1917,
+     "line_from": 62,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.4512,
+       "y0": 0.6942,
+       "x1": 0.8241,
+       "y1": 0.7067
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.708,
+       "x1": 0.8241,
+       "y1": 0.7206
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7218,
+       "x1": 0.8235,
+       "y1": 0.7344
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7357,
+       "x1": 0.3555,
+       "y1": 0.7482
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "heading",
+   "col": -1,
+   "order": 9,
+   "line_from": 66,
+   "line_to": 66,
+   "char_start": 3354,
+   "char_end": 3406,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.7674,
+    "x1": 0.6473,
+    "y1": 0.78
+   },
+   "size": 8.0,
+   "source": "3.3 AUTOMATIC AND HUMAN EVALUATION OF ALIGNED MODELS",
+   "target": "3.3 对齐模型的自动评估与人工评估",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.3 AUTOMATIC AND HUMAN EVALUATION OF ALIGNED MODELS",
+     "target": "3.3 对齐模型的自动评估与人工评估",
+     "from": 0,
+     "to": 52,
+     "line_from": 66,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.7674,
+       "x1": 0.6473,
+       "y1": 0.78
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 67,
+   "line_to": 73,
+   "char_start": 3407,
+   "char_end": 4086,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.7934,
+    "x1": 0.8256,
+    "y1": 0.889
+   },
+   "size": 10.0,
+   "source": "To showcase the effectiveness of our aligned models, we conduct a comparison with other aligned models on well-established benchmarks, including MMLU (Hendrycks et al., 2020), C-Eval (Huang et al., 2023), GSM8K (Cobbe et al., 2021), HumanEval (Chen et al., 2021), and BBH (Suzgun et al., 2022). Besides the widely used few-shot setting, we test our aligned models in the zero-shot setting to demonstrate how well the models follow instructions. The prompt in a zero-shot setting consists of an instruction and a question without any previous examples in the context. The results of the baselines are collected from their official reports and OpenCompass (OpenCompass Team, 2023).",
+   "target": "为展示我们对齐模型的有效性，我们在成熟基准上与其他对齐模型进行比较，包括 MMLU（Hendrycks et al., 2020）、C-Eval（Huang et al., 2023）、GSM8K（Cobbe et al., 2021）、HumanEval（Chen et al., 2021）和 BBH（Suzgun et al., 2022）。\n除广泛使用的少样本设置外，我们还在零样本设置下测试对齐模型，以展示模型遵循指令的能力。\n零样本设置下的提示词由一条指令和一个问题组成，上下文中不含任何先前示例。\n基线结果收集自其官方报告和 OpenCompass（OpenCompass 团队，2023）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To showcase the effectiveness of our aligned models, we conduct a comparison with other aligned models on well-established benchmarks, including MMLU (Hendrycks et al., 2020), C-Eval (Huang et al., 2023), GSM8K (Cobbe et al., 2021), HumanEval (Chen et al., 2021), and BBH (Suzgun et al., 2022).",
+     "target": "为展示我们对齐模型的有效性，我们在成熟基准上与其他对齐模型进行比较，包括 MMLU（Hendrycks et al., 2020）、C-Eval（Huang et al., 2023）、GSM8K（Cobbe et al., 2021）、HumanEval（Chen et al., 2021）和 BBH（Suzgun et al., 2022）。",
+     "from": 0,
+     "to": 294,
+     "line_from": 67,
+     "line_to": 70,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.7934,
+       "x1": 0.8235,
+       "y1": 0.806
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8073,
+       "x1": 0.8235,
+       "y1": 0.8199
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8211,
+       "x1": 0.8256,
+       "y1": 0.8337
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8349,
+       "x1": 0.2153,
+       "y1": 0.8475
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Besides the widely used few-shot setting, we test our aligned models in the zero-shot setting to demonstrate how well the models follow instructions.",
+     "target": "除广泛使用的少样本设置外，我们还在零样本设置下测试对齐模型，以展示模型遵循指令的能力。",
+     "from": 295,
+     "to": 444,
+     "line_from": 70,
+     "line_to": 71,
+     "rects": [
+      {
+       "x0": 0.2218,
+       "y0": 0.8349,
+       "x1": 0.8235,
+       "y1": 0.8475
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8488,
+       "x1": 0.5396,
+       "y1": 0.8614
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The prompt in a zero-shot setting consists of an instruction and a question without any previous examples in the context.",
+     "target": "零样本设置下的提示词由一条指令和一个问题组成，上下文中不含任何先前示例。",
+     "from": 445,
+     "to": 566,
+     "line_from": 71,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.5462,
+       "y0": 0.8488,
+       "x1": 0.8235,
+       "y1": 0.8614
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8626,
+       "x1": 0.6968,
+       "y1": 0.8752
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The results of the baselines are collected from their official reports and OpenCompass (OpenCompass Team, 2023).",
+     "target": "基线结果收集自其官方报告和 OpenCompass（OpenCompass 团队，2023）。",
+     "from": 567,
+     "to": 679,
+     "line_from": 72,
+     "line_to": 73,
+     "rects": [
+      {
+       "x0": 0.7034,
+       "y0": 0.8626,
+       "x1": 0.8235,
+       "y1": 0.8752
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8765,
+       "x1": 0.8128,
+       "y1": 0.889
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 74,
+   "line_to": 75,
+   "char_start": 4087,
+   "char_end": 4279,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.8978,
+    "x1": 0.8235,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "The results in Table 5 demonstrate the effectiveness of our aligned models in understanding human instructions and generating appropriate responses. QWEN -14B-Chat outperforms all other models",
+   "target": "表 5 中的结果表明，我们的对齐模型在理解人类指令和生成恰当回复方面是有效的。\nQWEN -14B-Chat 优于所有其他模型",
+   "sentences": [
+    {
+     "i": 4,
+     "source": "The results in Table 5 demonstrate the effectiveness of our aligned models in understanding human instructions and generating appropriate responses.",
+     "target": "表 5 中的结果表明，我们的对齐模型在理解人类指令和生成恰当回复方面是有效的。",
+     "from": 680,
+     "to": 828,
+     "line_from": 74,
+     "line_to": 75,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9117,
+       "x1": 0.5206,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "QWEN -14B-Chat outperforms all other models",
+     "target": "QWEN -14B-Chat 优于所有其他模型",
+     "from": 829,
+     "to": 872,
+     "line_from": 75,
+     "line_to": 75,
+     "rects": [
+      {
+       "x0": 0.5275,
+       "y0": 0.9117,
+       "x1": 0.8235,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 12,
+  "translated": 11,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 35,
+  "sentences_translated": 35,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

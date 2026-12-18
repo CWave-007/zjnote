@@ -1,0 +1,1056 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 47,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.352,
+  "gutter_score": 0.244,
+  "signals": {
+   "seg_ratio": 1.352,
+   "scan": 0.244,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.47,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 2,
+   "char_start": 0,
+   "char_end": 184,
+   "rect": {
+    "x0": 0.3528,
+    "y0": 0.1087,
+    "x1": 0.7388,
+    "y1": 0.1451
+   },
+   "size": 9.0,
+   "source": "In the supermarket’s fruit section, Xiaoming saw a box of red apples and a box of green apples. He held the two boxes of apples and walked to the cash register to queue up for payment.",
+   "target": "在超市的水果区，小明看到了一箱红苹果和一箱绿苹果。\n他抱着两箱苹果走到收银台排队付款。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In the supermarket’s fruit section, Xiaoming saw a box of red apples and a box of green apples.",
+     "target": "在超市的水果区，小明看到了一箱红苹果和一箱绿苹果。",
+     "from": 0,
+     "to": 95,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.1087,
+       "x1": 0.7388,
+       "y1": 0.12
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1212,
+       "x1": 0.515,
+       "y1": 0.1326
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "He held the two boxes of apples and walked to the cash register to queue up for payment.",
+     "target": "他抱着两箱苹果走到收银台排队付款。",
+     "from": 96,
+     "to": 184,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.5212,
+       "y0": 0.1212,
+       "x1": 0.7388,
+       "y1": 0.1326
+      },
+      {
+       "x0": 0.3528,
+       "y0": 0.1338,
+       "x1": 0.6591,
+       "y1": 0.1451
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 3,
+   "line_to": 8,
+   "char_start": 185,
+   "char_end": 538,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.159,
+    "x1": 0.7389,
+    "y1": 0.2584
+   },
+   "size": 9.0,
+   "source": "The cashier looked at the two boxes of apples in Xiaoming’s hands and said, “Hey, little friend, do you know the difference between red apples and green apples?” Xiaoming thought momentarily and then smiled, “Of course, I know! Red apples are couples, and green apples are single dogs.” Xiaoming’s answer amused the cashier, and couldn’t help but laugh.",
+   "target": "收银员看着小明手里的两箱苹果说：“嘿，小朋友，你知道红苹果和绿苹果的区别吗？\n”小明想了想，笑着说：“当然知道！\n红苹果是情侣，绿苹果是单身狗。\n”小明的回答逗乐了收银员，忍不住笑了起来。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The cashier looked at the two boxes of apples in Xiaoming’s hands and said, “Hey, little friend, do you know the difference between red apples and green apples?",
+     "target": "收银员看着小明手里的两箱苹果说：“嘿，小朋友，你知道红苹果和绿苹果的区别吗？",
+     "from": 0,
+     "to": 160,
+     "line_from": 3,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.159,
+       "x1": 0.7389,
+       "y1": 0.1703
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1716,
+       "x1": 0.7388,
+       "y1": 0.1829
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.1841,
+       "x1": 0.5223,
+       "y1": 0.1955
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "” Xiaoming thought momentarily and then smiled, “Of course, I know!",
+     "target": "”小明想了想，笑着说：“当然知道！",
+     "from": 160,
+     "to": 227,
+     "line_from": 5,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.5223,
+       "y0": 0.1841,
+       "x1": 0.5283,
+       "y1": 0.1955
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2093,
+       "x1": 0.7388,
+       "y1": 0.2206
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2219,
+       "x1": 0.3832,
+       "y1": 0.2332
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Red apples are couples, and green apples are single dogs.",
+     "target": "红苹果是情侣，绿苹果是单身狗。",
+     "from": 228,
+     "to": 285,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.3892,
+       "y0": 0.2219,
+       "x1": 0.7301,
+       "y1": 0.2332
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "” Xiaoming’s answer amused the cashier, and couldn’t help but laugh.",
+     "target": "”小明的回答逗乐了收银员，忍不住笑了起来。",
+     "from": 285,
+     "to": 353,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.7301,
+       "y0": 0.2219,
+       "x1": 0.7361,
+       "y1": 0.2332
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.247,
+       "x1": 0.7388,
+       "y1": 0.2584
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "line_from": 9,
+   "line_to": 9,
+   "char_start": 539,
+   "char_end": 544,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.2767,
+    "x1": 0.236,
+    "y1": 0.288
+   },
+   "role": "junk",
+   "source": "GPT-4",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 10,
+   "line_to": 13,
+   "char_start": 545,
+   "char_end": 660,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.2743,
+    "x1": 0.7388,
+    "y1": 0.3118
+   },
+   "size": 9.0,
+   "source": "“ 一个 非 常 善 良 的 男 孩 ， 在 超 市 里 发 现 了一个 老 太太 在 苹 果 堆 里 挑 选 苹 果 。 他 看 到 老 太太 似 乎 找 不 到 满 意 的 苹 果 ， 就 走 上 前 去 帮 忙 。",
+   "target": "“ 一个 非 常 善 良 的 男 孩 ， 在 超 市 里 发 现 了一个 老 太太 在 苹 果 堆 里 挑 选 苹 果 。 他 看 到 老 太太 似 乎 找 不 到 满 意 的 苹 果 ， 就 走 上 前 去 帮 忙 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "“ 一个 非 常 善 良 的 男 孩 ， 在 超 市 里 发 现 了一个 老 太太 在 苹 果 堆 里 挑 选 苹 果 。",
+     "target": "“ 一个 非 常 善 良 的 男 孩 ， 在 超 市 里 发 现 了一个 老 太太 在 苹 果 堆 里 挑 选 苹 果 。",
+     "from": 0,
+     "to": 61,
+     "line_from": 10,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.2743,
+       "x1": 0.7388,
+       "y1": 0.2881
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2869,
+       "x1": 0.4535,
+       "y1": 0.2993
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "他 看 到 老 太太 似 乎 找 不 到 满 意 的 苹 果 ， 就 走 上 前 去 帮 忙 。",
+     "target": "他 看 到 老 太太 似 乎 找 不 到 满 意 的 苹 果 ， 就 走 上 前 去 帮 忙 。",
+     "from": 62,
+     "to": 110,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.4612,
+       "y0": 0.2869,
+       "x1": 0.7388,
+       "y1": 0.2993
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.2995,
+       "x1": 0.4412,
+       "y1": 0.3118
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 14,
+   "line_to": 18,
+   "char_start": 661,
+   "char_end": 874,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.3255,
+    "x1": 0.7388,
+    "y1": 0.4015
+   },
+   "size": 9.0,
+   "source": "男 孩 说 ： “ 老 奶奶 ， 这 箱 子 的 苹 果 我 之 前 都 看 过 了 ， 里 面 没 有 一个 好 的 。 但 是 我 知 道 柜 台 上 有 一个 我 保 留 的 极 好 的 苹 果 ， 我 去 为 您 拿 过 来 。 ” 老 太太 感 动 地 点点 头 ， 男 孩 兴冲冲 地 跑 去 拿 苹 果 ， 只 见 他 笑 呵呵 地 拿 过 一个 巨 大 的 ， 艳 丽 的 苹 果 放 在 老 太太 面 前 。",
+   "target": "男 孩 说 ： “ 老 奶奶 ， 这 箱 子 的 苹 果 我 之 前 都 看 过 了 ， 里 面 没 有 一个 好 的 。 但 是 我 知 道 柜 台 上 有 一个 我 保 留 的 极 好 的 苹 果 ， 我 去 为 您 拿 过 来 。 ” 老 太太 感 动 地 点点 头 ， 男 孩 兴冲冲 地 跑 去 拿 苹 果 ， 只 见 他 笑 呵呵 地 拿 过 一个 巨 大 的 ， 艳 丽 的 苹 果 放 在 老 太太 面 前 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "男 孩 说 ： “ 老 奶奶 ， 这 箱 子 的 苹 果 我 之 前 都 看 过 了 ， 里 面 没 有 一个 好 的 。",
+     "target": "男 孩 说 ： “ 老 奶奶 ， 这 箱 子 的 苹 果 我 之 前 都 看 过 了 ， 里 面 没 有 一个 好 的 。",
+     "from": 0,
+     "to": 61,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.3255,
+       "x1": 0.7388,
+       "y1": 0.3392
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3381,
+       "x1": 0.4353,
+       "y1": 0.3505
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "但 是 我 知 道 柜 台 上 有 一个 我 保 留 的 极 好 的 苹 果 ， 我 去 为 您 拿 过 来 。",
+     "target": "但 是 我 知 道 柜 台 上 有 一个 我 保 留 的 极 好 的 苹 果 ， 我 去 为 您 拿 过 来 。",
+     "from": 62,
+     "to": 118,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.4435,
+       "y0": 0.3381,
+       "x1": 0.7388,
+       "y1": 0.3505
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3506,
+       "x1": 0.4917,
+       "y1": 0.3644
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "” 老 太太 感 动 地 点点 头 ， 男 孩 兴冲冲 地 跑 去 拿 苹 果 ， 只 见 他 笑 呵呵 地 拿 过 一个 巨 大 的 ， 艳 丽 的 苹 果 放 在 老 太太 面 前 。",
+     "target": "” 老 太太 感 动 地 点点 头 ， 男 孩 兴冲冲 地 跑 去 拿 苹 果 ， 只 见 他 笑 呵呵 地 拿 过 一个 巨 大 的 ， 艳 丽 的 苹 果 放 在 老 太太 面 前 。",
+     "from": 119,
+     "to": 213,
+     "line_from": 16,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.499,
+       "y0": 0.3506,
+       "x1": 0.5063,
+       "y1": 0.3644
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3766,
+       "x1": 0.7388,
+       "y1": 0.389
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.3892,
+       "x1": 0.7049,
+       "y1": 0.4015
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "zh",
+   "skipped": true,
+   "skip_reason": "zh"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 19,
+   "line_to": 23,
+   "char_start": 875,
+   "char_end": 1125,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.4152,
+    "x1": 0.7388,
+    "y1": 0.4793
+   },
+   "size": 9.0,
+   "source": "老 太太 疑 惑 地 看看 男 孩 ， 再 看看 手 中 的 “ 苹 果 ” ， 然 后 微 笑 着 说 ： “ 孩子 ， 很 感 谢 你 的 好 意 ， 但 这 是 一个 番 茄 。 ”” A very kind boy found an old lady picking apples in a pile at the supermarket. Seeing that she could not find a satisfactory apple, he approached to help.",
+   "target": "老太太疑惑地看看男孩，再看看手中的“苹果”，然后微笑着说：“孩子，很感谢你的好意，但这是一个番茄。\n”一个非常善良的男孩发现一位老太太在超市的一堆苹果里挑苹果。\n看到她找不到满意的苹果，他便上前帮忙。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "老 太太 疑 惑 地 看看 男 孩 ， 再 看看 手 中 的 “ 苹 果 ” ， 然 后 微 笑 着 说 ： “ 孩子 ， 很 感 谢 你 的 好 意 ， 但 这 是 一个 番 茄 。",
+     "target": "老太太疑惑地看看男孩，再看看手中的“苹果”，然后微笑着说：“孩子，很感谢你的好意，但这是一个番茄。",
+     "from": 0,
+     "to": 92,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.4152,
+       "x1": 0.7388,
+       "y1": 0.429
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4278,
+       "x1": 0.6582,
+       "y1": 0.4416
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "”” A very kind boy found an old lady picking apples in a pile at the supermarket.",
+     "target": "”一个非常善良的男孩发现一位老太太在超市的一堆苹果里挑苹果。",
+     "from": 93,
+     "to": 174,
+     "line_from": 20,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.6656,
+       "y0": 0.4278,
+       "x1": 0.6805,
+       "y1": 0.4416
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4428,
+       "x1": 0.7388,
+       "y1": 0.4541
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.4554,
+       "x1": 0.4213,
+       "y1": 0.4667
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Seeing that she could not find a satisfactory apple, he approached to help.",
+     "target": "看到她找不到满意的苹果，他便上前帮忙。",
+     "from": 175,
+     "to": 250,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.427,
+       "y0": 0.4554,
+       "x1": 0.7388,
+       "y1": 0.4667
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.468,
+       "x1": 0.4685,
+       "y1": 0.4793
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 24,
+   "line_to": 28,
+   "char_start": 1126,
+   "char_end": 1442,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.4931,
+    "x1": 0.7392,
+    "y1": 0.5674
+   },
+   "size": 9.0,
+   "source": "The boy said, “Granny, I’ve checked all the apples in this box before, and there isn’t a good one. But I know I saved an excellent apple on the counter for you. Let me get it for you.” The old lady nodded gratefully, and the boy eagerly ran to get the apple. He joyfully handed a huge, vibrant apple to the old lady.",
+   "target": "男孩说：“奶奶，这箱苹果我之前都检查过了，没有好的。\n但我知道我在柜台上给您留了一个特别好的苹果。\n我去给您拿。\n”老太太感激地点了点头，男孩急切地跑去拿苹果。\n他高兴地把一个又大又鲜艳的苹果递给老太太。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The boy said, “Granny, I’ve checked all the apples in this box before, and there isn’t a good one.",
+     "target": "男孩说：“奶奶，这箱苹果我之前都检查过了，没有好的。",
+     "from": 0,
+     "to": 98,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.4931,
+       "x1": 0.7392,
+       "y1": 0.5045
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5057,
+       "x1": 0.5547,
+       "y1": 0.517
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "But I know I saved an excellent apple on the counter for you.",
+     "target": "但我知道我在柜台上给您留了一个特别好的苹果。",
+     "from": 99,
+     "to": 160,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.5605,
+       "y0": 0.5057,
+       "x1": 0.7389,
+       "y1": 0.517
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5183,
+       "x1": 0.5195,
+       "y1": 0.5296
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Let me get it for you.",
+     "target": "我去给您拿。",
+     "from": 161,
+     "to": 183,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.5253,
+       "y0": 0.5183,
+       "x1": 0.6514,
+       "y1": 0.5296
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "” The old lady nodded gratefully, and the boy eagerly ran to get the apple.",
+     "target": "”老太太感激地点了点头，男孩急切地跑去拿苹果。",
+     "from": 183,
+     "to": 258,
+     "line_from": 26,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.6514,
+       "y0": 0.5183,
+       "x1": 0.6571,
+       "y1": 0.5296
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5434,
+       "x1": 0.7388,
+       "y1": 0.5548
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.556,
+       "x1": 0.388,
+       "y1": 0.5674
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "He joyfully handed a huge, vibrant apple to the old lady.",
+     "target": "他高兴地把一个又大又鲜艳的苹果递给老太太。",
+     "from": 259,
+     "to": 316,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.3938,
+       "y0": 0.556,
+       "x1": 0.7234,
+       "y1": 0.5674
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 29,
+   "line_to": 31,
+   "char_start": 1443,
+   "char_end": 1599,
+   "rect": {
+    "x0": 0.3533,
+    "y0": 0.5812,
+    "x1": 0.7407,
+    "y1": 0.6177
+   },
+   "size": 9.0,
+   "source": "Confused, the old lady looked at the boy, then at the ”apple” in her hand, and smiled. She said, “Child, thank you for your kindness, but this is a tomato.”",
+   "target": "老太太疑惑地看看男孩，再看看手中的“苹果”，笑了。\n她说：“孩子，谢谢你的好意，但这是一个番茄。\n”",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Confused, the old lady looked at the boy, then at the ”apple” in her hand, and smiled.",
+     "target": "老太太疑惑地看看男孩，再看看手中的“苹果”，笑了。",
+     "from": 0,
+     "to": 86,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.3533,
+       "y0": 0.5812,
+       "x1": 0.7391,
+       "y1": 0.5925
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.5938,
+       "x1": 0.4562,
+       "y1": 0.6051
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "She said, “Child, thank you for your kindness, but this is a tomato.",
+     "target": "她说：“孩子，谢谢你的好意，但这是一个番茄。",
+     "from": 87,
+     "to": 155,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.4623,
+       "y0": 0.5938,
+       "x1": 0.7407,
+       "y1": 0.6051
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.6063,
+       "x1": 0.4682,
+       "y1": 0.6177
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "”",
+     "target": "”",
+     "from": 155,
+     "to": 156,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.4682,
+       "y0": 0.6063,
+       "x1": 0.4737,
+       "y1": 0.6177
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "heading",
+   "col": -1,
+   "order": 8,
+   "line_from": 32,
+   "line_to": 32,
+   "char_start": 1600,
+   "char_end": 1611,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.6401,
+    "x1": 0.3012,
+    "y1": 0.6552
+   },
+   "size": 12.0,
+   "source": "Mathematics",
+   "target": "数学",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Mathematics",
+     "target": "数学",
+     "from": 0,
+     "to": 11,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.6401,
+       "x1": 0.3012,
+       "y1": 0.6552
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 33,
+   "line_to": 38,
+   "char_start": 1612,
+   "char_end": 1861,
+   "rect": {
+    "x0": 0.1922,
+    "y0": 0.6595,
+    "x1": 0.8073,
+    "y1": 0.7576
+   },
+   "size": 12.0,
+   "source": "一个 正 方 形 ， 被 分 成 5 个 相 等 的 长 方 形 ， 每 个 长 方 形 的 周 长 是 60 厘 米 ， 正 方 形 的 周 长 是 多 少 厘 米 A square is divided into five equal rectangles, each with a perimeter of 60 centimeters. What is the perimeter of the square in centimeters? Responses Model Response",
+   "target": "一个正方形被分成5个相等的长方形，每个长方形的周长是60厘米，正方形的周长是多少厘米 A square is divided into five equal rectangles, each with a perimeter of 60 centimeters.\n正方形的周长是多少厘米？\n回答 模型回答",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "一个 正 方 形 ， 被 分 成 5 个 相 等 的 长 方 形 ， 每 个 长 方 形 的 周 长 是 60 厘 米 ， 正 方 形 的 周 长 是 多 少 厘 米 A square is divided into five equal rectangles, each with a perimeter of 60 centimeters.",
+     "target": "一个正方形被分成5个相等的长方形，每个长方形的周长是60厘米，正方形的周长是多少厘米 A square is divided into five equal rectangles, each with a perimeter of 60 centimeters.",
+     "from": 0,
+     "to": 172,
+     "line_from": 33,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.6595,
+       "x1": 0.8008,
+       "y1": 0.6732
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.6745,
+       "x1": 0.7335,
+       "y1": 0.6858
+      },
+      {
+       "x0": 0.1951,
+       "y0": 0.7463,
+       "x1": 0.2349,
+       "y1": 0.7576
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7463,
+       "x1": 0.4119,
+       "y1": 0.7576
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "What is the perimeter of the square in centimeters?",
+     "target": "正方形的周长是多少厘米？",
+     "from": 173,
+     "to": 224,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.7396,
+       "y0": 0.6745,
+       "x1": 0.8073,
+       "y1": 0.6858
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6871,
+       "x1": 0.421,
+       "y1": 0.6984
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Responses Model Response",
+     "target": "回答 模型回答",
+     "from": 225,
+     "to": 249,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.7065,
+       "x1": 0.2785,
+       "y1": 0.7216
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 39,
+   "line_to": 39,
+   "char_start": 1862,
+   "char_end": 1865,
+   "rect": {
+    "x0": 0.7636,
+    "y0": 0.7463,
+    "x1": 0.7848,
+    "y1": 0.7576
+   },
+   "size": 9.0,
+   "source": "Elo",
+   "target": "埃洛",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 40,
+   "line_to": 52,
+   "char_start": 1866,
+   "char_end": 2470,
+   "rect": {
+    "x0": 0.1951,
+    "y0": 0.7573,
+    "x1": 0.7389,
+    "y1": 0.8985
+   },
+   "size": 9.0,
+   "source": "Qwen-7B-Chat (SFT) 设 正 方 形 的 边 长 为 x ， 那 么 每 个 长 方 形 的 边 长 就 是 x/ 5 。 根 据 题 意 ， 我 们 知 道 每 个 长 方 形 的 周 长 是 60 厘 米 ， 所 以 有 ： 2( x/ 5) + 2( x/ 5) + 2( x/ 5) + 2( x/ 5) = 60 化 简 得 ： x = 60 / (2 + 2 + 2 + 2) = 15 所 以 正 方 形 的 周 长 是 4 x = 4 ∗ 15 = 60 厘 米 If the side length of a square is x , then the side length of each rectangle is x/ 5 . According to the question, we know that the perimeter of each rectangle is 60 centimeters, so we have: 2( x/ 5) + 2( x/ 5) + 2( x/ 5) + 2( x/ 5) = 60 Simplifying, we get: x = 60 / (2 + 2 + 2 + 2) = 15 So the perimeter of the square is 4 x = 4 ∗ 15 = 60 centimeters.",
+   "target": "QWEN-7B-Chat（监督微调）设正方形的边长为x，那么每个长方形的边长就是x/5。\n根据题意，我们知道每个长方形的周长是60厘米，所以有：2(x/5) + 2(x/5) + 2(x/5) + 2(x/5) = 60 化简得：x = 60 / (2 + 2 + 2 + 2) = 15 所以正方形的周长是4x = 4 * 15 = 60厘米 If the side length of a square is x, then the side length of each rectangle is x/5.\n根据题意，我们知道每个长方形的周长是60厘米，所以有：2(x/5) + 2(x/5) + 2(x/5) + 2(x/5) = 60 化简得：x = 60 / (2 + 2 + 2 + 2) = 15 所以正方形的周长是4x = 4 * 15 = 60厘米。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen-7B-Chat (SFT) 设 正 方 形 的 边 长 为 x ， 那 么 每 个 长 方 形 的 边 长 就 是 x/ 5 。",
+     "target": "QWEN-7B-Chat（监督微调）设正方形的边长为x，那么每个长方形的边长就是x/5。",
+     "from": 0,
+     "to": 69,
+     "line_from": 40,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.1951,
+       "y0": 0.7597,
+       "x1": 0.3298,
+       "y1": 0.771
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7573,
+       "x1": 0.7388,
+       "y1": 0.7708
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7699,
+       "x1": 0.456,
+       "y1": 0.7834
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8618,
+       "x1": 0.615,
+       "y1": 0.8731
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8743,
+       "x1": 0.4888,
+       "y1": 0.8859
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "根 据 题 意 ， 我 们 知 道 每 个 长 方 形 的 周 长 是 60 厘 米 ， 所 以 有 ： 2( x/ 5) + 2( x/ 5) + 2( x/ 5) + 2( x/ 5) = 60 化 简 得 ： x = 60 / (2 + 2 + 2 + 2) = 15 所 以 正 方 形 的 周 长 是 4 x = 4 ∗ 15 = 60 厘 米 If the side length of a square is x , then the side length of each rectangle is x/ 5 .",
+     "target": "根据题意，我们知道每个长方形的周长是60厘米，所以有：2(x/5) + 2(x/5) + 2(x/5) + 2(x/5) = 60 化简得：x = 60 / (2 + 2 + 2 + 2) = 15 所以正方形的周长是4x = 4 * 15 = 60厘米 If the side length of a square is x, then the side length of each rectangle is x/5.",
+     "from": 70,
+     "to": 334,
+     "line_from": 43,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.4633,
+       "y0": 0.7699,
+       "x1": 0.7054,
+       "y1": 0.7834
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7847,
+       "x1": 0.615,
+       "y1": 0.796
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.7959,
+       "x1": 0.5953,
+       "y1": 0.8094
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8093,
+       "x1": 0.6226,
+       "y1": 0.8228
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.824,
+       "x1": 0.7389,
+       "y1": 0.8356
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8366,
+       "x1": 0.5858,
+       "y1": 0.8482
+      },
+      {
+       "x0": 0.495,
+       "y0": 0.8743,
+       "x1": 0.6613,
+       "y1": 0.8859
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8869,
+       "x1": 0.7295,
+       "y1": 0.8985
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "According to the question, we know that the perimeter of each rectangle is 60 centimeters, so we have: 2( x/ 5) + 2( x/ 5) + 2( x/ 5) + 2( x/ 5) = 60 Simplifying, we get: x = 60 / (2 + 2 + 2 + 2) = 15 So the perimeter of the square is 4 x = 4 ∗ 15 = 60 centimeters.",
+     "target": "根据题意，我们知道每个长方形的周长是60厘米，所以有：2(x/5) + 2(x/5) + 2(x/5) + 2(x/5) = 60 化简得：x = 60 / (2 + 2 + 2 + 2) = 15 所以正方形的周长是4x = 4 * 15 = 60厘米。",
+     "from": 335,
+     "to": 600,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.5919,
+       "y0": 0.8366,
+       "x1": 0.7388,
+       "y1": 0.8482
+      },
+      {
+       "x0": 0.3533,
+       "y0": 0.8492,
+       "x1": 0.6925,
+       "y1": 0.8608
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 12,
+  "translated": 11,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 3,
+  "skipped_zh": 2,
+  "sentences": 29,
+  "sentences_translated": 29,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

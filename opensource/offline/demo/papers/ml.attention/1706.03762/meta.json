@@ -1,0 +1,133 @@
+{
+ "id": "1706.03762",
+ "type": "paper",
+ "title": "Attention Is All You Need",
+ "authors": [
+  "Ashish Vaswani",
+  "Noam Shazeer",
+  "Niki Parmar",
+  "Jakob Uszkoreit",
+  "Llion Jones",
+  "Aidan N. Gomez",
+  "Lukasz Kaiser",
+  "Illia Polosukhin"
+ ],
+ "authors_source": "arxiv",
+ "year": "2017",
+ "venue": "arXiv",
+ "doi": "10.1007/978-3-031-84300-6_13",
+ "arxiv": "1706.03762",
+ "url": "https://arxiv.org/abs/1706.03762",
+ "pdf": "paper.pdf",
+ "bibkey": "1706.03762",
+ "domain": "ml.attention",
+ "tags": [],
+ "status": "unread",
+ "taxonomy": {
+  "requested": "auto",
+  "status": "classified",
+  "confidence": 0.639,
+  "reason": "关键词/类目加权打分",
+  "resolved": "ml.attention",
+  "final_status": "classified"
+ },
+ "rating": 0,
+ "code_url": null,
+ "related": [],
+ "added": "2026-11-23",
+ "source": "import-ui",
+ "pages": "297–314",
+ "publisher": "Springer Nature Switzerland",
+ "provenance": {
+  "venue": {
+   "source": "crossref",
+   "at": "2026-11-23T16:06:06",
+   "matched_by": "title"
+  },
+  "pages": {
+   "source": "crossref",
+   "at": "2026-11-23T16:06:06",
+   "matched_by": "title"
+  },
+  "publisher": {
+   "source": "crossref",
+   "at": "2026-11-23T16:06:06",
+   "matched_by": "title"
+  },
+  "doi": {
+   "source": "crossref",
+   "at": "2026-11-23T16:06:06",
+   "matched_by": "title"
+  }
+ },
+ "meta_missing": [
+  "volume"
+ ],
+ "meta_incomplete": false,
+ "taxonomy_missing": false,
+ "ingest_warnings": [],
+ "bib_before": {
+  "title": "Attention Is All You Need",
+  "authors": [
+   "Ashish Vaswani",
+   "Noam Shazeer",
+   "Niki Parmar",
+   "Jakob Uszkoreit",
+   "Llion Jones",
+   "Aidan N. Gomez",
+   "Lukasz Kaiser",
+   "Illia Polosukhin"
+  ],
+  "year": "2017",
+  "venue": "From Human Attention to Computational Attention",
+  "doi": "10.1007/978-3-031-84300-6_13"
+ },
+ "bib": {
+  "status": "verified",
+  "action": "overwrite",
+  "source": "arxiv",
+  "matched_by": "arxiv-id",
+  "sim": 1.0,
+  "reason": "",
+  "evidence": {
+   "title_sim": 1.0,
+   "author": {
+    "local_n": 8,
+    "remote_n": 8,
+    "first_ok": true,
+    "last_ok": true,
+    "cover": 1.0,
+    "order_ok": true
+   },
+   "remote_doi": "",
+   "remote_source": "arxiv",
+   "local_doi": "10.1007/978-3-031-84300-6_13",
+   "fetched_at": "2026-11-25T17:57:35",
+   "local_title_unusable": false,
+   "attempt": "arxiv:id",
+   "err": ""
+  },
+  "tried": [
+   "crossref:doi",
+   "arxiv:id",
+   "crossref:title",
+   "arxiv:title"
+  ],
+  "at": "2026-11-25T17:57:35"
+ },
+ "tax": {
+  "discipline": "computer_science",
+  "field": "machine_learning",
+  "topic": "ml.attention",
+  "topics": [
+   "ml.attention"
+  ],
+  "status": "classified",
+  "confidence": 1.0,
+  "source": "manual",
+  "reason": "用户手动指定",
+  "updated": "2026-11-26T01:19:51"
+ },
+ "doc_type": "paper",
+ "meta_status": "confirmed"
+}

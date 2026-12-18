@@ -1,0 +1,850 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 4,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.979,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.979,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "title",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 15,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1027,
+    "x1": 0.2719,
+    "y1": 0.1181
+   },
+   "size": 13.0,
+   "source": "1. Introduction",
+   "target": "1. 引言",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "1. Introduction",
+     "target": "1. 引言",
+     "from": 0,
+     "to": 15,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1027,
+       "x1": 0.2719,
+       "y1": 0.1181
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 9,
+   "char_start": 16,
+   "char_end": 838,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.1348,
+    "x1": 0.884,
+    "y1": 0.2765
+   },
+   "size": 10.9,
+   "source": "In recent years, Large Language Models (LLMs) have been undergoing rapid iteration and evolution (Anthropic, 2024; Google, 2024; OpenAI, 2024a), progressively diminishing the gap towards Artificial General Intelligence (AGI). Beyond closed-source models, open-source models, including DeepSeek series (DeepSeek-AI, 2024a,b,c; Guo et al., 2024), LLaMA series (AI@Meta, 2024a,b; Touvron et al., 2023a,b), Qwen series (Qwen, 2023, 2024a,b), and Mistral series (Jiang et al., 2023; Mistral, 2024), are also making significant strides, endeavoring to close the gap with their closed-source counterparts. To further push the boundaries of open-source model capabilities, we scale up our models and introduce DeepSeek-V3, a large Mixture-of-Experts (MoE) model with 671B parameters, of which 37B are activated for each token.",
+   "target": "近年来，大语言模型（LLMs）经历了快速的迭代与演进（Anthropic, 2024; Google, 2024; OpenAI, 2024a），逐步缩小了与通用人工智能（AGI）之间的差距。\n除闭源模型外，开源模型也在取得显著进展，努力缩小与闭源模型的差距，包括DeepSeek系列（DeepSeek-AI, 2024a,b,c; Guo et al., 2024）、LLaMA系列（AI@Meta, 2024a,b; Touvron et al., 2023a,b）、Qwen系列（Qwen, 2023, 2024a,b）和Mistral系列（Jiang et al., 2023; Mistral, 2024）。\n为进一步拓展开源模型能力的边界，我们扩大了模型规模，推出DeepSeek-V3——一个拥有671B参数的大型混合专家（MoE）模型，其中每个token激活37B参数。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In recent years, Large Language Models (LLMs) have been undergoing rapid iteration and evolution (Anthropic, 2024; Google, 2024; OpenAI, 2024a), progressively diminishing the gap towards Artificial General Intelligence (AGI).",
+     "target": "近年来，大语言模型（LLMs）经历了快速的迭代与演进（Anthropic, 2024; Google, 2024; OpenAI, 2024a），逐步缩小了与通用人工智能（AGI）之间的差距。",
+     "from": 0,
+     "to": 225,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1348,
+       "x1": 0.881,
+       "y1": 0.1477
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1509,
+       "x1": 0.884,
+       "y1": 0.1638
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.167,
+       "x1": 0.4802,
+       "y1": 0.1799
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Beyond closed-source models, open-source models, including DeepSeek series (DeepSeek-AI, 2024a,b,c; Guo et al., 2024), LLaMA series (AI@Meta, 2024a,b; Touvron et al., 2023a,b), Qwen series (Qwen, 2023, 2024a,b), and Mistral series (Jiang et al., 2023; Mistral, 2024), are also making significant strides, endeavoring to close the gap with their closed-source counterparts.",
+     "target": "除闭源模型外，开源模型也在取得显著进展，努力缩小与闭源模型的差距，包括DeepSeek系列（DeepSeek-AI, 2024a,b,c; Guo et al., 2024）、LLaMA系列（AI@Meta, 2024a,b; Touvron et al., 2023a,b）、Qwen系列（Qwen, 2023, 2024a,b）和Mistral系列（Jiang et al., 2023; Mistral, 2024）。",
+     "from": 226,
+     "to": 598,
+     "line_from": 3,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.4884,
+       "y0": 0.167,
+       "x1": 0.8832,
+       "y1": 0.1799
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1831,
+       "x1": 0.8833,
+       "y1": 0.196
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1992,
+       "x1": 0.881,
+       "y1": 0.2121
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2153,
+       "x1": 0.881,
+       "y1": 0.2282
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2313,
+       "x1": 0.3964,
+       "y1": 0.2443
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "To further push the boundaries of open-source model capabilities, we scale up our models and introduce DeepSeek-V3, a large Mixture-of-Experts (MoE) model with 671B parameters, of which 37B are activated for each token.",
+     "target": "为进一步拓展开源模型能力的边界，我们扩大了模型规模，推出DeepSeek-V3——一个拥有671B参数的大型混合专家（MoE）模型，其中每个token激活37B参数。",
+     "from": 599,
+     "to": 818,
+     "line_from": 7,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.4048,
+       "y0": 0.2313,
+       "x1": 0.884,
+       "y1": 0.2443
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2474,
+       "x1": 0.8828,
+       "y1": 0.2604
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2635,
+       "x1": 0.6977,
+       "y1": 0.2765
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 10,
+   "line_to": 20,
+   "char_start": 839,
+   "char_end": 1854,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.2877,
+    "x1": 0.884,
+    "y1": 0.4616
+   },
+   "size": 10.9,
+   "source": "With a forward-looking perspective, we consistently strive for strong model performance and economical costs. Therefore, in terms of architecture, DeepSeek-V3 still adopts Multi-head Latent Attention (MLA) (DeepSeek-AI, 2024c) for efficient inference and DeepSeekMoE (Dai et al., 2024) for cost-effective training. These two architectures have been validated in DeepSeek- V2 (DeepSeek-AI, 2024c), demonstrating their capability to maintain robust model performance while achieving efficient training and inference. Beyond the basic architecture, we implement two additional strategies to further enhance the model capabilities. Firstly, DeepSeek-V3 pioneers an auxiliary-loss-free strategy (Wang et al., 2024a) for load balancing, with the aim of minimizing the adverse impact on model performance that arises from the effort to encourage load balancing. Secondly, DeepSeek-V3 employs a multi-token prediction training objective, which we have observed to enhance the overall performance on evaluation benchmarks.",
+   "target": "秉持前瞻性视角，我们始终致力于追求强劲的模型性能与经济高效的成本。\n因此，在架构方面，DeepSeek-V3仍采用多头潜在注意力（MLA）（DeepSeek-AI, 2024c）以实现高效推理，并采用DeepSeekMoE（Dai et al., 2024）以实现高性价比的训练。\n这两种架构已在DeepSeek-V2（DeepSeek-AI, 2024c）中得到验证，证明其能够在保持稳健模型性能的同时实现高效的训练与推理。\n在基础架构之外，我们还实施了两项额外策略以进一步增强模型能力。\n首先，DeepSeek-V3首创了一种无辅助损失策略（Wang et al., 2024a）用于负载均衡，旨在最小化因鼓励负载均衡而对模型性能产生的不利影响。\n其次，DeepSeek-V3采用了多token预测训练目标，我们观察到该目标能够提升模型在评估基准测试上的整体表现。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "With a forward-looking perspective, we consistently strive for strong model performance and economical costs.",
+     "target": "秉持前瞻性视角，我们始终致力于追求强劲的模型性能与经济高效的成本。",
+     "from": 0,
+     "to": 109,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.2877,
+       "x1": 0.881,
+       "y1": 0.3006
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3038,
+       "x1": 0.2892,
+       "y1": 0.3167
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Therefore, in terms of architecture, DeepSeek-V3 still adopts Multi-head Latent Attention (MLA) (DeepSeek-AI, 2024c) for efficient inference and DeepSeekMoE (Dai et al., 2024) for cost-effective training.",
+     "target": "因此，在架构方面，DeepSeek-V3仍采用多头潜在注意力（MLA）（DeepSeek-AI, 2024c）以实现高效推理，并采用DeepSeekMoE（Dai et al., 2024）以实现高性价比的训练。",
+     "from": 110,
+     "to": 314,
+     "line_from": 11,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.2973,
+       "y0": 0.3038,
+       "x1": 0.881,
+       "y1": 0.3167
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3199,
+       "x1": 0.881,
+       "y1": 0.3328
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.336,
+       "x1": 0.4435,
+       "y1": 0.3489
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "These two architectures have been validated in DeepSeek- V2 (DeepSeek-AI, 2024c), demonstrating their capability to maintain robust model performance while achieving efficient training and inference.",
+     "target": "这两种架构已在DeepSeek-V2（DeepSeek-AI, 2024c）中得到验证，证明其能够在保持稳健模型性能的同时实现高效的训练与推理。",
+     "from": 315,
+     "to": 514,
+     "line_from": 13,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.4513,
+       "y0": 0.336,
+       "x1": 0.884,
+       "y1": 0.3489
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.352,
+       "x1": 0.881,
+       "y1": 0.365
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.3681,
+       "x1": 0.5202,
+       "y1": 0.3811
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Beyond the basic architecture, we implement two additional strategies to further enhance the model capabilities.",
+     "target": "在基础架构之外，我们还实施了两项额外策略以进一步增强模型能力。",
+     "from": 515,
+     "to": 627,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.5284,
+       "y0": 0.3681,
+       "x1": 0.881,
+       "y1": 0.3811
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3842,
+       "x1": 0.6784,
+       "y1": 0.3972
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Firstly, DeepSeek-V3 pioneers an auxiliary-loss-free strategy (Wang et al., 2024a) for load balancing, with the aim of minimizing the adverse impact on model performance that arises from the effort to encourage load balancing.",
+     "target": "首先，DeepSeek-V3首创了一种无辅助损失策略（Wang et al., 2024a）用于负载均衡，旨在最小化因鼓励负载均衡而对模型性能产生的不利影响。",
+     "from": 628,
+     "to": 854,
+     "line_from": 16,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.6866,
+       "y0": 0.3842,
+       "x1": 0.884,
+       "y1": 0.3972
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4003,
+       "x1": 0.881,
+       "y1": 0.4133
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4164,
+       "x1": 0.881,
+       "y1": 0.4294
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4325,
+       "x1": 0.2464,
+       "y1": 0.4455
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Secondly, DeepSeek-V3 employs a multi-token prediction training objective, which we have observed to enhance the overall performance on evaluation benchmarks.",
+     "target": "其次，DeepSeek-V3采用了多token预测训练目标，我们观察到该目标能够提升模型在评估基准测试上的整体表现。",
+     "from": 855,
+     "to": 1013,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.2549,
+       "y0": 0.4325,
+       "x1": 0.8832,
+       "y1": 0.4455
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.4486,
+       "x1": 0.8338,
+       "y1": 0.4616
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 21,
+   "line_to": 37,
+   "char_start": 1855,
+   "char_end": 3415,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.4728,
+    "x1": 0.8842,
+    "y1": 0.7432
+   },
+   "size": 10.9,
+   "source": "In order to achieve efficient training, we support the FP8 mixed precision training and implement comprehensive optimizations for the training framework. Low-precision training has emerged as a promising solution for efficient training (Dettmers et al., 2022; Kalamkar et al., 2019; Narang et al., 2017; Peng et al., 2023b), its evolution being closely tied to advancements in hardware capabilities (Luo et al., 2024; Micikevicius et al., 2022; Rouhani et al., 2023a). In this work, we introduce an FP8 mixed precision training framework and, for the first time, validate its effectiveness on an extremely large-scale model. Through the support for FP8 computation and storage, we achieve both accelerated training and reduced GPU memory usage. As for the training framework, we design the DualPipe algorithm for efficient pipeline parallelism, which has fewer pipeline bubbles and hides most of the communication during training through computation-communication overlap. This overlap ensures that, as the model further scales up, as long as we maintain a constant computation-to-communication ratio, we can still employ fine-grained experts across nodes while achieving a near-zero all-to-all communication overhead. In addition, we also develop efficient cross-node all-to-all communication kernels to fully utilize InfiniBand (IB) and NVLink bandwidths. Furthermore, we meticulously optimize the memory footprint, making it possible to train DeepSeek-V3 without using costly tensor parallelism. Combining these efforts, we achieve high training efficiency.",
+   "target": "为实现高效训练，我们支持FP8混合精度训练，并对训练框架实施了全面的优化。\n低精度训练已成为实现高效训练的一种有前景的方案（Dettmers et al., 2022; Kalamkar et al., 2019; Narang et al., 2017; Peng et al., 2023b），其演进与硬件能力的进步密切相关（Luo et al., 2024; Micikevicius et al., 2022; Rouhani et al., 2023a）。\n在本工作中，我们提出了一个FP8混合精度训练框架，并首次在极大规模模型上验证了其有效性。\n通过对FP8计算和存储的支持，我们同时实现了训练加速和GPU内存占用的降低。\n在训练框架方面，我们设计了DualPipe算法以实现高效的流水线并行，该算法具有更少的流水线气泡，并通过计算通信重叠隐藏了训练过程中的大部分通信。\n这种重叠确保了随着模型进一步扩展，只要保持恒定的计算通信比，我们仍可跨节点使用细粒度专家，同时实现接近零的全对全通信开销。\n此外，我们还开发了高效的跨节点全对全通信内核，以充分利用 InfiniBand（IB）和 NVLink 带宽。\n此外，我们精心优化了内存占用，使得在不使用昂贵的张量并行的情况下也能训练 DeepSeek-V3。\n综合这些努力，我们实现了较高的训练效率。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In order to achieve efficient training, we support the FP8 mixed precision training and implement comprehensive optimizations for the training framework.",
+     "target": "为实现高效训练，我们支持FP8混合精度训练，并对训练框架实施了全面的优化。",
+     "from": 0,
+     "to": 153,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.4728,
+       "x1": 0.881,
+       "y1": 0.4857
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4888,
+       "x1": 0.6818,
+       "y1": 0.5018
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Low-precision training has emerged as a promising solution for efficient training (Dettmers et al., 2022; Kalamkar et al., 2019; Narang et al., 2017; Peng et al., 2023b), its evolution being closely tied to advancements in hardware capabilities (Luo et al., 2024; Micikevicius et al., 2022; Rouhani et al., 2023a).",
+     "target": "低精度训练已成为实现高效训练的一种有前景的方案（Dettmers et al., 2022; Kalamkar et al., 2019; Narang et al., 2017; Peng et al., 2023b），其演进与硬件能力的进步密切相关（Luo et al., 2024; Micikevicius et al., 2022; Rouhani et al., 2023a）。",
+     "from": 154,
+     "to": 468,
+     "line_from": 22,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.6905,
+       "y0": 0.4888,
+       "x1": 0.881,
+       "y1": 0.5018
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5049,
+       "x1": 0.8832,
+       "y1": 0.5179
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.521,
+       "x1": 0.8809,
+       "y1": 0.534
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5371,
+       "x1": 0.8194,
+       "y1": 0.5501
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In this work, we introduce an FP8 mixed precision training framework and, for the first time, validate its effectiveness on an extremely large-scale model.",
+     "target": "在本工作中，我们提出了一个FP8混合精度训练框架，并首次在极大规模模型上验证了其有效性。",
+     "from": 469,
+     "to": 624,
+     "line_from": 25,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.8271,
+       "y0": 0.5371,
+       "x1": 0.881,
+       "y1": 0.5501
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.5532,
+       "x1": 0.881,
+       "y1": 0.5662
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5693,
+       "x1": 0.5497,
+       "y1": 0.5823
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Through the support for FP8 computation and storage, we achieve both accelerated training and reduced GPU memory usage.",
+     "target": "通过对FP8计算和存储的支持，我们同时实现了训练加速和GPU内存占用的降低。",
+     "from": 625,
+     "to": 744,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.558,
+       "y0": 0.5693,
+       "x1": 0.881,
+       "y1": 0.5823
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5854,
+       "x1": 0.8193,
+       "y1": 0.5984
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "As for the training framework, we design the DualPipe algorithm for efficient pipeline parallelism, which has fewer pipeline bubbles and hides most of the communication during training through computation-communication overlap.",
+     "target": "在训练框架方面，我们设计了DualPipe算法以实现高效的流水线并行，该算法具有更少的流水线气泡，并通过计算通信重叠隐藏了训练过程中的大部分通信。",
+     "from": 745,
+     "to": 972,
+     "line_from": 28,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.8281,
+       "y0": 0.5854,
+       "x1": 0.8813,
+       "y1": 0.5984
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6015,
+       "x1": 0.8832,
+       "y1": 0.6145
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.6176,
+       "x1": 0.881,
+       "y1": 0.6306
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6337,
+       "x1": 0.3984,
+       "y1": 0.6466
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "This overlap ensures that, as the model further scales up, as long as we maintain a constant computation-to-communication ratio, we can still employ fine-grained experts across nodes while achieving a near-zero all-to-all communication overhead.",
+     "target": "这种重叠确保了随着模型进一步扩展，只要保持恒定的计算通信比，我们仍可跨节点使用细粒度专家，同时实现接近零的全对全通信开销。",
+     "from": 973,
+     "to": 1218,
+     "line_from": 31,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.4066,
+       "y0": 0.6337,
+       "x1": 0.8832,
+       "y1": 0.6466
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6498,
+       "x1": 0.8817,
+       "y1": 0.6627
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6659,
+       "x1": 0.8842,
+       "y1": 0.6788
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "In addition, we also develop efficient cross-node all-to-all communication kernels to fully utilize InfiniBand (IB) and NVLink bandwidths.",
+     "target": "此外，我们还开发了高效的跨节点全对全通信内核，以充分利用 InfiniBand（IB）和 NVLink 带宽。",
+     "from": 1219,
+     "to": 1357,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.682,
+       "x1": 0.8809,
+       "y1": 0.6949
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6981,
+       "x1": 0.4521,
+       "y1": 0.711
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Furthermore, we meticulously optimize the memory footprint, making it possible to train DeepSeek-V3 without using costly tensor parallelism.",
+     "target": "此外，我们精心优化了内存占用，使得在不使用昂贵的张量并行的情况下也能训练 DeepSeek-V3。",
+     "from": 1358,
+     "to": 1498,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4609,
+       "y0": 0.6981,
+       "x1": 0.8817,
+       "y1": 0.711
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7142,
+       "x1": 0.8842,
+       "y1": 0.7271
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "Combining these efforts, we achieve high training efficiency.",
+     "target": "综合这些努力，我们实现了较高的训练效率。",
+     "from": 1499,
+     "to": 1560,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7303,
+       "x1": 0.6069,
+       "y1": 0.7432
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 38,
+   "line_to": 46,
+   "char_start": 3416,
+   "char_end": 4246,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.7544,
+    "x1": 0.884,
+    "y1": 0.8961
+   },
+   "size": 10.9,
+   "source": "During pre-training, we train DeepSeek-V3 on 14.8T high-quality and diverse tokens. The pre-training process is remarkably stable. Throughout the entire training process, we did not encounter any irrecoverable loss spikes or have to roll back. Next, we conduct a two-stage context length extension for DeepSeek-V3. In the first stage, the maximum context length is extended to 32K, and in the second stage, it is further extended to 128K. Following this, we conduct post-training, including Supervised Fine-Tuning (SFT) and Reinforcement Learning (RL) on the base model of DeepSeek-V3, to align it with human preferences and further unlock its potential. During the post-training stage, we distill the reasoning capability from the DeepSeek- R1 series of models, and meanwhile carefully maintain the balance between model accuracy",
+   "target": "在预训练阶段，我们在 14.8T 高质量且多样化的 token 上训练 DeepSeek-V3。\n预训练过程非常稳定。\n在整个训练过程中，我们没有遇到任何不可恢复的损失尖峰，也无需回滚。\n接下来，我们对 DeepSeek-V3 进行两阶段的上下文长度扩展。\n在第一阶段，最大上下文长度扩展到 32K，在第二阶段进一步扩展到 128K。\n随后，我们进行后训练，包括对 DeepSeek-V3 基础模型进行监督微调（SFT）和强化学习（RL），使其与人类偏好对齐并进一步释放其潜力。\n在后训练阶段，我们从 DeepSeek-R1 系列模型中蒸馏推理能力，同时谨慎保持模型准确率之间的平衡",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "During pre-training, we train DeepSeek-V3 on 14.8T high-quality and diverse tokens.",
+     "target": "在预训练阶段，我们在 14.8T 高质量且多样化的 token 上训练 DeepSeek-V3。",
+     "from": 0,
+     "to": 83,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.7544,
+       "x1": 0.8473,
+       "y1": 0.7674
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The pre-training process is remarkably stable.",
+     "target": "预训练过程非常稳定。",
+     "from": 84,
+     "to": 130,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.8557,
+       "y0": 0.7544,
+       "x1": 0.881,
+       "y1": 0.7674
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.7705,
+       "x1": 0.4629,
+       "y1": 0.7834
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Throughout the entire training process, we did not encounter any irrecoverable loss spikes or have to roll back.",
+     "target": "在整个训练过程中，我们没有遇到任何不可恢复的损失尖峰，也无需回滚。",
+     "from": 131,
+     "to": 243,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.4711,
+       "y0": 0.7705,
+       "x1": 0.881,
+       "y1": 0.7834
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7866,
+       "x1": 0.6355,
+       "y1": 0.7995
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Next, we conduct a two-stage context length extension for DeepSeek-V3.",
+     "target": "接下来，我们对 DeepSeek-V3 进行两阶段的上下文长度扩展。",
+     "from": 244,
+     "to": 314,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.6439,
+       "y0": 0.7866,
+       "x1": 0.881,
+       "y1": 0.7995
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8027,
+       "x1": 0.4623,
+       "y1": 0.8156
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "In the first stage, the maximum context length is extended to 32K, and in the second stage, it is further extended to 128K.",
+     "target": "在第一阶段，最大上下文长度扩展到 32K，在第二阶段进一步扩展到 128K。",
+     "from": 315,
+     "to": 438,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.4707,
+       "y0": 0.8027,
+       "x1": 0.881,
+       "y1": 0.8156
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8188,
+       "x1": 0.7236,
+       "y1": 0.8317
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Following this, we conduct post-training, including Supervised Fine-Tuning (SFT) and Reinforcement Learning (RL) on the base model of DeepSeek-V3, to align it with human preferences and further unlock its potential.",
+     "target": "随后，我们进行后训练，包括对 DeepSeek-V3 基础模型进行监督微调（SFT）和强化学习（RL），使其与人类偏好对齐并进一步释放其潜力。",
+     "from": 439,
+     "to": 654,
+     "line_from": 42,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.7319,
+       "y0": 0.8188,
+       "x1": 0.881,
+       "y1": 0.8317
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8349,
+       "x1": 0.8828,
+       "y1": 0.8478
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.851,
+       "x1": 0.881,
+       "y1": 0.8639
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.867,
+       "x1": 0.1974,
+       "y1": 0.88
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "During the post-training stage, we distill the reasoning capability from the DeepSeek- R1 series of models, and meanwhile carefully maintain the balance between model accuracy",
+     "target": "在后训练阶段，我们从 DeepSeek-R1 系列模型中蒸馏推理能力，同时谨慎保持模型准确率之间的平衡",
+     "from": 655,
+     "to": 830,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.2053,
+       "y0": 0.867,
+       "x1": 0.884,
+       "y1": 0.88
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8831,
+       "x1": 0.8817,
+       "y1": 0.8961
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 5,
+  "translated": 5,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 26,
+  "sentences_translated": 26,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

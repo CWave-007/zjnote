@@ -1,0 +1,697 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 16,
+ "target": "zh",
+ "regions_sig": "327ee8e37586e870",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1317,
+    "y0": 0.0857,
+    "x1": 0.8702,
+    "y1": 0.3706,
+    "reason": "vector",
+    "crop_meta": {
+     "mode": "asis",
+     "reason": "fig_rect",
+     "ink_keep": null,
+     "fig_rect_layout": null
+    }
+   },
+   "reason": "vector",
+   "crop_meta": {
+    "mode": "asis",
+    "reason": "fig_rect",
+    "ink_keep": null,
+    "fig_rect_layout": null
+   },
+   "texts": [
+    {
+     "source": "Input",
+     "target": "输入",
+     "box": [
+      0.022,
+      0.058,
+      0.075,
+      0.092
+     ],
+     "box_page": [
+      0.1499,
+      0.1095,
+      0.18,
+      0.1191
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "...",
+     "target": "...",
+     "box": [
+      0.22,
+      0.142,
+      0.245,
+      0.175
+     ],
+     "box_page": [
+      0.2942,
+      0.1262,
+      0.3126,
+      0.1356
+     ],
+     "snap": "vlm",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "N_C",
+     "target": "N_C",
+     "box": [
+      0.075,
+      0.275,
+      0.108,
+      0.308
+     ],
+     "box_page": [
+      0.177,
+      0.1668,
+      0.2041,
+      0.1825
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "box": [
+      0.028,
+      0.317,
+      0.04,
+      0.35
+     ],
+     "box_page": [
+      0.6497,
+      0.1089,
+      0.6811,
+      0.1353
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "...",
+     "target": "...",
+     "box": [
+      0.245,
+      0.325,
+      0.27,
+      0.358
+     ],
+     "box_page": [
+      0.3126,
+      0.1783,
+      0.3311,
+      0.1877
+     ],
+     "snap": "vlm",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "Weight",
+     "target": "权重",
+     "box": [
+      0.388,
+      0.058,
+      0.445,
+      0.092
+     ],
+     "box_page": [
+      0.42,
+      0.1095,
+      0.4619,
+      0.1191
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Scaling Factor",
+     "target": "缩放因子",
+     "box": [
+      0.4,
+      0.15,
+      0.47,
+      0.208
+     ],
+     "box_page": [
+      0.4272,
+      0.1341,
+      0.4618,
+      0.1505
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "merged_from": 2,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "...",
+     "target": "...",
+     "box": [
+      0.452,
+      0.225,
+      0.477,
+      0.258
+     ],
+     "box_page": [
+      0.4655,
+      0.1498,
+      0.484,
+      0.1592
+     ],
+     "snap": "vlm",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    },
+    {
+     "source": "N_C",
+     "target": "N_C",
+     "box": [
+      0.462,
+      0.3,
+      0.495,
+      0.333
+     ],
+     "box_page": [
+      0.4693,
+      0.1738,
+      0.4976,
+      0.1904
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "N_C",
+     "target": "N_C",
+     "box": [
+      0.418,
+      0.358,
+      0.452,
+      0.392
+     ],
+     "box_page": [
+      0.4402,
+      0.1937,
+      0.4694,
+      0.211
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "...",
+     "target": "...",
+     "box": [
+      0.462,
+      0.642,
+      0.487,
+      0.675
+     ],
+     "box_page": [
+      0.4729,
+      0.2686,
+      0.4913,
+      0.278
+     ],
+     "snap": "vlm",
+     "sentence": false,
+     "container": false,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable",
+     "box_empty": true,
+     "box_ink": 0.0
+    },
+    {
+     "source": "Tensor Core",
+     "target": "张量核心",
+     "box": [
+      0.048,
+      0.642,
+      0.128,
+      0.675
+     ],
+     "box_page": [
+      0.1614,
+      0.2681,
+      0.2206,
+      0.2781
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Output",
+     "target": "输出",
+     "box": [
+      0.048,
+      0.708,
+      0.105,
+      0.742
+     ],
+     "box_page": [
+      0.1529,
+      0.2896,
+      0.2023,
+      0.3028
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "CUDA Core",
+     "target": "CUDA核心",
+     "box": [
+      0.048,
+      0.8,
+      0.122,
+      0.833
+     ],
+     "box_page": [
+      0.1596,
+      0.3216,
+      0.2179,
+      0.3316
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "(a) Fine-grained quantization",
+     "target": "(a) 细粒度量化",
+     "box": [
+      0.185,
+      0.892,
+      0.418,
+      0.925
+     ],
+     "box_page": [
+      0.2684,
+      0.3459,
+      0.4416,
+      0.3555
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "WGEMMA 1",
+     "target": "WGEMMA 1",
+     "box": [
+      0.648,
+      0.133,
+      0.732,
+      0.167
+     ],
+     "box_page": [
+      0.6143,
+      0.1251,
+      0.6798,
+      0.1347
+     ],
+     "snap": "words",
+     "snap_ratio": 0.92,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "WGEMMA 4",
+     "target": "WGEMMA 4",
+     "box": [
+      0.848,
+      0.133,
+      0.932,
+      0.167
+     ],
+     "box_page": [
+      0.7586,
+      0.1252,
+      0.8241,
+      0.1348
+     ],
+     "snap": "words",
+     "snap_ratio": 0.92,
+     "merged_from": 1,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Tensor Core",
+     "target": "张量核心",
+     "box": [
+      0.648,
+      0.433,
+      0.728,
+      0.467
+     ],
+     "box_page": [
+      0.6112,
+      0.2166,
+      0.6686,
+      0.2241
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Low Prec Acc",
+     "target": "低精度累加",
+     "box": [
+      0.842,
+      0.383,
+      0.935,
+      0.417
+     ],
+     "box_page": [
+      0.7521,
+      0.2,
+      0.8203,
+      0.2107
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "GEMM Input",
+     "target": "GEMM输入",
+     "box": [
+      0.818,
+      0.433,
+      0.902,
+      0.467
+     ],
+     "box_page": [
+      0.7607,
+      0.2149,
+      0.8198,
+      0.2224
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term",
+     "box_tightened": true
+    },
+    {
+     "source": "Output",
+     "target": "输出",
+     "box": [
+      0.648,
+      0.55,
+      0.705,
+      0.583
+     ],
+     "box_page": [
+      0.6063,
+      0.249,
+      0.6469,
+      0.2585
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "N_C",
+     "target": "N_C",
+     "box": [
+      0.902,
+      0.567,
+      0.935,
+      0.6
+     ],
+     "box_page": [
+      0.7875,
+      0.2548,
+      0.8149,
+      0.2708
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Interval",
+     "target": "间隔",
+     "box": [
+      0.878,
+      0.608,
+      0.938,
+      0.642
+     ],
+     "box_page": [
+      0.7794,
+      0.2724,
+      0.8238,
+      0.282
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "CUDA Core",
+     "target": "CUDA核心",
+     "box": [
+      0.648,
+      0.758,
+      0.722,
+      0.792
+     ],
+     "box_page": [
+      0.6112,
+      0.3096,
+      0.6663,
+      0.3171
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Scaling Factor",
+     "target": "缩放因子",
+     "box": [
+      0.818,
+      0.708,
+      0.905,
+      0.742
+     ],
+     "box_page": [
+      0.7525,
+      0.2937,
+      0.8243,
+      0.3047
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "FP32 Register",
+     "target": "FP32寄存器",
+     "box": [
+      0.818,
+      0.758,
+      0.912,
+      0.792
+     ],
+     "box_page": [
+      0.7546,
+      0.3078,
+      0.8219,
+      0.3152
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "term"
+    },
+    {
+     "source": "(b) Increasing accumulation precision",
+     "target": "(b) 提高累加精度",
+     "box": [
+      0.655,
+      0.892,
+      0.952,
+      0.925
+     ],
+     "box_page": [
+      0.617,
+      0.3447,
+      0.8414,
+      0.3543
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.1317,
+    "y0": 0.0857,
+    "x1": 0.8702,
+    "y1": 0.3706
+   },
+   "crop_dpi": 200,
+   "crop_sha": "1509807e442d5734",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 56,
+    "texts": 27,
+    "snapped": 13,
+    "precise": 23,
+    "ocr": 11,
+    "pixels": 0,
+    "vlm": 9,
+    "ocr_boxes": 23,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "fit_sliced": 1,
+    "extra": 9,
+    "extra_added": 9,
+    "deduped": 7,
+    "line_merged": 3,
+    "dropped_fragments": 5,
+    "extra_translated": 16,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "symbol": 19,
+    "prose": 6,
+    "term": 2
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 27,
+  "translated": 27,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "garbage": 4,
+  "renderable": 22
+ },
+ "terms_sig": "689dda00ac84",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1317,
+    "y0": 0.0857,
+    "x1": 0.8702,
+    "y1": 0.3706
+   },
+   "binding_missing": false,
+   "texts_total": 27,
+   "texts_renderable": 22,
+   "reason": "vector",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 16,
+   "texts_translatable": 6,
+   "texts_kept_as_is": 11,
+   "texts_missing_zh": 0,
+   "texts_acronym": 0,
+   "texts_axis_title": 0
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

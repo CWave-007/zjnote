@@ -1,0 +1,1438 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 12,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.465,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.465,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "reference",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 185,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.0936,
+    "x1": 0.8235,
+    "y1": 0.12
+   },
+   "size": 10.0,
+   "source": "[25] Mitchell P Marcus, Mary Ann Marcinkiewicz, and Beatrice Santorini. Building a large annotated corpus of english: The penn treebank. Computational linguistics , 19(2):313–330, 1993.",
+   "target": "[25] Mitchell P Marcus、Mary Ann Marcinkiewicz 和 Beatrice Santorini。\n构建一个大型英语标注语料库：宾州树库。\n《计算语言学》，19(2):313–330，1993。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[25] Mitchell P Marcus, Mary Ann Marcinkiewicz, and Beatrice Santorini.",
+     "target": "[25] Mitchell P Marcus、Mary Ann Marcinkiewicz 和 Beatrice Santorini。",
+     "from": 0,
+     "to": 71,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.0936,
+       "x1": 0.6452,
+       "y1": 0.1062
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Building a large annotated corpus of english: The penn treebank.",
+     "target": "构建一个大型英语标注语料库：宾州树库。",
+     "from": 72,
+     "to": 136,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.6518,
+       "y0": 0.0936,
+       "x1": 0.8235,
+       "y1": 0.1062
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.1071,
+       "x1": 0.4574,
+       "y1": 0.12
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Computational linguistics , 19(2):313–330, 1993.",
+     "target": "《计算语言学》，19(2):313–330，1993。",
+     "from": 137,
+     "to": 185,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.4641,
+       "y0": 0.1071,
+       "x1": 0.7829,
+       "y1": 0.12
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "reference",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 4,
+   "char_start": 186,
+   "char_end": 400,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1371,
+    "x1": 0.8256,
+    "y1": 0.1772
+   },
+   "size": 10.0,
+   "source": "[26] David McClosky, Eugene Charniak, and Mark Johnson. Effective self-training for parsing. In Proceedings of the Human Language Technology Conference of the NAACL, Main Conference , pages 152–159. ACL, June 2006.",
+   "target": "[26] David McClosky、Eugene Charniak 和 Mark Johnson。\n面向句法分析的有效自训练方法。\n载于《NAACL 人类语言技术会议主会议论文集》，第 152–159 页。\nACL，2006 年 6 月。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[26] David McClosky, Eugene Charniak, and Mark Johnson.",
+     "target": "[26] David McClosky、Eugene Charniak 和 Mark Johnson。",
+     "from": 0,
+     "to": 55,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1371,
+       "x1": 0.5511,
+       "y1": 0.1496
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Effective self-training for parsing.",
+     "target": "面向句法分析的有效自训练方法。",
+     "from": 56,
+     "to": 92,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.5579,
+       "y0": 0.1371,
+       "x1": 0.8031,
+       "y1": 0.1496
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proceedings of the Human Language Technology Conference of the NAACL, Main Conference , pages 152–159.",
+     "target": "载于《NAACL 人类语言技术会议主会议论文集》，第 152–159 页。",
+     "from": 93,
+     "to": 198,
+     "line_from": 2,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.8099,
+       "y0": 0.1371,
+       "x1": 0.8235,
+       "y1": 0.1496
+      },
+      {
+       "x0": 0.2112,
+       "y0": 0.1505,
+       "x1": 0.8256,
+       "y1": 0.1634
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.1646,
+       "x1": 0.3129,
+       "y1": 0.1772
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "ACL, June 2006.",
+     "target": "ACL，2006 年 6 月。",
+     "from": 199,
+     "to": 214,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.3201,
+       "y0": 0.1646,
+       "x1": 0.4286,
+       "y1": 0.1772
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 5,
+   "line_to": 6,
+   "char_start": 401,
+   "char_end": 563,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1942,
+    "x1": 0.8235,
+    "y1": 0.2206
+   },
+   "size": 10.0,
+   "source": "[27] Ankur Parikh, Oscar Täckström, Dipanjan Das, and Jakob Uszkoreit. A decomposable attention model. In Empirical Methods in Natural Language Processing , 2016.",
+   "target": "[27] Ankur Parikh、Oscar Täckström、Dipanjan Das 和 Jakob Uszkoreit。\n一种可分解的注意力模型。\n载于《自然语言处理实证方法》，2016。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[27] Ankur Parikh, Oscar Täckström, Dipanjan Das, and Jakob Uszkoreit.",
+     "target": "[27] Ankur Parikh、Oscar Täckström、Dipanjan Das 和 Jakob Uszkoreit。",
+     "from": 0,
+     "to": 70,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1942,
+       "x1": 0.6532,
+       "y1": 0.2068
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "A decomposable attention model.",
+     "target": "一种可分解的注意力模型。",
+     "from": 71,
+     "to": 102,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.66,
+       "y0": 0.1942,
+       "x1": 0.8235,
+       "y1": 0.2068
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.2077,
+       "x1": 0.253,
+       "y1": 0.2206
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Empirical Methods in Natural Language Processing , 2016.",
+     "target": "载于《自然语言处理实证方法》，2016。",
+     "from": 103,
+     "to": 162,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.2599,
+       "y0": 0.2077,
+       "x1": 0.6658,
+       "y1": 0.2206
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "reference",
+   "col": -1,
+   "order": 3,
+   "line_from": 7,
+   "line_to": 8,
+   "char_start": 564,
+   "char_end": 713,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2377,
+    "x1": 0.8235,
+    "y1": 0.264
+   },
+   "size": 10.0,
+   "source": "[28] Romain Paulus, Caiming Xiong, and Richard Socher. A deep reinforced model for abstractive summarization. arXiv preprint arXiv:1705.04304 , 2017.",
+   "target": "[28] Romain Paulus、Caiming Xiong 和 Richard Socher。\n一种用于生成式摘要的深度强化模型。\narXiv 预印本 arXiv:1705.04304，2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[28] Romain Paulus, Caiming Xiong, and Richard Socher.",
+     "target": "[28] Romain Paulus、Caiming Xiong 和 Richard Socher。",
+     "from": 0,
+     "to": 54,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2377,
+       "x1": 0.5482,
+       "y1": 0.2503
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "A deep reinforced model for abstractive summarization.",
+     "target": "一种用于生成式摘要的深度强化模型。",
+     "from": 55,
+     "to": 109,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.5551,
+       "y0": 0.2377,
+       "x1": 0.8235,
+       "y1": 0.2503
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.2512,
+       "x1": 0.307,
+       "y1": 0.264
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1705.04304 , 2017.",
+     "target": "arXiv 预印本 arXiv:1705.04304，2017。",
+     "from": 110,
+     "to": 149,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.3138,
+       "y0": 0.2512,
+       "x1": 0.5792,
+       "y1": 0.264
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "reference",
+   "col": -1,
+   "order": 4,
+   "line_from": 9,
+   "line_to": 12,
+   "char_start": 714,
+   "char_end": 987,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2811,
+    "x1": 0.8256,
+    "y1": 0.335
+   },
+   "size": 10.0,
+   "source": "[29] Slav Petrov, Leon Barrett, Romain Thibaux, and Dan Klein. Learning accurate, compact, and interpretable tree annotation. In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the ACL, pages 433–440. ACL, July 2006.",
+   "target": "[29] Slav Petrov、Leon Barrett、Romain Thibaux 和 Dan Klein。\n学习准确、紧凑且可解释的树标注。\n载于《第 21 届国际计算语言学会议暨第 44 届 ACL 年会论文集》，第 433–440 页。\nACL，2006年7月。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[29] Slav Petrov, Leon Barrett, Romain Thibaux, and Dan Klein.",
+     "target": "[29] Slav Petrov、Leon Barrett、Romain Thibaux 和 Dan Klein。",
+     "from": 0,
+     "to": 62,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2811,
+       "x1": 0.6237,
+       "y1": 0.2937
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Learning accurate, compact, and interpretable tree annotation.",
+     "target": "学习准确、紧凑且可解释的树标注。",
+     "from": 63,
+     "to": 125,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.6309,
+       "y0": 0.2811,
+       "x1": 0.8256,
+       "y1": 0.2937
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.2946,
+       "x1": 0.4454,
+       "y1": 0.3075
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the ACL, pages 433–440.",
+     "target": "载于《第 21 届国际计算语言学会议暨第 44 届 ACL 年会论文集》，第 433–440 页。",
+     "from": 126,
+     "to": 257,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.4523,
+       "y0": 0.2946,
+       "x1": 0.8235,
+       "y1": 0.3075
+      },
+      {
+       "x0": 0.2112,
+       "y0": 0.3084,
+       "x1": 0.7528,
+       "y1": 0.3212
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "ACL, July 2006.",
+     "target": "ACL，2006年7月。",
+     "from": 258,
+     "to": 273,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.76,
+       "y0": 0.3084,
+       "x1": 0.8241,
+       "y1": 0.3212
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.3224,
+       "x1": 0.2484,
+       "y1": 0.335
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "reference",
+   "col": -1,
+   "order": 5,
+   "line_from": 13,
+   "line_to": 14,
+   "char_start": 988,
+   "char_end": 1113,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3518,
+    "x1": 0.8235,
+    "y1": 0.3784
+   },
+   "size": 10.0,
+   "source": "[30] Ofir Press and Lior Wolf. Using the output embedding to improve language models. arXiv preprint arXiv:1608.05859 , 2016.",
+   "target": "[30] Ofir Press 和 Lior Wolf。\n利用输出嵌入改进语言模型。\narXiv 预印本 arXiv:1608.05859，2016年。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[30] Ofir Press and Lior Wolf.",
+     "target": "[30] Ofir Press 和 Lior Wolf。",
+     "from": 0,
+     "to": 30,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3518,
+       "x1": 0.3898,
+       "y1": 0.3646
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Using the output embedding to improve language models.",
+     "target": "利用输出嵌入改进语言模型。",
+     "from": 31,
+     "to": 85,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.3969,
+       "y0": 0.3518,
+       "x1": 0.7808,
+       "y1": 0.3646
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1608.05859 , 2016.",
+     "target": "arXiv 预印本 arXiv:1608.05859，2016年。",
+     "from": 86,
+     "to": 125,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.788,
+       "y0": 0.3518,
+       "x1": 0.8235,
+       "y1": 0.3646
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.3656,
+       "x1": 0.4322,
+       "y1": 0.3784
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "reference",
+   "col": -1,
+   "order": 6,
+   "line_from": 15,
+   "line_to": 16,
+   "char_start": 1114,
+   "char_end": 1269,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3955,
+    "x1": 0.8235,
+    "y1": 0.4218
+   },
+   "size": 10.0,
+   "source": "[31] Rico Sennrich, Barry Haddow, and Alexandra Birch. Neural machine translation of rare words with subword units. arXiv preprint arXiv:1508.07909 , 2015.",
+   "target": "[31] Rico Sennrich、Barry Haddow 和 Alexandra Birch。\n基于子词单元的稀有词神经机器翻译。\narXiv 预印本 arXiv:1508.07909，2015年。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[31] Rico Sennrich, Barry Haddow, and Alexandra Birch.",
+     "target": "[31] Rico Sennrich、Barry Haddow 和 Alexandra Birch。",
+     "from": 0,
+     "to": 54,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3955,
+       "x1": 0.5443,
+       "y1": 0.4081
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Neural machine translation of rare words with subword units.",
+     "target": "基于子词单元的稀有词神经机器翻译。",
+     "from": 55,
+     "to": 115,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.5511,
+       "y0": 0.3955,
+       "x1": 0.8235,
+       "y1": 0.4081
+      },
+      {
+       "x0": 0.2111,
+       "y0": 0.409,
+       "x1": 0.3384,
+       "y1": 0.4218
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1508.07909 , 2015.",
+     "target": "arXiv 预印本 arXiv:1508.07909，2015年。",
+     "from": 116,
+     "to": 155,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.3451,
+       "y0": 0.409,
+       "x1": 0.6065,
+       "y1": 0.4218
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "reference",
+   "col": -1,
+   "order": 7,
+   "line_from": 17,
+   "line_to": 19,
+   "char_start": 1270,
+   "char_end": 1499,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4389,
+    "x1": 0.8256,
+    "y1": 0.479
+   },
+   "size": 10.0,
+   "source": "[32] Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, and Jeff Dean. Outrageously large neural networks: The sparsely-gated mixture-of-experts layer. arXiv preprint arXiv:1701.06538, 2017.",
+   "target": "[32] Noam Shazeer、Azalia Mirhoseini、Krzysztof Maziarz、Andy Davis、Quoc Le、Geoffrey Hinton 和 Jeff Dean。\n超大规模神经网络：稀疏门控混合专家层。\narXiv 预印本 arXiv:1701.06538，2017年。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[32] Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, and Jeff Dean.",
+     "target": "[32] Noam Shazeer、Azalia Mirhoseini、Krzysztof Maziarz、Andy Davis、Quoc Le、Geoffrey Hinton 和 Jeff Dean。",
+     "from": 0,
+     "to": 109,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4389,
+       "x1": 0.8256,
+       "y1": 0.4515
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.4527,
+       "x1": 0.309,
+       "y1": 0.4653
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Outrageously large neural networks: The sparsely-gated mixture-of-experts layer.",
+     "target": "超大规模神经网络：稀疏门控混合专家层。",
+     "from": 110,
+     "to": 190,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.316,
+       "y0": 0.4527,
+       "x1": 0.8235,
+       "y1": 0.4653
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.4662,
+       "x1": 0.252,
+       "y1": 0.479
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1701.06538, 2017.",
+     "target": "arXiv 预印本 arXiv:1701.06538，2017年。",
+     "from": 191,
+     "to": 229,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.2587,
+       "y0": 0.4662,
+       "x1": 0.5141,
+       "y1": 0.479
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "affiliation",
+   "col": -1,
+   "order": 8,
+   "line_from": 20,
+   "line_to": 22,
+   "char_start": 1500,
+   "char_end": 1732,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4961,
+    "x1": 0.8262,
+    "y1": 0.5362
+   },
+   "size": 10.0,
+   "source": "[33] Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdinov. Dropout: a simple way to prevent neural networks from overfitting. Journal of Machine Learning Research , 15(1):1929–1958, 2014.",
+   "target": "[33] Nitish Srivastava、Geoffrey E Hinton、Alex Krizhevsky、Ilya Sutskever 和 Ruslan Salakhutdinov。\nDropout：一种防止神经网络过拟合的简单方法。\n《机器学习研究杂志》，15(1):1929–1958，2014年。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[33] Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdinov.",
+     "target": "[33] Nitish Srivastava、Geoffrey E Hinton、Alex Krizhevsky、Ilya Sutskever 和 Ruslan Salakhutdinov。",
+     "from": 0,
+     "to": 101,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4961,
+       "x1": 0.8262,
+       "y1": 0.5087
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.5096,
+       "x1": 0.2389,
+       "y1": 0.5225
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Dropout: a simple way to prevent neural networks from overfitting.",
+     "target": "Dropout：一种防止神经网络过拟合的简单方法。",
+     "from": 102,
+     "to": 168,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.2457,
+       "y0": 0.5096,
+       "x1": 0.6943,
+       "y1": 0.5225
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Journal of Machine Learning Research , 15(1):1929–1958, 2014.",
+     "target": "《机器学习研究杂志》，15(1):1929–1958，2014年。",
+     "from": 169,
+     "to": 230,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.7011,
+       "y0": 0.5096,
+       "x1": 0.8235,
+       "y1": 0.5225
+      },
+      {
+       "x0": 0.2113,
+       "y0": 0.5234,
+       "x1": 0.5007,
+       "y1": 0.5362
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 23,
+   "line_to": 26,
+   "char_start": 1733,
+   "char_end": 2013,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5533,
+    "x1": 0.8256,
+    "y1": 0.6072
+   },
+   "size": 10.0,
+   "source": "[34] Sainbayar Sukhbaatar, Arthur Szlam, Jason Weston, and Rob Fergus. End-to-end memory networks. In C. Cortes, N. D. Lawrence, D. D. Lee, M. Sugiyama, and R. Garnett, editors, Advances in Neural Information Processing Systems 28 , pages 2440–2448. Curran Associates, Inc., 2015.",
+   "target": "[34] Sainbayar Sukhbaatar、Arthur Szlam、Jason Weston 和 Rob Fergus。\n端到端记忆网络。\n载于 C. Cortes、N. D. Lawrence、D. D. Lee、M. Sugiyama 和 R. Garnett 编，《神经信息处理系统进展 28》，第 2440–2448 页。\nCurran Associates, Inc.，2015。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[34] Sainbayar Sukhbaatar, Arthur Szlam, Jason Weston, and Rob Fergus.",
+     "target": "[34] Sainbayar Sukhbaatar、Arthur Szlam、Jason Weston 和 Rob Fergus。",
+     "from": 0,
+     "to": 70,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5533,
+       "x1": 0.6916,
+       "y1": 0.5659
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "End-to-end memory networks.",
+     "target": "端到端记忆网络。",
+     "from": 71,
+     "to": 98,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.699,
+       "y0": 0.5533,
+       "x1": 0.8241,
+       "y1": 0.5659
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.5671,
+       "x1": 0.2745,
+       "y1": 0.5797
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In C. Cortes, N. D. Lawrence, D. D. Lee, M. Sugiyama, and R. Garnett, editors, Advances in Neural Information Processing Systems 28 , pages 2440–2448.",
+     "target": "载于 C. Cortes、N. D. Lawrence、D. D. Lee、M. Sugiyama 和 R. Garnett 编，《神经信息处理系统进展 28》，第 2440–2448 页。",
+     "from": 99,
+     "to": 249,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.2815,
+       "y0": 0.5671,
+       "x1": 0.8256,
+       "y1": 0.5797
+      },
+      {
+       "x0": 0.2107,
+       "y0": 0.5806,
+       "x1": 0.6958,
+       "y1": 0.5934
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Curran Associates, Inc., 2015.",
+     "target": "Curran Associates, Inc.，2015。",
+     "from": 250,
+     "to": 280,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.7026,
+       "y0": 0.5806,
+       "x1": 0.8256,
+       "y1": 0.5934
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.5946,
+       "x1": 0.2814,
+       "y1": 0.6072
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "reference",
+   "col": -1,
+   "order": 10,
+   "line_from": 27,
+   "line_to": 28,
+   "char_start": 2014,
+   "char_end": 2195,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6243,
+    "x1": 0.8235,
+    "y1": 0.6506
+   },
+   "size": 10.0,
+   "source": "[35] Ilya Sutskever, Oriol Vinyals, and Quoc VV Le. Sequence to sequence learning with neural networks. In Advances in Neural Information Processing Systems , pages 3104–3112, 2014.",
+   "target": "[35] Ilya Sutskever、Oriol Vinyals 和 Quoc VV Le。\n基于神经网络的序列到序列学习。\n载于《神经信息处理系统进展》，第3104–3112页，2014年。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[35] Ilya Sutskever, Oriol Vinyals, and Quoc VV Le.",
+     "target": "[35] Ilya Sutskever、Oriol Vinyals 和 Quoc VV Le。",
+     "from": 0,
+     "to": 51,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6243,
+       "x1": 0.5313,
+       "y1": 0.6369
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Sequence to sequence learning with neural networks.",
+     "target": "基于神经网络的序列到序列学习。",
+     "from": 52,
+     "to": 103,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.5383,
+       "y0": 0.6243,
+       "x1": 0.8235,
+       "y1": 0.6369
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.6378,
+       "x1": 0.2733,
+       "y1": 0.6506
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Advances in Neural Information Processing Systems , pages 3104–3112, 2014.",
+     "target": "载于《神经信息处理系统进展》，第3104–3112页，2014年。",
+     "from": 104,
+     "to": 181,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.2802,
+       "y0": 0.6378,
+       "x1": 0.8074,
+       "y1": 0.6506
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "reference",
+   "col": -1,
+   "order": 11,
+   "line_from": 29,
+   "line_to": 30,
+   "char_start": 2196,
+   "char_end": 2376,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6677,
+    "x1": 0.8264,
+    "y1": 0.6941
+   },
+   "size": 10.0,
+   "source": "[36] Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, and Zbigniew Wojna. Rethinking the inception architecture for computer vision. CoRR, abs/1512.00567, 2015.",
+   "target": "[36] Christian Szegedy、Vincent Vanhoucke、Sergey Ioffe、Jonathon Shlens 和 Zbigniew Wojna。\n重新思考用于计算机视觉的 inception 架构。\nCoRR，abs/1512.00567，2015。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[36] Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, and Zbigniew Wojna.",
+     "target": "[36] Christian Szegedy、Vincent Vanhoucke、Sergey Ioffe、Jonathon Shlens 和 Zbigniew Wojna。",
+     "from": 0,
+     "to": 93,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6677,
+       "x1": 0.8264,
+       "y1": 0.6803
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Rethinking the inception architecture for computer vision.",
+     "target": "重新思考用于计算机视觉的 inception 架构。",
+     "from": 94,
+     "to": 152,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.2117,
+       "y0": 0.6812,
+       "x1": 0.6027,
+       "y1": 0.6941
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/1512.00567, 2015.",
+     "target": "CoRR，abs/1512.00567，2015。",
+     "from": 153,
+     "to": 180,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.6094,
+       "y0": 0.6812,
+       "x1": 0.7914,
+       "y1": 0.6941
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "reference",
+   "col": -1,
+   "order": 12,
+   "line_from": 31,
+   "line_to": 32,
+   "char_start": 2377,
+   "char_end": 2527,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7111,
+    "x1": 0.8235,
+    "y1": 0.7375
+   },
+   "size": 10.0,
+   "source": "[37] Vinyals & Kaiser, Koo, Petrov, Sutskever, and Hinton. Grammar as a foreign language. In Advances in Neural Information Processing Systems , 2015.",
+   "target": "[37] Vinyals & Kaiser、Koo、Petrov、Sutskever 和 Hinton。\n作为外语的语法。\n载于《神经信息处理系统进展》，2015年。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[37] Vinyals & Kaiser, Koo, Petrov, Sutskever, and Hinton.",
+     "target": "[37] Vinyals & Kaiser、Koo、Petrov、Sutskever 和 Hinton。",
+     "from": 0,
+     "to": 58,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7111,
+       "x1": 0.5844,
+       "y1": 0.7237
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Grammar as a foreign language.",
+     "target": "作为外语的语法。",
+     "from": 59,
+     "to": 89,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.5914,
+       "y0": 0.7111,
+       "x1": 0.8024,
+       "y1": 0.7237
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Advances in Neural Information Processing Systems , 2015.",
+     "target": "载于《神经信息处理系统进展》，2015年。",
+     "from": 90,
+     "to": 150,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.8094,
+       "y0": 0.7111,
+       "x1": 0.8235,
+       "y1": 0.7237
+      },
+      {
+       "x0": 0.2107,
+       "y0": 0.7246,
+       "x1": 0.5968,
+       "y1": 0.7375
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "reference",
+   "col": -1,
+   "order": 13,
+   "line_from": 33,
+   "line_to": 36,
+   "char_start": 2528,
+   "char_end": 2816,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7546,
+    "x1": 0.8235,
+    "y1": 0.8085
+   },
+   "size": 10.0,
+   "source": "[38] Yonghui Wu, Mike Schuster, Zhifeng Chen, Quoc V Le, Mohammad Norouzi, Wolfgang Macherey, Maxim Krikun, Yuan Cao, Qin Gao, Klaus Macherey, et al. Google’s neural machine translation system: Bridging the gap between human and machine translation. arXiv preprint arXiv:1609.08144, 2016.",
+   "target": "[38] Yonghui Wu、Mike Schuster、Zhifeng Chen、Quoc V Le、Mohammad Norouzi、Wolfgang Macherey、Maxim Krikun、Yuan Cao、Qin Gao、Klaus Macherey 等。Google 的神经机器翻译系统：弥合人类翻译与机器翻译之间的差距。\narXiv 预印本 arXiv:1609.08144，2016。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[38] Yonghui Wu, Mike Schuster, Zhifeng Chen, Quoc V Le, Mohammad Norouzi, Wolfgang Macherey, Maxim Krikun, Yuan Cao, Qin Gao, Klaus Macherey, et al. Google’s neural machine translation system: Bridging the gap between human and machine translation.",
+     "target": "[38] Yonghui Wu、Mike Schuster、Zhifeng Chen、Quoc V Le、Mohammad Norouzi、Wolfgang Macherey、Maxim Krikun、Yuan Cao、Qin Gao、Klaus Macherey 等。Google 的神经机器翻译系统：弥合人类翻译与机器翻译之间的差距。",
+     "from": 0,
+     "to": 249,
+     "line_from": 33,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7546,
+       "x1": 0.8235,
+       "y1": 0.7671
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.7683,
+       "x1": 0.8235,
+       "y1": 0.7809
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.7818,
+       "x1": 0.7215,
+       "y1": 0.7947
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:1609.08144, 2016.",
+     "target": "arXiv 预印本 arXiv:1609.08144，2016。",
+     "from": 250,
+     "to": 288,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.7283,
+       "y0": 0.7818,
+       "x1": 0.8235,
+       "y1": 0.7947
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.7956,
+       "x1": 0.3754,
+       "y1": 0.8085
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "reference",
+   "col": -1,
+   "order": 14,
+   "line_from": 37,
+   "line_to": 38,
+   "char_start": 2817,
+   "char_end": 2988,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8255,
+    "x1": 0.8235,
+    "y1": 0.8519
+   },
+   "size": 10.0,
+   "source": "[39] Jie Zhou, Ying Cao, Xuguang Wang, Peng Li, and Wei Xu. Deep recurrent models with fast-forward connections for neural machine translation. CoRR, abs/1606.04199, 2016.",
+   "target": "[39] Jie Zhou、Ying Cao、Xuguang Wang、Peng Li 和 Wei Xu。\n用于神经机器翻译的带快速前向连接的深度循环模型。\nCoRR，abs/1606.04199，2016。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[39] Jie Zhou, Ying Cao, Xuguang Wang, Peng Li, and Wei Xu.",
+     "target": "[39] Jie Zhou、Ying Cao、Xuguang Wang、Peng Li 和 Wei Xu。",
+     "from": 0,
+     "to": 59,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8255,
+       "x1": 0.6204,
+       "y1": 0.8381
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Deep recurrent models with fast-forward connections for neural machine translation.",
+     "target": "用于神经机器翻译的带快速前向连接的深度循环模型。",
+     "from": 60,
+     "to": 143,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.6279,
+       "y0": 0.8255,
+       "x1": 0.8235,
+       "y1": 0.8381
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.839,
+       "x1": 0.5898,
+       "y1": 0.8519
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/1606.04199, 2016.",
+     "target": "CoRR，abs/1606.04199，2016。",
+     "from": 144,
+     "to": 171,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.5965,
+       "y0": 0.839,
+       "x1": 0.7788,
+       "y1": 0.8519
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "reference",
+   "col": -1,
+   "order": 15,
+   "line_from": 39,
+   "line_to": 41,
+   "char_start": 2989,
+   "char_end": 3220,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.869,
+    "x1": 0.8235,
+    "y1": 0.9091
+   },
+   "size": 10.0,
+   "source": "[40] Muhua Zhu, Yue Zhang, Wenliang Chen, Min Zhang, and Jingbo Zhu. Fast and accurate shift-reduce constituent parsing. In Proceedings of the 51st Annual Meeting of the ACL (Volume 1: Long Papers), pages 434–443. ACL, August 2013.",
+   "target": "[40] Muhua Zhu、Yue Zhang、Wenliang Chen、Min Zhang 和 Jingbo Zhu。\n快速且准确的自底向上移进-归约成分句法分析。\n载于第51届ACL年会论文集（第1卷：长论文），第434–443页。\nACL，2013年8月。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "[40] Muhua Zhu, Yue Zhang, Wenliang Chen, Min Zhang, and Jingbo Zhu.",
+     "target": "[40] Muhua Zhu、Yue Zhang、Wenliang Chen、Min Zhang 和 Jingbo Zhu。",
+     "from": 0,
+     "to": 68,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.869,
+       "x1": 0.6881,
+       "y1": 0.8815
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Fast and accurate shift-reduce constituent parsing.",
+     "target": "快速且准确的自底向上移进-归约成分句法分析。",
+     "from": 69,
+     "to": 120,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.6956,
+       "y0": 0.869,
+       "x1": 0.8235,
+       "y1": 0.8815
+      },
+      {
+       "x0": 0.2117,
+       "y0": 0.8824,
+       "x1": 0.4265,
+       "y1": 0.8953
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proceedings of the 51st Annual Meeting of the ACL (Volume 1: Long Papers), pages 434–443.",
+     "target": "载于第51届ACL年会论文集（第1卷：长论文），第434–443页。",
+     "from": 121,
+     "to": 213,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.433,
+       "y0": 0.8824,
+       "x1": 0.8235,
+       "y1": 0.8953
+      },
+      {
+       "x0": 0.2105,
+       "y0": 0.8962,
+       "x1": 0.4309,
+       "y1": 0.9091
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "ACL, August 2013.",
+     "target": "ACL，2013年8月。",
+     "from": 214,
+     "to": 231,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.438,
+       "y0": 0.8962,
+       "x1": 0.5589,
+       "y1": 0.9091
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 16,
+  "translated": 16,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 51,
+  "sentences_translated": 51,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

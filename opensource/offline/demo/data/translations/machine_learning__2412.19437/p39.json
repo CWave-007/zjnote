@@ -1,0 +1,1400 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 39,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.857,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.857,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "reference",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 2,
+   "char_start": 0,
+   "char_end": 197,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1047,
+    "x1": 0.884,
+    "y1": 0.1499
+   },
+   "size": 10.9,
+   "source": "D. Hendrycks, C. Burns, S. Kadavath, A. Arora, S. Basart, E. Tang, D. Song, and J. Steinhardt. Measuring mathematical problem solving with the math dataset. arXiv preprint arXiv:2103.03874, 2021.",
+   "target": "D. Hendrycks、C. Burns、S. Kadavath、A. Arora、S. Basart、E. Tang、D. Song 和 J. Steinhardt。\n用数学数据集衡量数学问题求解能力。\narXiv 预印本 arXiv:2103.03874，2021。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "D. Hendrycks, C. Burns, S. Kadavath, A. Arora, S. Basart, E. Tang, D. Song, and J. Steinhardt.",
+     "target": "D. Hendrycks、C. Burns、S. Kadavath、A. Arora、S. Basart、E. Tang、D. Song 和 J. Steinhardt。",
+     "from": 0,
+     "to": 94,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.8454,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Measuring mathematical problem solving with the math dataset.",
+     "target": "用数学数据集衡量数学问题求解能力。",
+     "from": 95,
+     "to": 156,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.8531,
+       "y0": 0.1047,
+       "x1": 0.884,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1208,
+       "x1": 0.6127,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2103.03874, 2021.",
+     "target": "arXiv 预印本 arXiv:2103.03874，2021。",
+     "from": 157,
+     "to": 195,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.6209,
+       "y0": 0.1208,
+       "x1": 0.8832,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1369,
+       "x1": 0.1785,
+       "y1": 0.1499
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "reference",
+   "col": -1,
+   "order": 1,
+   "line_from": 3,
+   "line_to": 5,
+   "char_start": 198,
+   "char_end": 416,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1637,
+    "x1": 0.8817,
+    "y1": 0.2088
+   },
+   "size": 10.9,
+   "source": "Y. Huang, Y. Bai, Z. Zhu, J. Zhang, J. Zhang, T. Su, J. Liu, C. Lv, Y. Zhang, J. Lei, et al. C-Eval: A multi-level multi-discipline chinese evaluation suite for foundation models. arXiv preprint arXiv:2305.08322, 2023.",
+   "target": "Y. Huang、Y. Bai、Z. Zhu、J. Zhang、J. Zhang、T. Su、J. Liu、C. Lv、Y. Zhang、J. Lei 等。C-Eval：面向基础模型的多层级多学科中文评测套件。\narXiv 预印本 arXiv:2305.08322，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Y. Huang, Y. Bai, Z. Zhu, J. Zhang, J. Zhang, T. Su, J. Liu, C. Lv, Y. Zhang, J. Lei, et al. C-Eval: A multi-level multi-discipline chinese evaluation suite for foundation models.",
+     "target": "Y. Huang、Y. Bai、Z. Zhu、J. Zhang、J. Zhang、T. Su、J. Liu、C. Lv、Y. Zhang、J. Lei 等。C-Eval：面向基础模型的多层级多学科中文评测套件。",
+     "from": 0,
+     "to": 179,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1637,
+       "x1": 0.8817,
+       "y1": 0.1766
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1797,
+       "x1": 0.7584,
+       "y1": 0.1927
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2305.08322, 2023.",
+     "target": "arXiv 预印本 arXiv:2305.08322，2023。",
+     "from": 180,
+     "to": 218,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.7666,
+       "y0": 0.1797,
+       "x1": 0.881,
+       "y1": 0.1927
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.1958,
+       "x1": 0.3236,
+       "y1": 0.2088
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 6,
+   "line_to": 7,
+   "char_start": 417,
+   "char_end": 607,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2226,
+    "x1": 0.8842,
+    "y1": 0.2516
+   },
+   "size": 10.9,
+   "source": "N. Jain, K. Han, A. Gu, W. Li, F. Yan, T. Zhang, S. Wang, A. Solar-Lezama, K. Sen, and I. Stoica. Livecodebench: Holistic and contamination free evaluation of large language models for code.",
+   "target": "N. Jain、K. Han、A. Gu、W. Li、F. Yan、T. Zhang、S. Wang、A. Solar-Lezama、K. Sen 和 I. Stoica。\nLivecodebench：面向代码的大语言模型全面且无污染的评测。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "N. Jain, K. Han, A. Gu, W. Li, F. Yan, T. Zhang, S. Wang, A. Solar-Lezama, K. Sen, and I. Stoica.",
+     "target": "N. Jain、K. Han、A. Gu、W. Li、F. Yan、T. Zhang、S. Wang、A. Solar-Lezama、K. Sen 和 I. Stoica。",
+     "from": 0,
+     "to": 97,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2226,
+       "x1": 0.8842,
+       "y1": 0.2355
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Livecodebench: Holistic and contamination free evaluation of large language models for code.",
+     "target": "Livecodebench：面向代码的大语言模型全面且无污染的评测。",
+     "from": 98,
+     "to": 190,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.2387,
+       "x1": 0.8842,
+       "y1": 0.2516
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "contact",
+   "col": -1,
+   "order": 3,
+   "line_from": 8,
+   "line_to": 8,
+   "char_start": 608,
+   "char_end": 683,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.253,
+    "x1": 0.8569,
+    "y1": 0.2677
+   },
+   "size": 10.9,
+   "source": "CoRR, abs/2403.07974, 2024. URL https://doi.org/10.48550/arXiv.2403.07974 .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "CoRR, abs/2403.07974, 2024.",
+     "target": "CoRR, abs/2403.07974, 2024.",
+     "from": 0,
+     "to": 27,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.253,
+       "x1": 0.3964,
+       "y1": 0.2677
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv.",
+     "from": 28,
+     "to": 63,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.406,
+       "y0": 0.253,
+       "x1": 0.7418,
+       "y1": 0.2677
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "2403.07974 .",
+     "target": "2403.07974 .",
+     "from": 63,
+     "to": 75,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.7418,
+       "y0": 0.253,
+       "x1": 0.8569,
+       "y1": 0.2677
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b4",
+   "role": "reference",
+   "col": -1,
+   "order": 4,
+   "line_from": 9,
+   "line_to": 10,
+   "char_start": 684,
+   "char_end": 874,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2815,
+    "x1": 0.8832,
+    "y1": 0.3106
+   },
+   "size": 10.9,
+   "source": "A. Q. Jiang, A. Sablayrolles, A. Mensch, C. Bamford, D. S. Chaplot, D. d. l. Casas, F. Bressand, G. Lengyel, G. Lample, L. Saulnier, et al. Mistral 7b. arXiv preprint arXiv:2310.06825, 2023.",
+   "target": "A. Q. Jiang、A. Sablayrolles、A. Mensch、C. Bamford、D. S. Chaplot、D. d. l. Casas、F. Bressand、G. Lengyel、G. Lample、L. Saulnier 等。Mistral 7b。\narXiv 预印本 arXiv:2310.06825，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "A. Q. Jiang, A. Sablayrolles, A. Mensch, C. Bamford, D. S. Chaplot, D. d. l. Casas, F. Bressand, G. Lengyel, G. Lample, L. Saulnier, et al. Mistral 7b.",
+     "target": "A. Q. Jiang、A. Sablayrolles、A. Mensch、C. Bamford、D. S. Chaplot、D. d. l. Casas、F. Bressand、G. Lengyel、G. Lample、L. Saulnier 等。Mistral 7b。",
+     "from": 0,
+     "to": 151,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2815,
+       "x1": 0.8832,
+       "y1": 0.2945
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.2976,
+       "x1": 0.5622,
+       "y1": 0.3106
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2310.06825, 2023.",
+     "target": "arXiv 预印本 arXiv:2310.06825，2023。",
+     "from": 152,
+     "to": 190,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.57,
+       "y0": 0.2976,
+       "x1": 0.869,
+       "y1": 0.3106
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 11,
+   "line_to": 15,
+   "char_start": 875,
+   "char_end": 1322,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.3244,
+    "x1": 0.884,
+    "y1": 0.4017
+   },
+   "size": 10.9,
+   "source": "M. Joshi, E. Choi, D. Weld, and L. Zettlemoyer. TriviaQA: A large scale distantly supervised challenge dataset for reading comprehension. In R. Barzilay and M.-Y. Kan, editors, Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1601–1611, Vancouver, Canada, July 2017. Association for Computational Linguistics. doi: 10.18653/v1/P17-1147. URL https://aclanthology.org/P17-1147.",
+   "target": "M. Joshi、E. Choi、D. Weld 和 L. Zettlemoyer。\nTriviaQA：一个大规模远程监督阅读理解挑战数据集。\n载于 R. Barzilay 和 M.-Y.\nKan 编，第 55 届计算语言学协会年会论文集（第 1 卷：长论文），第 1601–1611 页，加拿大温哥华，2017 年 7 月。\n计算语言学协会。\ndoi: 10.18653/v1/P17-1147。\nURL https://aclanthology.org/P17-1147。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "M. Joshi, E. Choi, D. Weld, and L. Zettlemoyer.",
+     "target": "M. Joshi、E. Choi、D. Weld 和 L. Zettlemoyer。",
+     "from": 0,
+     "to": 47,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3244,
+       "x1": 0.4859,
+       "y1": 0.3373
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "TriviaQA: A large scale distantly supervised challenge dataset for reading comprehension.",
+     "target": "TriviaQA：一个大规模远程监督阅读理解挑战数据集。",
+     "from": 48,
+     "to": 137,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.4937,
+       "y0": 0.3244,
+       "x1": 0.884,
+       "y1": 0.3373
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3404,
+       "x1": 0.4538,
+       "y1": 0.3534
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In R. Barzilay and M.-Y.",
+     "target": "载于 R. Barzilay 和 M.-Y.",
+     "from": 138,
+     "to": 162,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.4617,
+       "y0": 0.3404,
+       "x1": 0.6516,
+       "y1": 0.3534
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Kan, editors, Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1601–1611, Vancouver, Canada, July 2017.",
+     "target": "Kan 编，第 55 届计算语言学协会年会论文集（第 1 卷：长论文），第 1601–1611 页，加拿大温哥华，2017 年 7 月。",
+     "from": 163,
+     "to": 336,
+     "line_from": 12,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.6595,
+       "y0": 0.3404,
+       "x1": 0.881,
+       "y1": 0.3534
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3565,
+       "x1": 0.881,
+       "y1": 0.3695
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3726,
+       "x1": 0.6185,
+       "y1": 0.3856
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Association for Computational Linguistics.",
+     "target": "计算语言学协会。",
+     "from": 337,
+     "to": 379,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.6272,
+       "y0": 0.3726,
+       "x1": 0.8809,
+       "y1": 0.3856
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.3869,
+       "x1": 0.2493,
+       "y1": 0.4017
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "doi: 10.18653/v1/P17-1147.",
+     "target": "doi: 10.18653/v1/P17-1147。",
+     "from": 380,
+     "to": 406,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.2587,
+       "y0": 0.3869,
+       "x1": 0.5015,
+       "y1": 0.4017
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "URL https://aclanthology.org/P17-1147.",
+     "target": "URL https://aclanthology.org/P17-1147。",
+     "from": 407,
+     "to": 445,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.5108,
+       "y0": 0.3869,
+       "x1": 0.8656,
+       "y1": 0.4017
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 16,
+   "line_to": 17,
+   "char_start": 1323,
+   "char_end": 1503,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4155,
+    "x1": 0.8842,
+    "y1": 0.4445
+   },
+   "size": 10.9,
+   "source": "D. Kalamkar, D. Mudigere, N. Mellempudi, D. Das, K. Banerjee, S. Avancha, D. T. Vooturi, N. Jammalamadaka, J. Huang, H. Yuen, et al. A study of bfloat16 for deep learning training.",
+   "target": "D. Kalamkar, D. Mudigere, N. Mellempudi, D. Das, K. Banerjee, S. Avancha, D. T. Vooturi, N. Jammalamadaka, J. Huang, H. Yuen, et al. 关于 bfloat16 用于深度学习训练的研究。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "D. Kalamkar, D. Mudigere, N. Mellempudi, D. Das, K. Banerjee, S. Avancha, D. T. Vooturi, N. Jammalamadaka, J. Huang, H. Yuen, et al. A study of bfloat16 for deep learning training.",
+     "target": "D. Kalamkar, D. Mudigere, N. Mellempudi, D. Das, K. Banerjee, S. Avancha, D. T. Vooturi, N. Jammalamadaka, J. Huang, H. Yuen, et al. 关于 bfloat16 用于深度学习训练的研究。",
+     "from": 0,
+     "to": 180,
+     "line_from": 16,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4155,
+       "x1": 0.8832,
+       "y1": 0.4284
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.4316,
+       "x1": 0.8842,
+       "y1": 0.4445
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 18,
+   "line_to": 18,
+   "char_start": 1504,
+   "char_end": 1542,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.4477,
+    "x1": 0.444,
+    "y1": 0.4606
+   },
+   "size": 10.9,
+   "source": "arXiv preprint arXiv:1905.12322, 2019.",
+   "target": "arXiv 预印本 arXiv:1905.12322, 2019。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:1905.12322, 2019.",
+     "target": "arXiv 预印本 arXiv:1905.12322, 2019。",
+     "from": 0,
+     "to": 38,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.4477,
+       "x1": 0.444,
+       "y1": 0.4606
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 19,
+   "line_to": 19,
+   "char_start": 1543,
+   "char_end": 1635,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4744,
+    "x1": 0.8842,
+    "y1": 0.4874
+   },
+   "size": 10.9,
+   "source": "S. Krishna, K. Krishna, A. Mohananey, S. Schwarcz, A. Stambler, S. Upadhyay, and M. Faruqui.",
+   "target": "S. Krishna, K. Krishna, A. Mohananey, S. Schwarcz, A. Stambler, S. Upadhyay, 和 M. Faruqui。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "S. Krishna, K. Krishna, A. Mohananey, S. Schwarcz, A. Stambler, S. Upadhyay, and M. Faruqui.",
+     "target": "S. Krishna, K. Krishna, A. Mohananey, S. Schwarcz, A. Stambler, S. Upadhyay, 和 M. Faruqui。",
+     "from": 0,
+     "to": 92,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4744,
+       "x1": 0.8842,
+       "y1": 0.4874
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 20,
+   "line_to": 22,
+   "char_start": 1636,
+   "char_end": 1824,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.4905,
+    "x1": 0.8832,
+    "y1": 0.5356
+   },
+   "size": 10.9,
+   "source": "Fact, fetch, and reason: A unified evaluation of retrieval-augmented generation. CoRR, abs/2409.12941, 2024. doi: 10.48550/ARXIV. 2409.12941. URL https://doi.org/10.485 50/arXiv. 2409.12941.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 1,
+     "source": "Fact, fetch, and reason: A unified evaluation of retrieval-augmented generation.",
+     "target": "Fact, fetch, and reason: A unified evaluation of retrieval-augmented generation.",
+     "from": 93,
+     "to": 173,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.4905,
+       "x1": 0.8312,
+       "y1": 0.5035
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2409.12941, 2024.",
+     "target": "CoRR, abs/2409.12941, 2024.",
+     "from": 174,
+     "to": 201,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.8398,
+       "y0": 0.4905,
+       "x1": 0.8832,
+       "y1": 0.5035
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5048,
+       "x1": 0.3325,
+       "y1": 0.5196
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "doi: 10.48550/ARXIV.",
+     "target": "doi: 10.48550/ARXIV.",
+     "from": 202,
+     "to": 222,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.3418,
+       "y0": 0.5048,
+       "x1": 0.5277,
+       "y1": 0.5196
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "2409.12941.",
+     "target": "2409.12941.",
+     "from": 222,
+     "to": 233,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.5277,
+       "y0": 0.5048,
+       "x1": 0.63,
+       "y1": 0.5196
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://doi.org/10.485 50/arXiv.",
+     "target": "URL https://doi.org/10.485 50/arXiv.",
+     "from": 234,
+     "to": 270,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.6393,
+       "y0": 0.5048,
+       "x1": 0.881,
+       "y1": 0.5196
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5209,
+       "x1": 0.2298,
+       "y1": 0.5356
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "2409.12941.",
+     "target": "2409.12941.",
+     "from": 270,
+     "to": 281,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.2298,
+       "y0": 0.5209,
+       "x1": 0.3429,
+       "y1": 0.5356
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 23,
+   "line_to": 26,
+   "char_start": 1825,
+   "char_end": 2187,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5494,
+    "x1": 0.8842,
+    "y1": 0.6107
+   },
+   "size": 10.9,
+   "source": "T. Kwiatkowski, J. Palomaki, O. Redfield, M. Collins, A. P. Parikh, C. Alberti, D. Epstein, I. Polosukhin, J. Devlin, K. Lee, K. Toutanova, L. Jones, M. Kelcey, M. Chang, A. M. Dai, J. Uszkoreit, Q. Le, and S. Petrov. Natural questions: a benchmark for question answering research. Trans. Assoc. Comput. Linguistics, 7:452–466, 2019. doi: 10.1162/tacl\\_a\\_00276.",
+   "target": "T. Kwiatkowski, J. Palomaki, O. Redfield, M. Collins, A. P. Parikh, C. Alberti, D. Epstein, I. Polosukhin, J. Devlin, K. Lee, K. Toutanova, L. Jones, M. Kelcey, M. Chang, A. M. Dai, J. Uszkoreit, Q. Le, 和 S. Petrov。\n自然问题：面向问答研究的基准测试。\nTrans.\nAssoc.\nComput.\nLinguistics, 7:452–466, 2019。\ndoi: 10.1162/tacl\\_a\\_00276。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "T. Kwiatkowski, J. Palomaki, O. Redfield, M. Collins, A. P. Parikh, C. Alberti, D. Epstein, I. Polosukhin, J. Devlin, K. Lee, K. Toutanova, L. Jones, M. Kelcey, M. Chang, A. M. Dai, J. Uszkoreit, Q. Le, and S. Petrov.",
+     "target": "T. Kwiatkowski, J. Palomaki, O. Redfield, M. Collins, A. P. Parikh, C. Alberti, D. Epstein, I. Polosukhin, J. Devlin, K. Lee, K. Toutanova, L. Jones, M. Kelcey, M. Chang, A. M. Dai, J. Uszkoreit, Q. Le, 和 S. Petrov。",
+     "from": 0,
+     "to": 217,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5494,
+       "x1": 0.8832,
+       "y1": 0.5624
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5655,
+       "x1": 0.8832,
+       "y1": 0.5785
+      },
+      {
+       "x0": 0.137,
+       "y0": 0.5816,
+       "x1": 0.4295,
+       "y1": 0.5946
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Natural questions: a benchmark for question answering research.",
+     "target": "自然问题：面向问答研究的基准测试。",
+     "from": 218,
+     "to": 281,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.4379,
+       "y0": 0.5816,
+       "x1": 0.8809,
+       "y1": 0.5946
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.5977,
+       "x1": 0.212,
+       "y1": 0.6107
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Trans.",
+     "target": "Trans.",
+     "from": 282,
+     "to": 288,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2203,
+       "y0": 0.5977,
+       "x1": 0.2701,
+       "y1": 0.6107
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Assoc.",
+     "target": "Assoc.",
+     "from": 289,
+     "to": 295,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2784,
+       "y0": 0.5977,
+       "x1": 0.3282,
+       "y1": 0.6107
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Comput.",
+     "target": "Comput.",
+     "from": 296,
+     "to": 303,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.3365,
+       "y0": 0.5977,
+       "x1": 0.3946,
+       "y1": 0.6107
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Linguistics, 7:452–466, 2019.",
+     "target": "Linguistics, 7:452–466, 2019。",
+     "from": 304,
+     "to": 333,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.4029,
+       "y0": 0.5977,
+       "x1": 0.6435,
+       "y1": 0.6107
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "doi: 10.1162/tacl\\_a\\_00276.",
+     "target": "doi: 10.1162/tacl\\_a\\_00276。",
+     "from": 334,
+     "to": 362,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.6518,
+       "y0": 0.5977,
+       "x1": 0.8842,
+       "y1": 0.6107
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "contact",
+   "col": -1,
+   "order": 11,
+   "line_from": 27,
+   "line_to": 27,
+   "char_start": 2188,
+   "char_end": 2230,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.612,
+    "x1": 0.5651,
+    "y1": 0.6268
+   },
+   "size": 10.9,
+   "source": "URL https://doi.org/10.1162/tacl_a_00276 .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://doi.org/10.1162/tacl_a_00276 .",
+     "target": "URL https://doi.org/10.1162/tacl_a_00276 .",
+     "from": 0,
+     "to": 42,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.612,
+       "x1": 0.5651,
+       "y1": 0.6268
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b12",
+   "role": "reference",
+   "col": -1,
+   "order": 12,
+   "line_from": 28,
+   "line_to": 33,
+   "char_start": 2231,
+   "char_end": 2670,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6406,
+    "x1": 0.8832,
+    "y1": 0.734
+   },
+   "size": 10.9,
+   "source": "G. Lai, Q. Xie, H. Liu, Y. Yang, and E. H. Hovy. RACE: large-scale reading comprehension dataset from examinations. In M. Palmer, R. Hwa, and S. Riedel, editors, Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing, EMNLP 2017, Copenhagen, Denmark, September 9-11, 2017, pages 785–794. Association for Computational Linguistics, 2017. doi: 10.18653/V1/D17-1082. URL https://doi.org/10.18653/v1/d1 7-1082 .",
+   "target": "G. Lai, Q. Xie, H. Liu, Y. Yang, 和 E. H. Hovy。\nRACE：来自考试的大规模阅读理解数据集。\n载于 M. Palmer, R. Hwa, 和 S. Riedel 编, Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing, EMNLP 2017, Copenhagen, Denmark, September 9-11, 2017, 第 785–794 页。\nAssociation for Computational Linguistics, 2017。\ndoi: 10.18653/V1/D17-1082。\nURL https://doi.org/10.18653/v1/d1 7-1082 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "G. Lai, Q. Xie, H. Liu, Y. Yang, and E. H. Hovy.",
+     "target": "G. Lai, Q. Xie, H. Liu, Y. Yang, 和 E. H. Hovy。",
+     "from": 0,
+     "to": 48,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6406,
+       "x1": 0.5346,
+       "y1": 0.6535
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "RACE: large-scale reading comprehension dataset from examinations.",
+     "target": "RACE：来自考试的大规模阅读理解数据集。",
+     "from": 49,
+     "to": 115,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.5433,
+       "y0": 0.6406,
+       "x1": 0.881,
+       "y1": 0.6535
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6566,
+       "x1": 0.3596,
+       "y1": 0.6696
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In M. Palmer, R. Hwa, and S. Riedel, editors, Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing, EMNLP 2017, Copenhagen, Denmark, September 9-11, 2017, pages 785–794.",
+     "target": "载于 M. Palmer, R. Hwa, 和 S. Riedel 编, Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing, EMNLP 2017, Copenhagen, Denmark, September 9-11, 2017, 第 785–794 页。",
+     "from": 116,
+     "to": 319,
+     "line_from": 29,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.3681,
+       "y0": 0.6566,
+       "x1": 0.881,
+       "y1": 0.6696
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6727,
+       "x1": 0.8832,
+       "y1": 0.6857
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.6888,
+       "x1": 0.6245,
+       "y1": 0.7018
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Association for Computational Linguistics, 2017.",
+     "target": "Association for Computational Linguistics, 2017。",
+     "from": 320,
+     "to": 368,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.633,
+       "y0": 0.6888,
+       "x1": 0.8809,
+       "y1": 0.7018
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.7031,
+       "x1": 0.3047,
+       "y1": 0.7179
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "doi: 10.18653/V1/D17-1082.",
+     "target": "doi: 10.18653/V1/D17-1082。",
+     "from": 369,
+     "to": 395,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.314,
+       "y0": 0.7031,
+       "x1": 0.5559,
+       "y1": 0.7179
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://doi.org/10.18653/v1/d1 7-1082 .",
+     "target": "URL https://doi.org/10.18653/v1/d1 7-1082 。",
+     "from": 396,
+     "to": 439,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.5652,
+       "y0": 0.7031,
+       "x1": 0.8815,
+       "y1": 0.7179
+      },
+      {
+       "x0": 0.1367,
+       "y0": 0.7192,
+       "x1": 0.2057,
+       "y1": 0.734
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "reference",
+   "col": -1,
+   "order": 13,
+   "line_from": 34,
+   "line_to": 36,
+   "char_start": 2671,
+   "char_end": 2886,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7478,
+    "x1": 0.8832,
+    "y1": 0.7929
+   },
+   "size": 10.9,
+   "source": "N. Lambert, V. Pyatkin, J. Morrison, L. Miranda, B. Y. Lin, K. Chandu, N. Dziri, S. Kumar, T. Zick, Y. Choi, et al. Rewardbench: Evaluating reward models for language modeling. arXiv preprint arXiv:2403.13787, 2024.",
+   "target": "N. Lambert, V. Pyatkin, J. Morrison, L. Miranda, B. Y. Lin, K. Chandu, N. Dziri, S. Kumar, T. Zick, Y. Choi, 等。Rewardbench：评估语言建模的奖励模型。\narXiv 预印本 arXiv:2403.13787, 2024。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "N. Lambert, V. Pyatkin, J. Morrison, L. Miranda, B. Y. Lin, K. Chandu, N. Dziri, S. Kumar, T. Zick, Y. Choi, et al. Rewardbench: Evaluating reward models for language modeling.",
+     "target": "N. Lambert, V. Pyatkin, J. Morrison, L. Miranda, B. Y. Lin, K. Chandu, N. Dziri, S. Kumar, T. Zick, Y. Choi, 等。Rewardbench：评估语言建模的奖励模型。",
+     "from": 0,
+     "to": 176,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7478,
+       "x1": 0.8832,
+       "y1": 0.7607
+      },
+      {
+       "x0": 0.1367,
+       "y0": 0.7639,
+       "x1": 0.8324,
+       "y1": 0.7768
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2403.13787, 2024.",
+     "target": "arXiv 预印本 arXiv:2403.13787, 2024。",
+     "from": 177,
+     "to": 215,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.8406,
+       "y0": 0.7639,
+       "x1": 0.8815,
+       "y1": 0.7768
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.78,
+       "x1": 0.3951,
+       "y1": 0.7929
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 37,
+   "line_to": 39,
+   "char_start": 2887,
+   "char_end": 3155,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8067,
+    "x1": 0.8842,
+    "y1": 0.8518
+   },
+   "size": 10.9,
+   "source": "D. Lepikhin, H. Lee, Y. Xu, D. Chen, O. Firat, Y. Huang, M. Krikun, N. Shazeer, and Z. Chen. Gshard: Scaling giant models with conditional computation and automatic sharding. In 9th International Conference on Learning Representations, ICLR 2021. OpenReview.net, 2021.",
+   "target": "D. Lepikhin, H. Lee, Y. Xu, D. Chen, O. Firat, Y. Huang, M. Krikun, N. Shazeer, 和 Z. Chen。\nGshard：通过条件计算和自动分片扩展巨型模型。\n载于第9届国际学习表征会议，ICLR 2021。\nOpenReview.net, 2021。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "D. Lepikhin, H. Lee, Y. Xu, D. Chen, O. Firat, Y. Huang, M. Krikun, N. Shazeer, and Z. Chen.",
+     "target": "D. Lepikhin, H. Lee, Y. Xu, D. Chen, O. Firat, Y. Huang, M. Krikun, N. Shazeer, 和 Z. Chen。",
+     "from": 0,
+     "to": 92,
+     "line_from": 37,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8067,
+       "x1": 0.8842,
+       "y1": 0.8197
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Gshard: Scaling giant models with conditional computation and automatic sharding.",
+     "target": "Gshard：通过条件计算和自动分片扩展巨型模型。",
+     "from": 93,
+     "to": 174,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.8228,
+       "x1": 0.8218,
+       "y1": 0.8357
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In 9th International Conference on Learning Representations, ICLR 2021.",
+     "target": "载于第9届国际学习表征会议，ICLR 2021。",
+     "from": 175,
+     "to": 246,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.8303,
+       "y0": 0.8228,
+       "x1": 0.881,
+       "y1": 0.8357
+      },
+      {
+       "x0": 0.1373,
+       "y0": 0.8389,
+       "x1": 0.6931,
+       "y1": 0.8518
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "OpenReview.net, 2021.",
+     "target": "OpenReview.net, 2021。",
+     "from": 247,
+     "to": 268,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.7018,
+       "y0": 0.8389,
+       "x1": 0.8842,
+       "y1": 0.8518
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "contact",
+   "col": -1,
+   "order": 15,
+   "line_from": 40,
+   "line_to": 40,
+   "char_start": 3156,
+   "char_end": 3205,
+   "rect": {
+    "x0": 0.1373,
+    "y0": 0.8532,
+    "x1": 0.6392,
+    "y1": 0.8679
+   },
+   "size": 10.9,
+   "source": "URL https://openreview.net/forum?id=qrwe7XHTmYb .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://openreview.net/forum?id=qrwe7XHTmYb .",
+     "target": "URL https://openreview.net/forum?id=qrwe7XHTmYb .",
+     "from": 0,
+     "to": 49,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.1373,
+       "y0": 0.8532,
+       "x1": 0.6392,
+       "y1": 0.8679
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  }
+ ],
+ "stats": {
+  "blocks": 16,
+  "translated": 12,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 4,
+  "skipped_zh": 0,
+  "sentences": 49,
+  "sentences_translated": 49,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

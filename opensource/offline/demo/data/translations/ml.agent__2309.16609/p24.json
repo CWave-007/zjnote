@@ -1,0 +1,1284 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 24,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.192,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.192,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "reference",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 4,
+   "char_start": 0,
+   "char_end": 473,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8264,
+    "y1": 0.174
+   },
+   "size": 10.0,
+   "source": "Yonatan Bisk, Rowan Zellers, Ronan Le Bras, Jianfeng Gao, and Yejin Choi. PIQA: reasoning about physical commonsense in natural language. In The Thirty-Fourth AAAI Conference on Artificial Intelligence, AAAI 2020, The Thirty-Second Innovative Applications of Artificial Intelligence Conference, IAAI 2020, The Tenth AAAI Symposium on Educational Advances in Artificial Intelligence, EAAI 2020, New York, NY, USA, February 7-12, 2020, pp. 7432–7439. AAAI Press, 2020. doi:",
+   "target": "Yonatan Bisk, Rowan Zellers, Ronan Le Bras, Jianfeng Gao, and Yejin Choi。\nPIQA：关于自然语言中物理常识的推理。\n载于第三十四届AAAI人工智能会议（AAAI 2020）、第三十二届人工智能创新应用会议（IAAI 2020）、第十届AAAI人工智能教育进展研讨会（EAAI 2020），美国纽约州纽约市，2020年2月7-12日，第7432–7439页。\nAAAI Press，2020。\ndoi：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yonatan Bisk, Rowan Zellers, Ronan Le Bras, Jianfeng Gao, and Yejin Choi.",
+     "target": "Yonatan Bisk, Rowan Zellers, Ronan Le Bras, Jianfeng Gao, and Yejin Choi。",
+     "from": 0,
+     "to": 73,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.6737,
+       "y1": 0.1187
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "PIQA: reasoning about physical commonsense in natural language.",
+     "target": "PIQA：关于自然语言中物理常识的推理。",
+     "from": 74,
+     "to": 137,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.6805,
+       "y0": 0.1061,
+       "x1": 0.8235,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1196,
+       "x1": 0.4738,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In The Thirty-Fourth AAAI Conference on Artificial Intelligence, AAAI 2020, The Thirty-Second Innovative Applications of Artificial Intelligence Conference, IAAI 2020, The Tenth AAAI Symposium on Educational Advances in Artificial Intelligence, EAAI 2020, New York, NY, USA, February 7-12, 2020, pp. 7432–7439.",
+     "target": "载于第三十四届AAAI人工智能会议（AAAI 2020）、第三十二届人工智能创新应用会议（IAAI 2020）、第十届AAAI人工智能教育进展研讨会（EAAI 2020），美国纽约州纽约市，2020年2月7-12日，第7432–7439页。",
+     "from": 138,
+     "to": 448,
+     "line_from": 1,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.4807,
+       "y0": 0.1196,
+       "x1": 0.8235,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.1925,
+       "y0": 0.1335,
+       "x1": 0.8262,
+       "y1": 0.146
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1473,
+       "x1": 0.8264,
+       "y1": 0.1599
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.1611,
+       "x1": 0.6602,
+       "y1": 0.174
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "AAAI Press, 2020.",
+     "target": "AAAI Press，2020。",
+     "from": 449,
+     "to": 466,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.6674,
+       "y0": 0.1611,
+       "x1": 0.7898,
+       "y1": 0.174
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "doi:",
+     "target": "doi：",
+     "from": 467,
+     "to": 471,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.797,
+       "y0": 0.1611,
+       "x1": 0.8258,
+       "y1": 0.174
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "contact",
+   "col": -1,
+   "order": 1,
+   "line_from": 5,
+   "line_to": 14,
+   "char_start": 474,
+   "char_end": 545,
+   "rect": {
+    "x0": 0.1915,
+    "y0": 0.1744,
+    "x1": 0.8243,
+    "y1": 0.3083
+   },
+   "size": 10.0,
+   "source": "10.1609/aaai.v34i05.6239. URL https://doi.org/10.1609/aaai.v34i05.6239.\nURL https://www.reddit.com/r/LocalLLaMA/comments/14lz7j5/ntkaware_ scaled_rope_allows_llama_models_to_have/.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "10.1609/aaai.v34i05.6239.",
+     "target": "10.1609/aaai.v34i05.6239.",
+     "from": 0,
+     "to": 25,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1915,
+       "y0": 0.1744,
+       "x1": 0.4066,
+       "y1": 0.1878
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "URL https://doi.org/10.1609/aaai.v34i05.6239.",
+     "target": "URL https://doi.org/10.1609/aaai.v34i05.6239.",
+     "from": 26,
+     "to": 71,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.4152,
+       "y0": 0.1744,
+       "x1": 0.8024,
+       "y1": 0.1878
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 6,
+   "line_to": 8,
+   "char_start": 546,
+   "char_end": 792,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2009,
+    "x1": 0.8256,
+    "y1": 0.2411
+   },
+   "size": 10.0,
+   "source": "Sid Black, Stella Biderman, Eric Hallahan, Quentin Anthony, Leo Gao, Laurence Golding, Horace He, Connor Leahy, Kyle McDonell, Jason Phang, et al. GPT-NeoX-20B: An open-source autoregressive language model. arXiv preprint arXiv:2204.06745 , 2022.",
+   "target": "Sid Black, Stella Biderman, Eric Hallahan, Quentin Anthony, Leo Gao, Laurence Golding, Horace He, Connor Leahy, Kyle McDonell, Jason Phang, 等。GPT-NeoX-20B：一个开源自回归语言模型。\narXiv预印本 arXiv:2204.06745，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Sid Black, Stella Biderman, Eric Hallahan, Quentin Anthony, Leo Gao, Laurence Golding, Horace He, Connor Leahy, Kyle McDonell, Jason Phang, et al. GPT-NeoX-20B: An open-source autoregressive language model.",
+     "target": "Sid Black, Stella Biderman, Eric Hallahan, Quentin Anthony, Leo Gao, Laurence Golding, Horace He, Connor Leahy, Kyle McDonell, Jason Phang, 等。GPT-NeoX-20B：一个开源自回归语言模型。",
+     "from": 0,
+     "to": 206,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2009,
+       "x1": 0.8256,
+       "y1": 0.2135
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2147,
+       "x1": 0.8235,
+       "y1": 0.2273
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2283,
+       "x1": 0.2948,
+       "y1": 0.2411
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2204.06745 , 2022.",
+     "target": "arXiv预印本 arXiv:2204.06745，2022。",
+     "from": 207,
+     "to": 246,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.3016,
+       "y0": 0.2283,
+       "x1": 0.567,
+       "y1": 0.2411
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 9,
+   "line_to": 10,
+   "char_start": 793,
+   "char_end": 941,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2542,
+    "x1": 0.8262,
+    "y1": 0.2806
+   },
+   "size": 10.0,
+   "source": "bloc97. NTK-aware scaled RoPE allows LLaMA models to have extended (8k+) context size without any fine-tuning and minimal perplexity degradation.,",
+   "target": "bloc97。\nNTK感知的缩放RoPE使LLaMA模型无需任何微调即可拥有扩展的（8k+）上下文长度，且困惑度退化极小。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "bloc97.",
+     "target": "bloc97。",
+     "from": 0,
+     "to": 7,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2542,
+       "x1": 0.2356,
+       "y1": 0.2668
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "NTK-aware scaled RoPE allows LLaMA models to have extended (8k+) context size without any fine-tuning and minimal perplexity degradation.",
+     "target": "NTK感知的缩放RoPE使LLaMA模型无需任何微调即可拥有扩展的（8k+）上下文长度，且困惑度退化极小。",
+     "from": 8,
+     "to": 145,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.244,
+       "y0": 0.2542,
+       "x1": 0.8262,
+       "y1": 0.2668
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.268,
+       "x1": 0.705,
+       "y1": 0.2806
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "line_from": 11,
+   "line_to": 11,
+   "char_start": 942,
+   "char_end": 947,
+   "rect": {
+    "x0": 0.7253,
+    "y0": 0.268,
+    "x1": 0.7627,
+    "y1": 0.2806
+   },
+   "role": "junk",
+   "source": "2023.",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b5",
+   "role": "reference",
+   "col": -1,
+   "order": 5,
+   "line_from": 15,
+   "line_to": 17,
+   "char_start": 1057,
+   "char_end": 1317,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3213,
+    "x1": 0.8262,
+    "y1": 0.3616
+   },
+   "size": 10.0,
+   "source": "Rishi Bommasani, Drew A Hudson, Ehsan Adeli, Russ Altman, Simran Arora, Sydney von Arx, Michael S Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, et al. On the opportunities and risks of foundation models. arXiv preprint arXiv:2108.07258 , 2021.",
+   "target": "Rishi Bommasani, Drew A Hudson, Ehsan Adeli, Russ Altman, Simran Arora, Sydney von Arx, Michael S Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, 等。论基础模型的机遇与风险。\narXiv预印本 arXiv:2108.07258，2021。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Rishi Bommasani, Drew A Hudson, Ehsan Adeli, Russ Altman, Simran Arora, Sydney von Arx, Michael S Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, et al. On the opportunities and risks of foundation models.",
+     "target": "Rishi Bommasani, Drew A Hudson, Ehsan Adeli, Russ Altman, Simran Arora, Sydney von Arx, Michael S Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, 等。论基础模型的机遇与风险。",
+     "from": 0,
+     "to": 218,
+     "line_from": 15,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3213,
+       "x1": 0.8256,
+       "y1": 0.3339
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3352,
+       "x1": 0.8262,
+       "y1": 0.3477
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3487,
+       "x1": 0.4291,
+       "y1": 0.3616
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2108.07258 , 2021.",
+     "target": "arXiv预印本 arXiv:2108.07258，2021。",
+     "from": 219,
+     "to": 258,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.4357,
+       "y0": 0.3487,
+       "x1": 0.6918,
+       "y1": 0.3616
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 18,
+   "line_to": 20,
+   "char_start": 1318,
+   "char_end": 1589,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3746,
+    "x1": 0.8256,
+    "y1": 0.4149
+   },
+   "size": 10.0,
+   "source": "Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are few-shot learners. Advances in neural information processing systems , 33:1877–1901, 2020.",
+   "target": "Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, 等。语言模型是少样本学习器。\n《神经信息处理系统进展》，33:1877–1901，2020。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are few-shot learners.",
+     "target": "Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, 等。语言模型是少样本学习器。",
+     "from": 0,
+     "to": 199,
+     "line_from": 18,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3746,
+       "x1": 0.8256,
+       "y1": 0.3872
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.3884,
+       "x1": 0.8235,
+       "y1": 0.401
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.402,
+       "x1": 0.3133,
+       "y1": 0.4149
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Advances in neural information processing systems , 33:1877–1901, 2020.",
+     "target": "《神经信息处理系统进展》，33:1877–1901，2020。",
+     "from": 200,
+     "to": 271,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.32,
+       "y0": 0.402,
+       "x1": 0.7959,
+       "y1": 0.4149
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "contact",
+   "col": -1,
+   "order": 7,
+   "line_from": 21,
+   "line_to": 22,
+   "char_start": 1590,
+   "char_end": 1694,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.427,
+    "x1": 0.8304,
+    "y1": 0.4543
+   },
+   "size": 10.0,
+   "source": "ChatGLM2 Team. ChatGLM2-6B: An open bilingual chat LLM, 2023. URL https://github. com/THUDM/ChatGLM2-6B.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "ChatGLM2 Team.",
+     "target": "ChatGLM2 Team.",
+     "from": 0,
+     "to": 14,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.427,
+       "x1": 0.2895,
+       "y1": 0.4405
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "ChatGLM2-6B: An open bilingual chat LLM, 2023.",
+     "target": "ChatGLM2-6B: An open bilingual chat LLM, 2023.",
+     "from": 15,
+     "to": 61,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.2976,
+       "y0": 0.427,
+       "x1": 0.6689,
+       "y1": 0.4405
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://github.",
+     "target": "URL https://github.",
+     "from": 62,
+     "to": 81,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.677,
+       "y0": 0.427,
+       "x1": 0.8304,
+       "y1": 0.4405
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "com/THUDM/ChatGLM2-6B.",
+     "target": "com/THUDM/ChatGLM2-6B.",
+     "from": 82,
+     "to": 104,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1928,
+       "y0": 0.4409,
+       "x1": 0.4027,
+       "y1": 0.4543
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 23,
+   "line_to": 33,
+   "char_start": 1695,
+   "char_end": 2695,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4673,
+    "x1": 0.8304,
+    "y1": 0.6183
+   },
+   "size": 10.0,
+   "source": "Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Pond e ´ de Oliveira Pinto, Jared Kaplan, Harrison Edwards, Yuri Burda, Nicholas Joseph, Greg Brockman, Alex Ray, Raul Puri, Gretchen Krueger, Michael Petrov, Heidy Khlaaf, Girish Sastry, Pamela Mishkin, Brooke Chan, Scott Gray, Nick Ryder, Mikhail Pavlov, Alethea Power, Lukasz Kaiser, Mohammad Bavarian, Clemens Winter, Philippe Tillet, Felipe Petroski Such, Dave Cummings, Matthias Plappert, Fotios Chantzis, Elizabeth Barnes, Ariel Herbert-Voss, William Hebgen Guss, Alex Nichol, Alex Paino, Nikolas Tezak, Jie Tang, Igor Babuschkin, Suchir Balaji, Shantanu Jain, William Saunders, Christopher Hesse, Andrew N. Carr, Jan Leike, Joshua Achiam, Vedant Misra, Evan Morikawa, Alec Radford, Matthew Knight, Miles Brundage, Mira Murati, Katie Mayer, Peter Welinder, Bob McGrew, Dario Amodei, Sam McCandlish, Ilya Sutskever, and Wojciech Zaremba. Evaluating large language models trained on code. CoRR , abs/2107.03374, 2021. URL https://arxiv.",
+   "target": "Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Pond e ´ de Oliveira Pinto, Jared Kaplan, Harrison Edwards, Yuri Burda, Nicholas Joseph, Greg Brockman, Alex Ray, Raul Puri, Gretchen Krueger, Michael Petrov, Heidy Khlaaf, Girish Sastry, Pamela Mishkin, Brooke Chan, Scott Gray, Nick Ryder, Mikhail Pavlov, Alethea Power, Lukasz Kaiser, Mohammad Bavarian, Clemens Winter, Philippe Tillet, Felipe Petroski Such, Dave Cummings, Matthias Plappert, Fotios Chantzis, Elizabeth Barnes, Ariel Herbert-Voss, William Hebgen Guss, Alex Nichol, Alex Paino, Nikolas Tezak, Jie Tang, Igor Babuschkin, Suchir Balaji, Shantanu Jain, William Saunders, Christopher Hesse, Andrew N. Carr, Jan Leike, Joshua Achiam, Vedant Misra, Evan Morikawa, Alec Radford, Matthew Knight, Miles Brundage, Mira Murati, Katie Mayer, Peter Welinder, Bob McGrew, Dario Amodei, Sam McCandlish, Ilya Sutskever, and Wojciech Zaremba。\n评估在代码上训练的大语言模型。\nCoRR，abs/2107.03374，2021。\nURL https://arxiv.",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Pond e ´ de Oliveira Pinto, Jared Kaplan, Harrison Edwards, Yuri Burda, Nicholas Joseph, Greg Brockman, Alex Ray, Raul Puri, Gretchen Krueger, Michael Petrov, Heidy Khlaaf, Girish Sastry, Pamela Mishkin, Brooke Chan, Scott Gray, Nick Ryder, Mikhail Pavlov, Alethea Power, Lukasz Kaiser, Mohammad Bavarian, Clemens Winter, Philippe Tillet, Felipe Petroski Such, Dave Cummings, Matthias Plappert, Fotios Chantzis, Elizabeth Barnes, Ariel Herbert-Voss, William Hebgen Guss, Alex Nichol, Alex Paino, Nikolas Tezak, Jie Tang, Igor Babuschkin, Suchir Balaji, Shantanu Jain, William Saunders, Christopher Hesse, Andrew N. Carr, Jan Leike, Joshua Achiam, Vedant Misra, Evan Morikawa, Alec Radford, Matthew Knight, Miles Brundage, Mira Murati, Katie Mayer, Peter Welinder, Bob McGrew, Dario Amodei, Sam McCandlish, Ilya Sutskever, and Wojciech Zaremba.",
+     "target": "Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Pond e ´ de Oliveira Pinto, Jared Kaplan, Harrison Edwards, Yuri Burda, Nicholas Joseph, Greg Brockman, Alex Ray, Raul Puri, Gretchen Krueger, Michael Petrov, Heidy Khlaaf, Girish Sastry, Pamela Mishkin, Brooke Chan, Scott Gray, Nick Ryder, Mikhail Pavlov, Alethea Power, Lukasz Kaiser, Mohammad Bavarian, Clemens Winter, Philippe Tillet, Felipe Petroski Such, Dave Cummings, Matthias Plappert, Fotios Chantzis, Elizabeth Barnes, Ariel Herbert-Voss, William Hebgen Guss, Alex Nichol, Alex Paino, Nikolas Tezak, Jie Tang, Igor Babuschkin, Suchir Balaji, Shantanu Jain, William Saunders, Christopher Hesse, Andrew N. Carr, Jan Leike, Joshua Achiam, Vedant Misra, Evan Morikawa, Alec Radford, Matthew Knight, Miles Brundage, Mira Murati, Katie Mayer, Peter Welinder, Bob McGrew, Dario Amodei, Sam McCandlish, Ilya Sutskever, and Wojciech Zaremba。",
+     "from": 0,
+     "to": 902,
+     "line_from": 23,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4673,
+       "x1": 0.8235,
+       "y1": 0.4799
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4812,
+       "x1": 0.8256,
+       "y1": 0.4938
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.495,
+       "x1": 0.8256,
+       "y1": 0.5076
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5089,
+       "x1": 0.8256,
+       "y1": 0.5215
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5227,
+       "x1": 0.8235,
+       "y1": 0.5353
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5366,
+       "x1": 0.8256,
+       "y1": 0.5491
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5504,
+       "x1": 0.8256,
+       "y1": 0.563
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5642,
+       "x1": 0.8256,
+       "y1": 0.5768
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.5781,
+       "x1": 0.8235,
+       "y1": 0.5906
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5919,
+       "x1": 0.7428,
+       "y1": 0.6045
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Evaluating large language models trained on code.",
+     "target": "评估在代码上训练的大语言模型。",
+     "from": 903,
+     "to": 952,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.7502,
+       "y0": 0.5919,
+       "x1": 0.8235,
+       "y1": 0.6045
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6049,
+       "x1": 0.4745,
+       "y1": 0.6183
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR , abs/2107.03374, 2021.",
+     "target": "CoRR，abs/2107.03374，2021。",
+     "from": 953,
+     "to": 981,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.4819,
+       "y0": 0.6049,
+       "x1": 0.6895,
+       "y1": 0.6183
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "URL https://arxiv.",
+     "target": "URL https://arxiv.",
+     "from": 982,
+     "to": 1000,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.6969,
+       "y0": 0.6049,
+       "x1": 0.8304,
+       "y1": 0.6183
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 34,
+   "line_to": 34,
+   "char_start": 2696,
+   "char_end": 2716,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.6187,
+    "x1": 0.3726,
+    "y1": 0.6322
+   },
+   "size": 10.0,
+   "source": "org/abs/2107.03374 .",
+   "target": "org/abs/2107.03374 。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "org/abs/2107.03374 .",
+     "target": "org/abs/2107.03374 。",
+     "from": 0,
+     "to": 20,
+     "line_from": 34,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.6187,
+       "x1": 0.3726,
+       "y1": 0.6322
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 35,
+   "line_to": 36,
+   "char_start": 2717,
+   "char_end": 2901,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6452,
+    "x1": 0.8235,
+    "y1": 0.6716
+   },
+   "size": 10.0,
+   "source": "Shouyuan Chen, Sherman Wong, Liangjian Chen, and Yuandong Tian. Extending context window of large language models via positional interpolation. arXiv preprint arXiv:2306.15595 , 2023a.",
+   "target": "Shouyuan Chen、Sherman Wong、Liangjian Chen 和 Yuandong Tian。\n通过位置插值扩展大语言模型的上下文窗口。\narXiv 预印本 arXiv:2306.15595，2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Shouyuan Chen, Sherman Wong, Liangjian Chen, and Yuandong Tian.",
+     "target": "Shouyuan Chen、Sherman Wong、Liangjian Chen 和 Yuandong Tian。",
+     "from": 0,
+     "to": 63,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6452,
+       "x1": 0.6244,
+       "y1": 0.6578
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Extending context window of large language models via positional interpolation.",
+     "target": "通过位置插值扩展大语言模型的上下文窗口。",
+     "from": 64,
+     "to": 143,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.6315,
+       "y0": 0.6452,
+       "x1": 0.8235,
+       "y1": 0.6578
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6587,
+       "x1": 0.5274,
+       "y1": 0.6716
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2306.15595 , 2023a.",
+     "target": "arXiv 预印本 arXiv:2306.15595，2023a。",
+     "from": 144,
+     "to": 184,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.5339,
+       "y0": 0.6587,
+       "x1": 0.7964,
+       "y1": 0.6716
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 37,
+   "line_to": 39,
+   "char_start": 2902,
+   "char_end": 3164,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6847,
+    "x1": 0.8235,
+    "y1": 0.7249
+   },
+   "size": 10.0,
+   "source": "Weize Chen, Yusheng Su, Jingwei Zuo, Cheng Yang, Chenfei Yuan, Chen Qian, Chi-Min Chan, Yujia Qin, Yaxi Lu, Ruobing Xie, et al. Agentverse: Facilitating multi-agent collaboration and exploring emergent behaviors in agents. arXiv preprint arXiv:2308.10848, 2023b.",
+   "target": "Weize Chen、Yusheng Su、Jingwei Zuo、Cheng Yang、Chenfei Yuan、Chen Qian、Chi-Min Chan、Yujia Qin、Yaxi Lu、Ruobing Xie 等。Agentverse：促进多智能体协作并探索智能体中的涌现行为。\narXiv 预印本 arXiv:2308.10848，2023b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Weize Chen, Yusheng Su, Jingwei Zuo, Cheng Yang, Chenfei Yuan, Chen Qian, Chi-Min Chan, Yujia Qin, Yaxi Lu, Ruobing Xie, et al. Agentverse: Facilitating multi-agent collaboration and exploring emergent behaviors in agents.",
+     "target": "Weize Chen、Yusheng Su、Jingwei Zuo、Cheng Yang、Chenfei Yuan、Chen Qian、Chi-Min Chan、Yujia Qin、Yaxi Lu、Ruobing Xie 等。Agentverse：促进多智能体协作并探索智能体中的涌现行为。",
+     "from": 0,
+     "to": 222,
+     "line_from": 37,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6847,
+       "x1": 0.8235,
+       "y1": 0.6972
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6985,
+       "x1": 0.8235,
+       "y1": 0.7111
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.712,
+       "x1": 0.3896,
+       "y1": 0.7249
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2308.10848, 2023b.",
+     "target": "arXiv 预印本 arXiv:2308.10848，2023b。",
+     "from": 223,
+     "to": 262,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.3964,
+       "y0": 0.712,
+       "x1": 0.6613,
+       "y1": 0.7249
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 12,
+   "line_from": 40,
+   "line_to": 41,
+   "char_start": 3165,
+   "char_end": 3348,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.738,
+    "x1": 0.8264,
+    "y1": 0.7644
+   },
+   "size": 10.0,
+   "source": "Zhihong Chen, Feng Jiang, Junying Chen, Tiannan Wang, Fei Yu, Guiming Chen, Hongbo Zhang, Juhao Liang, Chen Zhang, Zhiyi Zhang, et al. Phoenix: Democratizing ChatGPT across languages.",
+   "target": "Zhihong Chen、Feng Jiang、Junying Chen、Tiannan Wang、Fei Yu、Guiming Chen、Hongbo Zhang、Juhao Liang、Chen Zhang、Zhiyi Zhang 等。Phoenix：让 ChatGPT 跨语言普及。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Zhihong Chen, Feng Jiang, Junying Chen, Tiannan Wang, Fei Yu, Guiming Chen, Hongbo Zhang, Juhao Liang, Chen Zhang, Zhiyi Zhang, et al. Phoenix: Democratizing ChatGPT across languages.",
+     "target": "Zhihong Chen、Feng Jiang、Junying Chen、Tiannan Wang、Fei Yu、Guiming Chen、Hongbo Zhang、Juhao Liang、Chen Zhang、Zhiyi Zhang 等。Phoenix：让 ChatGPT 跨语言普及。",
+     "from": 0,
+     "to": 183,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.738,
+       "x1": 0.8256,
+       "y1": 0.7505
+      },
+      {
+       "x0": 0.1924,
+       "y0": 0.7518,
+       "x1": 0.8264,
+       "y1": 0.7644
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 42,
+   "line_to": 42,
+   "char_start": 3349,
+   "char_end": 3389,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.7653,
+    "x1": 0.4607,
+    "y1": 0.7782
+   },
+   "size": 10.0,
+   "source": "arXiv preprint arXiv:2304.10453 , 2023c.",
+   "target": "arXiv 预印本 arXiv:2304.10453，2023c。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:2304.10453 , 2023c.",
+     "target": "arXiv 预印本 arXiv:2304.10453，2023c。",
+     "from": 0,
+     "to": 40,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.7653,
+       "x1": 0.4607,
+       "y1": 0.7782
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "contact",
+   "col": -1,
+   "order": 14,
+   "line_from": 43,
+   "line_to": 44,
+   "char_start": 3390,
+   "char_end": 3550,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7913,
+    "x1": 0.8264,
+    "y1": 0.8177
+   },
+   "size": 10.0,
+   "source": "Ethan Chern, Haoyang Zou, Xuefeng Li, Jiewen Hu, Kehua Feng, Junlong Li, and Pengfei Liu. Generative ai for math: Abel. https://github.com/GAIR-NLP/abel, 2023a.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Ethan Chern, Haoyang Zou, Xuefeng Li, Jiewen Hu, Kehua Feng, Junlong Li, and Pengfei Liu.",
+     "target": "Ethan Chern, Haoyang Zou, Xuefeng Li, Jiewen Hu, Kehua Feng, Junlong Li, and Pengfei Liu.",
+     "from": 0,
+     "to": 89,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7913,
+       "x1": 0.8264,
+       "y1": 0.8038
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Generative ai for math: Abel.",
+     "target": "Generative ai for math: Abel.",
+     "from": 90,
+     "to": 119,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.8042,
+       "x1": 0.4259,
+       "y1": 0.8177
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "https://github.com/GAIR-NLP/abel, 2023a.",
+     "target": "https://github.com/GAIR-NLP/abel, 2023a.",
+     "from": 120,
+     "to": 160,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.4339,
+       "y0": 0.8042,
+       "x1": 0.7555,
+       "y1": 0.8177
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 15,
+   "line_from": 45,
+   "line_to": 47,
+   "char_start": 3551,
+   "char_end": 3830,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8307,
+    "x1": 0.8235,
+    "y1": 0.871
+   },
+   "size": 10.0,
+   "source": "I Chern, Steffi Chern, Shiqi Chen, Weizhe Yuan, Kehua Feng, Chunting Zhou, Junxian He, Graham Neubig, Pengfei Liu, et al. Factool: Factuality detection in generative ai–a tool augmented framework for multi-task and multi-domain scenarios. arXiv preprint arXiv:2307.13528 , 2023b.",
+   "target": "I Chern、Steffi Chern、Shiqi Chen、Weizhe Yuan、Kehua Feng、Chunting Zhou、Junxian He、Graham Neubig、Pengfei Liu 等。Factool：生成式 AI 中的事实性检测——一个面向多任务和多领域场景的工具增强框架。\narXiv 预印本 arXiv:2307.13528，2023b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "I Chern, Steffi Chern, Shiqi Chen, Weizhe Yuan, Kehua Feng, Chunting Zhou, Junxian He, Graham Neubig, Pengfei Liu, et al. Factool: Factuality detection in generative ai–a tool augmented framework for multi-task and multi-domain scenarios.",
+     "target": "I Chern、Steffi Chern、Shiqi Chen、Weizhe Yuan、Kehua Feng、Chunting Zhou、Junxian He、Graham Neubig、Pengfei Liu 等。Factool：生成式 AI 中的事实性检测——一个面向多任务和多领域场景的工具增强框架。",
+     "from": 0,
+     "to": 238,
+     "line_from": 45,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8307,
+       "x1": 0.8235,
+       "y1": 0.8433
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8445,
+       "x1": 0.8235,
+       "y1": 0.8571
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8581,
+       "x1": 0.5437,
+       "y1": 0.871
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2307.13528 , 2023b.",
+     "target": "arXiv 预印本 arXiv:2307.13528，2023b。",
+     "from": 239,
+     "to": 279,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.5505,
+       "y0": 0.8581,
+       "x1": 0.8205,
+       "y1": 0.871
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "reference",
+   "col": -1,
+   "order": 16,
+   "line_from": 48,
+   "line_to": 50,
+   "char_start": 3831,
+   "char_end": 4053,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8837,
+    "x1": 0.8235,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "David Chiang and Peter Cholak. Overcoming a theoretical limitation of self-attention. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 7654–7664, 2022.",
+   "target": "David Chiang 和 Peter Cholak。\n克服自注意力的理论局限。\n载于第 60 届计算语言学协会年会论文集（第 1 卷：长论文），第 7654–7664 页，2022 年。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "David Chiang and Peter Cholak.",
+     "target": "David Chiang 和 Peter Cholak。",
+     "from": 0,
+     "to": 30,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8837,
+       "x1": 0.3706,
+       "y1": 0.8966
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Overcoming a theoretical limitation of self-attention.",
+     "target": "克服自注意力的理论局限。",
+     "from": 31,
+     "to": 85,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.3771,
+       "y0": 0.8837,
+       "x1": 0.7265,
+       "y1": 0.8966
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 7654–7664, 2022.",
+     "target": "载于第 60 届计算语言学协会年会论文集（第 1 卷：长论文），第 7654–7664 页，2022 年。",
+     "from": 86,
+     "to": 222,
+     "line_from": 48,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.7329,
+       "y0": 0.8837,
+       "x1": 0.8235,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8976,
+       "x1": 0.8235,
+       "y1": 0.9101
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.9114,
+       "x1": 0.3929,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 17,
+  "translated": 13,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 4,
+  "skipped_zh": 0,
+  "sentences": 39,
+  "sentences_translated": 39,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

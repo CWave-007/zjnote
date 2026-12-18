@@ -1,0 +1,552 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 31,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.139,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.139,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": 257.45687,
+  "body_gutter_band": [
+   0.285,
+   0.66
+  ],
+  "split_gutter": 0.4325
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 10,
+   "char_start": 0,
+   "char_end": 989,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.1047,
+    "x1": 0.8842,
+    "y1": 0.2786
+   },
+   "size": 10.9,
+   "source": "We utilize the Zero-Eval prompt format (Lin, 2024) for MMLU-Redux in a zero-shot setting. For other datasets, we follow their original evaluation protocols with default prompts as provided by the dataset creators. For code and math benchmarks, the HumanEval-Mul dataset includes 8 mainstream programming languages (Python, Java, Cpp, C#, JavaScript, TypeScript, PHP, and Bash) in total. We use CoT and non-CoT methods to evaluate model performance on LiveCodeBench, where the data are collected from August 2024 to November 2024. The Codeforces dataset is measured using the percentage of competitors. SWE-Bench verified is evaluated using the agentless framework (Xia et al., 2024). We use the “diff” format to evaluate the Aider-related benchmarks. For mathematical assessments, AIME and CNMO 2024 are evaluated with a temperature of 0.7, and the results are averaged over 16 runs, while MATH-500 employs greedy decoding. We allow all models to output a maximum of 8192 tokens for each",
+   "target": "我们在零样本设置下对 MMLU-Redux 采用 Zero-Eval 提示格式（Lin, 2024）。\n对于其他数据集，我们遵循其原始评估协议，使用数据集创建者提供的默认提示。\n对于代码和数学基准测试，HumanEval-Mul 数据集共包含 8 种主流编程语言（Python、Java、Cpp、C#、JavaScript、TypeScript、PHP 和 Bash）。\n我们使用 CoT 和非 CoT 方法在 LiveCodeBench 上评估模型性能，其中数据收集自 2024 年 8 月至 2024 年 11 月。\nCodeforces 数据集使用参赛者的百分比来衡量。\nSWE-Bench verified 使用无代理框架（Xia et al., 2024）进行评估。\n我们使用“diff”格式来评估 Aider 相关基准测试。\n对于数学评估，AIME 和 CNMO 2024 以 0.7 的温度进行评估，结果取 16 次运行的平均值，而 MATH-500 采用贪心解码。\n我们允许所有模型每个最多输出 8192 个 token",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We utilize the Zero-Eval prompt format (Lin, 2024) for MMLU-Redux in a zero-shot setting.",
+     "target": "我们在零样本设置下对 MMLU-Redux 采用 Zero-Eval 提示格式（Lin, 2024）。",
+     "from": 0,
+     "to": 89,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1181,
+       "y0": 0.1047,
+       "x1": 0.8842,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "For other datasets, we follow their original evaluation protocols with default prompts as provided by the dataset creators.",
+     "target": "对于其他数据集，我们遵循其原始评估协议，使用数据集创建者提供的默认提示。",
+     "from": 90,
+     "to": 213,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1208,
+       "x1": 0.884,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.1369,
+       "x1": 0.3845,
+       "y1": 0.1499
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "For code and math benchmarks, the HumanEval-Mul dataset includes 8 mainstream programming languages (Python, Java, Cpp, C#, JavaScript, TypeScript, PHP, and Bash) in total.",
+     "target": "对于代码和数学基准测试，HumanEval-Mul 数据集共包含 8 种主流编程语言（Python、Java、Cpp、C#、JavaScript、TypeScript、PHP 和 Bash）。",
+     "from": 214,
+     "to": 386,
+     "line_from": 2,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.3934,
+       "y0": 0.1369,
+       "x1": 0.881,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.8832,
+       "y1": 0.166
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1691,
+       "x1": 0.3342,
+       "y1": 0.1821
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "We use CoT and non-CoT methods to evaluate model performance on LiveCodeBench, where the data are collected from August 2024 to November 2024.",
+     "target": "我们使用 CoT 和非 CoT 方法在 LiveCodeBench 上评估模型性能，其中数据收集自 2024 年 8 月至 2024 年 11 月。",
+     "from": 387,
+     "to": 529,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.3431,
+       "y0": 0.1691,
+       "x1": 0.881,
+       "y1": 0.1821
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1852,
+       "x1": 0.8451,
+       "y1": 0.1981
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "The Codeforces dataset is measured using the percentage of competitors.",
+     "target": "Codeforces 数据集使用参赛者的百分比来衡量。",
+     "from": 530,
+     "to": 601,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.8541,
+       "y0": 0.1852,
+       "x1": 0.881,
+       "y1": 0.1981
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2013,
+       "x1": 0.6926,
+       "y1": 0.2142
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "SWE-Bench verified is evaluated using the agentless framework (Xia et al., 2024).",
+     "target": "SWE-Bench verified 使用无代理框架（Xia et al., 2024）进行评估。",
+     "from": 602,
+     "to": 683,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.7012,
+       "y0": 0.2013,
+       "x1": 0.881,
+       "y1": 0.2142
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2174,
+       "x1": 0.5873,
+       "y1": 0.2303
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "We use the “diff” format to evaluate the Aider-related benchmarks.",
+     "target": "我们使用“diff”格式来评估 Aider 相关基准测试。",
+     "from": 684,
+     "to": 750,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.5952,
+       "y0": 0.2174,
+       "x1": 0.8809,
+       "y1": 0.2303
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2335,
+       "x1": 0.3885,
+       "y1": 0.2464
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "For mathematical assessments, AIME and CNMO 2024 are evaluated with a temperature of 0.7, and the results are averaged over 16 runs, while MATH-500 employs greedy decoding.",
+     "target": "对于数学评估，AIME 和 CNMO 2024 以 0.7 的温度进行评估，结果取 16 次运行的平均值，而 MATH-500 采用贪心解码。",
+     "from": 751,
+     "to": 923,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.3978,
+       "y0": 0.2335,
+       "x1": 0.881,
+       "y1": 0.2464
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2496,
+       "x1": 0.8809,
+       "y1": 0.2625
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2657,
+       "x1": 0.3268,
+       "y1": 0.2786
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "We allow all models to output a maximum of 8192 tokens for each",
+     "target": "我们允许所有模型每个最多输出 8192 个 token",
+     "from": 924,
+     "to": 987,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.3354,
+       "y0": 0.2657,
+       "x1": 0.8809,
+       "y1": 0.2786
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1191,
+    "y0": 0.318,
+    "x1": 0.8808625282759093,
+    "y1": 0.6933
+   },
+   "size": 10.0,
+   "source": " | Benchmark (Metric) | DeepSeek V2-0506 | DeepSeek V2.5-0905 | Qwen2.5 72B-Inst. | LLaMA-3.1 405B-Inst. | Claude-3.5- Sonnet-1022 | GPT-4o 0513 | DeepSeek V3\n | Architecture | MoE | MoE | Dense | Dense | - | - | MoE\n | # Activated Params | 21B | 21B | 72B | 405B | - | - | 37B\n | # Total Params | 236B | 236B | 72B | 405B | - | - | 671B\n | MMLU (EM) | 78.2 | 80.6 | 85.3 | 88.6 | 88.3 | 87.2 | 88.5\n | MMLU-Redux (EM) | 77.9 | 80.3 | 85.6 | 86.2 | 88.9 | 88.0 | 89.1\n | MMLU-Pro (EM) | 58.5 | 66.2 | 71.6 | 73.3 | 78.0 | 72.6 | 75.9\n | DROP (3-shot F1) | 83.0 | 87.8 | 76.7 | 88.7 | 88.3 | 83.7 | 91.6\nEnglish\n | IF-Eval (Prompt Strict) | 57.7 | 80.6 | 84.1 | 86.0 | 86.5 | 84.3 | 86.1\n | GPQA-Diamond (Pass@1) | 35.3 | 41.3 | 49.0 | 51.1 | 65.0 | 49.9 | 59.1\n | SimpleQA (Correct) | 9.0 | 10.2 | 9.1 | 17.1 | 28.4 | 38.2 | 24.9\n | FRAMES (Acc.) | 66.9 | 65.4 | 69.8 | 70.0 | 72.5 | 80.5 | 73.3\n | LongBench v2 (Acc.) | 31.6 | 35.4 | 39.4 | 36.1 | 41.0 | 48.1 | 48.7\n | HumanEval-Mul (Pass@1) | 69.3 | 77.4 | 77.3 | 77.2 | 81.7 | 80.5 | 82.6\n | LiveCodeBench (Pass@1-COT) | 18.8 | 29.2 | 31.1 | 28.4 | 36.3 | 33.4 | 40.5\nCode | LiveCodeBench (Pass@1) | 20.3 | 28.4 | 28.7 | 30.1 | 32.8 | 34.2 | 37.6\n | Codeforces (Percentile) | 17.5 | 35.6 | 24.8 | 25.3 | 20.3 | 23.6 | 51.6\n | SWE Verified (Resolved) | - | 22.6 | 23.8 | 24.5 | 50.8 | 38.8 | 42.0\n | Aider-Edit (Acc.) | 60.3 | 71.6 | 65.4 | 63.9 | 84.2 | 72.9 | 79.7\n | Aider-Polyglot (Acc.) | - | 18.2 | 7.6 | 5.8 | 45.3 | 16.0 | 49.6\n | AIME 2024 (Pass@1) | 4.6 | 16.7 | 23.3 | 23.3 | 16.0 | 9.3 | 39.2\nMath | MATH-500 (EM) | 56.3 | 74.7 | 80.0 | 73.8 | 78.3 | 74.6 | 90.2\n | CNMO 2024 (Pass@1) | 2.8 | 10.8 | 15.9 | 6.8 | 13.1 | 10.8 | 43.2\n | CLUEWSC (EM) | 89.9 | 90.4 | 91.4 | 84.7 | 85.4 | 87.9 | 90.9\nChinese | C-Eval (EM) | 78.6 | 79.5 | 86.1 | 61.5 | 76.7 | 76.0 | 86.5\n | C-SimpleQA (Correct) | 48.5 | 54.1 | 48.4 | 50.4 | 51.3 | 59.3 | 64.8",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b9",
+   "role": "caption",
+   "col": -1,
+   "order": 2,
+   "line_from": 65,
+   "line_to": 69,
+   "char_start": 2466,
+   "char_end": 2906,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.7095,
+    "x1": 0.881,
+    "y1": 0.7885
+   },
+   "size": 10.9,
+   "source": "Table 6 | Comparison between DeepSeek-V3 and other representative chat models. All models are evaluated in a configuration that limits the output length to 8K. Benchmarks containing fewer than 1000 samples are tested multiple times using varying temperature settings to derive robust final results. DeepSeek-V3 stands as the best-performing open-source model, and also exhibits competitive performance against frontier closed-source models.",
+   "target": "表 6 | DeepSeek-V3 与其他代表性聊天模型的比较。\n所有模型均在将输出长度限制为 8K 的配置下进行评估。\n样本数少于 1000 的基准测试使用不同的温度设置多次测试，以得出稳健的最终结果。\nDeepSeek-V3 是表现最佳的开源模型，并且与前沿闭源模型相比也展现出有竞争力的性能。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 6 | Comparison between DeepSeek-V3 and other representative chat models.",
+     "target": "表 6 | DeepSeek-V3 与其他代表性聊天模型的比较。",
+     "from": 0,
+     "to": 78,
+     "line_from": 65,
+     "line_to": 65,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.7095,
+       "x1": 0.7868,
+       "y1": 0.7242
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "All models are evaluated in a configuration that limits the output length to 8K.",
+     "target": "所有模型均在将输出长度限制为 8K 的配置下进行评估。",
+     "from": 79,
+     "to": 159,
+     "line_from": 65,
+     "line_to": 66,
+     "rects": [
+      {
+       "x0": 0.7953,
+       "y0": 0.7095,
+       "x1": 0.881,
+       "y1": 0.7242
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7273,
+       "x1": 0.6968,
+       "y1": 0.7403
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Benchmarks containing fewer than 1000 samples are tested multiple times using varying temperature settings to derive robust final results.",
+     "target": "样本数少于 1000 的基准测试使用不同的温度设置多次测试，以得出稳健的最终结果。",
+     "from": 160,
+     "to": 298,
+     "line_from": 66,
+     "line_to": 68,
+     "rects": [
+      {
+       "x0": 0.7052,
+       "y0": 0.7273,
+       "x1": 0.881,
+       "y1": 0.7403
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7434,
+       "x1": 0.881,
+       "y1": 0.7564
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7595,
+       "x1": 0.2948,
+       "y1": 0.7725
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "DeepSeek-V3 stands as the best-performing open-source model, and also exhibits competitive performance against frontier closed-source models.",
+     "target": "DeepSeek-V3 是表现最佳的开源模型，并且与前沿闭源模型相比也展现出有竞争力的性能。",
+     "from": 299,
+     "to": 440,
+     "line_from": 68,
+     "line_to": 69,
+     "rects": [
+      {
+       "x0": 0.3032,
+       "y0": 0.7595,
+       "x1": 0.8809,
+       "y1": 0.7725
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7756,
+       "x1": 0.7022,
+       "y1": 0.7885
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 70,
+   "line_to": 70,
+   "char_start": 2907,
+   "char_end": 2933,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8223,
+    "x1": 0.3411,
+    "y1": 0.8352
+   },
+   "size": 10.9,
+   "source": "5.3.2. Standard Evaluation",
+   "target": "5.3.2.\n标准评估",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.3.2.",
+     "target": "5.3.2.",
+     "from": 0,
+     "to": 6,
+     "line_from": 70,
+     "line_to": 70,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8223,
+       "x1": 0.1703,
+       "y1": 0.8352
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Standard Evaluation",
+     "target": "标准评估",
+     "from": 7,
+     "to": 26,
+     "line_from": 70,
+     "line_to": 70,
+     "rects": [
+      {
+       "x0": 0.1788,
+       "y0": 0.8223,
+       "x1": 0.3411,
+       "y1": 0.8352
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 71,
+   "line_to": 73,
+   "char_start": 2934,
+   "char_end": 3157,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.8491,
+    "x1": 0.884,
+    "y1": 0.8942
+   },
+   "size": 10.9,
+   "source": "Table 6 presents the evaluation results, showcasing that DeepSeek-V3 stands as the bestperforming open-source model. Additionally, it is competitive against frontier closed-source models like GPT-4o and Claude-3.5-Sonnet.",
+   "target": "表 6 展示了评估结果，表明 DeepSeek-V3 是表现最佳的开源模型。\n此外，它足以与GPT-4o和Claude-3.5-Sonnet等前沿闭源模型相竞争。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 6 presents the evaluation results, showcasing that DeepSeek-V3 stands as the bestperforming open-source model.",
+     "target": "表 6 展示了评估结果，表明 DeepSeek-V3 是表现最佳的开源模型。",
+     "from": 0,
+     "to": 116,
+     "line_from": 71,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.8491,
+       "x1": 0.884,
+       "y1": 0.8621
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.8652,
+       "x1": 0.3589,
+       "y1": 0.8781
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Additionally, it is competitive against frontier closed-source models like GPT-4o and Claude-3.5-Sonnet.",
+     "target": "此外，它足以与GPT-4o和Claude-3.5-Sonnet等前沿闭源模型相竞争。",
+     "from": 117,
+     "to": 221,
+     "line_from": 72,
+     "line_to": 73,
+     "rects": [
+      {
+       "x0": 0.3671,
+       "y0": 0.8652,
+       "x1": 0.881,
+       "y1": 0.8781
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8813,
+       "x1": 0.4718,
+       "y1": 0.8942
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 5,
+  "translated": 4,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 17,
+  "sentences_translated": 17,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

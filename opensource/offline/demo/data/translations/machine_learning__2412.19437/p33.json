@@ -1,0 +1,757 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 33,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.63,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.63,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 0,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.27257102479831335,
+    "y0": 0.1074,
+    "x1": 0.7274316666806795,
+    "y1": 0.2236
+   },
+   "size": 10.0,
+   "source": "Model | Arena-Hard | AlpacaEval 2.0\nDeepSeek-V2.5-0905 | 76.2 | 50.5\nQwen2.5-72B-Instruct | 81.2 | 49.1\nLLaMA-3.1 405B | 69.3 | 40.5\nGPT-4o-0513 | 80.4 | 51.1\nClaude-Sonnet-3.5-1022 | 85.2 | 52.0\nDeepSeek-V3 | 85.5 | 70.0",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b18",
+   "role": "caption",
+   "col": -1,
+   "order": 1,
+   "line_from": 21,
+   "line_to": 22,
+   "char_start": 194,
+   "char_end": 322,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.2402,
+    "x1": 0.884,
+    "y1": 0.2709
+   },
+   "size": 10.9,
+   "source": "Table 7 | English open-ended conversation evaluations. For AlpacaEval 2.0, we use the lengthcontrolled win rate as the metric.",
+   "target": "表 7 | 英文开放式对话评估。\n对于 AlpacaEval 2.0，我们使用长度控制的胜率作为指标。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 7 | English open-ended conversation evaluations.",
+     "target": "表 7 | 英文开放式对话评估。",
+     "from": 0,
+     "to": 54,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.2402,
+       "x1": 0.563,
+       "y1": 0.2548
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "For AlpacaEval 2.0, we use the lengthcontrolled win rate as the metric.",
+     "target": "对于 AlpacaEval 2.0，我们使用长度控制的胜率作为指标。",
+     "from": 55,
+     "to": 126,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.5712,
+       "y0": 0.2402,
+       "x1": 0.884,
+       "y1": 0.2548
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.258,
+       "x1": 0.3853,
+       "y1": 0.2709
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b19",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 23,
+   "line_to": 27,
+   "char_start": 323,
+   "char_end": 648,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.2995,
+    "x1": 0.881,
+    "y1": 0.3849
+   },
+   "size": 10.9,
+   "source": "pre-trained on. On C-Eval, a representative benchmark for Chinese educational knowledge evaluation, and CLUEWSC (Chinese Winograd Schema Challenge), DeepSeek-V3 and Qwen2.5-72B exhibit similar performance levels, indicating that both models are well-optimized for challenging Chinese-language reasoning and educational tasks.",
+   "target": "预训练于。\n在 C-Eval（中文教育知识评估的代表性基准测试）和 CLUEWSC（中文 Winograd 模式挑战）上，DeepSeek-V3 与 Qwen2.5-72B 表现出相近的性能水平，表明两个模型都针对具有挑战性的中文推理和教育任务进行了良好优化。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "pre-trained on.",
+     "target": "预训练于。",
+     "from": 0,
+     "to": 15,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.2995,
+       "x1": 0.2395,
+       "y1": 0.3124
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "On C-Eval, a representative benchmark for Chinese educational knowledge evaluation, and CLUEWSC (Chinese Winograd Schema Challenge), DeepSeek-V3 and Qwen2.5-72B exhibit similar performance levels, indicating that both models are well-optimized for challenging Chinese-language reasoning and educational tasks.",
+     "target": "在 C-Eval（中文教育知识评估的代表性基准测试）和 CLUEWSC（中文 Winograd 模式挑战）上，DeepSeek-V3 与 Qwen2.5-72B 表现出相近的性能水平，表明两个模型都针对具有挑战性的中文推理和教育任务进行了良好优化。",
+     "from": 16,
+     "to": 325,
+     "line_from": 24,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.3236,
+       "x1": 0.8809,
+       "y1": 0.3366
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3397,
+       "x1": 0.881,
+       "y1": 0.3527
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3558,
+       "x1": 0.881,
+       "y1": 0.3688
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3719,
+       "x1": 0.5337,
+       "y1": 0.3849
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b20",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 28,
+   "line_to": 28,
+   "char_start": 649,
+   "char_end": 677,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4079,
+    "x1": 0.3665,
+    "y1": 0.4208
+   },
+   "size": 10.9,
+   "source": "5.3.3. Open-Ended Evaluation",
+   "target": "5.3.3.\n开放式评估",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.3.3.",
+     "target": "5.3.3.",
+     "from": 0,
+     "to": 6,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4079,
+       "x1": 0.172,
+       "y1": 0.4208
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Open-Ended Evaluation",
+     "target": "开放式评估",
+     "from": 7,
+     "to": 28,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.1809,
+       "y0": 0.4079,
+       "x1": 0.3665,
+       "y1": 0.4208
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b21",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 29,
+   "line_to": 39,
+   "char_start": 678,
+   "char_end": 1669,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.4347,
+    "x1": 0.8832,
+    "y1": 0.6086
+   },
+   "size": 10.9,
+   "source": "In addition to standard benchmarks, we also evaluate our models on open-ended generation tasks using LLMs as judges, with the results shown in Table 7. Specifically, we adhere to the original configurations of AlpacaEval 2.0 (Dubois et al., 2024) and Arena-Hard (Li et al., 2024a), which leverage GPT-4-Turbo-1106 as judges for pairwise comparisons. On Arena-Hard, DeepSeek-V3 achieves an impressive win rate of over 86% against the baseline GPT-4-0314, performing on par with top-tier models like Claude-Sonnet-3.5-1022. This underscores the robust capabilities of DeepSeek-V3, especially in dealing with complex prompts, including coding and debugging tasks. Furthermore, DeepSeek-V3 achieves a groundbreaking milestone as the first open-source model to surpass 85% on the Arena-Hard benchmark. This achievement significantly bridges the performance gap between open-source and closed-source models, setting a new standard for what open-source models can accomplish in challenging domains.",
+   "target": "除标准基准测试外，我们还使用大语言模型（LLM）作为评判者在开放式生成任务上评估我们的模型，结果如表 7 所示。\n具体而言，我们遵循 AlpacaEval 2.0（Dubois et al., 2024）和 Arena-Hard（Li et al., 2024a）的原始配置，二者均利用 GPT-4-Turbo-1106 作为评判者进行两两比较。\n在 Arena-Hard 上，DeepSeek-V3 相对于基线 GPT-4-0314 取得了超过 86% 的令人印象深刻的胜率，表现与 Claude-Sonnet-3.5-1022 等顶级模型相当。\n这凸显了 DeepSeek-V3 的强大能力，尤其是在处理包括编码和调试任务在内的复杂提示方面。\n此外，DeepSeek-V3 取得了开创性的里程碑，成为首个在 Arena-Hard 基准测试上超过 85% 的开源模型。\n这一成就显著缩小了开源模型与闭源模型之间的性能差距，为开源模型在具有挑战性的领域所能取得的成就树立了新标准。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In addition to standard benchmarks, we also evaluate our models on open-ended generation tasks using LLMs as judges, with the results shown in Table 7.",
+     "target": "除标准基准测试外，我们还使用大语言模型（LLM）作为评判者在开放式生成任务上评估我们的模型，结果如表 7 所示。",
+     "from": 0,
+     "to": 151,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4347,
+       "x1": 0.881,
+       "y1": 0.4477
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4508,
+       "x1": 0.6498,
+       "y1": 0.4638
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Specifically, we adhere to the original configurations of AlpacaEval 2.0 (Dubois et al., 2024) and Arena-Hard (Li et al., 2024a), which leverage GPT-4-Turbo-1106 as judges for pairwise comparisons.",
+     "target": "具体而言，我们遵循 AlpacaEval 2.0（Dubois et al., 2024）和 Arena-Hard（Li et al., 2024a）的原始配置，二者均利用 GPT-4-Turbo-1106 作为评判者进行两两比较。",
+     "from": 152,
+     "to": 349,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.6584,
+       "y0": 0.4508,
+       "x1": 0.881,
+       "y1": 0.4638
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4669,
+       "x1": 0.8832,
+       "y1": 0.4799
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.483,
+       "x1": 0.7558,
+       "y1": 0.496
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "On Arena-Hard, DeepSeek-V3 achieves an impressive win rate of over 86% against the baseline GPT-4-0314, performing on par with top-tier models like Claude-Sonnet-3.5-1022.",
+     "target": "在 Arena-Hard 上，DeepSeek-V3 相对于基线 GPT-4-0314 取得了超过 86% 的令人印象深刻的胜率，表现与 Claude-Sonnet-3.5-1022 等顶级模型相当。",
+     "from": 350,
+     "to": 521,
+     "line_from": 32,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.7643,
+       "y0": 0.483,
+       "x1": 0.8832,
+       "y1": 0.496
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4991,
+       "x1": 0.8832,
+       "y1": 0.512
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.5152,
+       "x1": 0.699,
+       "y1": 0.5281
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "This underscores the robust capabilities of DeepSeek-V3, especially in dealing with complex prompts, including coding and debugging tasks.",
+     "target": "这凸显了 DeepSeek-V3 的强大能力，尤其是在处理包括编码和调试任务在内的复杂提示方面。",
+     "from": 522,
+     "to": 660,
+     "line_from": 34,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.7077,
+       "y0": 0.5152,
+       "x1": 0.881,
+       "y1": 0.5281
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5313,
+       "x1": 0.881,
+       "y1": 0.5442
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5474,
+       "x1": 0.3528,
+       "y1": 0.5603
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Furthermore, DeepSeek-V3 achieves a groundbreaking milestone as the first open-source model to surpass 85% on the Arena-Hard benchmark.",
+     "target": "此外，DeepSeek-V3 取得了开创性的里程碑，成为首个在 Arena-Hard 基准测试上超过 85% 的开源模型。",
+     "from": 661,
+     "to": 796,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.3615,
+       "y0": 0.5474,
+       "x1": 0.881,
+       "y1": 0.5603
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5635,
+       "x1": 0.7386,
+       "y1": 0.5764
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "This achievement significantly bridges the performance gap between open-source and closed-source models, setting a new standard for what open-source models can accomplish in challenging domains.",
+     "target": "这一成就显著缩小了开源模型与闭源模型之间的性能差距，为开源模型在具有挑战性的领域所能取得的成就树立了新标准。",
+     "from": 797,
+     "to": 991,
+     "line_from": 37,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.747,
+       "y0": 0.5635,
+       "x1": 0.881,
+       "y1": 0.5764
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5796,
+       "x1": 0.8832,
+       "y1": 0.5925
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5956,
+       "x1": 0.8726,
+       "y1": 0.6086
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b22",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 40,
+   "line_to": 44,
+   "char_start": 1670,
+   "char_end": 2116,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.6198,
+    "x1": 0.884,
+    "y1": 0.6971
+   },
+   "size": 10.9,
+   "source": "Similarly, DeepSeek-V3 showcases exceptional performance on AlpacaEval 2.0, outperforming both closed-source and open-source models. This demonstrates its outstanding proficiency in writing tasks and handling straightforward question-answering scenarios. Notably, it surpasses DeepSeek-V2.5-0905 by a significant margin of 20%, highlighting substantial improvements in tackling simple tasks and showcasing the effectiveness of its advancements.",
+   "target": "同样，DeepSeek-V3 在 AlpacaEval 2.0 上展现了卓越的性能，超越了闭源模型和开源模型。\n这展示了其在写作任务和处理直接问答场景方面的出色能力。\n值得注意的是，它以 20% 的显著优势超越了 DeepSeek-V2.5-0905，凸显了在处理简单任务方面的实质性改进，并展示了其进展的有效性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Similarly, DeepSeek-V3 showcases exceptional performance on AlpacaEval 2.0, outperforming both closed-source and open-source models.",
+     "target": "同样，DeepSeek-V3 在 AlpacaEval 2.0 上展现了卓越的性能，超越了闭源模型和开源模型。",
+     "from": 0,
+     "to": 132,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.6198,
+       "x1": 0.884,
+       "y1": 0.6327
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6359,
+       "x1": 0.4879,
+       "y1": 0.6488
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "This demonstrates its outstanding proficiency in writing tasks and handling straightforward question-answering scenarios.",
+     "target": "这展示了其在写作任务和处理直接问答场景方面的出色能力。",
+     "from": 133,
+     "to": 254,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.4959,
+       "y0": 0.6359,
+       "x1": 0.8809,
+       "y1": 0.6488
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.652,
+       "x1": 0.7024,
+       "y1": 0.6649
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Notably, it surpasses DeepSeek-V2.5-0905 by a significant margin of 20%, highlighting substantial improvements in tackling simple tasks and showcasing the effectiveness of its advancements.",
+     "target": "值得注意的是，它以 20% 的显著优势超越了 DeepSeek-V2.5-0905，凸显了在处理简单任务方面的实质性改进，并展示了其进展的有效性。",
+     "from": 255,
+     "to": 444,
+     "line_from": 42,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.7105,
+       "y0": 0.652,
+       "x1": 0.8809,
+       "y1": 0.6649
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6681,
+       "x1": 0.881,
+       "y1": 0.681
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6842,
+       "x1": 0.7316,
+       "y1": 0.6971
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b23",
+   "role": "heading",
+   "col": -1,
+   "order": 6,
+   "line_from": 45,
+   "line_to": 45,
+   "char_start": 2117,
+   "char_end": 2164,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7201,
+    "x1": 0.5324,
+    "y1": 0.7331
+   },
+   "size": 10.9,
+   "source": "5.3.4. DeepSeek-V3 as a Generative Reward Model",
+   "target": "5.3.4.\nDeepSeek-V3 作为生成式奖励模型",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "5.3.4.",
+     "target": "5.3.4.",
+     "from": 0,
+     "to": 6,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7201,
+       "x1": 0.1718,
+       "y1": 0.7331
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "DeepSeek-V3 as a Generative Reward Model",
+     "target": "DeepSeek-V3 作为生成式奖励模型",
+     "from": 7,
+     "to": 47,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1806,
+       "y0": 0.7201,
+       "x1": 0.5324,
+       "y1": 0.7331
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b24",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 46,
+   "line_to": 52,
+   "char_start": 2165,
+   "char_end": 2771,
+   "rect": {
+    "x0": 0.1181,
+    "y0": 0.747,
+    "x1": 0.884,
+    "y1": 0.8565
+   },
+   "size": 10.9,
+   "source": "We compare the judgment ability of DeepSeek-V3 with state-of-the-art models, namely GPT-4o and Claude-3.5. Table 8 presents the performance of these models in RewardBench (Lambert et al., 2024). DeepSeek-V3 achieves performance on par with the best versions of GPT-4o-0806 and Claude-3.5-Sonnet-1022, while surpassing other versions. Additionally, the judgment ability of DeepSeek-V3 can also be enhanced by the voting technique. Therefore, we employ DeepSeek- V3 along with voting to offer self-feedback on open-ended questions, thereby improving the effectiveness and robustness of the alignment process.",
+   "target": "我们将 DeepSeek-V3 的判断能力与最先进的模型进行比较，即 GPT-4o 和 Claude-3.5。\n表 8 展示了这些模型在 RewardBench（Lambert et al., 2024）中的性能。\nDeepSeek-V3 达到了与 GPT-4o-0806 和 Claude-3.5-Sonnet-1022 最佳版本相当的性能，同时超越了其他版本。\n此外，DeepSeek-V3 的判断能力还可以通过投票技术得到增强。\n因此，我们采用 DeepSeek-V3 并结合投票，对开放式问题提供自我反馈，从而提高对齐过程的有效性和鲁棒性。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We compare the judgment ability of DeepSeek-V3 with state-of-the-art models, namely GPT-4o and Claude-3.5.",
+     "target": "我们将 DeepSeek-V3 的判断能力与最先进的模型进行比较，即 GPT-4o 和 Claude-3.5。",
+     "from": 0,
+     "to": 106,
+     "line_from": 46,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.1181,
+       "y0": 0.747,
+       "x1": 0.8809,
+       "y1": 0.7599
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7631,
+       "x1": 0.2489,
+       "y1": 0.776
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Table 8 presents the performance of these models in RewardBench (Lambert et al., 2024).",
+     "target": "表 8 展示了这些模型在 RewardBench（Lambert et al., 2024）中的性能。",
+     "from": 107,
+     "to": 194,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.2575,
+       "y0": 0.7631,
+       "x1": 0.881,
+       "y1": 0.776
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7792,
+       "x1": 0.235,
+       "y1": 0.7921
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "DeepSeek-V3 achieves performance on par with the best versions of GPT-4o-0806 and Claude-3.5-Sonnet-1022, while surpassing other versions.",
+     "target": "DeepSeek-V3 达到了与 GPT-4o-0806 和 Claude-3.5-Sonnet-1022 最佳版本相当的性能，同时超越了其他版本。",
+     "from": 195,
+     "to": 333,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.2432,
+       "y0": 0.7792,
+       "x1": 0.881,
+       "y1": 0.7921
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7952,
+       "x1": 0.6007,
+       "y1": 0.8082
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Additionally, the judgment ability of DeepSeek-V3 can also be enhanced by the voting technique.",
+     "target": "此外，DeepSeek-V3 的判断能力还可以通过投票技术得到增强。",
+     "from": 334,
+     "to": 429,
+     "line_from": 49,
+     "line_to": 50,
+     "rects": [
+      {
+       "x0": 0.6087,
+       "y0": 0.7952,
+       "x1": 0.8817,
+       "y1": 0.8082
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8113,
+       "x1": 0.6234,
+       "y1": 0.8243
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Therefore, we employ DeepSeek- V3 along with voting to offer self-feedback on open-ended questions, thereby improving the effectiveness and robustness of the alignment process.",
+     "target": "因此，我们采用 DeepSeek-V3 并结合投票，对开放式问题提供自我反馈，从而提高对齐过程的有效性和鲁棒性。",
+     "from": 430,
+     "to": 606,
+     "line_from": 50,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.6318,
+       "y0": 0.8113,
+       "x1": 0.884,
+       "y1": 0.8243
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.8274,
+       "x1": 0.881,
+       "y1": 0.8404
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8435,
+       "x1": 0.5562,
+       "y1": 0.8565
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 8,
+  "translated": 7,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 22,
+  "sentences_translated": 22,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

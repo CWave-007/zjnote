@@ -1,0 +1,593 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 3,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.261,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.261,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 47,
+   "rect": {
+    "x0": 0.3432,
+    "y0": 0.5107,
+    "x1": 0.6568,
+    "y1": 0.5233
+   },
+   "size": 10.0,
+   "source": "Figure 1: The Transformer - model architecture.",
+   "target": "图 1：Transformer 模型架构。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 1: The Transformer - model architecture.",
+     "target": "图 1：Transformer 模型架构。",
+     "from": 0,
+     "to": 47,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.3432,
+       "y0": 0.5107,
+       "x1": 0.6568,
+       "y1": 0.5233
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 3,
+   "char_start": 48,
+   "char_end": 261,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.5512,
+    "x1": 0.8256,
+    "y1": 0.5913
+   },
+   "size": 10.0,
+   "source": "The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively.",
+   "target": "Transformer 遵循这一整体架构，编码器和解码器均使用堆叠的自注意力（让序列中每个位置直接关注其他所有位置的计算方式）和逐位置全连接层，分别如图 1 的左半部分和右半部分所示。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively.",
+     "target": "Transformer 遵循这一整体架构，编码器和解码器均使用堆叠的自注意力（让序列中每个位置直接关注其他所有位置的计算方式）和逐位置全连接层，分别如图 1 的左半部分和右半部分所示。",
+     "from": 0,
+     "to": 213,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.5512,
+       "x1": 0.8241,
+       "y1": 0.5638
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.565,
+       "x1": 0.8256,
+       "y1": 0.5775
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5787,
+       "x1": 0.2575,
+       "y1": 0.5913
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "heading",
+   "col": -1,
+   "order": 2,
+   "line_from": 4,
+   "line_to": 4,
+   "char_start": 262,
+   "char_end": 292,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6095,
+    "x1": 0.4134,
+    "y1": 0.6221
+   },
+   "size": 10.0,
+   "source": "3.1 Encoder and Decoder Stacks",
+   "target": "3.1 编码器与解码器堆叠",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.1 Encoder and Decoder Stacks",
+     "target": "3.1 编码器与解码器堆叠",
+     "from": 0,
+     "to": 30,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6095,
+       "x1": 0.4134,
+       "y1": 0.6221
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 5,
+   "line_to": 11,
+   "char_start": 293,
+   "char_end": 928,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.6346,
+    "x1": 0.8262,
+    "y1": 0.7312
+   },
+   "size": 10.0,
+   "source": "Encoder: The encoder is composed of a stack of N = 6 identical layers. Each layer has two sub-layers. The first is a multi-head self-attention mechanism, and the second is a simple, positionwise fully connected feed-forward network. We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]. That is, the output of each sub-layer is LayerNorm( x + Sublayer( x)) , where Sublayer( x) is the function implemented by the sub-layer itself. To facilitate these residual connections, all sub-layers in the model, as well as the embedding layers, produce outputs of dimension dmodel = 512 .",
+   "target": "编码器：编码器由 N = 6 个相同层堆叠而成。\n每一层包含两个子层。\n第一个子层是多头注意力机制，第二个子层是简单的逐位置全连接前馈网络。\n我们在两个子层周围各采用一个残差连接 [11]，随后进行层归一化 [1]。\n也就是说，每个子层的输出为 LayerNorm( x + Sublayer( x))，其中 Sublayer( x) 是该子层自身实现的函数。\n为便于这些残差连接，模型中所有子层以及嵌入层产生的输出维度均为 dmodel = 512。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Encoder: The encoder is composed of a stack of N = 6 identical layers.",
+     "target": "编码器：编码器由 N = 6 个相同层堆叠而成。",
+     "from": 0,
+     "to": 70,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6346,
+       "x1": 0.6854,
+       "y1": 0.6474
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Each layer has two sub-layers.",
+     "target": "每一层包含两个子层。",
+     "from": 71,
+     "to": 101,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.6926,
+       "y0": 0.6346,
+       "x1": 0.8235,
+       "y1": 0.6474
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6486,
+       "x1": 0.2473,
+       "y1": 0.6612
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The first is a multi-head self-attention mechanism, and the second is a simple, positionwise fully connected feed-forward network.",
+     "target": "第一个子层是多头注意力机制，第二个子层是简单的逐位置全连接前馈网络。",
+     "from": 102,
+     "to": 232,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.2537,
+       "y0": 0.6486,
+       "x1": 0.8262,
+       "y1": 0.6612
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.6624,
+       "x1": 0.4653,
+       "y1": 0.675
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1].",
+     "target": "我们在两个子层周围各采用一个残差连接 [11]，随后进行层归一化 [1]。",
+     "from": 233,
+     "to": 341,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.4721,
+       "y0": 0.6624,
+       "x1": 0.8235,
+       "y1": 0.675
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6762,
+       "x1": 0.55,
+       "y1": 0.6888
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "That is, the output of each sub-layer is LayerNorm( x + Sublayer( x)) , where Sublayer( x) is the function implemented by the sub-layer itself.",
+     "target": "也就是说，每个子层的输出为 LayerNorm( x + Sublayer( x))，其中 Sublayer( x) 是该子层自身实现的函数。",
+     "from": 342,
+     "to": 485,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.5567,
+       "y0": 0.6762,
+       "x1": 0.8235,
+       "y1": 0.6888
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6897,
+       "x1": 0.8238,
+       "y1": 0.7025
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7037,
+       "x1": 0.2205,
+       "y1": 0.7163
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "To facilitate these residual connections, all sub-layers in the model, as well as the embedding layers, produce outputs of dimension dmodel = 512 .",
+     "target": "为便于这些残差连接，模型中所有子层以及嵌入层产生的输出维度均为 dmodel = 512。",
+     "from": 486,
+     "to": 633,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.2268,
+       "y0": 0.7037,
+       "x1": 0.8235,
+       "y1": 0.7163
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7172,
+       "x1": 0.5095,
+       "y1": 0.7312
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 12,
+   "line_to": 18,
+   "char_start": 929,
+   "char_end": 1615,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7464,
+    "x1": 0.8235,
+    "y1": 0.8419
+   },
+   "size": 10.0,
+   "source": "Decoder: The decoder is also composed of a stack of N = 6 identical layers. In addition to the two sub-layers in each encoder layer, the decoder inserts a third sub-layer, which performs multi-head attention over the output of the encoder stack. Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization. We also modify the self-attention sub-layer in the decoder stack to prevent positions from attending to subsequent positions. This masking, combined with fact that the output embeddings are offset by one position, ensures that the predictions for position i can depend only on the known outputs at positions less than i .",
+   "target": "解码器：解码器同样由 N = 6 个相同层堆叠而成。\n除每个编码器层中的两个子层外，解码器还插入了第三个子层，该子层对编码器堆叠的输出执行多头注意力。\n与编码器类似，我们在每个子层周围采用残差连接，随后进行层归一化。\n我们还修改了解码器堆叠中的自注意力子层，以防止位置关注后续位置。\n这种掩码（屏蔽不允许关注的位置）结合输出嵌入偏移一个位置的事实，确保对位置 i 的预测只能依赖于位置小于 i 的已知输出。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Decoder: The decoder is also composed of a stack of N = 6 identical layers.",
+     "target": "解码器：解码器同样由 N = 6 个相同层堆叠而成。",
+     "from": 0,
+     "to": 75,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7464,
+       "x1": 0.6717,
+       "y1": 0.7593
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In addition to the two sub-layers in each encoder layer, the decoder inserts a third sub-layer, which performs multi-head attention over the output of the encoder stack.",
+     "target": "除每个编码器层中的两个子层外，解码器还插入了第三个子层，该子层对编码器堆叠的输出执行多头注意力。",
+     "from": 76,
+     "to": 245,
+     "line_from": 12,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.6783,
+       "y0": 0.7464,
+       "x1": 0.8235,
+       "y1": 0.7593
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7605,
+       "x1": 0.8235,
+       "y1": 0.773
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7742,
+       "x1": 0.4746,
+       "y1": 0.7868
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization.",
+     "target": "与编码器类似，我们在每个子层周围采用残差连接，随后进行层归一化。",
+     "from": 246,
+     "to": 364,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.481,
+       "y0": 0.7742,
+       "x1": 0.8235,
+       "y1": 0.7868
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.788,
+       "x1": 0.5967,
+       "y1": 0.8006
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "We also modify the self-attention sub-layer in the decoder stack to prevent positions from attending to subsequent positions.",
+     "target": "我们还修改了解码器堆叠中的自注意力子层，以防止位置关注后续位置。",
+     "from": 365,
+     "to": 490,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.6034,
+       "y0": 0.788,
+       "x1": 0.8235,
+       "y1": 0.8006
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8018,
+       "x1": 0.7898,
+       "y1": 0.8144
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "This masking, combined with fact that the output embeddings are offset by one position, ensures that the predictions for position i can depend only on the known outputs at positions less than i .",
+     "target": "这种掩码（屏蔽不允许关注的位置）结合输出嵌入偏移一个位置的事实，确保对位置 i 的预测只能依赖于位置小于 i 的已知输出。",
+     "from": 491,
+     "to": 686,
+     "line_from": 16,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.7965,
+       "y0": 0.8018,
+       "x1": 0.8235,
+       "y1": 0.8144
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8156,
+       "x1": 0.8235,
+       "y1": 0.8281
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8291,
+       "x1": 0.7462,
+       "y1": 0.8419
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 19,
+   "line_to": 19,
+   "char_start": 1616,
+   "char_end": 1629,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8601,
+    "x1": 0.2791,
+    "y1": 0.8727
+   },
+   "size": 10.0,
+   "source": "3.2 Attention",
+   "target": "3.2 注意力",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.2 Attention",
+     "target": "3.2 注意力",
+     "from": 0,
+     "to": 13,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8601,
+       "x1": 0.2791,
+       "y1": 0.8727
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 20,
+   "line_to": 21,
+   "char_start": 1630,
+   "char_end": 1830,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.8855,
+    "x1": 0.8256,
+    "y1": 0.9118
+   },
+   "size": 10.0,
+   "source": "An attention function can be described as mapping a query and a set of key-value pairs to an output, where the query, keys, values, and output are all vectors. The output is computed as a weighted sum",
+   "target": "注意力函数可以描述为将一个查询和一组键值对映射到一个输出，其中查询、键、值和输出均为向量。\n输出按加权和计算",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "An attention function can be described as mapping a query and a set of key-value pairs to an output, where the query, keys, values, and output are all vectors.",
+     "target": "注意力函数可以描述为将一个查询和一组键值对映射到一个输出，其中查询、键、值和输出均为向量。",
+     "from": 0,
+     "to": 159,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.1759,
+       "y0": 0.8855,
+       "x1": 0.8256,
+       "y1": 0.898
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.8992,
+       "x1": 0.5553,
+       "y1": 0.9118
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The output is computed as a weighted sum",
+     "target": "输出按加权和计算",
+     "from": 160,
+     "to": 200,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.5618,
+       "y0": 0.8992,
+       "x1": 0.8235,
+       "y1": 0.9118
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 7,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 17,
+  "sentences_translated": 17,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,1014 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 19,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.217,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.217,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "heading",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 17,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1044,
+    "x1": 0.2455,
+    "y1": 0.1173
+   },
+   "size": 10.9,
+   "source": "3.4.1. Prefilling",
+   "target": "3.4.1.\n预填充",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.4.1.",
+     "target": "3.4.1.",
+     "from": 0,
+     "to": 6,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1044,
+       "x1": 0.1636,
+       "y1": 0.1173
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Prefilling",
+     "target": "预填充",
+     "from": 7,
+     "to": 17,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1711,
+       "y0": 0.1044,
+       "x1": 0.2455,
+       "y1": 0.1173
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 9,
+   "char_start": 18,
+   "char_end": 772,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.1312,
+    "x1": 0.8842,
+    "y1": 0.2729
+   },
+   "size": 10.9,
+   "source": "The minimum deployment unit of the prefilling stage consists of 4 nodes with 32 GPUs. The attention part employs 4-way Tensor Parallelism (TP4) with Sequence Parallelism (SP), combined with 8-way Data Parallelism (DP8). Its small TP size of 4 limits the overhead of TP communication. For the MoE part, we use 32-way Expert Parallelism (EP32), which ensures that each expert processes a sufficiently large batch size, thereby enhancing computational efficiency. For the MoE all-to-all communication, we use the same method as in training: first transferring tokens across nodes via IB, and then forwarding among the intra-node GPUs via NVLink. In particular, we use 1-way Tensor Parallelism for the dense MLPs in shallow layers to save TP communication.",
+   "target": "预填充阶段的最小部署单元由 4 个节点、32 个 GPU 组成。\n注意力部分采用 4 路张量并行（TP4）并结合序列并行（SP），同时配合 8 路数据并行（DP8）。\n其较小的 TP 规模 4 限制了 TP 通信的开销。\n对于 MoE 部分，我们使用 32 路专家并行（EP32），确保每个专家处理足够大的批大小，从而提升计算效率。\n对于 MoE 的全对全通信，我们采用与训练时相同的方法：先通过 IB 跨节点传输 token，再通过 NVLink 在节点内 GPU 之间转发。\n特别地，我们对浅层中的稠密 MLP 采用 1 路张量并行，以节省 TP 通信。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The minimum deployment unit of the prefilling stage consists of 4 nodes with 32 GPUs.",
+     "target": "预填充阶段的最小部署单元由 4 个节点、32 个 GPU 组成。",
+     "from": 0,
+     "to": 85,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.1312,
+       "x1": 0.8467,
+       "y1": 0.1442
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The attention part employs 4-way Tensor Parallelism (TP4) with Sequence Parallelism (SP), combined with 8-way Data Parallelism (DP8).",
+     "target": "注意力部分采用 4 路张量并行（TP4）并结合序列并行（SP），同时配合 8 路数据并行（DP8）。",
+     "from": 86,
+     "to": 219,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.8553,
+       "y0": 0.1312,
+       "x1": 0.881,
+       "y1": 0.1442
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1455,
+       "x1": 0.884,
+       "y1": 0.1603
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1634,
+       "x1": 0.4615,
+       "y1": 0.1764
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Its small TP size of 4 limits the overhead of TP communication.",
+     "target": "其较小的 TP 规模 4 限制了 TP 通信的开销。",
+     "from": 220,
+     "to": 283,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.47,
+       "y0": 0.1634,
+       "x1": 0.881,
+       "y1": 0.1764
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1777,
+       "x1": 0.2349,
+       "y1": 0.1925
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "For the MoE part, we use 32-way Expert Parallelism (EP32), which ensures that each expert processes a sufficiently large batch size, thereby enhancing computational efficiency.",
+     "target": "对于 MoE 部分，我们使用 32 路专家并行（EP32），确保每个专家处理足够大的批大小，从而提升计算效率。",
+     "from": 284,
+     "to": 460,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.2432,
+       "y0": 0.1777,
+       "x1": 0.8809,
+       "y1": 0.1925
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1956,
+       "x1": 0.8842,
+       "y1": 0.2086
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "For the MoE all-to-all communication, we use the same method as in training: first transferring tokens across nodes via IB, and then forwarding among the intra-node GPUs via NVLink.",
+     "target": "对于 MoE 的全对全通信，我们采用与训练时相同的方法：先通过 IB 跨节点传输 token，再通过 NVLink 在节点内 GPU 之间转发。",
+     "from": 461,
+     "to": 642,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.2099,
+       "x1": 0.881,
+       "y1": 0.2247
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2278,
+       "x1": 0.855,
+       "y1": 0.2408
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "In particular, we use 1-way Tensor Parallelism for the dense MLPs in shallow layers to save TP communication.",
+     "target": "特别地，我们对浅层中的稠密 MLP 采用 1 路张量并行，以节省 TP 通信。",
+     "from": 643,
+     "to": 752,
+     "line_from": 7,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.8637,
+       "y0": 0.2278,
+       "x1": 0.881,
+       "y1": 0.2408
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.2439,
+       "x1": 0.881,
+       "y1": 0.2568
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.26,
+       "x1": 0.2505,
+       "y1": 0.2729
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 10,
+   "line_to": 19,
+   "char_start": 773,
+   "char_end": 1666,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.2823,
+    "x1": 0.881,
+    "y1": 0.4419
+   },
+   "size": 10.9,
+   "source": "To achieve load balancing among different experts in the MoE part, we need to ensure that each GPU processes approximately the same number of tokens. To this end, we introduce a deployment strategy of redundant experts , which duplicates high-load experts and deploys them redundantly. The high-load experts are detected based on statistics collected during the online deployment and are adjusted periodically (e.g., every 10 minutes). After determining the set of redundant experts, we carefully rearrange experts among GPUs within a node based on the observed loads, striving to balance the load across GPUs as much as possible without increasing the cross-node all-to-all communication overhead. For the deployment of DeepSeek-V3, we set 32 redundant experts for the prefilling stage. For each GPU, besides the original 8 experts it hosts, it will also host one additional redundant expert.",
+   "target": "为实现 MoE 部分不同专家之间的负载均衡，我们需要确保每个 GPU 处理的 token 数量大致相同。\n为此，我们引入冗余专家的部署策略，即复制高负载专家并进行冗余部署。\n高负载专家根据在线部署期间收集的统计信息检测得出，并定期调整（例如\n每 10 分钟一次）。\n确定冗余专家集合后，我们根据观测到的负载在节点内的 GPU 之间仔细重新排列专家，力求在不增加跨节点全对全通信开销的前提下尽可能均衡各 GPU 的负载。\n对于 DeepSeek-V3 的部署，我们为预填充阶段设置了 32 个冗余专家。\n对于每个 GPU，除了原本承载的 8 个专家外，它还会额外承载一个冗余专家。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "To achieve load balancing among different experts in the MoE part, we need to ensure that each GPU processes approximately the same number of tokens.",
+     "target": "为实现 MoE 部分不同专家之间的负载均衡，我们需要确保每个 GPU 处理的 token 数量大致相同。",
+     "from": 0,
+     "to": 149,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.2823,
+       "x1": 0.881,
+       "y1": 0.2971
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3002,
+       "x1": 0.6358,
+       "y1": 0.3132
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "To this end, we introduce a deployment strategy of redundant experts , which duplicates high-load experts and deploys them redundantly.",
+     "target": "为此，我们引入冗余专家的部署策略，即复制高负载专家并进行冗余部署。",
+     "from": 150,
+     "to": 285,
+     "line_from": 11,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.6445,
+       "y0": 0.3002,
+       "x1": 0.881,
+       "y1": 0.3132
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.316,
+       "x1": 0.8809,
+       "y1": 0.3293
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3324,
+       "x1": 0.2153,
+       "y1": 0.3454
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The high-load experts are detected based on statistics collected during the online deployment and are adjusted periodically (e.g.",
+     "target": "高负载专家根据在线部署期间收集的统计信息检测得出，并定期调整（例如",
+     "from": 286,
+     "to": 415,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.2233,
+       "y0": 0.3324,
+       "x1": 0.881,
+       "y1": 0.3454
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3485,
+       "x1": 0.5,
+       "y1": 0.3615
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", every 10 minutes).",
+     "target": "每 10 分钟一次）。",
+     "from": 415,
+     "to": 435,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.5,
+       "y0": 0.3485,
+       "x1": 0.6657,
+       "y1": 0.3615
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "After determining the set of redundant experts, we carefully rearrange experts among GPUs within a node based on the observed loads, striving to balance the load across GPUs as much as possible without increasing the cross-node all-to-all communication overhead.",
+     "target": "确定冗余专家集合后，我们根据观测到的负载在节点内的 GPU 之间仔细重新排列专家，力求在不增加跨节点全对全通信开销的前提下尽可能均衡各 GPU 的负载。",
+     "from": 436,
+     "to": 698,
+     "line_from": 14,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.6739,
+       "y0": 0.3485,
+       "x1": 0.881,
+       "y1": 0.3615
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3646,
+       "x1": 0.8809,
+       "y1": 0.3775
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3807,
+       "x1": 0.8809,
+       "y1": 0.3936
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3968,
+       "x1": 0.5293,
+       "y1": 0.4097
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "For the deployment of DeepSeek-V3, we set 32 redundant experts for the prefilling stage.",
+     "target": "对于 DeepSeek-V3 的部署，我们为预填充阶段设置了 32 个冗余专家。",
+     "from": 699,
+     "to": 787,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.5377,
+       "y0": 0.3968,
+       "x1": 0.881,
+       "y1": 0.4097
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4129,
+       "x1": 0.4919,
+       "y1": 0.4258
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "For each GPU, besides the original 8 experts it hosts, it will also host one additional redundant expert.",
+     "target": "对于每个 GPU，除了原本承载的 8 个专家外，它还会额外承载一个冗余专家。",
+     "from": 788,
+     "to": 893,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.5,
+       "y0": 0.4129,
+       "x1": 0.881,
+       "y1": 0.4258
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.429,
+       "x1": 0.566,
+       "y1": 0.4419
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 20,
+   "line_to": 23,
+   "char_start": 1667,
+   "char_end": 1965,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4531,
+    "x1": 0.8813,
+    "y1": 0.5143
+   },
+   "size": 10.9,
+   "source": "Furthermore, in the prefilling stage, to improve the throughput and hide the overhead of all-to-all and TP communication, we simultaneously process two micro-batches with similar computational workloads, overlapping the attention and MoE of one micro-batch with the dispatch and combine of another.",
+   "target": "此外，在预填充阶段，为提高吞吐量并隐藏全对全通信和 TP 通信的开销，我们同时处理两个计算工作量相近的微批，将一个微批的注意力与 MoE 与另一个微批的 dispatch 和 combine 重叠执行。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Furthermore, in the prefilling stage, to improve the throughput and hide the overhead of all-to-all and TP communication, we simultaneously process two micro-batches with similar computational workloads, overlapping the attention and MoE of one micro-batch with the dispatch and combine of another.",
+     "target": "此外，在预填充阶段，为提高吞吐量并隐藏全对全通信和 TP 通信的开销，我们同时处理两个计算工作量相近的微批，将一个微批的注意力与 MoE 与另一个微批的 dispatch 和 combine 重叠执行。",
+     "from": 0,
+     "to": 298,
+     "line_from": 20,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.4531,
+       "x1": 0.881,
+       "y1": 0.4661
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4692,
+       "x1": 0.8813,
+       "y1": 0.4822
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4835,
+       "x1": 0.881,
+       "y1": 0.4983
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4996,
+       "x1": 0.409,
+       "y1": 0.5143
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 24,
+   "line_to": 28,
+   "char_start": 1966,
+   "char_end": 2394,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.5253,
+    "x1": 0.881,
+    "y1": 0.6029
+   },
+   "size": 10.9,
+   "source": "Finally, we are exploring a dynamic redundancy strategy for experts, where each GPU hosts more experts (e.g., 16 experts), but only 9 will be activated during each inference step. Before the all-to-all operation at each layer begins, we compute the globally optimal routing scheme on the fly. Given the substantial computation involved in the prefilling stage, the overhead of computing this routing scheme is almost negligible.",
+   "target": "最后，我们正在探索一种专家动态冗余策略，其中每块 GPU 承载更多专家（例如\n16 个专家），但在每次推理步骤中只有 9 个会被激活。\n在每一层的全对全通信操作开始之前，我们会即时计算全局最优的路由方案。\n考虑到预填充阶段涉及大量计算，计算该路由方案的开销几乎可以忽略不计。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Finally, we are exploring a dynamic redundancy strategy for experts, where each GPU hosts more experts (e.g.",
+     "target": "最后，我们正在探索一种专家动态冗余策略，其中每块 GPU 承载更多专家（例如",
+     "from": 0,
+     "to": 108,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.5253,
+       "x1": 0.881,
+       "y1": 0.5385
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5416,
+       "x1": 0.2619,
+       "y1": 0.5546
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": ", 16 experts), but only 9 will be activated during each inference step.",
+     "target": "16 个专家），但在每次推理步骤中只有 9 个会被激活。",
+     "from": 108,
+     "to": 179,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.2619,
+       "y0": 0.5416,
+       "x1": 0.8254,
+       "y1": 0.5546
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Before the all-to-all operation at each layer begins, we compute the globally optimal routing scheme on the fly.",
+     "target": "在每一层的全对全通信操作开始之前，我们会即时计算全局最优的路由方案。",
+     "from": 180,
+     "to": 292,
+     "line_from": 25,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.8334,
+       "y0": 0.5416,
+       "x1": 0.881,
+       "y1": 0.5546
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5577,
+       "x1": 0.881,
+       "y1": 0.5707
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5738,
+       "x1": 0.2072,
+       "y1": 0.5868
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Given the substantial computation involved in the prefilling stage, the overhead of computing this routing scheme is almost negligible.",
+     "target": "考虑到预填充阶段涉及大量计算，计算该路由方案的开销几乎可以忽略不计。",
+     "from": 293,
+     "to": 428,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.2153,
+       "y0": 0.5738,
+       "x1": 0.881,
+       "y1": 0.5868
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5899,
+       "x1": 0.5375,
+       "y1": 0.6029
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "heading",
+   "col": -1,
+   "order": 5,
+   "line_from": 29,
+   "line_to": 29,
+   "char_start": 2395,
+   "char_end": 2410,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6259,
+    "x1": 0.2458,
+    "y1": 0.6388
+   },
+   "size": 10.9,
+   "source": "3.4.2. Decoding",
+   "target": "3.4.2.\n解码",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.4.2.",
+     "target": "3.4.2.",
+     "from": 0,
+     "to": 6,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6259,
+       "x1": 0.1697,
+       "y1": 0.6388
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Decoding",
+     "target": "解码",
+     "from": 7,
+     "to": 15,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1782,
+       "y0": 0.6259,
+       "x1": 0.2458,
+       "y1": 0.6388
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 30,
+   "line_to": 38,
+   "char_start": 2411,
+   "char_end": 3202,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.6527,
+    "x1": 0.8832,
+    "y1": 0.7944
+   },
+   "size": 10.9,
+   "source": "During decoding, we treat the shared expert as a routed one. From this perspective, each token will select 9 experts during routing, where the shared expert is regarded as a heavy-load one that will always be selected. The minimum deployment unit of the decoding stage consists of 40 nodes with 320 GPUs. The attention part employs TP4 with SP, combined with DP80, while the MoE part uses EP320. For the MoE part, each GPU hosts only one expert, and 64 GPUs are responsible for hosting redundant experts and shared experts. All-to-all communication of the dispatch and combine parts is performed via direct point-to-point transfers over IB to achieve low latency. Additionally, we leverage the IBGDA (NVIDIA, 2022) technology to further minimize latency and enhance communication efficiency.",
+   "target": "在解码过程中，我们将共享专家视为一个路由专家。\n从这个角度看，每个 token 在路由过程中会选择 9 个专家，其中共享专家被视为一个始终会被选中的高负载专家。\n解码阶段的最小部署单元由 40 个节点、320 块 GPU 组成。\n注意力部分采用 TP4 配合 SP，并结合 DP80，而 MoE 部分使用 EP320。\n对于 MoE 部分，每块 GPU 只承载一个专家，其中 64 块 GPU 负责承载冗余专家和共享专家。\n分发与合并部分的全对全通信通过 IB 上的直接点对点传输完成，以实现低延迟。\n此外，我们利用 IBGDA（NVIDIA, 2022）技术进一步降低延迟并提升通信效率。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "During decoding, we treat the shared expert as a routed one.",
+     "target": "在解码过程中，我们将共享专家视为一个路由专家。",
+     "from": 0,
+     "to": 60,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6527,
+       "x1": 0.6054,
+       "y1": 0.6657
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "From this perspective, each token will select 9 experts during routing, where the shared expert is regarded as a heavy-load one that will always be selected.",
+     "target": "从这个角度看，每个 token 在路由过程中会选择 9 个专家，其中共享专家被视为一个始终会被选中的高负载专家。",
+     "from": 61,
+     "to": 218,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.6135,
+       "y0": 0.6527,
+       "x1": 0.881,
+       "y1": 0.6657
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.6688,
+       "x1": 0.881,
+       "y1": 0.6818
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6849,
+       "x1": 0.3701,
+       "y1": 0.6979
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The minimum deployment unit of the decoding stage consists of 40 nodes with 320 GPUs.",
+     "target": "解码阶段的最小部署单元由 40 个节点、320 块 GPU 组成。",
+     "from": 219,
+     "to": 304,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.3788,
+       "y0": 0.6849,
+       "x1": 0.881,
+       "y1": 0.6979
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6992,
+       "x1": 0.35,
+       "y1": 0.7139
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The attention part employs TP4 with SP, combined with DP80, while the MoE part uses EP320.",
+     "target": "注意力部分采用 TP4 配合 SP，并结合 DP80，而 MoE 部分使用 EP320。",
+     "from": 305,
+     "to": 395,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.3589,
+       "y0": 0.6992,
+       "x1": 0.8832,
+       "y1": 0.7139
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.7153,
+       "x1": 0.367,
+       "y1": 0.73
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "For the MoE part, each GPU hosts only one expert, and 64 GPUs are responsible for hosting redundant experts and shared experts.",
+     "target": "对于 MoE 部分，每块 GPU 只承载一个专家，其中 64 块 GPU 负责承载冗余专家和共享专家。",
+     "from": 396,
+     "to": 523,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.3753,
+       "y0": 0.7153,
+       "x1": 0.881,
+       "y1": 0.73
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7332,
+       "x1": 0.6693,
+       "y1": 0.7461
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "All-to-all communication of the dispatch and combine parts is performed via direct point-to-point transfers over IB to achieve low latency.",
+     "target": "分发与合并部分的全对全通信通过 IB 上的直接点对点传输完成，以实现低延迟。",
+     "from": 524,
+     "to": 663,
+     "line_from": 35,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.6778,
+       "y0": 0.7332,
+       "x1": 0.881,
+       "y1": 0.7461
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7475,
+       "x1": 0.881,
+       "y1": 0.7622
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7654,
+       "x1": 0.2829,
+       "y1": 0.7783
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Additionally, we leverage the IBGDA (NVIDIA, 2022) technology to further minimize latency and enhance communication efficiency.",
+     "target": "此外，我们利用 IBGDA（NVIDIA, 2022）技术进一步降低延迟并提升通信效率。",
+     "from": 664,
+     "to": 791,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.2911,
+       "y0": 0.7654,
+       "x1": 0.8813,
+       "y1": 0.7783
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7815,
+       "x1": 0.5813,
+       "y1": 0.7944
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 39,
+   "line_to": 44,
+   "char_start": 3203,
+   "char_end": 3692,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.8056,
+    "x1": 0.881,
+    "y1": 0.899
+   },
+   "size": 10.9,
+   "source": "Similar to prefilling, we periodically determine the set of redundant experts in a certain interval, based on the statistical expert load from our online service. However, we do not need to rearrange experts since each GPU only hosts one expert. We are also exploring the dynamic redundancy strategy for decoding. However, this requires more careful optimization of the algorithm that computes the globally optimal routing scheme and the fusion with the dispatch kernel to reduce overhead.",
+   "target": "与预填充类似，我们根据在线服务中的统计专家负载，按一定间隔周期性地确定冗余专家集合。\n然而，由于每块 GPU 只承载一个专家，我们无需重新排列专家。\n我们还在探索面向解码的动态冗余策略。\n然而，这需要对计算全局最优路由方案的算法以及与调度内核的融合进行更细致的优化，以降低开销。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Similar to prefilling, we periodically determine the set of redundant experts in a certain interval, based on the statistical expert load from our online service.",
+     "target": "与预填充类似，我们根据在线服务中的统计专家负载，按一定间隔周期性地确定冗余专家集合。",
+     "from": 0,
+     "to": 162,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.8056,
+       "x1": 0.881,
+       "y1": 0.8186
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8217,
+       "x1": 0.6884,
+       "y1": 0.8346
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "However, we do not need to rearrange experts since each GPU only hosts one expert.",
+     "target": "然而，由于每块 GPU 只承载一个专家，我们无需重新排列专家。",
+     "from": 163,
+     "to": 245,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.6964,
+       "y0": 0.8217,
+       "x1": 0.8809,
+       "y1": 0.8346
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8375,
+       "x1": 0.5994,
+       "y1": 0.8507
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We are also exploring the dynamic redundancy strategy for decoding.",
+     "target": "我们还在探索面向解码的动态冗余策略。",
+     "from": 246,
+     "to": 313,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.6077,
+       "y0": 0.8375,
+       "x1": 0.881,
+       "y1": 0.8507
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8536,
+       "x1": 0.4015,
+       "y1": 0.8668
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "However, this requires more careful optimization of the algorithm that computes the globally optimal routing scheme and the fusion with the dispatch kernel to reduce overhead.",
+     "target": "然而，这需要对计算全局最优路由方案的算法以及与调度内核的融合进行更细致的优化，以降低开销。",
+     "from": 314,
+     "to": 489,
+     "line_from": 42,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.4101,
+       "y0": 0.8536,
+       "x1": 0.881,
+       "y1": 0.8668
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8682,
+       "x1": 0.881,
+       "y1": 0.8829
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8861,
+       "x1": 0.335,
+       "y1": 0.899
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 8,
+  "translated": 8,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 33,
+  "sentences_translated": 33,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

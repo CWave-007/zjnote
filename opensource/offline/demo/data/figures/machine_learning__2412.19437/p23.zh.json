@@ -1,0 +1,1022 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 23,
+ "target": "zh",
+ "regions_sig": "f48bd341aae1b58f",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1164,
+    "y0": 0.276,
+    "x1": 0.8801,
+    "y1": 0.563,
+    "reason": "vector",
+    "crop_meta": {
+     "mode": "asis",
+     "reason": "fig_rect",
+     "ink_keep": null,
+     "fig_rect_layout": null
+    }
+   },
+   "reason": "vector",
+   "crop_meta": {
+    "mode": "asis",
+    "reason": "fig_rect",
+    "ink_keep": null,
+    "fig_rect_layout": null
+   },
+   "texts": [
+    {
+     "source": "Pressure Testing DeepSeek-V3 128K Context via \"Needle In A HayStack\"",
+     "target": "通过“大海捞针”对 DeepSeek-V3 128K 上下文进行压力测试",
+     "box": [
+      0.18,
+      0.01,
+      0.82,
+      0.055
+     ],
+     "box_page": [
+      0.1934,
+      0.2796,
+      0.2665,
+      0.2926
+     ],
+     "snap": "words",
+     "snap_ratio": 0.95,
+     "merged_from": 1,
+     "sentence": true,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "Document Depth Percent (%)",
+     "target": "文档深度百分比（%）",
+     "box": [
+      0.018,
+      0.2,
+      0.04,
+      0.75
+     ],
+     "box_page": [
+      0.1287,
+      0.336,
+      0.1487,
+      0.4838
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "prose"
+    },
+    {
+     "source": "0",
+     "target": "0",
+     "box": [
+      0.078,
+      0.075,
+      0.09,
+      0.1
+     ],
+     "box_page": [
+      0.1731,
+      0.301,
+      0.1818,
+      0.3118
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "box": [
+      0.078,
+      0.135,
+      0.09,
+      0.16
+     ],
+     "box_page": [
+      0.1731,
+      0.3157,
+      0.1818,
+      0.3265
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "14",
+     "target": "14",
+     "box": [
+      0.073,
+      0.195,
+      0.09,
+      0.22
+     ],
+     "box_page": [
+      0.1644,
+      0.3303,
+      0.1818,
+      0.3412
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "21",
+     "target": "21",
+     "box": [
+      0.073,
+      0.255,
+      0.09,
+      0.28
+     ],
+     "box_page": [
+      0.1644,
+      0.345,
+      0.1818,
+      0.3559
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "29",
+     "target": "29",
+     "box": [
+      0.073,
+      0.315,
+      0.09,
+      0.34
+     ],
+     "box_page": [
+      0.1644,
+      0.3597,
+      0.1818,
+      0.3706
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "36",
+     "target": "36",
+     "box": [
+      0.073,
+      0.375,
+      0.09,
+      0.4
+     ],
+     "box_page": [
+      0.1644,
+      0.3744,
+      0.1818,
+      0.3853
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "43",
+     "target": "43",
+     "box": [
+      0.073,
+      0.435,
+      0.09,
+      0.46
+     ],
+     "box_page": [
+      0.1644,
+      0.3891,
+      0.1818,
+      0.4
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "50",
+     "target": "50",
+     "box": [
+      0.073,
+      0.495,
+      0.09,
+      0.52
+     ],
+     "box_page": [
+      0.1644,
+      0.4038,
+      0.1818,
+      0.4146
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "57",
+     "target": "57",
+     "box": [
+      0.073,
+      0.555,
+      0.09,
+      0.58
+     ],
+     "box_page": [
+      0.1644,
+      0.4185,
+      0.1818,
+      0.4293
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "64",
+     "target": "64",
+     "box": [
+      0.073,
+      0.615,
+      0.09,
+      0.64
+     ],
+     "box_page": [
+      0.1644,
+      0.4332,
+      0.1818,
+      0.444
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "71",
+     "target": "71",
+     "box": [
+      0.073,
+      0.675,
+      0.09,
+      0.7
+     ],
+     "box_page": [
+      0.1644,
+      0.4478,
+      0.1818,
+      0.4587
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "79",
+     "target": "79",
+     "box": [
+      0.073,
+      0.735,
+      0.09,
+      0.76
+     ],
+     "box_page": [
+      0.1621,
+      0.4601,
+      0.1853,
+      0.4743
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "86",
+     "target": "86",
+     "box": [
+      0.073,
+      0.795,
+      0.09,
+      0.82
+     ],
+     "box_page": [
+      0.1644,
+      0.4772,
+      0.1818,
+      0.4881
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "93",
+     "target": "93",
+     "box": [
+      0.073,
+      0.855,
+      0.09,
+      0.88
+     ],
+     "box_page": [
+      0.1644,
+      0.4919,
+      0.1818,
+      0.5028
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "100",
+     "target": "100",
+     "box": [
+      0.068,
+      0.915,
+      0.09,
+      0.94
+     ],
+     "box_page": [
+      0.154,
+      0.5041,
+      0.1848,
+      0.5186
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2K",
+     "target": "2K",
+     "box": [
+      0.105,
+      0.925,
+      0.13,
+      0.95
+     ],
+     "box_page": [
+      0.1963,
+      0.5214,
+      0.2147,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "11K",
+     "target": "11K",
+     "box": [
+      0.155,
+      0.925,
+      0.185,
+      0.95
+     ],
+     "box_page": [
+      0.2331,
+      0.5214,
+      0.2601,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "20K",
+     "target": "20K",
+     "box": [
+      0.205,
+      0.925,
+      0.235,
+      0.95
+     ],
+     "box_page": [
+      0.2742,
+      0.5214,
+      0.3012,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "29K",
+     "target": "29K",
+     "box": [
+      0.255,
+      0.925,
+      0.285,
+      0.95
+     ],
+     "box_page": [
+      0.3153,
+      0.5214,
+      0.3423,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "38K",
+     "target": "38K",
+     "box": [
+      0.305,
+      0.925,
+      0.335,
+      0.95
+     ],
+     "box_page": [
+      0.3564,
+      0.5214,
+      0.3834,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "47K",
+     "target": "47K",
+     "box": [
+      0.355,
+      0.925,
+      0.385,
+      0.95
+     ],
+     "box_page": [
+      0.3975,
+      0.5214,
+      0.4245,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "56K",
+     "target": "56K",
+     "box": [
+      0.405,
+      0.925,
+      0.435,
+      0.95
+     ],
+     "box_page": [
+      0.4386,
+      0.5214,
+      0.4656,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "65K",
+     "target": "65K",
+     "box": [
+      0.455,
+      0.925,
+      0.485,
+      0.95
+     ],
+     "box_page": [
+      0.4797,
+      0.5214,
+      0.5067,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "74K",
+     "target": "74K",
+     "box": [
+      0.505,
+      0.925,
+      0.535,
+      0.95
+     ],
+     "box_page": [
+      0.5208,
+      0.5214,
+      0.5478,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "83K",
+     "target": "83K",
+     "box": [
+      0.555,
+      0.925,
+      0.585,
+      0.95
+     ],
+     "box_page": [
+      0.5619,
+      0.5214,
+      0.5889,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "92K",
+     "target": "92K",
+     "box": [
+      0.605,
+      0.925,
+      0.635,
+      0.95
+     ],
+     "box_page": [
+      0.603,
+      0.5214,
+      0.63,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "101K",
+     "target": "101K",
+     "box": [
+      0.65,
+      0.925,
+      0.685,
+      0.95
+     ],
+     "box_page": [
+      0.6397,
+      0.5214,
+      0.6754,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "110K",
+     "target": "110K",
+     "box": [
+      0.7,
+      0.925,
+      0.735,
+      0.95
+     ],
+     "box_page": [
+      0.6808,
+      0.5214,
+      0.7165,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "119K",
+     "target": "119K",
+     "box": [
+      0.75,
+      0.925,
+      0.785,
+      0.95
+     ],
+     "box_page": [
+      0.7219,
+      0.5214,
+      0.7576,
+      0.5323
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "128K",
+     "target": "128K",
+     "box": [
+      0.8,
+      0.925,
+      0.835,
+      0.95
+     ],
+     "box_page": [
+      0.7614,
+      0.5203,
+      0.7993,
+      0.532
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Context Length (#Tokens)",
+     "target": "上下文长度（token 数）",
+     "box": [
+      0.375,
+      0.96,
+      0.625,
+      0.99
+     ],
+     "box_page": [
+      0.4018,
+      0.5387,
+      0.5845,
+      0.5496
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "ext_kind": "axis_title",
+     "kind": "prose"
+    },
+    {
+     "source": "10",
+     "target": "10",
+     "box": [
+      0.92,
+      0.075,
+      0.94,
+      0.1
+     ],
+     "box_page": [
+      0.8341,
+      0.2946,
+      0.8514,
+      0.3055
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "9",
+     "target": "9",
+     "box": [
+      0.925,
+      0.155,
+      0.94,
+      0.18
+     ],
+     "box_page": [
+      0.8341,
+      0.3191,
+      0.8427,
+      0.33
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "7",
+     "target": "7",
+     "box": [
+      0.925,
+      0.315,
+      0.94,
+      0.34
+     ],
+     "box_page": [
+      0.8106,
+      0.3867,
+      0.871,
+      0.4306
+     ],
+     "snap": "ocr",
+     "snap_ratio": 0.95,
+     "box_fit": "sliced",
+     "sentence": false,
+     "container": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "6",
+     "target": "6",
+     "box": [
+      0.925,
+      0.395,
+      0.94,
+      0.42
+     ],
+     "box_page": [
+      0.8341,
+      0.3925,
+      0.8427,
+      0.4034
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "5",
+     "target": "5",
+     "box": [
+      0.925,
+      0.475,
+      0.94,
+      0.5
+     ],
+     "box_page": [
+      0.8341,
+      0.417,
+      0.8427,
+      0.4279
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "4",
+     "target": "4",
+     "box": [
+      0.925,
+      0.555,
+      0.94,
+      0.58
+     ],
+     "box_page": [
+      0.8341,
+      0.4415,
+      0.8427,
+      0.4524
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "3",
+     "target": "3",
+     "box": [
+      0.925,
+      0.635,
+      0.94,
+      0.66
+     ],
+     "box_page": [
+      0.8341,
+      0.466,
+      0.8427,
+      0.4769
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "2",
+     "target": "2",
+     "box": [
+      0.925,
+      0.715,
+      0.94,
+      0.74
+     ],
+     "box_page": [
+      0.8341,
+      0.4905,
+      0.8427,
+      0.5013
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "1",
+     "target": "1",
+     "box": [
+      0.925,
+      0.795,
+      0.94,
+      0.82
+     ],
+     "box_page": [
+      0.8341,
+      0.5149,
+      0.8427,
+      0.5258
+     ],
+     "snap": "words",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    },
+    {
+     "source": "Score",
+     "target": "得分",
+     "box": [
+      0.96,
+      0.42,
+      0.98,
+      0.54
+     ],
+     "box_page": [
+      0.8492,
+      0.3912,
+      0.871,
+      0.4271
+     ],
+     "snap": "ocr",
+     "snap_ratio": 1.0,
+     "sentence": false,
+     "container": false,
+     "kind": "symbol"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.1164,
+    "y0": 0.276,
+    "x1": 0.8801,
+    "y1": 0.563
+   },
+   "crop_dpi": 200,
+   "crop_sha": "38f885d035ad5c99",
+   "vlm_calls": 1,
+   "vlm_tiles": 1,
+   "vlm_truncated": false,
+   "vlm_max_depth": 0,
+   "cached": true,
+   "stage": "translated",
+   "untranslated": 0,
+   "snap_stats": {
+    "words": 72,
+    "texts": 43,
+    "snapped": 37,
+    "precise": 43,
+    "ocr": 6,
+    "pixels": 0,
+    "vlm": 0,
+    "ocr_boxes": 28,
+    "ink_boxes": 0,
+    "engine": "ocr",
+    "ocr_low_conf": 0,
+    "fit_sliced": 2,
+    "fit_estimate": 1,
+    "extra": 20,
+    "extra_added": 20,
+    "deduped": 19,
+    "line_merged": 1,
+    "dropped_fragments": 1,
+    "extra_translated": 42,
+    "extra_left": 0
+   },
+   "kind_counts": {
+    "prose": 3,
+    "symbol": 40
+   }
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 43,
+  "translated": 43,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "renderable": 19
+ },
+ "terms_sig": "689dda00ac84",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1164,
+    "y0": 0.276,
+    "x1": 0.8801,
+    "y1": 0.563
+   },
+   "binding_missing": false,
+   "texts_total": 43,
+   "texts_renderable": 19,
+   "reason": "vector",
+   "error": "",
+   "translation_error": "",
+   "texts_with_zh": 4,
+   "texts_translatable": 3,
+   "texts_kept_as_is": 39,
+   "texts_missing_zh": 0,
+   "texts_acronym": 0,
+   "texts_axis_title": 1
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

@@ -1,0 +1,905 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 6,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.631,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.631,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "figure_text",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 42,
+   "rect": {
+    "x0": 0.1878,
+    "y0": 0.1105,
+    "x1": 0.8145,
+    "y1": 0.133
+   },
+   "size": 3.4,
+   "source": "LLaMA-7B Model 3.5 Baichuan-7B ChatGLM2-6B",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "LLaMA-7B Model 3.5 Baichuan-7B ChatGLM2-6B",
+     "target": "",
+     "from": 0,
+     "to": 42,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.779,
+       "y0": 0.1105,
+       "x1": 0.8053,
+       "y1": 0.1209
+      },
+      {
+       "x0": 0.1878,
+       "y0": 0.1226,
+       "x1": 0.8145,
+       "y1": 0.133
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 2,
+   "line_to": 40,
+   "char_start": 43,
+   "char_end": 1244,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1348,
+    "x1": 0.8264,
+    "y1": 0.5229
+   },
+   "size": 3.4,
+   "source": "samples that exhibit a 13-gram overlap with any data present in the test sets utilized in our evaluation. Given the large number of downstream tasks, it is not feasible to repeat this filtering process for all tasks. Instead, we have made sure that the instruction data for the reported tasks have undergone our filtering process to ensure their accuracy and reliability. Finally, we have built a dataset of up to 3 trillion tokens.",
+   "target": "我们筛选出了与评估所用测试集中任何数据存在13-gram重叠的样本。鉴于下游任务数量庞大，对所有任务重复这一过滤过程并不可行。因此，我们确保所报告任务的指令数据均已经过我们的过滤流程，以保证其准确性和可靠性。最终，我们构建了一个规模高达3万亿token的数据集。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b1-ft",
+   "role": "figure_text",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.779,
+    "y0": 0.1348,
+    "x1": 0.8096,
+    "y1": 0.1451
+   },
+   "size": 3.4,
+   "source": "InternLM-7B Qwen",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "role": "figure_text",
+   "col": -1,
+   "order": 2,
+   "line_from": 10,
+   "line_to": 28,
+   "char_start": 88,
+   "char_end": 156,
+   "rect": {
+    "x0": 0.2135,
+    "y0": 0.3001,
+    "x1": 0.8092,
+    "y1": 0.31
+   },
+   "size": 3.4,
+   "source": "th he ar ko vi zh ja tr id Languages pl ru nl pt it de es fr en code",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "th he ar ko vi zh ja tr id Languages pl ru nl pt it de es fr en code",
+     "target": "",
+     "from": 0,
+     "to": 68,
+     "line_from": 10,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.2135,
+       "y0": 0.3001,
+       "x1": 0.2181,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.2453,
+       "y0": 0.3001,
+       "x1": 0.2515,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.2786,
+       "y0": 0.3001,
+       "x1": 0.2835,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.3107,
+       "y0": 0.3001,
+       "x1": 0.3166,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.3443,
+       "y0": 0.3001,
+       "x1": 0.3483,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.376,
+       "y0": 0.3001,
+       "x1": 0.3819,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.4094,
+       "y0": 0.3001,
+       "x1": 0.4137,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.4425,
+       "y0": 0.3001,
+       "x1": 0.4459,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.4747,
+       "y0": 0.3001,
+       "x1": 0.479,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.4957,
+       "y0": 0.3001,
+       "x1": 0.5232,
+       "y1": 0.31
+      },
+      {
+       "x0": 0.5397,
+       "y0": 0.3001,
+       "x1": 0.5446,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.5726,
+       "y0": 0.3001,
+       "x1": 0.5769,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.6051,
+       "y0": 0.3001,
+       "x1": 0.6097,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.6386,
+       "y0": 0.3001,
+       "x1": 0.6414,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.6696,
+       "y0": 0.3001,
+       "x1": 0.6758,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.7024,
+       "y0": 0.3001,
+       "x1": 0.7082,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.7362,
+       "y0": 0.3001,
+       "x1": 0.7396,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.7675,
+       "y0": 0.3001,
+       "x1": 0.7737,
+       "y1": 0.3043
+      },
+      {
+       "x0": 0.7972,
+       "y0": 0.3001,
+       "x1": 0.8092,
+       "y1": 0.3043
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b3",
+   "role": "caption",
+   "col": -1,
+   "order": 3,
+   "line_from": 29,
+   "line_to": 35,
+   "char_start": 157,
+   "char_end": 811,
+   "rect": {
+    "x0": 0.1761,
+    "y0": 0.3248,
+    "x1": 0.8256,
+    "y1": 0.4207
+   },
+   "size": 10.0,
+   "source": "Figure 3: Encoding compression rates of different models. We randomly selected 1 million document corpora of each language to test and compare the encoding compression rates of different models (with XLM-R (Conneau et al., 2019), which supports 100 languages, as the base value 1 , not shown in the figure). As can be seen, while ensuring the efficient decoding of Chinese, English, and code, QWEN also achieves a high compression rate for many other languages (such as th, he, ar, ko, vi, ja, tr, id, pl, ru, nl, pt, it, de, es, fr, etc.), equipping the model with strong scalability as well as high training and inference efficiency in these languages.",
+   "target": "图 3：不同模型的编码压缩率。\n我们随机选取每种语言 100 万篇文档语料，测试并比较不同模型的编码压缩率（以支持 100 种语言的 XLM-R（Conneau et al., 2019）作为基准值 1，图中未展示）。\n可以看出，在保证中文、英文和代码高效解码的同时，QWEN 对许多其他语言（如 th、he、ar、ko、vi、ja、tr、id、pl、ru、nl、pt、it、de、es、fr 等）也实现了较高的压缩率，使模型在这些语言上具备较强的可扩展性以及较高的训练和推理效率。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 3: Encoding compression rates of different models.",
+     "target": "图 3：不同模型的编码压缩率。",
+     "from": 0,
+     "to": 57,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3248,
+       "x1": 0.5956,
+       "y1": 0.3376
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We randomly selected 1 million document corpora of each language to test and compare the encoding compression rates of different models (with XLM-R (Conneau et al., 2019), which supports 100 languages, as the base value 1 , not shown in the figure).",
+     "target": "我们随机选取每种语言 100 万篇文档语料，测试并比较不同模型的编码压缩率（以支持 100 种语言的 XLM-R（Conneau et al., 2019）作为基准值 1，图中未展示）。",
+     "from": 58,
+     "to": 307,
+     "line_from": 29,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.6029,
+       "y0": 0.3248,
+       "x1": 0.8235,
+       "y1": 0.3376
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3389,
+       "x1": 0.8235,
+       "y1": 0.3515
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3524,
+       "x1": 0.8235,
+       "y1": 0.3653
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3666,
+       "x1": 0.3124,
+       "y1": 0.3791
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "As can be seen, while ensuring the efficient decoding of Chinese, English, and code, QWEN also achieves a high compression rate for many other languages (such as th, he, ar, ko, vi, ja, tr, id, pl, ru, nl, pt, it, de, es, fr, etc.), equipping the model with strong scalability as well as high training and inference efficiency in these languages.",
+     "target": "可以看出，在保证中文、英文和代码高效解码的同时，QWEN 对许多其他语言（如 th、he、ar、ko、vi、ja、tr、id、pl、ru、nl、pt、it、de、es、fr 等）也实现了较高的压缩率，使模型在这些语言上具备较强的可扩展性以及较高的训练和推理效率。",
+     "from": 308,
+     "to": 654,
+     "line_from": 32,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.3188,
+       "y0": 0.3666,
+       "x1": 0.8235,
+       "y1": 0.3791
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3804,
+       "x1": 0.8256,
+       "y1": 0.393
+      },
+      {
+       "x0": 0.1761,
+       "y0": 0.3942,
+       "x1": 0.8235,
+       "y1": 0.4068
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4081,
+       "x1": 0.5474,
+       "y1": 0.4207
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "heading",
+   "col": -1,
+   "order": 4,
+   "line_from": 41,
+   "line_to": 41,
+   "char_start": 1245,
+   "char_end": 1261,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.5476,
+    "x1": 0.322,
+    "y1": 0.5602
+   },
+   "size": 10.0,
+   "source": "2.2 TOKENIZATION",
+   "target": "2.2 分词",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.2 TOKENIZATION",
+     "target": "2.2 分词",
+     "from": 0,
+     "to": 16,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.5476,
+       "x1": 0.322,
+       "y1": 0.5602
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 42,
+   "line_to": 58,
+   "char_start": 1262,
+   "char_end": 2842,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.5758,
+    "x1": 0.8264,
+    "y1": 0.8173
+   },
+   "size": 10.0,
+   "source": "The design of vocabulary significantly impacts the training efficiency and the downstream task performance. In this study, we utilize byte pair encoding (BPE) as our tokenization method, following GPT-3.5 and GPT-4. We start with the open-source fast BPE tokenizer, tiktoken (Jain, 2022), and select the vocabulary cl100k base as our starting point. To enhance the performance of our model on multilingual downstream tasks, particularly in Chinese, we augment the vocabulary with commonly used Chinese characters and words, as well as those in other languages. Also, following Touvron et al. (2023a;b), we have split numbers into single digits. The final vocabulary size is approximately 152 K. The performance of the QWEN tokenizer in terms of compression is depicted in Figure 3. In this comparison, we have evaluated QWEN against several other tokenizers, including XLM-R (Conneau et al., 2019), LLaMA (Touvron et al., 2023a), Baichuan (Inc., 2023a), and InternLM (InternLM Team, 2023). Our findings reveal that QWEN achieves higher compression efficiency than its competitors in most languages. This implies that the cost of serving can be significantly reduced since a smaller number of tokens from QWEN can convey more information than its competitors. Furthermore, we have conducted preliminary experiments to ensure that scaling the vocabulary size of QWEN does not negatively impact the downstream performance of the pretrained model. Despite the increase in vocabulary size, our experiments have shown that QWEN maintains its performance levels in downstream evaluation.",
+   "target": "词表的设计显著影响训练效率和下游任务表现。\n在本研究中，我们遵循 GPT-3.5 和 GPT-4 的做法，采用字节对编码（BPE）作为分词方法。\n我们以开源快速 BPE 分词器 tiktoken（Jain, 2022）为起点，并选择词表 cl100k base 作为初始词表。\n为提升模型在多语言下游任务（尤其是中文）上的表现，我们在词表中扩充了常用汉字和词语，以及其他语言的常用字词。\n此外，遵循 Touvron et al. (2023a;b) 的做法，我们将数字拆分为单个数字。\n最终词表大小约为 152 K。QWEN 分词器在压缩方面的表现如图 3 所示。\n在此比较中，我们将 QWEN 与其他若干分词器进行了评估，包括 XLM-R（Conneau et al., 2019）、LLaMA（Touvron et al., 2023a）、Baichuan（Inc.\n, 2023a）和 InternLM（InternLM Team, 2023）。\n我们的研究结果表明，QWEN 在大多数语言上的压缩效率均高于其对比模型。\n这意味着服务成本可以显著降低，因为 QWEN 用更少的 token 就能比其对比模型传达更多信息。\n此外，我们进行了初步实验，以确保扩大 QWEN 的词表规模不会对预训练模型的下游表现产生负面影响。\n尽管词表规模有所增加，我们的实验表明 QWEN 在下游评估中仍保持了其性能水平。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The design of vocabulary significantly impacts the training efficiency and the downstream task performance.",
+     "target": "词表的设计显著影响训练效率和下游任务表现。",
+     "from": 0,
+     "to": 107,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.5758,
+       "x1": 0.8239,
+       "y1": 0.5884
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5896,
+       "x1": 0.2534,
+       "y1": 0.6022
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In this study, we utilize byte pair encoding (BPE) as our tokenization method, following GPT-3.5 and GPT-4.",
+     "target": "在本研究中，我们遵循 GPT-3.5 和 GPT-4 的做法，采用字节对编码（BPE）作为分词方法。",
+     "from": 108,
+     "to": 215,
+     "line_from": 43,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.2598,
+       "y0": 0.5896,
+       "x1": 0.8235,
+       "y1": 0.6022
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6035,
+       "x1": 0.2991,
+       "y1": 0.616
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We start with the open-source fast BPE tokenizer, tiktoken (Jain, 2022), and select the vocabulary cl100k base as our starting point.",
+     "target": "我们以开源快速 BPE 分词器 tiktoken（Jain, 2022）为起点，并选择词表 cl100k base 作为初始词表。",
+     "from": 216,
+     "to": 349,
+     "line_from": 44,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.3059,
+       "y0": 0.6035,
+       "x1": 0.8235,
+       "y1": 0.616
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6173,
+       "x1": 0.5425,
+       "y1": 0.6299
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "To enhance the performance of our model on multilingual downstream tasks, particularly in Chinese, we augment the vocabulary with commonly used Chinese characters and words, as well as those in other languages.",
+     "target": "为提升模型在多语言下游任务（尤其是中文）上的表现，我们在词表中扩充了常用汉字和词语，以及其他语言的常用字词。",
+     "from": 350,
+     "to": 560,
+     "line_from": 45,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.549,
+       "y0": 0.6173,
+       "x1": 0.8235,
+       "y1": 0.6299
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6311,
+       "x1": 0.8241,
+       "y1": 0.6437
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.645,
+       "x1": 0.6289,
+       "y1": 0.6576
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Also, following Touvron et al. (2023a;b), we have split numbers into single digits.",
+     "target": "此外，遵循 Touvron et al. (2023a;b) 的做法，我们将数字拆分为单个数字。",
+     "from": 561,
+     "to": 644,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.6353,
+       "y0": 0.645,
+       "x1": 0.8264,
+       "y1": 0.6576
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.6585,
+       "x1": 0.5074,
+       "y1": 0.6714
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "The final vocabulary size is approximately 152 K. The performance of the QWEN tokenizer in terms of compression is depicted in Figure 3.",
+     "target": "最终词表大小约为 152 K。QWEN 分词器在压缩方面的表现如图 3 所示。",
+     "from": 645,
+     "to": 781,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.5137,
+       "y0": 0.6585,
+       "x1": 0.8261,
+       "y1": 0.6714
+      },
+      {
+       "x0": 0.176,
+       "y0": 0.6802,
+       "x1": 0.7684,
+       "y1": 0.6928
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "In this comparison, we have evaluated QWEN against several other tokenizers, including XLM-R (Conneau et al., 2019), LLaMA (Touvron et al., 2023a), Baichuan (Inc.",
+     "target": "在此比较中，我们将 QWEN 与其他若干分词器进行了评估，包括 XLM-R（Conneau et al., 2019）、LLaMA（Touvron et al., 2023a）、Baichuan（Inc.",
+     "from": 782,
+     "to": 944,
+     "line_from": 49,
+     "line_to": 51,
+     "rects": [
+      {
+       "x0": 0.7753,
+       "y0": 0.6802,
+       "x1": 0.8235,
+       "y1": 0.6928
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.694,
+       "x1": 0.8235,
+       "y1": 0.7066
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7079,
+       "x1": 0.5739,
+       "y1": 0.7205
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": ", 2023a), and InternLM (InternLM Team, 2023).",
+     "target": ", 2023a）和 InternLM（InternLM Team, 2023）。",
+     "from": 944,
+     "to": 989,
+     "line_from": 51,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.5739,
+       "y0": 0.7079,
+       "x1": 0.8256,
+       "y1": 0.7205
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7217,
+       "x1": 0.2157,
+       "y1": 0.7343
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "Our findings reveal that QWEN achieves higher compression efficiency than its competitors in most languages.",
+     "target": "我们的研究结果表明，QWEN 在大多数语言上的压缩效率均高于其对比模型。",
+     "from": 990,
+     "to": 1098,
+     "line_from": 52,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.2222,
+       "y0": 0.7217,
+       "x1": 0.8235,
+       "y1": 0.7343
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7355,
+       "x1": 0.2756,
+       "y1": 0.7481
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "This implies that the cost of serving can be significantly reduced since a smaller number of tokens from QWEN can convey more information than its competitors.",
+     "target": "这意味着服务成本可以显著降低，因为 QWEN 用更少的 token 就能比其对比模型传达更多信息。",
+     "from": 1099,
+     "to": 1258,
+     "line_from": 53,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.2822,
+       "y0": 0.7355,
+       "x1": 0.8238,
+       "y1": 0.7481
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7494,
+       "x1": 0.711,
+       "y1": 0.762
+      }
+     ]
+    },
+    {
+     "i": 10,
+     "source": "Furthermore, we have conducted preliminary experiments to ensure that scaling the vocabulary size of QWEN does not negatively impact the downstream performance of the pretrained model.",
+     "target": "此外，我们进行了初步实验，以确保扩大 QWEN 的词表规模不会对预训练模型的下游表现产生负面影响。",
+     "from": 1259,
+     "to": 1443,
+     "line_from": 54,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.718,
+       "y0": 0.7494,
+       "x1": 0.8235,
+       "y1": 0.762
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7632,
+       "x1": 0.8235,
+       "y1": 0.7758
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7771,
+       "x1": 0.679,
+       "y1": 0.7896
+      }
+     ]
+    },
+    {
+     "i": 11,
+     "source": "Despite the increase in vocabulary size, our experiments have shown that QWEN maintains its performance levels in downstream evaluation.",
+     "target": "尽管词表规模有所增加，我们的实验表明 QWEN 在下游评估中仍保持了其性能水平。",
+     "from": 1444,
+     "to": 1580,
+     "line_from": 56,
+     "line_to": 58,
+     "rects": [
+      {
+       "x0": 0.6858,
+       "y0": 0.7771,
+       "x1": 0.8235,
+       "y1": 0.7896
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7909,
+       "x1": 0.8235,
+       "y1": 0.8035
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8047,
+       "x1": 0.3308,
+       "y1": 0.8173
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "heading",
+   "col": -1,
+   "order": 6,
+   "line_from": 59,
+   "line_to": 59,
+   "char_start": 2843,
+   "char_end": 2859,
+   "rect": {
+    "x0": 0.1769,
+    "y0": 0.842,
+    "x1": 0.3263,
+    "y1": 0.8546
+   },
+   "size": 10.0,
+   "source": "2.3 ARCHITECTURE",
+   "target": "2.3 模型架构",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.3 ARCHITECTURE",
+     "target": "2.3 模型架构",
+     "from": 0,
+     "to": 16,
+     "line_from": 59,
+     "line_to": 59,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.842,
+       "x1": 0.3263,
+       "y1": 0.8546
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 60,
+   "line_to": 63,
+   "char_start": 2860,
+   "char_end": 3162,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8702,
+    "x1": 0.8256,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "QWEN is designed using a modified version of the Transformer architecture. Specifically, we have adopted the recent open-source approach of training large language models, LLaMA (Touvron et al., 2023a), which is widely regarded as the top open-source LLM. Our modifications to the architecture include:",
+   "target": "QWEN 采用 Transformer 模型架构的改进版本进行设计。\n具体而言，我们采用了近期开源的训练大语言模型的方法 LLaMA（Touvron et al., 2023a），它被广泛认为是顶级的开源大语言模型。\n我们对模型架构的修改包括：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "QWEN is designed using a modified version of the Transformer architecture.",
+     "target": "QWEN 采用 Transformer 模型架构的改进版本进行设计。",
+     "from": 0,
+     "to": 74,
+     "line_from": 60,
+     "line_to": 60,
+     "rects": [
+      {
+       "x0": 0.1769,
+       "y0": 0.8702,
+       "x1": 0.6753,
+       "y1": 0.8827
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Specifically, we have adopted the recent open-source approach of training large language models, LLaMA (Touvron et al., 2023a), which is widely regarded as the top open-source LLM.",
+     "target": "具体而言，我们采用了近期开源的训练大语言模型的方法 LLaMA（Touvron et al., 2023a），它被广泛认为是顶级的开源大语言模型。",
+     "from": 75,
+     "to": 255,
+     "line_from": 60,
+     "line_to": 62,
+     "rects": [
+      {
+       "x0": 0.6821,
+       "y0": 0.8702,
+       "x1": 0.8235,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.884,
+       "x1": 0.8256,
+       "y1": 0.8966
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.5726,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Our modifications to the architecture include:",
+     "target": "我们对模型架构的修改包括：",
+     "from": 256,
+     "to": 302,
+     "line_from": 62,
+     "line_to": 63,
+     "rects": [
+      {
+       "x0": 0.5792,
+       "y0": 0.8978,
+       "x1": 0.8235,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9117,
+       "x1": 0.2289,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 9,
+  "translated": 6,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 3,
+  "skipped_zh": 0,
+  "sentences": 22,
+  "sentences_translated": 20,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

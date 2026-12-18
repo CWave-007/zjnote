@@ -1,0 +1,397 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 37,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.086,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.086,
+   "scan": 0.0,
+   "gutter_word": 0.62,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": "page"
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "caption",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 1,
+   "char_start": 0,
+   "char_end": 135,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.1031,
+    "x1": 0.8235,
+    "y1": 0.1296
+   },
+   "size": 10.0,
+   "source": "Table 13: Results on MMLU . All are tested with five-shot accuracy. We provide the reported results of the other models for comparison.",
+   "target": "表 13：MMLU 上的结果。\n所有模型均以五样本准确率（five-shot accuracy）进行测试。\n我们提供其他模型所报告的结果以供比较。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 13: Results on MMLU .",
+     "target": "表 13：MMLU 上的结果。",
+     "from": 0,
+     "to": 27,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.1031,
+       "x1": 0.3526,
+       "y1": 0.1158
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "All are tested with five-shot accuracy.",
+     "target": "所有模型均以五样本准确率（five-shot accuracy）进行测试。",
+     "from": 28,
+     "to": 67,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.3591,
+       "y0": 0.1031,
+       "x1": 0.6142,
+       "y1": 0.1158
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "We provide the reported results of the other models for comparison.",
+     "target": "我们提供其他模型所报告的结果以供比较。",
+     "from": 68,
+     "to": 135,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.6207,
+       "y0": 0.1031,
+       "x1": 0.8235,
+       "y1": 0.1158
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.117,
+       "x1": 0.4098,
+       "y1": 0.1296
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 1,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.2284,
+    "y0": 0.1356,
+    "x1": 0.7618116490981158,
+    "y1": 0.4804
+   },
+   "size": 10.0,
+   "source": "Model | Params | Average | STEM | Social Sciences | Humanities | Others\n | 7B | 26.8 | 25.3 | 27.1 | 26.7 | 28.2\nMPT\n | 30B | 46.9 | 39.0 | 52.8 | 44.5 | 52.9\n | 7B | 26.2 | 26.2 | 24.7 | 26.4 | 27.4\nFalcon\n | 40B | 55.4 | 45.5 | 65.4 | 49.3 | 65.0\n | 6B | 47.9 | 41.2 | 54.4 | 43.7 | 54.5\nChatGLM2\n | 12B | 56.2 | 48.2 | 65.1 | 52.6 | 60.9\nInternLM | 7B | 51.0 | - | - | - | -\n | 7B | 54.2 | - | - | - | -\nBaichuan2\n | 13B | 59.2 | - | - | - | -\nXVERSE | 13B | 55.1 | 44.5 | 64.4 | 50.5 | 62.9\n | 7B | 35.1 | 30.5 | 38.3 | 34.0 | 38.1\n | 13B | 46.9 | 35.8 | 53.8 | 45.0 | 53.3\nLLaMA\n | 33B | 57.8 | 46.0 | 66.7 | 55.8 | 63.4\n | 65B | 63.4 | 51.7 | 72.9 | 61.8 | 67.4\n | 7B | 45.3 | 36.4 | 51.2 | 42.9 | 52.2\n | 13B | 54.8 | 44.1 | 62.6 | 52.8 | 61.1\nLLAMA 2\n | 34B | 62.6 | 52.1 | 71.8 | 59.4 | 69.2\n | 70B | 68.9 | 58.0 | 80.3 | 65.0 | 74.6\n | 1.8B | 44.6 | 39.6 | 50.0 | 40.4 | 51.0\nQWEN | 7B | 58.2 | 50.2 | 68.6 | 52.5 | 64.9\n | 14B | 66.3 | 59.4 | 76.2 | 60.9 | 71.8",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b50",
+   "role": "caption",
+   "col": -1,
+   "order": 2,
+   "line_from": 144,
+   "line_to": 147,
+   "char_start": 827,
+   "char_end": 1123,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.5028,
+    "x1": 0.8241,
+    "y1": 0.557
+   },
+   "size": 10.0,
+   "source": "Table 14: Leaderboard results of C-Eval. We include the results of both proprietary models and open-source models. Note that there are a number of models on the leaderboard with very few details, in terms of proprietary models, we only report the results of GPT-3.5, GPT-4, InternLM and ChatGLM2.",
+   "target": "表 14：C-Eval 的排行榜结果。\n我们同时收录了闭源模型和开源模型的结果。\n请注意，排行榜上有若干模型细节极少，就闭源模型而言，我们仅报告 GPT-3.5、GPT-4、InternLM 和 ChatGLM2 的结果。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Table 14: Leaderboard results of C-Eval.",
+     "target": "表 14：C-Eval 的排行榜结果。",
+     "from": 0,
+     "to": 40,
+     "line_from": 144,
+     "line_to": 144,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.5028,
+       "x1": 0.4515,
+       "y1": 0.5154
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We include the results of both proprietary models and open-source models.",
+     "target": "我们同时收录了闭源模型和开源模型的结果。",
+     "from": 41,
+     "to": 114,
+     "line_from": 144,
+     "line_to": 145,
+     "rects": [
+      {
+       "x0": 0.4584,
+       "y0": 0.5028,
+       "x1": 0.8235,
+       "y1": 0.5154
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5167,
+       "x1": 0.3117,
+       "y1": 0.5293
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Note that there are a number of models on the leaderboard with very few details, in terms of proprietary models, we only report the results of GPT-3.5, GPT-4, InternLM and ChatGLM2.",
+     "target": "请注意，排行榜上有若干模型细节极少，就闭源模型而言，我们仅报告 GPT-3.5、GPT-4、InternLM 和 ChatGLM2 的结果。",
+     "from": 115,
+     "to": 296,
+     "line_from": 145,
+     "line_to": 147,
+     "rects": [
+      {
+       "x0": 0.3188,
+       "y0": 0.5167,
+       "x1": 0.8241,
+       "y1": 0.5293
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5305,
+       "x1": 0.8235,
+       "y1": 0.5431
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5444,
+       "x1": 0.2556,
+       "y1": 0.557
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "t1",
+   "role": "table",
+   "col": -1,
+   "order": 3,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.2081748364018459,
+    "y0": 0.5630000000000001,
+    "x1": 0.7918257869147007,
+    "y1": 0.8323
+   },
+   "size": 10.0,
+   "source": "Model | Params |  | Avg. (Hard) | STEM Proprietary models | Social Sciences | Humanities | Others\nGPT-3.5 | - | 54.4 | 41.4 | 52.9 | 61.8 | 50.9 | 53.6\nGPT-4 | - | 68.7 | 54.9 | 67.1 | 77.6 | 64.5 | 67.8\nInternLM | 123B | 68.8 | 50.0 | 63.5 | 81.4 | 72.7 | 63.0\nChatGLM2 | - | 71.1 | 50.0 | 64.4 | 81.6 | 73.7 | 71.3\n |  |  |  | Open-source models\nChatGLM2 | 6B | 51.7 | 37.1 | 48.6 | 60.5 | 51.3 | 49.8\nInternLM | 7B | 52.8 | 37.1 | 48.0 | 67.4 | 55.4 | 45.8\n | 7B | 54.0 | - | - | - | - | -\nBaichuan2\n | 13B | 58.1 | - | - | - | - | -\nXVERSE | 13B | 54.7 | 33.5 | 45.6 | 66.2 | 58.3 | 56.9\n | 1.8B | 54.7 | 41.8 | 50.8 | 69.9 | 56.3 | 46.2\nQWEN | 7B | 63.5 | 46.4 | 57.7 | 78.1 | 66.6 | 57.8\n | 14B | 72.1 | 53.7 | 65.7 | 85.4 | 75.3 | 68.4",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b128",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 251,
+   "line_to": 252,
+   "char_start": 1673,
+   "char_end": 1881,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8677,
+    "x1": 0.8235,
+    "y1": 0.8942
+   },
+   "size": 10.0,
+   "source": "In terms of MMLU, we report the detailed results in Table 13. In terms of C-Eval, we report the results in Table 14. For the rest of the datasets, we report the results in Table 15. Note that AGIEval includes",
+   "target": "就 MMLU 而言，我们在表 13 中报告详细结果。\n就 C-Eval 而言，我们在表 14 中报告结果。\n对于其余数据集，我们在表 15 中报告结果。\n请注意，AGIEval 包含",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In terms of MMLU, we report the detailed results in Table 13.",
+     "target": "就 MMLU 而言，我们在表 13 中报告详细结果。",
+     "from": 0,
+     "to": 61,
+     "line_from": 251,
+     "line_to": 251,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8677,
+       "x1": 0.5597,
+       "y1": 0.8803
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In terms of C-Eval, we report the results in Table 14.",
+     "target": "就 C-Eval 而言，我们在表 14 中报告结果。",
+     "from": 62,
+     "to": 116,
+     "line_from": 251,
+     "line_to": 252,
+     "rects": [
+      {
+       "x0": 0.566,
+       "y0": 0.8677,
+       "x1": 0.8235,
+       "y1": 0.8803
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8816,
+       "x1": 0.2512,
+       "y1": 0.8942
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "For the rest of the datasets, we report the results in Table 15.",
+     "target": "对于其余数据集，我们在表 15 中报告结果。",
+     "from": 117,
+     "to": 181,
+     "line_from": 252,
+     "line_to": 252,
+     "rects": [
+      {
+       "x0": 0.2574,
+       "y0": 0.8816,
+       "x1": 0.6555,
+       "y1": 0.8942
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Note that AGIEval includes",
+     "target": "请注意，AGIEval 包含",
+     "from": 182,
+     "to": 208,
+     "line_from": 252,
+     "line_to": 252,
+     "rects": [
+      {
+       "x0": 0.6618,
+       "y0": 0.8816,
+       "x1": 0.8235,
+       "y1": 0.8942
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b129",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 253,
+   "line_to": 253,
+   "char_start": 1882,
+   "char_end": 1943,
+   "rect": {
+    "x0": 0.1971,
+    "y0": 0.9108,
+    "x1": 0.5708,
+    "y1": 0.924
+   },
+   "size": 6.0,
+   "source": "5 https://github.com/openai/openai-python/blob/main/chatml.md",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  }
+ ],
+ "stats": {
+  "blocks": 6,
+  "translated": 3,
+  "cached": 3,
+  "failed": 0,
+  "override": 0,
+  "skipped": 3,
+  "skipped_zh": 0,
+  "sentences": 10,
+  "sentences_translated": 10,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

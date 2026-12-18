@@ -1,0 +1,37 @@
+# 离线包运行时依赖（Windows x64 / CPython 3.12）—— 由 build_offline.py 用
+#   pip download --only-binary=:all: --platform win_amd64 --python-version 312 --abi cp312
+# 取轮子，再由 run.bat 用 `pip install --no-index --find-links wheels --target deps` 装进包内。
+#
+# 为什么这批就是"全功能"最小集（第四十六轮实测的缺口清单）：
+#   · requirements.txt 原本只写了 fastapi/uvicorn/pdfplumber/pypdfium2/pypdf；
+#     而代码还 import numpy / Pillow / requests / PyYAML / cv2 / rapidocr —— 本机能跑
+#     只是因为它们是系统级安装的。换一台干净的 Windows 就会缺，所以这里必须显式声明。
+#   · OCR 按用户决策**内置**（rapidocr-onnxruntime + onnxruntime，模型随轮子一起发布）。
+#   · v1.53.0（L1-B）：PyMuPDF(fitz) **进包**（AGPL-3.0-or-later）；离线包作为组合分发按 AGPL-3.0-or-later，
+#     随包附 LICENSE-AGPL-3.0-or-later / NOTICE / licenses/；不再是 MIT-only 包。
+#   · playwright 只给质量门用（门禁不随包发布），不进包。
+#
+# v1.50.0（F06）分层。核心项 == pyproject `[project].dependencies`（tests/test_v150_install.py
+# 逐项断言两向一致）；OCR/网络增强项 == pyproject 的 `[project.optional-dependencies].ocr/network`。
+# 离线包刻意**把可选增强也装进去**（"全功能"是用户口径），但代码侧都必须能在缺失时降级：
+#
+#   [核心] fastapi / uvicorn / pdfplumber / pypdfium2 / pypdf / numpy / pillow
+#          —— figfind.py:27 是模块级 `import numpy`，figbind.py:25 无条件 import figfind，
+#             所以 numpy 不是可选增强；Pillow 是 render.py 页面渲染的前置。
+#   [增强·OCR] opencv-python / rapidocr-onnxruntime / onnxruntime
+#          —— labels._engine() try/except 延迟导入；缺了则定位链降到 words→pixels→vlm 估算框。
+#   [增强·网络] requests / PyYAML
+#          —— requests 缺 → bibverify 退回 urllib；PyYAML 缺 → taxonomy 退回 _mini_parse。
+fastapi==0.162.0
+uvicorn==0.54.0
+pdfplumber==0.11.10
+pypdfium2==5.14.0
+pypdf==6.14.2
+numpy==2.5.1
+pillow==13.0.0
+requests==2.32.5
+PyYAML==6.0.3
+opencv-python==5.0.0.93
+rapidocr-onnxruntime==1.2.3
+onnxruntime==1.29.0
+PyMuPDF==1.28.0

@@ -1,0 +1,557 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 28,
+ "target": "zh",
+ "regions_sig": "4c9845de2afaa993",
+ "snap_version": 22,
+ "regions": [
+  {
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1289,
+    "y0": 0.1019,
+    "x1": 0.8751,
+    "y1": 0.3712,
+    "reason": "vector",
+    "crop_meta": {
+     "mode": "asis",
+     "reason": "fig_rect",
+     "ink_keep": null,
+     "fig_rect_layout": null
+    }
+   },
+   "reason": "vector|ocr-only",
+   "crop_meta": {
+    "mode": "asis",
+    "reason": "fig_rect",
+    "ink_keep": null,
+    "fig_rect_layout": null
+   },
+   "texts": [
+    {
+     "source": "Aux-Loss-Based Layer 9",
+     "target": "基于辅助损失的Layer 9",
+     "box": [
+      0.4655,
+      0.0089,
+      0.6892,
+      0.0489
+     ],
+     "box_page": [
+      0.4763,
+      0.1043,
+      0.6432,
+      0.1151
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "term"
+    },
+    {
+     "source": "Wikipedia (en)",
+     "target": "Wikipedia (en)",
+     "box": [
+      0.0227,
+      0.0511,
+      0.1556,
+      0.0911
+     ],
+     "box_page": [
+      0.1458,
+      0.1157,
+      0.245,
+      0.1264
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "Github",
+     "target": "Github",
+     "box": [
+      0.0925,
+      0.0889,
+      0.1544,
+      0.1233
+     ],
+     "box_page": [
+      0.1979,
+      0.1258,
+      0.2441,
+      0.1351
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "DM Mathematics",
+     "target": "DM Mathematics",
+     "box": [
+      0.0017,
+      0.1256,
+      0.1533,
+      0.1622
+     ],
+     "box_page": [
+      0.1302,
+      0.1357,
+      0.2433,
+      0.1456
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "13141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+     "target": "13141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+     "box": [
+      0.3162,
+      0.1756,
+      0.9935,
+      0.1989
+     ],
+     "box_page": [
+      0.3649,
+      0.1492,
+      0.8702,
+      0.1555
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "Aux-Loss-Free Layer 9",
+     "target": "无辅助损失Layer 9",
+     "box": [
+      0.4735,
+      0.2211,
+      0.6807,
+      0.2611
+     ],
+     "box_page": [
+      0.4822,
+      0.1614,
+      0.6368,
+      0.1722
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "term"
+    },
+    {
+     "source": "Wikipedia (en)",
+     "target": "Wikipedia (en)",
+     "box": [
+      0.0227,
+      0.2656,
+      0.1556,
+      0.3056
+     ],
+     "box_page": [
+      0.1458,
+      0.1734,
+      0.245,
+      0.1842
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "Github",
+     "target": "Github",
+     "box": [
+      0.092,
+      0.2989,
+      0.1544,
+      0.34
+     ],
+     "box_page": [
+      0.1975,
+      0.1824,
+      0.2441,
+      0.1935
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "DM Mathematics",
+     "target": "DM Mathematics",
+     "box": [
+      0.0017,
+      0.3389,
+      0.1533,
+      0.3756
+     ],
+     "box_page": [
+      0.1302,
+      0.1932,
+      0.2433,
+      0.203
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+     "target": "213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+     "box": [
+      0.3139,
+      0.39,
+      0.9935,
+      0.4122
+     ],
+     "box_page": [
+      0.3632,
+      0.2069,
+      0.8702,
+      0.2129
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "Aux-Loss-Based Layer 18",
+     "target": "基于辅助损失的Layer 18",
+     "box": [
+      0.4598,
+      0.4356,
+      0.6949,
+      0.4756
+     ],
+     "box_page": [
+      0.472,
+      0.2192,
+      0.6474,
+      0.23
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "term"
+    },
+    {
+     "source": "Wikipedia (en)",
+     "target": "Wikipedia (en)",
+     "box": [
+      0.0227,
+      0.4778,
+      0.155,
+      0.5178
+     ],
+     "box_page": [
+      0.1458,
+      0.2306,
+      0.2445,
+      0.2413
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "Github",
+     "target": "Github",
+     "box": [
+      0.0925,
+      0.5167,
+      0.1538,
+      0.5511
+     ],
+     "box_page": [
+      0.1979,
+      0.241,
+      0.2437,
+      0.2503
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "DM Mathematics",
+     "target": "DM Mathematics",
+     "box": [
+      0.0017,
+      0.5522,
+      0.1533,
+      0.5878
+     ],
+     "box_page": [
+      0.1302,
+      0.2506,
+      0.2433,
+      0.2602
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "3141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+     "target": "3141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364",
+     "box": [
+      0.3247,
+      0.6033,
+      0.9935,
+      0.6244
+     ],
+     "box_page": [
+      0.3712,
+      0.2644,
+      0.8702,
+      0.2701
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "Aux-Loss-Free Layer 18",
+     "target": "无辅助损失Layer 18",
+     "box": [
+      0.4672,
+      0.6478,
+      0.6869,
+      0.6878
+     ],
+     "box_page": [
+      0.4775,
+      0.2763,
+      0.6415,
+      0.2871
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "term"
+    },
+    {
+     "source": "Wikipedia (en)",
+     "target": "Wikipedia (en)",
+     "box": [
+      0.0227,
+      0.6922,
+      0.155,
+      0.7322
+     ],
+     "box_page": [
+      0.1458,
+      0.2883,
+      0.2445,
+      0.2991
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "Github",
+     "target": "Github",
+     "box": [
+      0.0925,
+      0.73,
+      0.1544,
+      0.7644
+     ],
+     "box_page": [
+      0.1979,
+      0.2985,
+      0.2441,
+      0.3078
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "DM Mathematics",
+     "target": "DM Mathematics",
+     "box": [
+      0.0017,
+      0.7667,
+      0.1538,
+      0.8011
+     ],
+     "box_page": [
+      0.1302,
+      0.3084,
+      0.2437,
+      0.3176
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "91011121314151617181920212",
+     "target": "91011121314151617181920212",
+     "box": [
+      0.2697,
+      0.8189,
+      0.4383,
+      0.8367
+     ],
+     "box_page": [
+      0.3301,
+      0.3224,
+      0.4559,
+      0.3272
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "5262728293031323334353637383940414243444546474849505152535455565758596061626364",
+     "target": "5262728293031323334353637383940414243444546474849505152535455565758596061626364",
+     "box": [
+      0.4814,
+      0.8156,
+      0.9935,
+      0.8367
+     ],
+     "box_page": [
+      0.4881,
+      0.3215,
+      0.8702,
+      0.3272
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "symbol"
+    },
+    {
+     "source": "Relative Expert Load",
+     "target": "相对专家负载",
+     "box": [
+      0.1964,
+      0.8711,
+      0.3855,
+      0.9089
+     ],
+     "box_page": [
+      0.2755,
+      0.3365,
+      0.4165,
+      0.3467
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "kind": "prose"
+    },
+    {
+     "source": "10",
+     "target": "10",
+     "box": [
+      0.7902,
+      0.91,
+      0.8164,
+      0.9511
+     ],
+     "box_page": [
+      0.7186,
+      0.347,
+      0.7381,
+      0.358
+     ],
+     "snap": "ocr",
+     "box_fit": "exact",
+     "from_ocr_only": true,
+     "garbage": true,
+     "garbage_why": "short_ocr_fragment",
+     "kind": "symbol",
+     "skip_reason": "untranslatable"
+    }
+   ],
+   "error": null,
+   "crop_rect": {
+    "x0": 0.1289,
+    "y0": 0.1019,
+    "x1": 0.8751,
+    "y1": 0.3712
+   },
+   "crop_dpi": 200,
+   "crop_sha": "2f1adc9e0f7fdb60",
+   "vlm_error": "LLMError: HTTP 0: TimeoutError: timed out",
+   "cached": false,
+   "source": "ocr-only",
+   "stage": "translated",
+   "untranslated": 0,
+   "kind_counts": {
+    "term": 4,
+    "symbol": 18,
+    "prose": 1
+   },
+   "translation_error": "LLMError: 来源 nanhuinfer/DeepSeek-V4.1-Flash 在 600 s 冷却期内（上次失败：HTTP 0: TimeoutError: timed out），本次直接跳过。可在设置页「测试连接」后重试。; LLMError: 来源 nanhuinfer/DeepSeek-V4.1-Flash 在 600 s 冷却期内（上次失败：HTTP 0: TimeoutError: timed out），本次直接跳过。可在设置页「测试连接」后重试。; LL"
+  }
+ ],
+ "stage": "translated",
+ "stats": {
+  "regions": 1,
+  "texts": 23,
+  "translated": 23,
+  "untranslated": 0,
+  "skipped_zh": 0,
+  "garbage": 1,
+  "renderable": 17
+ },
+ "terms_sig": "689dda00ac84",
+ "glossary_ver": "docterms.v1",
+ "terms_pending": false,
+ "fig_terms_ver": "figterms.v1",
+ "manifest": [
+  {
+   "fig_idx": 0,
+   "region_id": "r0",
+   "rect": {
+    "x0": 0.1289,
+    "y0": 0.1019,
+    "x1": 0.8751,
+    "y1": 0.3712
+   },
+   "binding_missing": false,
+   "texts_total": 23,
+   "texts_renderable": 17,
+   "reason": "vector|ocr-only",
+   "error": "",
+   "translation_error": "LLMError: 来源 nanhuinfer/DeepSeek-V4.1-Flash 在 600 s 冷却期内（上次失败：HTTP 0: TimeoutError: timed out），本次直接跳过。可在设置页「测试连接」后重试。; LLMError: 来源 nanhuinfer/DeepSeek-V4.1-Flash 在 600 s 冷却期内（上次失败：HTTP 0: TimeoutError: timed out），本次直接跳过。可在设置页「测试连接」后重试。; LL",
+   "texts_with_zh": 5,
+   "texts_translatable": 1,
+   "texts_kept_as_is": 18,
+   "texts_missing_zh": 0,
+   "texts_acronym": 0,
+   "texts_axis_title": 0
+  }
+ ],
+ "binding_missing": false,
+ "binding_why": ""
+}

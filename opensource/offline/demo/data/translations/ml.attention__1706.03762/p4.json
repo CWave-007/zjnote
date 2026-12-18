@@ -1,0 +1,605 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 4,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.135,
+  "gutter_score": 0.299,
+  "signals": {
+   "seg_ratio": 1.135,
+   "scan": 0.299,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.53,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 4,
+   "char_start": 0,
+   "char_end": 319,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4002,
+    "x1": 0.8235,
+    "y1": 0.4265
+   },
+   "size": 10.0,
+   "source": "of the values, where the weight assigned to each value is computed by a compatibility function of the query with the corresponding key.",
+   "target": "其中每个值的权重由查询与该值对应的键通过兼容性函数计算得出。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b0-ft",
+   "role": "figure_text",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.2415,
+    "y0": 0.0896,
+    "x1": 0.7356,
+    "y1": 0.1022
+   },
+   "size": 10.0,
+   "source": "Scaled Dot-Product Attention Multi-Head Attention",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1",
+   "role": "caption",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 2,
+   "char_start": 50,
+   "char_end": 183,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3462,
+    "x1": 0.8235,
+    "y1": 0.3726
+   },
+   "size": 10.0,
+   "source": "Figure 2: (left) Scaled Dot-Product Attention. (right) Multi-Head Attention consists of several attention layers running in parallel.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 2: (left) Scaled Dot-Product Attention.",
+     "target": "",
+     "from": 0,
+     "to": 46,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3462,
+       "x1": 0.4898,
+       "y1": 0.3588
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "(right) Multi-Head Attention consists of several attention layers running in parallel.",
+     "target": "",
+     "from": 47,
+     "to": 133,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.4966,
+       "y0": 0.3462,
+       "x1": 0.8235,
+       "y1": 0.3588
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.36,
+       "x1": 0.4048,
+       "y1": 0.3726
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "role": "heading",
+   "col": -1,
+   "order": 2,
+   "line_from": 5,
+   "line_to": 5,
+   "char_start": 320,
+   "char_end": 354,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.443,
+    "x1": 0.4312,
+    "y1": 0.4555
+   },
+   "size": 10.0,
+   "source": "3.2.1 Scaled Dot-Product Attention",
+   "target": "3.2.1 缩放点积注意力",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.2.1 Scaled Dot-Product Attention",
+     "target": "3.2.1 缩放点积注意力",
+     "from": 0,
+     "to": 34,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.443,
+       "x1": 0.4312,
+       "y1": 0.4555
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 6,
+   "line_to": 9,
+   "char_start": 355,
+   "char_end": 660,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.4666,
+    "x1": 0.8235,
+    "y1": 0.5205
+   },
+   "size": 10.0,
+   "source": "We call our particular attention \"Scaled Dot-Product Attention\" (Figure 2). The input consists of queries and keys of dimension d k, and √ values of dimension d v. We compute the dot products of the query with all keys, divide each by d k, and apply a softmax function to obtain the weights on the values.",
+   "target": "我们将这种特定的注意力称为“缩放点积注意力”（图2）。\n输入由维度为 d k 的查询和键，以及维度为 d v 的值组成。我们计算查询与所有键的点积，将每个点积除以 √ d k，并应用 softmax 函数以获得值上的权重。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "We call our particular attention \"Scaled Dot-Product Attention\" (Figure 2).",
+     "target": "我们将这种特定的注意力称为“缩放点积注意力”（图2）。",
+     "from": 0,
+     "to": 75,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.1757,
+       "y0": 0.4666,
+       "x1": 0.6766,
+       "y1": 0.4791
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The input consists of queries and keys of dimension d k, and √ values of dimension d v. We compute the dot products of the query with all keys, divide each by d k, and apply a softmax function to obtain the weights on the values.",
+     "target": "输入由维度为 d k 的查询和键，以及维度为 d v 的值组成。我们计算查询与所有键的点积，将每个点积除以 √ d k，并应用 softmax 函数以获得值上的权重。",
+     "from": 76,
+     "to": 305,
+     "line_from": 6,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.6833,
+       "y0": 0.4666,
+       "x1": 0.8235,
+       "y1": 0.4791
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4801,
+       "x1": 0.8235,
+       "y1": 0.4966
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.4938,
+       "x1": 0.8235,
+       "y1": 0.5076
+      },
+      {
+       "x0": 0.1761,
+       "y0": 0.5079,
+       "x1": 0.2213,
+       "y1": 0.5205
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 10,
+   "line_to": 12,
+   "char_start": 661,
+   "char_end": 883,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5286,
+    "x1": 0.8238,
+    "y1": 0.5687
+   },
+   "size": 10.0,
+   "source": "In practice, we compute the attention function on a set of queries simultaneously, packed together into a matrix Q . The keys and values are also packed together into matrices K and V . We compute the matrix of outputs as:",
+   "target": "在实践中，我们同时对一组查询计算注意力函数，将它们打包成一个矩阵 Q 。\n键和值也被打包成矩阵 K 和 V 。\n我们将输出矩阵计算为：",
+   "sentences": [
+    {
+     "i": 2,
+     "source": "In practice, we compute the attention function on a set of queries simultaneously, packed together into a matrix Q .",
+     "target": "在实践中，我们同时对一组查询计算注意力函数，将它们打包成一个矩阵 Q 。",
+     "from": 306,
+     "to": 422,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5286,
+       "x1": 0.8238,
+       "y1": 0.5412
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5421,
+       "x1": 0.2899,
+       "y1": 0.5549
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The keys and values are also packed together into matrices K and V .",
+     "target": "键和值也被打包成矩阵 K 和 V 。",
+     "from": 423,
+     "to": 491,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.2966,
+       "y0": 0.5421,
+       "x1": 0.7501,
+       "y1": 0.5549
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "We compute the matrix of outputs as:",
+     "target": "我们将输出矩阵计算为：",
+     "from": 492,
+     "to": 528,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.7568,
+       "y0": 0.5421,
+       "x1": 0.8235,
+       "y1": 0.5549
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5561,
+       "x1": 0.3347,
+       "y1": 0.5687
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "figure_text",
+   "col": -1,
+   "order": 5,
+   "line_from": 13,
+   "line_to": 13,
+   "char_start": 884,
+   "char_end": 887,
+   "rect": {
+    "x0": 0.5811,
+    "y0": 0.5869,
+    "x1": 0.6166,
+    "y1": 0.601
+   },
+   "size": 7.0,
+   "source": "QKT",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b6",
+   "role": "figure",
+   "col": -1,
+   "order": 6,
+   "line_from": 14,
+   "line_to": 17,
+   "char_start": 888,
+   "char_end": 932,
+   "rect": {
+    "x0": 0.3594,
+    "y0": 0.5965,
+    "x1": 0.6141,
+    "y1": 0.62
+   },
+   "size": 10.0,
+   "source": "",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "empty",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b7",
+   "role": "body",
+   "col": -1,
+   "order": 7,
+   "line_from": 18,
+   "line_to": 27,
+   "char_start": 933,
+   "char_end": 1862,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.6304,
+    "x1": 0.8262,
+    "y1": 0.7767
+   },
+   "size": 10.0,
+   "source": "The two most commonly used attention functions are additive attention [2], and dot-product (multiplicative) attention. Dot-product attention is identical to our algorithm, except for the scaling factor of √ 1 . Additive attention computes the compatibility function using a feed-forward network with a single dk hidden layer. While the two are similar in theoretical complexity, dot-product attention is much faster and more space-efficient in practice, since it can be implemented using highly optimized matrix multiplication code. While for small values of d k the two mechanisms perform similarly, additive attention outperforms dot product attention without scaling for larger values of dk [3]. We suspect that for large values of d k, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients",
+   "target": "最常用的两种注意力函数是加性注意力[2]和点积（乘性）注意力。点积注意力与我们的算法完全相同，只是缩放因子√ 1 不同。加性注意力使用一个带有单个dk隐藏层的前馈网络来计算兼容性函数。虽然两者在理论复杂度上相似，但点积注意力在实践中要快得多且更节省空间，因为它可以使用高度优化的矩阵乘法代码来实现。而对于较小的dk值，两种机制的表现相似，对于较大的dk值，加性注意力优于不带缩放的点积注意力[3]。我们怀疑对于较大的dk值，点积的幅度会变大，将softmax函数推入其梯度极小的区域",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b7-li0",
+   "role": "body",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1757,
+    "y0": 0.6304,
+    "x1": 0.8262,
+    "y1": 0.7767
+   },
+   "size": 10.0,
+   "source": "4. To counteract this effect, we scale the dot products by √ 1 .",
+   "target": "4. 为了抵消这一效应，我们将点积按 √ 1 进行缩放。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b8",
+   "role": "heading",
+   "col": -1,
+   "order": 8,
+   "line_from": 29,
+   "line_to": 29,
+   "char_start": 1867,
+   "char_end": 1893,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7961,
+    "x1": 0.3768,
+    "y1": 0.8087
+   },
+   "size": 10.0,
+   "source": "3.2.2 Multi-Head Attention",
+   "target": "3.2.2 多头注意力",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.2.2 Multi-Head Attention",
+     "target": "3.2.2 多头注意力",
+     "from": 0,
+     "to": 26,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7961,
+       "x1": 0.3768,
+       "y1": 0.8087
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 30,
+   "line_to": 35,
+   "char_start": 1894,
+   "char_end": 2530,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.8195,
+    "x1": 0.8256,
+    "y1": 0.914
+   },
+   "size": 10.0,
+   "source": "Instead of performing a single attention function with dmodel -dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with different, learned linear projections to dk, d k and d v dimensions, respectively. On each of these projected versions of queries, keys and values we then perform the attention function in parallel, yielding d v -dimensional 4 To illustrate why the dot products get large, assume that the components of q and k are independent random variables with mean 0 and variance 1 . Then their dot product, q · k = d i =1 k q i ki, has mean 0 and variance d k.",
+   "target": "我们没有使用 dmodel 维的键、值和查询执行单个注意力函数，而是发现将查询、键和值分别用不同的、学习到的线性投影 h 次线性投影到 dk、d k 和 d v 维度是有益的。\n然后，在这些查询、键和值的投影版本上，我们并行执行注意力函数，产生 d v 维的 4 为了说明为什么点积会变大，假设 q 和 k 的分量是均值为 0、方差为 1 的独立随机变量。\n那么它们的点积 q · k = d i =1 k q i ki 的均值为 0，方差为 d k。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Instead of performing a single attention function with dmodel -dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with different, learned linear projections to dk, d k and d v dimensions, respectively.",
+     "target": "我们没有使用 dmodel 维的键、值和查询执行单个注意力函数，而是发现将查询、键和值分别用不同的、学习到的线性投影 h 次线性投影到 dk、d k 和 d v 维度是有益的。",
+     "from": 0,
+     "to": 268,
+     "line_from": 30,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8195,
+       "x1": 0.8256,
+       "y1": 0.8334
+      },
+      {
+       "x0": 0.1759,
+       "y0": 0.8333,
+       "x1": 0.8235,
+       "y1": 0.8461
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.847,
+       "x1": 0.5761,
+       "y1": 0.8608
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "On each of these projected versions of queries, keys and values we then perform the attention function in parallel, yielding d v -dimensional 4 To illustrate why the dot products get large, assume that the components of q and k are independent random variables with mean 0 and variance 1 .",
+     "target": "然后，在这些查询、键和值的投影版本上，我们并行执行注意力函数，产生 d v 维的 4 为了说明为什么点积会变大，假设 q 和 k 的分量是均值为 0、方差为 1 的独立随机变量。",
+     "from": 269,
+     "to": 558,
+     "line_from": 32,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.5825,
+       "y0": 0.847,
+       "x1": 0.8235,
+       "y1": 0.8608
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8608,
+       "x1": 0.8235,
+       "y1": 0.8745
+      },
+      {
+       "x0": 0.1971,
+       "y0": 0.884,
+       "x1": 0.8235,
+       "y1": 0.8972
+      },
+      {
+       "x0": 0.1761,
+       "y0": 0.8961,
+       "x1": 0.3881,
+       "y1": 0.914
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Then their dot product, q · k = d i =1 k q i ki, has mean 0 and variance d k.",
+     "target": "那么它们的点积 q · k = d i =1 k q i ki 的均值为 0，方差为 d k。",
+     "from": 559,
+     "to": 636,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.3937,
+       "y0": 0.8961,
+       "x1": 0.8233,
+       "y1": 0.914
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 12,
+  "translated": 8,
+  "cached": 7,
+  "failed": 0,
+  "override": 0,
+  "skipped": 4,
+  "skipped_zh": 0,
+  "sentences": 12,
+  "sentences_translated": 10,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

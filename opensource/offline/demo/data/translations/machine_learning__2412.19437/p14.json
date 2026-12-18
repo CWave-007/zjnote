@@ -1,0 +1,905 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 14,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.049,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.049,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 3,
+   "char_start": 0,
+   "char_end": 295,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.1047,
+    "x1": 0.8813,
+    "y1": 0.166
+   },
+   "size": 10.9,
+   "source": "selects only 8 routed experts in practice, it can scale up this number to a maximum of 13 experts (4 nodes × 3.2 experts/node) while preserving the same communication cost. Overall, under such a communication strategy, only 20 SMs are sufficient to fully utilize the bandwidths of IB and NVLink.",
+   "target": "在实践中仅选择 8 个路由专家，它可以将该数量扩展到最多 13 个专家（4 个节点 × 3.2 个专家/节点），同时保持相同的通信开销。\n总体而言，在这种通信策略下，仅 20 个 SM 就足以充分利用 IB 和 NVLink 的带宽。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "selects only 8 routed experts in practice, it can scale up this number to a maximum of 13 experts (4 nodes × 3.2 experts/node) while preserving the same communication cost.",
+     "target": "在实践中仅选择 8 个路由专家，它可以将该数量扩展到最多 13 个专家（4 个节点 × 3.2 个专家/节点），同时保持相同的通信开销。",
+     "from": 0,
+     "to": 172,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1047,
+       "x1": 0.881,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.1191,
+       "x1": 0.7527,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Overall, under such a communication strategy, only 20 SMs are sufficient to fully utilize the bandwidths of IB and NVLink.",
+     "target": "总体而言，在这种通信策略下，仅 20 个 SM 就足以充分利用 IB 和 NVLink 的带宽。",
+     "from": 173,
+     "to": 295,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.7613,
+       "y0": 0.1191,
+       "x1": 0.8813,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1369,
+       "x1": 0.8809,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.2251,
+       "y1": 0.166
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 14,
+   "char_start": 296,
+   "char_end": 1248,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.1771,
+    "x1": 0.8832,
+    "y1": 0.351
+   },
+   "size": 10.9,
+   "source": "In detail, we employ the warp specialization technique (Bauer et al., 2014) and partition 20 SMs into 10 communication channels. During the dispatching process, (1) IB sending, (2) IB-to-NVLink forwarding, and (3) NVLink receiving are handled by respective warps. The number of warps allocated to each communication task is dynamically adjusted according to the actual workload across all SMs. Similarly, during the combining process, (1) NVLink sending, (2) NVLink-to-IB forwarding and accumulation, and (3) IB receiving and accumulation are also handled by dynamically adjusted warps. In addition, both dispatching and combining kernels overlap with the computation stream, so we also consider their impact on other SM computation kernels. Specifically, we employ customized PTX (Parallel Thread Execution) instructions and auto-tune the communication chunk size, which significantly reduces the use of the L2 cache and the interference to other SMs.",
+   "target": "具体而言，我们采用 warp 特化技术（Bauer et al., 2014），并将 20 个 SM 划分为 10 个通信通道。\n在分发过程中，（1）IB 发送、（2）IB 到 NVLink 的转发以及（3）NVLink 接收分别由各自的 warp 处理。\n分配给每个通信任务的 warp 数量会根据所有 SM 上的实际工作负载动态调整。\n类似地，在合并过程中，（1）NVLink 发送、（2）NVLink 到 IB 的转发与累加，以及（3）IB 接收与累加也由动态调整的 warp 处理。\n此外，分发和合并内核都与计算流重叠，因此我们也考虑它们对其他 SM 计算内核的影响。\n具体而言，我们采用定制的 PTX（并行线程执行）指令并自动调优通信块大小，这显著减少了 L2 缓存的使用以及对其他 SM 的干扰。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In detail, we employ the warp specialization technique (Bauer et al., 2014) and partition 20 SMs into 10 communication channels.",
+     "target": "具体而言，我们采用 warp 特化技术（Bauer et al., 2014），并将 20 个 SM 划分为 10 个通信通道。",
+     "from": 0,
+     "to": 128,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.1771,
+       "x1": 0.881,
+       "y1": 0.1901
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1932,
+       "x1": 0.4415,
+       "y1": 0.2062
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "During the dispatching process, (1) IB sending, (2) IB-to-NVLink forwarding, and (3) NVLink receiving are handled by respective warps.",
+     "target": "在分发过程中，（1）IB 发送、（2）IB 到 NVLink 的转发以及（3）NVLink 接收分别由各自的 warp 处理。",
+     "from": 129,
+     "to": 263,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.45,
+       "y0": 0.1932,
+       "x1": 0.8828,
+       "y1": 0.2062
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2093,
+       "x1": 0.8456,
+       "y1": 0.2223
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The number of warps allocated to each communication task is dynamically adjusted according to the actual workload across all SMs.",
+     "target": "分配给每个通信任务的 warp 数量会根据所有 SM 上的实际工作负载动态调整。",
+     "from": 264,
+     "to": 393,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.8544,
+       "y0": 0.2093,
+       "x1": 0.881,
+       "y1": 0.2223
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2254,
+       "x1": 0.8809,
+       "y1": 0.2384
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2415,
+       "x1": 0.3765,
+       "y1": 0.2545
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Similarly, during the combining process, (1) NVLink sending, (2) NVLink-to-IB forwarding and accumulation, and (3) IB receiving and accumulation are also handled by dynamically adjusted warps.",
+     "target": "类似地，在合并过程中，（1）NVLink 发送、（2）NVLink 到 IB 的转发与累加，以及（3）IB 接收与累加也由动态调整的 warp 处理。",
+     "from": 394,
+     "to": 586,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.3848,
+       "y0": 0.2415,
+       "x1": 0.8832,
+       "y1": 0.2545
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.2576,
+       "x1": 0.8809,
+       "y1": 0.2706
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2737,
+       "x1": 0.4407,
+       "y1": 0.2867
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "In addition, both dispatching and combining kernels overlap with the computation stream, so we also consider their impact on other SM computation kernels.",
+     "target": "此外，分发和合并内核都与计算流重叠，因此我们也考虑它们对其他 SM 计算内核的影响。",
+     "from": 587,
+     "to": 741,
+     "line_from": 10,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.4492,
+       "y0": 0.2737,
+       "x1": 0.8809,
+       "y1": 0.2867
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2898,
+       "x1": 0.8809,
+       "y1": 0.3028
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3059,
+       "x1": 0.1853,
+       "y1": 0.3189
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Specifically, we employ customized PTX (Parallel Thread Execution) instructions and auto-tune the communication chunk size, which significantly reduces the use of the L2 cache and the interference to other SMs.",
+     "target": "具体而言，我们采用定制的 PTX（并行线程执行）指令并自动调优通信块大小，这显著减少了 L2 缓存的使用以及对其他 SM 的干扰。",
+     "from": 742,
+     "to": 952,
+     "line_from": 12,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.1935,
+       "y0": 0.3059,
+       "x1": 0.881,
+       "y1": 0.3189
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.322,
+       "x1": 0.881,
+       "y1": 0.3349
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3381,
+       "x1": 0.3925,
+       "y1": 0.351
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "heading",
+   "col": -1,
+   "order": 2,
+   "line_from": 15,
+   "line_to": 15,
+   "char_start": 1249,
+   "char_end": 1301,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.374,
+    "x1": 0.5877,
+    "y1": 0.387
+   },
+   "size": 10.9,
+   "source": "3.2.3. Extremely Memory Saving with Minimal Overhead",
+   "target": "3.2.3.\n以最小开销实现极致内存节省",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.2.3.",
+     "target": "3.2.3.",
+     "from": 0,
+     "to": 6,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.374,
+       "x1": 0.1731,
+       "y1": 0.387
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Extremely Memory Saving with Minimal Overhead",
+     "target": "以最小开销实现极致内存节省",
+     "from": 7,
+     "to": 52,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1821,
+       "y0": 0.374,
+       "x1": 0.5877,
+       "y1": 0.387
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 16,
+   "line_to": 16,
+   "char_start": 1302,
+   "char_end": 1394,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4009,
+    "x1": 0.8828,
+    "y1": 0.4138
+   },
+   "size": 10.9,
+   "source": "In order to reduce the memory footprint during training, we employ the following techniques.",
+   "target": "为了减少训练期间的内存占用，我们采用以下技术。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In order to reduce the memory footprint during training, we employ the following techniques.",
+     "target": "为了减少训练期间的内存占用，我们采用以下技术。",
+     "from": 0,
+     "to": 92,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4009,
+       "x1": 0.8828,
+       "y1": 0.4138
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 17,
+   "line_to": 20,
+   "char_start": 1395,
+   "char_end": 1709,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.4429,
+    "x1": 0.884,
+    "y1": 0.5044
+   },
+   "size": 10.9,
+   "source": "Recomputation of RMSNorm and MLA Up-Projection. We recompute all RMSNorm operations and MLA up-projections during back-propagation, thereby eliminating the need to persistently store their output activations. With a minor overhead, this strategy significantly reduces memory requirements for storing activations.",
+   "target": "RMSNorm 和 MLA 上投影的重计算。\n我们在反向传播期间重新计算所有 RMSNorm 操作和 MLA 上投影，从而无需持久存储其输出激活。\n以较小的开销，该策略显著降低了存储激活所需的内存。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Recomputation of RMSNorm and MLA Up-Projection.",
+     "target": "RMSNorm 和 MLA 上投影的重计算。",
+     "from": 0,
+     "to": 47,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.4429,
+       "x1": 0.5921,
+       "y1": 0.4561
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "We recompute all RMSNorm operations and MLA up-projections during back-propagation, thereby eliminating the need to persistently store their output activations.",
+     "target": "我们在反向传播期间重新计算所有 RMSNorm 操作和 MLA 上投影，从而无需持久存储其输出激活。",
+     "from": 48,
+     "to": 208,
+     "line_from": 17,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.6022,
+       "y0": 0.4429,
+       "x1": 0.884,
+       "y1": 0.4561
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4592,
+       "x1": 0.881,
+       "y1": 0.4722
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.4753,
+       "x1": 0.472,
+       "y1": 0.4883
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "With a minor overhead, this strategy significantly reduces memory requirements for storing activations.",
+     "target": "以较小的开销，该策略显著降低了存储激活所需的内存。",
+     "from": 209,
+     "to": 312,
+     "line_from": 19,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.48,
+       "y0": 0.4753,
+       "x1": 0.8817,
+       "y1": 0.4883
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4914,
+       "x1": 0.5535,
+       "y1": 0.5044
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 21,
+   "line_to": 25,
+   "char_start": 1710,
+   "char_end": 2113,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.5335,
+    "x1": 0.884,
+    "y1": 0.611
+   },
+   "size": 10.9,
+   "source": "Exponential Moving Average in CPU. During training, we preserve the Exponential Moving Average (EMA) of the model parameters for early estimation of the model performance after learning rate decay. The EMA parameters are stored in CPU memory and are updated asynchronously after each training step. This method allows us to maintain EMA parameters without incurring additional memory or time overhead.",
+   "target": "CPU 中的指数移动平均。\n在训练期间，我们保留模型参数的指数移动平均（EMA），以便在学习率衰减后对模型性能进行早期估计。\nEMA 参数存储在 CPU 内存中，并在每次训练步骤后异步更新。\n该方法使我们能够维护 EMA 参数，而不会产生额外的内存或时间开销。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Exponential Moving Average in CPU.",
+     "target": "CPU 中的指数移动平均。",
+     "from": 0,
+     "to": 34,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5335,
+       "x1": 0.4286,
+       "y1": 0.5467
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "During training, we preserve the Exponential Moving Average (EMA) of the model parameters for early estimation of the model performance after learning rate decay.",
+     "target": "在训练期间，我们保留模型参数的指数移动平均（EMA），以便在学习率衰减后对模型性能进行早期估计。",
+     "from": 35,
+     "to": 197,
+     "line_from": 21,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.4378,
+       "y0": 0.5335,
+       "x1": 0.884,
+       "y1": 0.5467
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5498,
+       "x1": 0.881,
+       "y1": 0.5628
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5659,
+       "x1": 0.3494,
+       "y1": 0.5788
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "The EMA parameters are stored in CPU memory and are updated asynchronously after each training step.",
+     "target": "EMA 参数存储在 CPU 内存中，并在每次训练步骤后异步更新。",
+     "from": 198,
+     "to": 298,
+     "line_from": 23,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.3582,
+       "y0": 0.5659,
+       "x1": 0.881,
+       "y1": 0.5788
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.582,
+       "x1": 0.4615,
+       "y1": 0.5949
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "This method allows us to maintain EMA parameters without incurring additional memory or time overhead.",
+     "target": "该方法使我们能够维护 EMA 参数，而不会产生额外的内存或时间开销。",
+     "from": 299,
+     "to": 401,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.47,
+       "y0": 0.582,
+       "x1": 0.881,
+       "y1": 0.5949
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.5981,
+       "x1": 0.5718,
+       "y1": 0.611
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 26,
+   "line_to": 31,
+   "char_start": 2114,
+   "char_end": 2578,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.6401,
+    "x1": 0.8832,
+    "y1": 0.7338
+   },
+   "size": 10.9,
+   "source": "Shared Embedding and Output Head for Multi-Token Prediction. With the DualPipe strategy, we deploy the shallowest layers (including the embedding layer) and deepest layers (including the output head) of the model on the same PP rank. This arrangement enables the physical sharing of parameters and gradients, of the shared embedding and output head, between the MTP module and the main model. This physical sharing mechanism further enhances our memory efficiency.",
+   "target": "用于多token预测的共享嵌入与输出头。\n采用 DualPipe 策略，我们将模型的最浅层（包括嵌入层）和最深层（包括输出头）部署在同一个 PP rank 上。\n这种安排使得 MTP 模块与主模型之间能够物理共享共享嵌入和输出头的参数与梯度。\n这种物理共享机制进一步提升了我们的内存效率。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Shared Embedding and Output Head for Multi-Token Prediction.",
+     "target": "用于多token预测的共享嵌入与输出头。",
+     "from": 0,
+     "to": 60,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6401,
+       "x1": 0.64,
+       "y1": 0.6533
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "With the DualPipe strategy, we deploy the shallowest layers (including the embedding layer) and deepest layers (including the output head) of the model on the same PP rank.",
+     "target": "采用 DualPipe 策略，我们将模型的最浅层（包括嵌入层）和最深层（包括输出头）部署在同一个 PP rank 上。",
+     "from": 61,
+     "to": 233,
+     "line_from": 26,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.6487,
+       "y0": 0.6401,
+       "x1": 0.8832,
+       "y1": 0.6533
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.6564,
+       "x1": 0.8809,
+       "y1": 0.6694
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6725,
+       "x1": 0.552,
+       "y1": 0.6855
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This arrangement enables the physical sharing of parameters and gradients, of the shared embedding and output head, between the MTP module and the main model.",
+     "target": "这种安排使得 MTP 模块与主模型之间能够物理共享共享嵌入和输出头的参数与梯度。",
+     "from": 234,
+     "to": 392,
+     "line_from": 28,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.5606,
+       "y0": 0.6725,
+       "x1": 0.881,
+       "y1": 0.6855
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6886,
+       "x1": 0.8809,
+       "y1": 0.7016
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7047,
+       "x1": 0.3945,
+       "y1": 0.7177
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "This physical sharing mechanism further enhances our memory efficiency.",
+     "target": "这种物理共享机制进一步提升了我们的内存效率。",
+     "from": 393,
+     "to": 464,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.4037,
+       "y0": 0.7047,
+       "x1": 0.8813,
+       "y1": 0.7177
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7208,
+       "x1": 0.2716,
+       "y1": 0.7338
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "heading",
+   "col": -1,
+   "order": 7,
+   "line_from": 32,
+   "line_to": 32,
+   "char_start": 2579,
+   "char_end": 2596,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7599,
+    "x1": 0.2621,
+    "y1": 0.7729
+   },
+   "size": 10.9,
+   "source": "3.3. FP8 Training",
+   "target": "3.3.\nFP8训练",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.3.",
+     "target": "3.3.",
+     "from": 0,
+     "to": 4,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7599,
+       "x1": 0.1527,
+       "y1": 0.7729
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "FP8 Training",
+     "target": "FP8训练",
+     "from": 5,
+     "to": 17,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1611,
+       "y0": 0.7599,
+       "x1": 0.2621,
+       "y1": 0.7729
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 33,
+   "line_to": 39,
+   "char_start": 2597,
+   "char_end": 3256,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.7867,
+    "x1": 0.884,
+    "y1": 0.8962
+   },
+   "size": 10.9,
+   "source": "Inspired by recent advances in low-precision training (Dettmers et al., 2022; Noune et al., 2022; Peng et al., 2023b), we propose a fine-grained mixed precision framework utilizing the FP8 data format for training DeepSeek-V3. While low-precision training holds great promise, it is often limited by the presence of outliers in activations, weights, and gradients (Fishman et al., 2024; He et al.; Sun et al., 2024). Although significant progress has been made in inference quantization (Frantar et al., 2022; Xiao et al., 2023), there are relatively few studies demonstrating successful application of low-precision techniques in large-scale language model",
+   "target": "受低精度训练近期进展（Dettmers et al., 2022; Noune et al., 2022; Peng et al., 2023b）的启发，我们提出了一种细粒度混合精度框架，利用 FP8 数据格式训练 DeepSeek-V3。\n尽管低精度训练前景广阔，但它往往受限于激活值、权重和梯度中存在的离群值（Fishman et al., 2024; He et al.; Sun et al., 2024）。\n尽管在推理量化（Frantar et al., 2022; Xiao et al., 2023）方面已取得显著进展，但证明低精度技术成功应用于大规模语言模型的研究相对较少",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Inspired by recent advances in low-precision training (Dettmers et al., 2022; Noune et al., 2022; Peng et al., 2023b), we propose a fine-grained mixed precision framework utilizing the FP8 data format for training DeepSeek-V3.",
+     "target": "受低精度训练近期进展（Dettmers et al., 2022; Noune et al., 2022; Peng et al., 2023b）的启发，我们提出了一种细粒度混合精度框架，利用 FP8 数据格式训练 DeepSeek-V3。",
+     "from": 0,
+     "to": 226,
+     "line_from": 33,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.7867,
+       "x1": 0.8832,
+       "y1": 0.7996
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8028,
+       "x1": 0.881,
+       "y1": 0.8157
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8188,
+       "x1": 0.4323,
+       "y1": 0.8318
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "While low-precision training holds great promise, it is often limited by the presence of outliers in activations, weights, and gradients (Fishman et al., 2024; He et al.; Sun et al., 2024).",
+     "target": "尽管低精度训练前景广阔，但它往往受限于激活值、权重和梯度中存在的离群值（Fishman et al., 2024; He et al.; Sun et al., 2024）。",
+     "from": 227,
+     "to": 416,
+     "line_from": 35,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.4407,
+       "y0": 0.8188,
+       "x1": 0.881,
+       "y1": 0.8318
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8349,
+       "x1": 0.881,
+       "y1": 0.8479
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.851,
+       "x1": 0.4689,
+       "y1": 0.864
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Although significant progress has been made in inference quantization (Frantar et al., 2022; Xiao et al., 2023), there are relatively few studies demonstrating successful application of low-precision techniques in large-scale language model",
+     "target": "尽管在推理量化（Frantar et al., 2022; Xiao et al., 2023）方面已取得显著进展，但证明低精度技术成功应用于大规模语言模型的研究相对较少",
+     "from": 417,
+     "to": 657,
+     "line_from": 37,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.4771,
+       "y0": 0.851,
+       "x1": 0.884,
+       "y1": 0.864
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8671,
+       "x1": 0.881,
+       "y1": 0.8801
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8832,
+       "x1": 0.881,
+       "y1": 0.8962
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 9,
+  "translated": 9,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 27,
+  "sentences_translated": 27,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

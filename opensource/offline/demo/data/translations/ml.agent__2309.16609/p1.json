@@ -1,0 +1,708 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 1,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.121,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.121,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "title",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 21,
+   "rect": {
+    "x0": 0.1772,
+    "y0": 0.1011,
+    "x1": 0.5075,
+    "y1": 0.1228
+   },
+   "size": 13.8,
+   "source": "QWEN TECHNICAL REPORT",
+   "target": "QWEN（本文提出的大语言模型系列名称）技术报告",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "QWEN TECHNICAL REPORT",
+     "target": "QWEN（本文提出的大语言模型系列名称）技术报告",
+     "from": 0,
+     "to": 21,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1772,
+       "y0": 0.1011,
+       "x1": 0.5075,
+       "y1": 0.1228
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "QWEN",
+     "zh": "QWEN"
+    }
+   ]
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 7,
+   "char_start": 22,
+   "char_end": 594,
+   "rect": {
+    "x0": 0.1853,
+    "y0": 0.1638,
+    "x1": 0.8353,
+    "y1": 0.2594
+   },
+   "size": 10.0,
+   "source": "Jinze Bai, Shuai Bai, Yunfei Chu, Zeyu Cui, Kai Dang, Xiaodong Deng, Yang Fan, Wenbin Ge, Yu Han, Fei Huang, Binyuan Hui, Luo Ji, Mei Li, Junyang Lin, Runji Lin, Dayiheng Liu, Gao Liu, Chengqiang Lu, Keming Lu, Jianxin Ma, Rui Men, Xingzhang Ren, Xuancheng Ren, Chuanqi Tan, Sinan Tan, Jianhong Tu, Peng Wang, Shijie Wang, Wei Wang, Shengguang Wu, Benfeng Xu, Jin Xu, An Yang, Hao Yang, Jian Yang, Shusheng Yang, Yang Yao, Bowen Yu, Hongyi Yuan, Zheng Yuan, Jianwei Zhang, Xingxuan Zhang, Yichang Zhang, Zhenru Zhang, Chang Zhou, Jingren Zhou, Xiaohuan Zhou, Tianhang Zhu.",
+   "target": "Jinze Bai, Shuai Bai, Yunfei Chu, Zeyu Cui, Kai Dang, Xiaodong Deng, Yang Fan, Wenbin Ge, Yu Han, Fei Huang, Binyuan Hui, Luo Ji, Mei Li, Junyang Lin, Runji Lin, Dayiheng Liu, Gao Liu, Chengqiang Lu, Keming Lu, Jianxin Ma, Rui Men, Xingzhang Ren, Xuancheng Ren, Chuanqi Tan, Sinan Tan, Jianhong Tu, Peng Wang, Shijie Wang, Wei Wang, Shengguang Wu, Benfeng Xu, Jin Xu, An Yang, Hao Yang, Jian Yang, Shusheng Yang, Yang Yao, Bowen Yu, Hongyi Yuan, Zheng Yuan, Jianwei Zhang, Xingxuan Zhang, Yichang Zhang, Zhenru Zhang, Chang Zhou, Jingren Zhou, Xiaohuan Zhou, Tianhang Zhu。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jinze Bai, Shuai Bai, Yunfei Chu, Zeyu Cui, Kai Dang, Xiaodong Deng, Yang Fan, Wenbin Ge, Yu Han, Fei Huang, Binyuan Hui, Luo Ji, Mei Li, Junyang Lin, Runji Lin, Dayiheng Liu, Gao Liu, Chengqiang Lu, Keming Lu, Jianxin Ma, Rui Men, Xingzhang Ren, Xuancheng Ren, Chuanqi Tan, Sinan Tan, Jianhong Tu, Peng Wang, Shijie Wang, Wei Wang, Shengguang Wu, Benfeng Xu, Jin Xu, An Yang, Hao Yang, Jian Yang, Shusheng Yang, Yang Yao, Bowen Yu, Hongyi Yuan, Zheng Yuan, Jianwei Zhang, Xingxuan Zhang, Yichang Zhang, Zhenru Zhang, Chang Zhou, Jingren Zhou, Xiaohuan Zhou, Tianhang Zhu.",
+     "target": "Jinze Bai, Shuai Bai, Yunfei Chu, Zeyu Cui, Kai Dang, Xiaodong Deng, Yang Fan, Wenbin Ge, Yu Han, Fei Huang, Binyuan Hui, Luo Ji, Mei Li, Junyang Lin, Runji Lin, Dayiheng Liu, Gao Liu, Chengqiang Lu, Keming Lu, Jianxin Ma, Rui Men, Xingzhang Ren, Xuancheng Ren, Chuanqi Tan, Sinan Tan, Jianhong Tu, Peng Wang, Shijie Wang, Wei Wang, Shengguang Wu, Benfeng Xu, Jin Xu, An Yang, Hao Yang, Jian Yang, Shusheng Yang, Yang Yao, Bowen Yu, Hongyi Yuan, Zheng Yuan, Jianwei Zhang, Xingxuan Zhang, Yichang Zhang, Zhenru Zhang, Chang Zhou, Jingren Zhou, Xiaohuan Zhou, Tianhang Zhu。",
+     "from": 0,
+     "to": 572,
+     "line_from": 1,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1859,
+       "y0": 0.1638,
+       "x1": 0.8333,
+       "y1": 0.1764
+      },
+      {
+       "x0": 0.1862,
+       "y0": 0.1777,
+       "x1": 0.8353,
+       "y1": 0.1903
+      },
+      {
+       "x0": 0.1862,
+       "y0": 0.1915,
+       "x1": 0.8353,
+       "y1": 0.2041
+      },
+      {
+       "x0": 0.1862,
+       "y0": 0.2054,
+       "x1": 0.8333,
+       "y1": 0.2179
+      },
+      {
+       "x0": 0.1857,
+       "y0": 0.2192,
+       "x1": 0.8333,
+       "y1": 0.2318
+      },
+      {
+       "x0": 0.1853,
+       "y0": 0.233,
+       "x1": 0.8353,
+       "y1": 0.2456
+      },
+      {
+       "x0": 0.1857,
+       "y0": 0.2469,
+       "x1": 0.3908,
+       "y1": 0.2594
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "affiliation",
+   "col": -1,
+   "order": 2,
+   "line_from": 8,
+   "line_to": 9,
+   "char_start": 595,
+   "char_end": 621,
+   "rect": {
+    "x0": 0.1862,
+    "y0": 0.2792,
+    "x1": 0.5453,
+    "y1": 0.3462
+   },
+   "size": 10.0,
+   "source": "Qwen Team, Alibaba Group ∗",
+   "target": "QWEN团队，阿里巴巴集团 ∗",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qwen Team, Alibaba Group ∗",
+     "target": "QWEN团队，阿里巴巴集团 ∗",
+     "from": 0,
+     "to": 26,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1862,
+       "y0": 0.2792,
+       "x1": 0.5453,
+       "y1": 0.3462
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "heading",
+   "col": -1,
+   "order": 3,
+   "line_from": 8,
+   "line_to": 9,
+   "char_start": 595,
+   "char_end": 621,
+   "rect": {
+    "x0": 0.1862,
+    "x1": 0.5453,
+    "y0": 0.2792,
+    "y1": 0.30920000000000003
+   },
+   "size": 10.0,
+   "source": "Abstract",
+   "target": "摘要",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Abstract",
+     "target": "摘要",
+     "from": 0,
+     "to": 8,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1862,
+       "y0": 0.2792,
+       "x1": 0.5453,
+       "y1": 0.30920000000000003
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 10,
+   "line_to": 27,
+   "char_start": 631,
+   "char_end": 1956,
+   "rect": {
+    "x0": 0.2351,
+    "y0": 0.3636,
+    "x1": 0.7676,
+    "y1": 0.6114
+   },
+   "size": 10.0,
+   "source": "Large language models (LLMs) have revolutionized the field of artificial intelligence, enabling natural language processing tasks that were previously thought to be exclusive to humans. In this work, we introduce QWEN1, the first installment of our large language model series. QWEN is a comprehensive language model series that encompasses distinct models with varying parameter counts. It includes QWEN, the base pretrained language models, and QWEN -CHAT, the chat models finetuned with human alignment techniques. The base language models consistently demonstrate superior performance across a multitude of downstream tasks, and the chat models, particularly those trained using Reinforcement Learning from Human Feedback (RLHF), are highly competitive. The chat models possess advanced tool-use and planning capabilities for creating agent applications, showcasing impressive performance even when compared to bigger models on complex tasks like utilizing a code interpreter. Furthermore, we have developed coding-specialized models, CODE -QWEN and CODE -QWEN -CHAT, as well as mathematics-focused models, MATH -QWEN -CHAT, which are built upon base language models. These models demonstrate significantly improved performance in comparison with open-source models, and slightly fall behind the proprietary models.",
+   "target": "大语言模型（参数规模巨大的预训练语言模型）彻底改变了人工智能领域，使以往被认为只有人类才能完成的自然语言处理任务成为可能。\n在本工作中，我们推出 QWEN1，这是我们大语言模型系列的第一个版本。\nQWEN 是一个综合性的语言模型系列，包含参数量各不相同的多个模型。\n它包括基础预训练语言模型（在大规模语料上预先训练的模型）QWEN，以及采用人类对齐（使模型输出符合人类偏好与价值观）技术微调的对话模型（面向多轮对话优化的模型）QWEN-CHAT。\n基础语言模型在众多下游任务（预训练后实际应用的具体任务）上始终表现出优越性能，而对话模型，尤其是采用基于人类反馈的强化学习（用人类偏好信号指导强化学习训练）训练的那些，极具竞争力。\n对话模型具备先进的工具使用与规划（模型分解并安排任务步骤的能力）能力，可用于构建智能体（能自主规划并调用工具的系统）应用，即使在诸如使用代码解释器（执行代码以辅助推理的工具）等复杂任务上与大模型相比也展现出令人印象深刻的表现。\n此外，我们还开发了编程专用模型 CODE-QWEN 和 CODE-QWEN-CHAT，以及聚焦数学的模型 MATH-QWEN-CHAT，它们均构建于基础语言模型之上。\n与开源模型（公开权重可供使用的模型）相比，这些模型展现出显著提升的性能，但略逊于闭源模型（未公开权重、需授权使用的模型）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Large language models (LLMs) have revolutionized the field of artificial intelligence, enabling natural language processing tasks that were previously thought to be exclusive to humans.",
+     "target": "大语言模型（参数规模巨大的预训练语言模型）彻底改变了人工智能领域，使以往被认为只有人类才能完成的自然语言处理任务成为可能。",
+     "from": 0,
+     "to": 185,
+     "line_from": 10,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.2351,
+       "y0": 0.3636,
+       "x1": 0.7676,
+       "y1": 0.3762
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3775,
+       "x1": 0.7649,
+       "y1": 0.39
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.3897,
+       "x1": 0.4104,
+       "y1": 0.4039
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In this work, we introduce QWEN1, the first installment of our large language model series.",
+     "target": "在本工作中，我们推出 QWEN1，这是我们大语言模型系列的第一个版本。",
+     "from": 186,
+     "to": 277,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.4171,
+       "y0": 0.3897,
+       "x1": 0.7676,
+       "y1": 0.4039
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4051,
+       "x1": 0.5254,
+       "y1": 0.4177
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "QWEN is a comprehensive language model series that encompasses distinct models with varying parameter counts.",
+     "target": "QWEN 是一个综合性的语言模型系列，包含参数量各不相同的多个模型。",
+     "from": 278,
+     "to": 387,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.5327,
+       "y0": 0.4051,
+       "x1": 0.7649,
+       "y1": 0.4177
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.419,
+       "x1": 0.7448,
+       "y1": 0.4315
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "It includes QWEN, the base pretrained language models, and QWEN -CHAT, the chat models finetuned with human alignment techniques.",
+     "target": "它包括基础预训练语言模型（在大规模语料上预先训练的模型）QWEN，以及采用人类对齐（使模型输出符合人类偏好与价值观）技术微调的对话模型（面向多轮对话优化的模型）QWEN-CHAT。",
+     "from": 388,
+     "to": 517,
+     "line_from": 14,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.7515,
+       "y0": 0.419,
+       "x1": 0.7649,
+       "y1": 0.4315
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4328,
+       "x1": 0.7649,
+       "y1": 0.4454
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4466,
+       "x1": 0.5859,
+       "y1": 0.4592
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "The base language models consistently demonstrate superior performance across a multitude of downstream tasks, and the chat models, particularly those trained using Reinforcement Learning from Human Feedback (RLHF), are highly competitive.",
+     "target": "基础语言模型在众多下游任务（预训练后实际应用的具体任务）上始终表现出优越性能，而对话模型，尤其是采用基于人类反馈的强化学习（用人类偏好信号指导强化学习训练）训练的那些，极具竞争力。",
+     "from": 518,
+     "to": 757,
+     "line_from": 16,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.5931,
+       "y0": 0.4466,
+       "x1": 0.7649,
+       "y1": 0.4592
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4605,
+       "x1": 0.7649,
+       "y1": 0.4731
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4743,
+       "x1": 0.7649,
+       "y1": 0.4869
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.4882,
+       "x1": 0.6123,
+       "y1": 0.5007
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "The chat models possess advanced tool-use and planning capabilities for creating agent applications, showcasing impressive performance even when compared to bigger models on complex tasks like utilizing a code interpreter.",
+     "target": "对话模型具备先进的工具使用与规划（模型分解并安排任务步骤的能力）能力，可用于构建智能体（能自主规划并调用工具的系统）应用，即使在诸如使用代码解释器（执行代码以辅助推理的工具）等复杂任务上与大模型相比也展现出令人印象深刻的表现。",
+     "from": 758,
+     "to": 980,
+     "line_from": 19,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.6197,
+       "y0": 0.4882,
+       "x1": 0.7676,
+       "y1": 0.5007
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.502,
+       "x1": 0.767,
+       "y1": 0.5146
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5158,
+       "x1": 0.7649,
+       "y1": 0.5284
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5297,
+       "x1": 0.557,
+       "y1": 0.5422
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Furthermore, we have developed coding-specialized models, CODE -QWEN and CODE -QWEN -CHAT, as well as mathematics-focused models, MATH -QWEN -CHAT, which are built upon base language models.",
+     "target": "此外，我们还开发了编程专用模型 CODE-QWEN 和 CODE-QWEN-CHAT，以及聚焦数学的模型 MATH-QWEN-CHAT，它们均构建于基础语言模型之上。",
+     "from": 981,
+     "to": 1171,
+     "line_from": 22,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.5637,
+       "y0": 0.5297,
+       "x1": 0.7649,
+       "y1": 0.5422
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5435,
+       "x1": 0.7649,
+       "y1": 0.5561
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5573,
+       "x1": 0.7649,
+       "y1": 0.5699
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5712,
+       "x1": 0.3466,
+       "y1": 0.5838
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "These models demonstrate significantly improved performance in comparison with open-source models, and slightly fall behind the proprietary models.",
+     "target": "与开源模型（公开权重可供使用的模型）相比，这些模型展现出显著提升的性能，但略逊于闭源模型（未公开权重、需授权使用的模型）。",
+     "from": 1172,
+     "to": 1319,
+     "line_from": 25,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.3536,
+       "y0": 0.5712,
+       "x1": 0.7649,
+       "y1": 0.5838
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.585,
+       "x1": 0.7655,
+       "y1": 0.5976
+      },
+      {
+       "x0": 0.2351,
+       "y0": 0.5988,
+       "x1": 0.2862,
+       "y1": 0.6114
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "Large Language Model",
+     "zh": "大语言模型"
+    },
+    {
+     "term": "LLM",
+     "zh": "大语言模型"
+    },
+    {
+     "term": "pretrained language model",
+     "zh": "预训练语言模型"
+    },
+    {
+     "term": "chat model",
+     "zh": "对话模型"
+    },
+    {
+     "term": "human alignment",
+     "zh": "人类对齐"
+    },
+    {
+     "term": "alignment",
+     "zh": "对齐"
+    },
+    {
+     "term": "Reinforcement Learning from Human Feedback",
+     "zh": "基于人类反馈的强化学习"
+    },
+    {
+     "term": "RLHF",
+     "zh": "基于人类反馈的强化学习"
+    },
+    {
+     "term": "reinforcement learning",
+     "zh": "强化学习"
+    },
+    {
+     "term": "downstream task",
+     "zh": "下游任务"
+    },
+    {
+     "term": "code interpreter",
+     "zh": "代码解释器"
+    },
+    {
+     "term": "agent",
+     "zh": "智能体"
+    },
+    {
+     "term": "planning",
+     "zh": "规划"
+    },
+    {
+     "term": "proprietary model",
+     "zh": "闭源模型"
+    },
+    {
+     "term": "open-source model",
+     "zh": "开源模型"
+    },
+    {
+     "term": "parameter count",
+     "zh": "参数量"
+    }
+   ]
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 28,
+   "line_to": 31,
+   "char_start": 1957,
+   "char_end": 2285,
+   "rect": {
+    "x0": 0.1745,
+    "y0": 0.8718,
+    "x1": 0.8235,
+    "y1": 0.924
+   },
+   "size": 9.0,
+   "source": "∗ Authors are ordered alphabetically by the last name. Correspondence to: ericzhou.zc@alibaba-inc.com. 1 QWEN is a moniker of Qianwen, which means “thousands of prompts” in Chinese. The pronunciation of “QWEN ” can vary depending on the context and the individual speaking it. Here is one possible way to pronounce it: /kw E n/.",
+   "target": "∗ 作者按姓氏字母顺序排列。\n通讯作者：ericzhou.zc@alibaba-inc.com。\n1 QWEN 是 Qianwen 的别称，在中文里意为“千问”（thousands of prompts）。\n“QWEN”的发音会因语境和说话者不同而有所差异。\n以下是一种可能的发音方式：/kw E n/。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "∗ Authors are ordered alphabetically by the last name.",
+     "target": "∗ 作者按姓氏字母顺序排列。",
+     "from": 0,
+     "to": 54,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.1958,
+       "y0": 0.8718,
+       "x1": 0.5212,
+       "y1": 0.8851
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Correspondence to: ericzhou.zc@alibaba-inc.com.",
+     "target": "通讯作者：ericzhou.zc@alibaba-inc.com。",
+     "from": 55,
+     "to": 102,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.5273,
+       "y0": 0.8718,
+       "x1": 0.8105,
+       "y1": 0.8851
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "1 QWEN is a moniker of Qianwen, which means “thousands of prompts” in Chinese.",
+     "target": "1 QWEN 是 Qianwen 的别称，在中文里意为“千问”（thousands of prompts）。",
+     "from": 103,
+     "to": 181,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1971,
+       "y0": 0.8857,
+       "x1": 0.6906,
+       "y1": 0.8988
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The pronunciation of “QWEN ” can vary depending on the context and the individual speaking it.",
+     "target": "“QWEN”的发音会因语境和说话者不同而有所差异。",
+     "from": 182,
+     "to": 276,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.697,
+       "y0": 0.8857,
+       "x1": 0.8235,
+       "y1": 0.8988
+      },
+      {
+       "x0": 0.1745,
+       "y0": 0.9001,
+       "x1": 0.6013,
+       "y1": 0.9114
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Here is one possible way to pronounce it: /kw E n/.",
+     "target": "以下是一种可能的发音方式：/kw E n/。",
+     "from": 277,
+     "to": 328,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.6072,
+       "y0": 0.9001,
+       "x1": 0.8235,
+       "y1": 0.9114
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9127,
+       "x1": 0.2368,
+       "y1": 0.924
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "prompt",
+     "zh": "提示词"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "blocks": 6,
+  "translated": 6,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 17,
+  "sentences_translated": 17,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

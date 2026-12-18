@@ -1,0 +1,1246 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 13,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.505,
+  "gutter_score": 0.69,
+  "signals": {
+   "seg_ratio": 0.505,
+   "scan": 0.69,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.55,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "figure_text",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 22,
+   "rect": {
+    "x0": 0.1259,
+    "y0": 0.1037,
+    "x1": 0.2323,
+    "y1": 0.1093
+   },
+   "size": 4.5,
+   "source": "Device 0 0 1 2 3 4 5 6",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Device 0 0 1 2 3 4 5 6",
+     "target": "",
+     "from": 0,
+     "to": 22,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1259,
+       "y0": 0.1037,
+       "x1": 0.2323,
+       "y1": 0.1093
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1",
+   "role": "figure_text",
+   "col": -1,
+   "order": 1,
+   "line_from": 10,
+   "line_to": 10,
+   "char_start": 41,
+   "char_end": 56,
+   "rect": {
+    "x0": 0.7929,
+    "y0": 0.1037,
+    "x1": 0.8731,
+    "y1": 0.1091
+   },
+   "size": 4.5,
+   "source": "6 6 7 7 8 8 9 9",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "6 6 7 7 8 8 9 9",
+     "target": "",
+     "from": 0,
+     "to": 15,
+     "line_from": 10,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.7929,
+       "y0": 0.1037,
+       "x1": 0.8731,
+       "y1": 0.1091
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "role": "figure_text",
+   "col": -1,
+   "order": 2,
+   "line_from": 11,
+   "line_to": 11,
+   "char_start": 57,
+   "char_end": 65,
+   "rect": {
+    "x0": 0.126,
+    "y0": 0.1124,
+    "x1": 0.1569,
+    "y1": 0.1177
+   },
+   "size": 4.5,
+   "source": "Device 1",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Device 1",
+     "target": "",
+     "from": 0,
+     "to": 8,
+     "line_from": 11,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.126,
+       "y0": 0.1124,
+       "x1": 0.1569,
+       "y1": 0.1177
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b3",
+   "role": "figure_text",
+   "col": -1,
+   "order": 3,
+   "line_from": 12,
+   "line_to": 12,
+   "char_start": 66,
+   "char_end": 75,
+   "rect": {
+    "x0": 0.1738,
+    "y0": 0.1122,
+    "x1": 0.2215,
+    "y1": 0.1176
+   },
+   "size": 4.5,
+   "source": "0 1 2 3 4",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "0 1 2 3 4",
+     "target": "",
+     "from": 0,
+     "to": 9,
+     "line_from": 12,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.1738,
+       "y0": 0.1122,
+       "x1": 0.2215,
+       "y1": 0.1176
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b4",
+   "role": "figure_text",
+   "col": -1,
+   "order": 4,
+   "line_from": 26,
+   "line_to": 26,
+   "char_start": 102,
+   "char_end": 111,
+   "rect": {
+    "x0": 0.8254,
+    "y0": 0.1122,
+    "x1": 0.8731,
+    "y1": 0.1176
+   },
+   "size": 4.5,
+   "source": "8 7 9 8 9",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "8 7 9 8 9",
+     "target": "",
+     "from": 0,
+     "to": 9,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.8254,
+       "y0": 0.1122,
+       "x1": 0.8731,
+       "y1": 0.1176
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b5",
+   "role": "figure_text",
+   "col": -1,
+   "order": 5,
+   "line_from": 27,
+   "line_to": 27,
+   "char_start": 112,
+   "char_end": 120,
+   "rect": {
+    "x0": 0.126,
+    "y0": 0.1208,
+    "x1": 0.1569,
+    "y1": 0.1262
+   },
+   "size": 4.5,
+   "source": "Device 2",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Device 2",
+     "target": "",
+     "from": 0,
+     "to": 8,
+     "line_from": 27,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.126,
+       "y0": 0.1208,
+       "x1": 0.1569,
+       "y1": 0.1262
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b6",
+   "role": "figure_text",
+   "col": -1,
+   "order": 6,
+   "line_from": 28,
+   "line_to": 28,
+   "char_start": 121,
+   "char_end": 126,
+   "rect": {
+    "x0": 0.1846,
+    "y0": 0.1206,
+    "x1": 0.2106,
+    "y1": 0.126
+   },
+   "size": 4.5,
+   "source": "0 1 2",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "0 1 2",
+     "target": "",
+     "from": 0,
+     "to": 5,
+     "line_from": 28,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.1846,
+       "y0": 0.1206,
+       "x1": 0.2106,
+       "y1": 0.126
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b7",
+   "role": "figure_text",
+   "col": -1,
+   "order": 7,
+   "line_from": 44,
+   "line_to": 44,
+   "char_start": 157,
+   "char_end": 162,
+   "rect": {
+    "x0": 0.8146,
+    "y0": 0.1206,
+    "x1": 0.8405,
+    "y1": 0.126
+   },
+   "size": 4.5,
+   "source": "8 7 9",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "8 7 9",
+     "target": "",
+     "from": 0,
+     "to": 5,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.8146,
+       "y0": 0.1206,
+       "x1": 0.8405,
+       "y1": 0.126
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b8",
+   "role": "figure_text",
+   "col": -1,
+   "order": 8,
+   "line_from": 46,
+   "line_to": 92,
+   "char_start": 167,
+   "char_end": 281,
+   "rect": {
+    "x0": 0.126,
+    "y0": 0.1293,
+    "x1": 0.1569,
+    "y1": 0.1515
+   },
+   "size": 4.5,
+   "source": "Device 3 Device 4 Device 5",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Device 3 Device 4 Device 5",
+     "target": "",
+     "from": 0,
+     "to": 26,
+     "line_from": 46,
+     "line_to": 92,
+     "rects": [
+      {
+       "x0": 0.126,
+       "y0": 0.1293,
+       "x1": 0.1569,
+       "y1": 0.1346
+      },
+      {
+       "x0": 0.126,
+       "y0": 0.1377,
+       "x1": 0.1569,
+       "y1": 0.1431
+      },
+      {
+       "x0": 0.126,
+       "y0": 0.1462,
+       "x1": 0.1569,
+       "y1": 0.1515
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b9",
+   "role": "figure_text",
+   "col": -1,
+   "order": 9,
+   "line_from": 95,
+   "line_to": 95,
+   "char_start": 286,
+   "char_end": 293,
+   "rect": {
+    "x0": 0.2607,
+    "y0": 0.146,
+    "x1": 0.2975,
+    "y1": 0.1514
+   },
+   "size": 4.5,
+   "source": "2 0 0 3",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2 0 0 3",
+     "target": "",
+     "from": 0,
+     "to": 7,
+     "line_from": 95,
+     "line_to": 95,
+     "rects": [
+      {
+       "x0": 0.2607,
+       "y0": 0.146,
+       "x1": 0.2975,
+       "y1": 0.1514
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b10",
+   "role": "figure_text",
+   "col": -1,
+   "order": 10,
+   "line_from": 112,
+   "line_to": 112,
+   "char_start": 326,
+   "char_end": 334,
+   "rect": {
+    "x0": 0.126,
+    "y0": 0.1546,
+    "x1": 0.1569,
+    "y1": 0.16
+   },
+   "size": 4.5,
+   "source": "Device 6",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Device 6",
+     "target": "",
+     "from": 0,
+     "to": 8,
+     "line_from": 112,
+     "line_to": 112,
+     "rects": [
+      {
+       "x0": 0.126,
+       "y0": 0.1546,
+       "x1": 0.1569,
+       "y1": 0.16
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b11",
+   "role": "figure_text",
+   "col": -1,
+   "order": 11,
+   "line_from": 114,
+   "line_to": 114,
+   "char_start": 337,
+   "char_end": 350,
+   "rect": {
+    "x0": 0.2498,
+    "y0": 0.1544,
+    "x1": 0.3192,
+    "y1": 0.1598
+   },
+   "size": 4.5,
+   "source": "1 0 0 2 1 1 3",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "1 0 0 2 1 1 3",
+     "target": "",
+     "from": 0,
+     "to": 13,
+     "line_from": 114,
+     "line_to": 114,
+     "rects": [
+      {
+       "x0": 0.2498,
+       "y0": 0.1544,
+       "x1": 0.3192,
+       "y1": 0.1598
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b12",
+   "role": "figure_text",
+   "col": -1,
+   "order": 12,
+   "line_from": 130,
+   "line_to": 130,
+   "char_start": 381,
+   "char_end": 389,
+   "rect": {
+    "x0": 0.1259,
+    "y0": 0.1631,
+    "x1": 0.1569,
+    "y1": 0.1684
+   },
+   "size": 4.5,
+   "source": "Device 7",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Device 7",
+     "target": "",
+     "from": 0,
+     "to": 8,
+     "line_from": 130,
+     "line_to": 130,
+     "rects": [
+      {
+       "x0": 0.1259,
+       "y0": 0.1631,
+       "x1": 0.1569,
+       "y1": 0.1684
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b13",
+   "role": "figure_text",
+   "col": -1,
+   "order": 13,
+   "line_from": 131,
+   "line_to": 131,
+   "char_start": 390,
+   "char_end": 409,
+   "rect": {
+    "x0": 0.2389,
+    "y0": 0.1629,
+    "x1": 0.3409,
+    "y1": 0.1682
+   },
+   "size": 4.5,
+   "source": "0 0 0 1 1 1 2 2 2 3",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "0 0 0 1 1 1 2 2 2 3",
+     "target": "",
+     "from": 0,
+     "to": 19,
+     "line_from": 131,
+     "line_to": 131,
+     "rects": [
+      {
+       "x0": 0.2389,
+       "y0": 0.1629,
+       "x1": 0.3409,
+       "y1": 0.1682
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b14",
+   "line_from": 145,
+   "line_to": 154,
+   "char_start": 436,
+   "char_end": 870,
+   "rect": {
+    "x0": 0.1326,
+    "y0": 0.1703,
+    "x1": 0.6857,
+    "y1": 0.1855
+   },
+   "role": "junk",
+   "source": "Time ➔ Forward Backward Backward for input Backward for weights Overlapped forward & Backward",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b15",
+   "role": "caption",
+   "col": -1,
+   "order": 15,
+   "line_from": 145,
+   "line_to": 154,
+   "char_start": 436,
+   "char_end": 870,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.1984,
+    "x1": 0.8842,
+    "y1": 0.2613
+   },
+   "size": 4.5,
+   "source": "Figure 5 | Example DualPipe scheduling for 8 PP ranks and 20 micro-batches in two directions. The micro-batches in the reverse direction are symmetric to those in the forward direction, so we omit their batch ID for illustration simplicity. Two cells enclosed by a shared black border have mutually overlapped computation and communication.",
+   "target": "图5 | 8个流水线并行秩、两个方向上20个微批次的DualPipe调度示例。反方向的微批次与正方向的微批次对称，因此为图示简洁我们省略了它们的批次编号。由共享黑色边框围住的两个单元格表示计算与通信相互重叠。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "t0",
+   "role": "table",
+   "col": -1,
+   "order": 16,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.17977869788194445,
+    "y0": 0.2831,
+    "x1": 0.8202204305915245,
+    "y1": 0.3545
+   },
+   "size": 10.0,
+   "source": "Method Bubble Parameter Activation\n1F1B (𝑃𝑃−1)(𝐹+ 𝐵) 1× 𝑃𝑃\nZB1P (𝑃𝑃−1)(𝐹+ 𝐵−2𝑊) 1× 𝑃𝑃\nDualPipe (Ours) ( 𝑃𝑃 2 −1)(𝐹&𝐵+ 𝐵−3𝑊) 2× 𝑃𝑃+ 1",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "table",
+   "skipped": true
+  },
+  {
+   "block_id": "b25",
+   "role": "caption",
+   "col": -1,
+   "order": 17,
+   "line_from": 170,
+   "line_to": 175,
+   "char_start": 1017,
+   "char_end": 1387,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.3676,
+    "x1": 0.881,
+    "y1": 0.4305
+   },
+   "size": 10.9,
+   "source": "Table 2 | Comparison of pipeline bubbles and memory usage across different pipeline parallel methods. 𝐹 denotes the execution time of a forward chunk, 𝐵 denotes the execution time of a full backward chunk, 𝑊 denotes the execution time of a \"backward for weights\" chunk, and 𝐹 &𝐵 denotes the execution time of two mutually overlapped forward and backward chunks.",
+   "target": "表2 | 不同流水线并行方法的流水线气泡与内存占用对比。𝐹 表示一个前向块的执行时间，𝐵 表示一个完整反向块的执行时间，𝑊 表示一个“权重反向”块的执行时间，𝐹 &𝐵 表示两个相互重叠的前向块与反向块的执行时间。",
+   "sentences": [],
+   "cached": true,
+   "source_kind": "block"
+  },
+  {
+   "block_id": "b26",
+   "role": "body",
+   "col": -1,
+   "order": 18,
+   "line_from": 176,
+   "line_to": 185,
+   "char_start": 1388,
+   "char_end": 2316,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.459,
+    "x1": 0.8842,
+    "y1": 0.6168
+   },
+   "size": 10.9,
+   "source": "In addition, even in more general scenarios without a heavy communication burden, DualPipe still exhibits efficiency advantages. In Table 2, we summarize the pipeline bubbles and memory usage across different PP methods. As shown in the table, compared with ZB1P (Qi et al., 2023b) and 1F1B (Harlap et al., 2018), DualPipe significantly reduces the pipeline bubbles while only increasing the peak activation memory by 𝑃𝑃 1 times. Although DualPipe requires keeping two copies of the model parameters, this does not significantly increase the memory consumption since we use a large EP size during training. Compared with Chimera (Li and Hoefler, 2021), DualPipe only requires that the pipeline stages and micro-batches be divisible by 2, without requiring micro-batches to be divisible by pipeline stages. In addition, for DualPipe, neither the bubbles nor activation memory will increase as the number of micro-batches grows.",
+   "target": "此外，即使在通信负担不重的更一般场景中，DualPipe 仍然表现出效率优势。\n在表 2 中，我们总结了不同 PP 方法下的流水线气泡和内存使用情况。\n如表所示，与 ZB1P（Qi et al., 2023b）和 1F1B（Harlap et al., 2018）相比，DualPipe 显著减少了流水线气泡，同时仅将峰值激活内存增加 𝑃𝑃 1 倍。\n尽管 DualPipe 需要保留两份模型参数副本，但由于我们在训练时使用较大的 EP 规模，这并不会显著增加内存消耗。\n与 Chimera（Li and Hoefler, 2021）相比，DualPipe 仅要求流水线阶段和微批次可被 2 整除，而不要求微批次可被流水线阶段整除。\n此外，对于 DualPipe，气泡和激活内存都不会随微批次数量增长而增加。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In addition, even in more general scenarios without a heavy communication burden, DualPipe still exhibits efficiency advantages.",
+     "target": "此外，即使在通信负担不重的更一般场景中，DualPipe 仍然表现出效率优势。",
+     "from": 0,
+     "to": 128,
+     "line_from": 176,
+     "line_to": 177,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.459,
+       "x1": 0.884,
+       "y1": 0.472
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4751,
+       "x1": 0.4756,
+       "y1": 0.4881
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In Table 2, we summarize the pipeline bubbles and memory usage across different PP methods.",
+     "target": "在表 2 中，我们总结了不同 PP 方法下的流水线气泡和内存使用情况。",
+     "from": 129,
+     "to": 220,
+     "line_from": 177,
+     "line_to": 178,
+     "rects": [
+      {
+       "x0": 0.4837,
+       "y0": 0.4751,
+       "x1": 0.8809,
+       "y1": 0.4881
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4912,
+       "x1": 0.4781,
+       "y1": 0.5042
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "As shown in the table, compared with ZB1P (Qi et al., 2023b) and 1F1B (Harlap et al., 2018), DualPipe significantly reduces the pipeline bubbles while only increasing the peak activation memory by 𝑃𝑃 1 times.",
+     "target": "如表所示，与 ZB1P（Qi et al., 2023b）和 1F1B（Harlap et al., 2018）相比，DualPipe 显著减少了流水线气泡，同时仅将峰值激活内存增加 𝑃𝑃 1 倍。",
+     "from": 221,
+     "to": 429,
+     "line_from": 178,
+     "line_to": 180,
+     "rects": [
+      {
+       "x0": 0.4869,
+       "y0": 0.4912,
+       "x1": 0.881,
+       "y1": 0.5042
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5073,
+       "x1": 0.8809,
+       "y1": 0.5203
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.5208,
+       "x1": 0.6521,
+       "y1": 0.5372
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Although DualPipe requires keeping two copies of the model parameters, this does not significantly increase the memory consumption since we use a large EP size during training.",
+     "target": "尽管 DualPipe 需要保留两份模型参数副本，但由于我们在训练时使用较大的 EP 规模，这并不会显著增加内存消耗。",
+     "from": 430,
+     "to": 606,
+     "line_from": 180,
+     "line_to": 182,
+     "rects": [
+      {
+       "x0": 0.6606,
+       "y0": 0.5208,
+       "x1": 0.8809,
+       "y1": 0.5372
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5395,
+       "x1": 0.8817,
+       "y1": 0.5525
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5556,
+       "x1": 0.6182,
+       "y1": 0.5686
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Compared with Chimera (Li and Hoefler, 2021), DualPipe only requires that the pipeline stages and micro-batches be divisible by 2, without requiring micro-batches to be divisible by pipeline stages.",
+     "target": "与 Chimera（Li and Hoefler, 2021）相比，DualPipe 仅要求流水线阶段和微批次可被 2 整除，而不要求微批次可被流水线阶段整除。",
+     "from": 607,
+     "to": 805,
+     "line_from": 182,
+     "line_to": 184,
+     "rects": [
+      {
+       "x0": 0.627,
+       "y0": 0.5556,
+       "x1": 0.881,
+       "y1": 0.5686
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5717,
+       "x1": 0.8817,
+       "y1": 0.5847
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5878,
+       "x1": 0.6705,
+       "y1": 0.6008
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "In addition, for DualPipe, neither the bubbles nor activation memory will increase as the number of micro-batches grows.",
+     "target": "此外，对于 DualPipe，气泡和激活内存都不会随微批次数量增长而增加。",
+     "from": 806,
+     "to": 926,
+     "line_from": 184,
+     "line_to": 185,
+     "rects": [
+      {
+       "x0": 0.6784,
+       "y0": 0.5878,
+       "x1": 0.8832,
+       "y1": 0.6008
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6039,
+       "x1": 0.8842,
+       "y1": 0.6168
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b27",
+   "role": "heading",
+   "col": -1,
+   "order": 19,
+   "line_from": 186,
+   "line_to": 186,
+   "char_start": 2317,
+   "char_end": 2387,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6398,
+    "x1": 0.7174,
+    "y1": 0.6528
+   },
+   "size": 10.9,
+   "source": "3.2.2. Efficient Implementation of Cross-Node All-to-All Communication",
+   "target": "3.2.2.\n跨节点全对全通信的高效实现",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3.2.2.",
+     "target": "3.2.2.",
+     "from": 0,
+     "to": 6,
+     "line_from": 186,
+     "line_to": 186,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6398,
+       "x1": 0.1703,
+       "y1": 0.6528
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Efficient Implementation of Cross-Node All-to-All Communication",
+     "target": "跨节点全对全通信的高效实现",
+     "from": 7,
+     "to": 70,
+     "line_from": 186,
+     "line_to": 186,
+     "rects": [
+      {
+       "x0": 0.1788,
+       "y0": 0.6398,
+       "x1": 0.7174,
+       "y1": 0.6528
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b28",
+   "role": "body",
+   "col": -1,
+   "order": 20,
+   "line_from": 187,
+   "line_to": 200,
+   "char_start": 2388,
+   "char_end": 3702,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.6667,
+    "x1": 0.884,
+    "y1": 0.8889
+   },
+   "size": 10.9,
+   "source": "In order to ensure sufficient computational performance for DualPipe, we customize efficient cross-node all-to-all communication kernels (including dispatching and combining) to conserve the number of SMs dedicated to communication. The implementation of the kernels is codesigned with the MoE gating algorithm and the network topology of our cluster. To be specific, in our cluster, cross-node GPUs are fully interconnected with IB, and intra-node communications are handled via NVLink. NVLink offers a bandwidth of 160 GB/s, roughly 3.2 times that of IB (50 GB/s). To effectively leverage the different bandwidths of IB and NVLink, we limit each token to be dispatched to at most 4 nodes, thereby reducing IB traffic. For each token, when its routing decision is made, it will first be transmitted via IB to the GPUs with the same in-node index on its target nodes. Once it reaches the target nodes, we will endeavor to ensure that it is instantaneously forwarded via NVLink to specific GPUs that host their target experts, without being blocked by subsequently arriving tokens. In this way, communications via IB and NVLink are fully overlapped, and each token can efficiently select an average of 3.2 experts per node without incurring additional overhead from NVLink. This implies that, although DeepSeek-V3",
+   "target": "为确保 DualPipe 具有足够的计算性能，我们定制了高效的跨节点全对全通信内核（包括分发与合并），以节省专用于通信的 SM 数量。\n这些内核的实现与 MoE 门控算法以及我们集群的网络拓扑协同设计。\n具体而言，在我们的集群中，跨节点 GPU 通过 IB 全互联，节点内通信则通过 NVLink 处理。\nNVLink 提供 160 GB/s 的带宽，约为 IB（50 GB/s）的 3.2 倍。\n为有效利用 IB 和 NVLink 的不同带宽，我们限制每个 token 最多被分发到 4 个节点，从而减少 IB 流量。\n对于每个 token，当其路由决策确定后，它将首先通过 IB 传输到其目标节点上具有相同节点内索引的 GPU。\n一旦到达目标节点，我们将尽力确保它通过 NVLink 即时转发到托管其目标专家的特定 GPU，而不被随后到达的 token 阻塞。\n通过这种方式，IB 和 NVLink 上的通信完全重叠，每个 token 可以在每个节点上高效地平均选择 3.2 个专家，而不会因 NVLink 产生额外开销。\n这意味着，尽管DeepSeek-V3",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In order to ensure sufficient computational performance for DualPipe, we customize efficient cross-node all-to-all communication kernels (including dispatching and combining) to conserve the number of SMs dedicated to communication.",
+     "target": "为确保 DualPipe 具有足够的计算性能，我们定制了高效的跨节点全对全通信内核（包括分发与合并），以节省专用于通信的 SM 数量。",
+     "from": 0,
+     "to": 232,
+     "line_from": 187,
+     "line_to": 189,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6667,
+       "x1": 0.881,
+       "y1": 0.6796
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6828,
+       "x1": 0.881,
+       "y1": 0.6957
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6989,
+       "x1": 0.5193,
+       "y1": 0.7118
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The implementation of the kernels is codesigned with the MoE gating algorithm and the network topology of our cluster.",
+     "target": "这些内核的实现与 MoE 门控算法以及我们集群的网络拓扑协同设计。",
+     "from": 233,
+     "to": 351,
+     "line_from": 189,
+     "line_to": 190,
+     "rects": [
+      {
+       "x0": 0.5282,
+       "y0": 0.6989,
+       "x1": 0.884,
+       "y1": 0.7118
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.715,
+       "x1": 0.7545,
+       "y1": 0.7279
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "To be specific, in our cluster, cross-node GPUs are fully interconnected with IB, and intra-node communications are handled via NVLink.",
+     "target": "具体而言，在我们的集群中，跨节点 GPU 通过 IB 全互联，节点内通信则通过 NVLink 处理。",
+     "from": 352,
+     "to": 487,
+     "line_from": 190,
+     "line_to": 192,
+     "rects": [
+      {
+       "x0": 0.7625,
+       "y0": 0.715,
+       "x1": 0.8832,
+       "y1": 0.7279
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7311,
+       "x1": 0.8809,
+       "y1": 0.744
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7472,
+       "x1": 0.3116,
+       "y1": 0.7601
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "NVLink offers a bandwidth of 160 GB/s, roughly 3.2 times that of IB (50 GB/s).",
+     "target": "NVLink 提供 160 GB/s 的带宽，约为 IB（50 GB/s）的 3.2 倍。",
+     "from": 488,
+     "to": 566,
+     "line_from": 192,
+     "line_to": 193,
+     "rects": [
+      {
+       "x0": 0.32,
+       "y0": 0.7472,
+       "x1": 0.881,
+       "y1": 0.7601
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.7633,
+       "x1": 0.2022,
+       "y1": 0.7762
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "To effectively leverage the different bandwidths of IB and NVLink, we limit each token to be dispatched to at most 4 nodes, thereby reducing IB traffic.",
+     "target": "为有效利用 IB 和 NVLink 的不同带宽，我们限制每个 token 最多被分发到 4 个节点，从而减少 IB 流量。",
+     "from": 567,
+     "to": 719,
+     "line_from": 193,
+     "line_to": 194,
+     "rects": [
+      {
+       "x0": 0.2106,
+       "y0": 0.7633,
+       "x1": 0.881,
+       "y1": 0.7762
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7793,
+       "x1": 0.6826,
+       "y1": 0.7923
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "For each token, when its routing decision is made, it will first be transmitted via IB to the GPUs with the same in-node index on its target nodes.",
+     "target": "对于每个 token，当其路由决策确定后，它将首先通过 IB 传输到其目标节点上具有相同节点内索引的 GPU。",
+     "from": 720,
+     "to": 867,
+     "line_from": 194,
+     "line_to": 196,
+     "rects": [
+      {
+       "x0": 0.6905,
+       "y0": 0.7793,
+       "x1": 0.881,
+       "y1": 0.7923
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7954,
+       "x1": 0.881,
+       "y1": 0.8084
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8115,
+       "x1": 0.3212,
+       "y1": 0.8245
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Once it reaches the target nodes, we will endeavor to ensure that it is instantaneously forwarded via NVLink to specific GPUs that host their target experts, without being blocked by subsequently arriving tokens.",
+     "target": "一旦到达目标节点，我们将尽力确保它通过 NVLink 即时转发到托管其目标专家的特定 GPU，而不被随后到达的 token 阻塞。",
+     "from": 868,
+     "to": 1080,
+     "line_from": 196,
+     "line_to": 198,
+     "rects": [
+      {
+       "x0": 0.3289,
+       "y0": 0.8115,
+       "x1": 0.881,
+       "y1": 0.8245
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8276,
+       "x1": 0.8809,
+       "y1": 0.8406
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8437,
+       "x1": 0.5002,
+       "y1": 0.8567
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "In this way, communications via IB and NVLink are fully overlapped, and each token can efficiently select an average of 3.2 experts per node without incurring additional overhead from NVLink.",
+     "target": "通过这种方式，IB 和 NVLink 上的通信完全重叠，每个 token 可以在每个节点上高效地平均选择 3.2 个专家，而不会因 NVLink 产生额外开销。",
+     "from": 1081,
+     "to": 1272,
+     "line_from": 198,
+     "line_to": 200,
+     "rects": [
+      {
+       "x0": 0.5085,
+       "y0": 0.8437,
+       "x1": 0.8815,
+       "y1": 0.8567
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8598,
+       "x1": 0.881,
+       "y1": 0.8728
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.8759,
+       "x1": 0.542,
+       "y1": 0.8889
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "This implies that, although DeepSeek-V3",
+     "target": "这意味着，尽管DeepSeek-V3",
+     "from": 1273,
+     "to": 1312,
+     "line_from": 200,
+     "line_to": 200,
+     "rects": [
+      {
+       "x0": 0.5504,
+       "y0": 0.8759,
+       "x1": 0.8809,
+       "y1": 0.8889
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 21,
+  "translated": 5,
+  "cached": 18,
+  "failed": 0,
+  "override": 0,
+  "skipped": 16,
+  "skipped_zh": 0,
+  "sentences": 31,
+  "sentences_translated": 17,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,252 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 59,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.917,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.917,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "figure_text",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 4,
+   "char_start": 0,
+   "char_end": 46,
+   "rect": {
+    "x0": 0.1835,
+    "y0": 0.1118,
+    "x1": 0.5291,
+    "y1": 0.6939
+   },
+   "size": 4.0,
+   "source": "User User Qwen Chat Llama Code User Llama Code",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "User User Qwen Chat Llama Code User Llama Code",
+     "target": "",
+     "from": 0,
+     "to": 46,
+     "line_from": 0,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1853,
+       "y0": 0.1118,
+       "x1": 0.5272,
+       "y1": 0.1181
+      },
+      {
+       "x0": 0.1835,
+       "y0": 0.1286,
+       "x1": 0.2002,
+       "y1": 0.1396
+      },
+      {
+       "x0": 0.5115,
+       "y0": 0.3206,
+       "x1": 0.5291,
+       "y1": 0.3316
+      },
+      {
+       "x0": 0.1916,
+       "y0": 0.668,
+       "x1": 0.2053,
+       "y1": 0.673
+      },
+      {
+       "x0": 0.1897,
+       "y0": 0.6829,
+       "x1": 0.2073,
+       "y1": 0.6939
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1",
+   "role": "caption",
+   "col": -1,
+   "order": 1,
+   "line_from": 5,
+   "line_to": 10,
+   "char_start": 47,
+   "char_end": 609,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.8371,
+    "x1": 0.8264,
+    "y1": 0.9188
+   },
+   "size": 10.0,
+   "source": "Figure 5: Example showcasing QWEN -CHAT ’s ability in using a code interpreter via ReAct prompting. The ReAct instruction is omitted for clarity. QWEN creates a two-step plan and first investigates the columns present in the CSV file before proceeding to draw the plot, as shown in the top-left figure. CODE LLA MA, however, attempts to draw the plot based on non-existent columns in its initial attempt, as seen in the bottom figure. CODE LLA MA can only reliably perform the task if the columns are provided in the user query, as shown in the top-right figure.",
+   "target": "图 5：展示 QWEN-CHAT 通过 ReAct 提示词使用代码解释器能力的示例。\n为清晰起见，ReAct 指令已省略。\nQWEN 制定了一个两步计划，先调查 CSV 文件中存在的列，然后再继续绘制图表，如左上图所示。\n然而，CODE LLA MA 在其初次尝试中基于不存在的列来绘制图表，如下图所示。\n只有在用户查询中提供列的情况下，CODE LLA MA 才能可靠地执行该任务，如右上图所示。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 5: Example showcasing QWEN -CHAT ’s ability in using a code interpreter via ReAct prompting.",
+     "target": "图 5：展示 QWEN-CHAT 通过 ReAct 提示词使用代码解释器能力的示例。",
+     "from": 0,
+     "to": 99,
+     "line_from": 5,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8371,
+       "x1": 0.8264,
+       "y1": 0.8496
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "The ReAct instruction is omitted for clarity.",
+     "target": "为清晰起见，ReAct 指令已省略。",
+     "from": 100,
+     "to": 145,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.8509,
+       "x1": 0.4764,
+       "y1": 0.8635
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "QWEN creates a two-step plan and first investigates the columns present in the CSV file before proceeding to draw the plot, as shown in the top-left figure.",
+     "target": "QWEN 制定了一个两步计划，先调查 CSV 文件中存在的列，然后再继续绘制图表，如左上图所示。",
+     "from": 146,
+     "to": 302,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.4831,
+       "y0": 0.8509,
+       "x1": 0.8235,
+       "y1": 0.8635
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8647,
+       "x1": 0.8235,
+       "y1": 0.8773
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8786,
+       "x1": 0.2257,
+       "y1": 0.8911
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "CODE LLA MA, however, attempts to draw the plot based on non-existent columns in its initial attempt, as seen in the bottom figure.",
+     "target": "然而，CODE LLA MA 在其初次尝试中基于不存在的列来绘制图表，如下图所示。",
+     "from": 303,
+     "to": 434,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.2328,
+       "y0": 0.8786,
+       "x1": 0.8235,
+       "y1": 0.8911
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8924,
+       "x1": 0.4741,
+       "y1": 0.905
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "CODE LLA MA can only reliably perform the task if the columns are provided in the user query, as shown in the top-right figure.",
+     "target": "只有在用户查询中提供列的情况下，CODE LLA MA 才能可靠地执行该任务，如右上图所示。",
+     "from": 435,
+     "to": 562,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.4806,
+       "y0": 0.8924,
+       "x1": 0.8235,
+       "y1": 0.905
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.9062,
+       "x1": 0.645,
+       "y1": 0.9188
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 2,
+  "translated": 1,
+  "cached": 1,
+  "failed": 0,
+  "override": 0,
+  "skipped": 1,
+  "skipped_zh": 0,
+  "sentences": 6,
+  "sentences_translated": 5,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

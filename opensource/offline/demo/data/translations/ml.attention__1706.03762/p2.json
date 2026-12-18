@@ -1,0 +1,1001 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 2,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.12,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.12,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "heading",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 14,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.0915,
+    "x1": 0.3118,
+    "y1": 0.1066
+   },
+   "size": 12.0,
+   "source": "1 Introduction",
+   "target": "1 引言",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "1 Introduction",
+     "target": "1 引言",
+     "from": 0,
+     "to": 14,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.0915,
+       "x1": 0.3118,
+       "y1": 0.1066
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 21,
+   "char_start": 15,
+   "char_end": 1924,
+   "rect": {
+    "x0": 0.1759,
+    "y0": 0.1248,
+    "x1": 0.8264,
+    "y1": 0.4336
+   },
+   "size": 10.0,
+   "source": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [35, 2, 5]. Numerous efforts have since continued to push the boundaries of recurrent language models and encoder-decoder architectures [38, 24, 15]. Recurrent models typically factor computation along the symbol positions of the input and output sequences. Aligning the positions to steps in computation time, they generate a sequence of hidden states h t, as a function of the previous hidden state h t − 1 and the input for position t. This inherently sequential nature precludes parallelization within training examples, which becomes critical at longer sequence lengths, as memory constraints limit batching across examples. Recent work has achieved significant improvements in computational efficiency through factorization tricks [21] and conditional computation [32], while also improving model performance in case of the latter. The fundamental constraint of sequential computation, however, remains. Attention mechanisms have become an integral part of compelling sequence modeling and transduction models in various tasks, allowing modeling of dependencies without regard to their distance in the input or output sequences [2, 19]. In all but a few cases [27], however, such attention mechanisms are used in conjunction with a recurrent network. In this work we propose the Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input and output. The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality after being trained for as little as twelve hours on eight P100 GPUs.",
+   "target": "循环神经网络（按序列顺序处理数据的神经网络），尤其是长短期记忆（带门控机制的循环神经网络单元）[13]和门控循环神经网络[7]，已被牢固确立为序列建模（对序列数据分布进行建模的任务）和转导问题（如语言建模（预测序列中下一个词的概率建模）和机器翻译[35, 2, 5]）中的最先进方法。\n此后，众多研究持续推动循环语言模型和编码器-解码器架构（先编码输入再解码输出的整体结构）的边界[38, 24, 15]。\n循环模型通常沿输入和输出序列的符号位置分解计算。\n将位置与计算时间步对齐，它们生成一系列隐藏状态（网络内部维护的序列表示向量）h t，作为前一隐藏状态h t − 1和位置t的输入的函数。这种固有的顺序性阻碍了训练样本内的并行化（同时计算多个运算以加速训练），而随着序列长度增加，这一点变得至关重要，因为内存限制限制了跨样本的批处理。\n近期工作通过因子分解技巧（分解计算以提升效率的方法）[21]和条件计算（按输入动态决定计算路径的方法）[32]在计算效率上取得了显著提升，后者还同时改善了模型性能。\n然而，顺序计算的根本性约束依然存在。\n注意力机制已成为各类任务中极具竞争力的序列建模和转导模型不可或缺的组成部分，使得依赖关系的建模不受其在输入或输出序列中距离的影响[2, 19]。\n然而，除少数情况外[27]，此类注意力机制均与循环网络结合使用。\n在这项工作中，我们提出了Transformer，这是一种摒弃循环、转而完全依赖注意力机制来捕捉输入与输出之间全局依赖关系的模型架构。\nTransformer允许显著更多的并行化，并且在八块P100 GPU上仅训练十二个小时后，就能在翻译质量上达到新的最先进水平。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation [35, 2, 5].",
+     "target": "循环神经网络（按序列顺序处理数据的神经网络），尤其是长短期记忆（带门控机制的循环神经网络单元）[13]和门控循环神经网络[7]，已被牢固确立为序列建模（对序列数据分布进行建模的任务）和转导问题（如语言建模（预测序列中下一个词的概率建模）和机器翻译[35, 2, 5]）中的最先进方法。",
+     "from": 0,
+     "to": 278,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1248,
+       "x1": 0.8235,
+       "y1": 0.1374
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1386,
+       "x1": 0.8235,
+       "y1": 0.1511
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1523,
+       "x1": 0.7602,
+       "y1": 0.1649
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Numerous efforts have since continued to push the boundaries of recurrent language models and encoder-decoder architectures [38, 24, 15].",
+     "target": "此后，众多研究持续推动循环语言模型和编码器-解码器架构（先编码输入再解码输出的整体结构）的边界[38, 24, 15]。",
+     "from": 279,
+     "to": 416,
+     "line_from": 3,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.7672,
+       "y0": 0.1523,
+       "x1": 0.8235,
+       "y1": 0.1649
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1661,
+       "x1": 0.8238,
+       "y1": 0.1787
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.1799,
+       "x1": 0.3437,
+       "y1": 0.1925
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Recurrent models typically factor computation along the symbol positions of the input and output sequences.",
+     "target": "循环模型通常沿输入和输出序列的符号位置分解计算。",
+     "from": 417,
+     "to": 524,
+     "line_from": 6,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2006,
+       "x1": 0.8235,
+       "y1": 0.2132
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2144,
+       "x1": 0.2425,
+       "y1": 0.2269
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Aligning the positions to steps in computation time, they generate a sequence of hidden states h t, as a function of the previous hidden state h t − 1 and the input for position t. This inherently sequential nature precludes parallelization within training examples, which becomes critical at longer sequence lengths, as memory constraints limit batching across examples.",
+     "target": "将位置与计算时间步对齐，它们生成一系列隐藏状态（网络内部维护的序列表示向量）h t，作为前一隐藏状态h t − 1和位置t的输入的函数。这种固有的顺序性阻碍了训练样本内的并行化（同时计算多个运算以加速训练），而随着序列长度增加，这一点变得至关重要，因为内存限制限制了跨样本的批处理。",
+     "from": 525,
+     "to": 896,
+     "line_from": 7,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.2491,
+       "y0": 0.2144,
+       "x1": 0.8235,
+       "y1": 0.2269
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2279,
+       "x1": 0.8241,
+       "y1": 0.2416
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2419,
+       "x1": 0.8238,
+       "y1": 0.2545
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2557,
+       "x1": 0.655,
+       "y1": 0.2683
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Recent work has achieved significant improvements in computational efficiency through factorization tricks [21] and conditional computation [32], while also improving model performance in case of the latter.",
+     "target": "近期工作通过因子分解技巧（分解计算以提升效率的方法）[21]和条件计算（按输入动态决定计算路径的方法）[32]在计算效率上取得了显著提升，后者还同时改善了模型性能。",
+     "from": 897,
+     "to": 1104,
+     "line_from": 10,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.6618,
+       "y0": 0.2557,
+       "x1": 0.8235,
+       "y1": 0.2683
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2695,
+       "x1": 0.8235,
+       "y1": 0.282
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.2832,
+       "x1": 0.7145,
+       "y1": 0.2958
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "The fundamental constraint of sequential computation, however, remains.",
+     "target": "然而，顺序计算的根本性约束依然存在。",
+     "from": 1105,
+     "to": 1176,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.7213,
+       "y0": 0.2832,
+       "x1": 0.8235,
+       "y1": 0.2958
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.297,
+       "x1": 0.5401,
+       "y1": 0.3096
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Attention mechanisms have become an integral part of compelling sequence modeling and transduction models in various tasks, allowing modeling of dependencies without regard to their distance in the input or output sequences [2, 19].",
+     "target": "注意力机制已成为各类任务中极具竞争力的序列建模和转导模型不可或缺的组成部分，使得依赖关系的建模不受其在输入或输出序列中距离的影响[2, 19]。",
+     "from": 1177,
+     "to": 1409,
+     "line_from": 14,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.1759,
+       "y0": 0.3177,
+       "x1": 0.8262,
+       "y1": 0.3303
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3315,
+       "x1": 0.8235,
+       "y1": 0.344
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3452,
+       "x1": 0.4175,
+       "y1": 0.3578
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "In all but a few cases [27], however, such attention mechanisms are used in conjunction with a recurrent network.",
+     "target": "然而，除少数情况外[27]，此类注意力机制均与循环网络结合使用。",
+     "from": 1410,
+     "to": 1523,
+     "line_from": 16,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.4239,
+       "y0": 0.3452,
+       "x1": 0.8235,
+       "y1": 0.3578
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.359,
+       "x1": 0.4964,
+       "y1": 0.3716
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "In this work we propose the Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input and output.",
+     "target": "在这项工作中，我们提出了Transformer，这是一种摒弃循环、转而完全依赖注意力机制来捕捉输入与输出之间全局依赖关系的模型架构。",
+     "from": 1524,
+     "to": 1715,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3797,
+       "x1": 0.8235,
+       "y1": 0.3923
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.3935,
+       "x1": 0.8264,
+       "y1": 0.4061
+      }
+     ]
+    },
+    {
+     "i": 9,
+     "source": "The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality after being trained for as little as twelve hours on eight P100 GPUs.",
+     "target": "Transformer允许显著更多的并行化，并且在八块P100 GPU上仅训练十二个小时后，就能在翻译质量上达到新的最先进水平。",
+     "from": 1716,
+     "to": 1907,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.4073,
+       "x1": 0.8235,
+       "y1": 0.4198
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.421,
+       "x1": 0.7391,
+       "y1": 0.4336
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "recurrent neural network",
+     "zh": "循环神经网络"
+    },
+    {
+     "term": "long short-term memory",
+     "zh": "长短期记忆"
+    },
+    {
+     "term": "sequence modeling",
+     "zh": "序列建模"
+    },
+    {
+     "term": "language modeling",
+     "zh": "语言建模"
+    },
+    {
+     "term": "encoder-decoder architecture",
+     "zh": "编码器-解码器架构"
+    },
+    {
+     "term": "hidden state",
+     "zh": "隐藏状态"
+    },
+    {
+     "term": "parallelization",
+     "zh": "并行化"
+    },
+    {
+     "term": "factorization tricks",
+     "zh": "因子分解技巧"
+    },
+    {
+     "term": "conditional computation",
+     "zh": "条件计算"
+    },
+    {
+     "term": "P100 GPU",
+     "zh": "P100 GPU"
+    }
+   ]
+  },
+  {
+   "block_id": "b2",
+   "role": "heading",
+   "col": -1,
+   "order": 2,
+   "line_from": 22,
+   "line_to": 22,
+   "char_start": 1925,
+   "char_end": 1937,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4581,
+    "x1": 0.3085,
+    "y1": 0.4732
+   },
+   "size": 12.0,
+   "source": "2 Background",
+   "target": "2 背景",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2 Background",
+     "target": "2 背景",
+     "from": 0,
+     "to": 12,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4581,
+       "x1": 0.3085,
+       "y1": 0.4732
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 23,
+   "line_to": 42,
+   "char_start": 1938,
+   "char_end": 3753,
+   "rect": {
+    "x0": 0.176,
+    "y0": 0.4913,
+    "x1": 0.8262,
+    "y1": 0.7864
+   },
+   "size": 10.0,
+   "source": "The goal of reducing sequential computation also forms the foundation of the Extended Neural GPU [16], ByteNet [18] and ConvS2S [9], all of which use convolutional neural networks as basic building block, computing hidden representations in parallel for all input and output positions. In these models, the number of operations required to relate signals from two arbitrary input or output positions grows in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet. This makes it more difficult to learn dependencies between distant positions [12]. In the Transformer this is reduced to a constant number of operations, albeit at the cost of reduced effective resolution due to averaging attention-weighted positions, an effect we counteract with Multi-Head Attention as described in section 3.2. Self-attention, sometimes called intra-attention is an attention mechanism relating different positions of a single sequence in order to compute a representation of the sequence. Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4, 27, 28, 22]. End-to-end memory networks are based on a recurrent attention mechanism instead of sequencealigned recurrence and have been shown to perform well on simple-language question answering and language modeling tasks [34]. To the best of our knowledge, however, the Transformer is the first transduction model relying entirely on self-attention to compute representations of its input and output without using sequencealigned RNNs or convolution. In the following sections, we will describe the Transformer, motivate self-attention and discuss its advantages over models such as [17, 18] and [9].",
+   "target": "减少顺序计算的目标也构成了扩展神经GPU（用卷积并行计算表示的模型）[16]、ByteNet（基于卷积的字节级序列转换模型）[18]和ConvS2S（基于卷积的序列到序列模型）[9]的基础，它们都使用卷积神经网络作为基本构建模块，为所有输入和输出位置并行计算隐藏表示。\n在这些模型中，关联两个任意输入或输出位置信号所需的操作数随位置间距离增长，ConvS2S为线性增长，ByteNet为对数增长。\n这使得学习远距离位置之间的依赖关系更加困难[12]。\n在Transformer中，这被减少为常数次操作，尽管代价是由于对注意力加权位置取平均而降低了有效分辨率（注意力加权平均导致的位置精度），我们通过3.2节所述的多头注意力来抵消这一影响。\n自注意力，有时称为内部注意力（自注意力的另一种称呼），是一种注意力机制，它关联单个序列的不同位置以计算该序列的表示。\n自注意力已成功应用于多种任务，包括阅读理解（根据文本回答问题的任务）、生成式摘要（用新语句概括原文的摘要任务）、文本蕴含（判断两文本间推理关系的任务）以及学习任务无关的句子表示[4, 27, 28, 22]。\n端到端记忆网络（带可读写记忆模块的神经网络）基于循环注意力机制而非序列对齐的循环，已被证明在简单语言问答（根据给定材料回答问题的任务）和语言建模任务上表现良好[34]。\n然而，据我们所知，Transformer是第一个完全依赖自注意力来计算其输入和输出表示、而不使用序列对齐RNN或卷积的转换模型。\n在接下来的章节中，我们将描述 Transformer，阐述自注意力的动机，并讨论其相较于 [17, 18] 和 [9] 等模型的优势。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "The goal of reducing sequential computation also forms the foundation of the Extended Neural GPU [16], ByteNet [18] and ConvS2S [9], all of which use convolutional neural networks as basic building block, computing hidden representations in parallel for all input and output positions.",
+     "target": "减少顺序计算的目标也构成了扩展神经GPU（用卷积并行计算表示的模型）[16]、ByteNet（基于卷积的字节级序列转换模型）[18]和ConvS2S（基于卷积的序列到序列模型）[9]的基础，它们都使用卷积神经网络作为基本构建模块，为所有输入和输出位置并行计算隐藏表示。",
+     "from": 0,
+     "to": 285,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.4913,
+       "x1": 0.8235,
+       "y1": 0.5039
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5051,
+       "x1": 0.8235,
+       "y1": 0.5177
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5189,
+       "x1": 0.7195,
+       "y1": 0.5315
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "In these models, the number of operations required to relate signals from two arbitrary input or output positions grows in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet.",
+     "target": "在这些模型中，关联两个任意输入或输出位置信号所需的操作数随位置间距离增长，ConvS2S为线性增长，ByteNet为对数增长。",
+     "from": 286,
+     "to": 494,
+     "line_from": 25,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.7257,
+       "y0": 0.5189,
+       "x1": 0.8256,
+       "y1": 0.5315
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5327,
+       "x1": 0.8235,
+       "y1": 0.5453
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5464,
+       "x1": 0.7516,
+       "y1": 0.559
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This makes it more difficult to learn dependencies between distant positions [12].",
+     "target": "这使得学习远距离位置之间的依赖关系更加困难[12]。",
+     "from": 495,
+     "to": 577,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.7581,
+       "y0": 0.5464,
+       "x1": 0.8235,
+       "y1": 0.559
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5602,
+       "x1": 0.6452,
+       "y1": 0.5728
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "In the Transformer this is reduced to a constant number of operations, albeit at the cost of reduced effective resolution due to averaging attention-weighted positions, an effect we counteract with Multi-Head Attention as described in section 3.2.",
+     "target": "在Transformer中，这被减少为常数次操作，尽管代价是由于对注意力加权位置取平均而降低了有效分辨率（注意力加权平均导致的位置精度），我们通过3.2节所述的多头注意力来抵消这一影响。",
+     "from": 578,
+     "to": 825,
+     "line_from": 28,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.6518,
+       "y0": 0.5602,
+       "x1": 0.8235,
+       "y1": 0.5728
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.574,
+       "x1": 0.8235,
+       "y1": 0.5866
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.5878,
+       "x1": 0.8235,
+       "y1": 0.6003
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6015,
+       "x1": 0.3343,
+       "y1": 0.6141
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Self-attention, sometimes called intra-attention is an attention mechanism relating different positions of a single sequence in order to compute a representation of the sequence.",
+     "target": "自注意力，有时称为内部注意力（自注意力的另一种称呼），是一种注意力机制，它关联单个序列的不同位置以计算该序列的表示。",
+     "from": 826,
+     "to": 1004,
+     "line_from": 32,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6222,
+       "x1": 0.8235,
+       "y1": 0.6348
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.636,
+       "x1": 0.6651,
+       "y1": 0.6486
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4, 27, 28, 22].",
+     "target": "自注意力已成功应用于多种任务，包括阅读理解（根据文本回答问题的任务）、生成式摘要（用新语句概括原文的摘要任务）、文本蕴含（判断两文本间推理关系的任务）以及学习任务无关的句子表示[4, 27, 28, 22]。",
+     "from": 1005,
+     "to": 1219,
+     "line_from": 33,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.6717,
+       "y0": 0.636,
+       "x1": 0.8235,
+       "y1": 0.6486
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6498,
+       "x1": 0.8256,
+       "y1": 0.6624
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.6636,
+       "x1": 0.7567,
+       "y1": 0.6761
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "End-to-end memory networks are based on a recurrent attention mechanism instead of sequencealigned recurrence and have been shown to perform well on simple-language question answering and language modeling tasks [34].",
+     "target": "端到端记忆网络（带可读写记忆模块的神经网络）基于循环注意力机制而非序列对齐的循环，已被证明在简单语言问答（根据给定材料回答问题的任务）和语言建模任务上表现良好[34]。",
+     "from": 1220,
+     "to": 1437,
+     "line_from": 36,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6842,
+       "x1": 0.8262,
+       "y1": 0.6968
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.698,
+       "x1": 0.8235,
+       "y1": 0.7106
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7118,
+       "x1": 0.3727,
+       "y1": 0.7244
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "To the best of our knowledge, however, the Transformer is the first transduction model relying entirely on self-attention to compute representations of its input and output without using sequencealigned RNNs or convolution.",
+     "target": "然而，据我们所知，Transformer是第一个完全依赖自注意力来计算其输入和输出表示、而不使用序列对齐RNN或卷积的转换模型。",
+     "from": 1438,
+     "to": 1661,
+     "line_from": 39,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.176,
+       "y0": 0.7325,
+       "x1": 0.8235,
+       "y1": 0.7451
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7463,
+       "x1": 0.8262,
+       "y1": 0.7588
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.76,
+       "x1": 0.3614,
+       "y1": 0.7726
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "In the following sections, we will describe the Transformer, motivate self-attention and discuss its advantages over models such as [17, 18] and [9].",
+     "target": "在接下来的章节中，我们将描述 Transformer，阐述自注意力的动机，并讨论其相较于 [17, 18] 和 [9] 等模型的优势。",
+     "from": 1662,
+     "to": 1811,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.368,
+       "y0": 0.76,
+       "x1": 0.8235,
+       "y1": 0.7726
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7738,
+       "x1": 0.6819,
+       "y1": 0.7864
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence",
+   "explain": [
+    {
+     "term": "Extended Neural GPU",
+     "zh": "扩展神经GPU"
+    },
+    {
+     "term": "ByteNet",
+     "zh": "ByteNet"
+    },
+    {
+     "term": "ConvS2S",
+     "zh": "ConvS2S"
+    },
+    {
+     "term": "intra-attention",
+     "zh": "内部注意力"
+    },
+    {
+     "term": "reading comprehension",
+     "zh": "阅读理解"
+    },
+    {
+     "term": "abstractive summarization",
+     "zh": "生成式摘要"
+    },
+    {
+     "term": "textual entailment",
+     "zh": "文本蕴含"
+    },
+    {
+     "term": "end-to-end memory network",
+     "zh": "端到端记忆网络"
+    },
+    {
+     "term": "question answering",
+     "zh": "问答"
+    },
+    {
+     "term": "effective resolution",
+     "zh": "有效分辨率"
+    }
+   ]
+  },
+  {
+   "block_id": "b4",
+   "role": "heading",
+   "col": -1,
+   "order": 4,
+   "line_from": 43,
+   "line_to": 43,
+   "char_start": 3754,
+   "char_end": 3774,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8109,
+    "x1": 0.3694,
+    "y1": 0.826
+   },
+   "size": 12.0,
+   "source": "3 Model Architecture",
+   "target": "3 模型架构",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "3 Model Architecture",
+     "target": "3 模型架构",
+     "from": 0,
+     "to": 20,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8109,
+       "x1": 0.3694,
+       "y1": 0.826
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 44,
+   "line_to": 44,
+   "char_start": 3775,
+   "char_end": 3873,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8441,
+    "x1": 0.8264,
+    "y1": 0.8567
+   },
+   "size": 10.0,
+   "source": "Most competitive neural sequence transduction models have an encoder-decoder structure [5, 2, 35].",
+   "target": "大多数具有竞争力的神经序列转换模型都具有编码器-解码器结构 [5, 2, 35]。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Most competitive neural sequence transduction models have an encoder-decoder structure [5, 2, 35].",
+     "target": "大多数具有竞争力的神经序列转换模型都具有编码器-解码器结构 [5, 2, 35]。",
+     "from": 0,
+     "to": 98,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8441,
+       "x1": 0.8264,
+       "y1": 0.8567
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 45,
+   "line_to": 48,
+   "char_start": 3874,
+   "char_end": 4261,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8576,
+    "x1": 0.8235,
+    "y1": 0.9118
+   },
+   "size": 10.0,
+   "source": "Here, the encoder maps an input sequence of symbol representations ( x1, . , xn) to a sequence of continuous representations z = ( z1, . , zn) . Given z, the decoder then generates an output sequence ( y1, . , ym) of symbols one element at a time. At each step the model is auto-regressive [10], consuming the previously generated symbols as additional input when generating the next.",
+   "target": "在这里，编码器将符号表示（x1, .\n, xn）的输入序列映射为连续表示 z = (z1, .\n, zn) 的序列。\n给定 z，解码器随后一次一个元素地生成符号输出序列（y1, .\n, ym）。\n在每一步，模型都是自回归的 [10]，在生成下一个符号时将先前生成的符号作为额外输入消耗。",
+   "sentences": [
+    {
+     "i": 1,
+     "source": "Here, the encoder maps an input sequence of symbol representations ( x1, .",
+     "target": "在这里，编码器将符号表示（x1, .",
+     "from": 99,
+     "to": 173,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8576,
+       "x1": 0.6805,
+       "y1": 0.8714
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": ", xn) to a sequence of continuous representations z = ( z1, .",
+     "target": ", xn）的输入序列映射为连续表示 z = (z1, .",
+     "from": 175,
+     "to": 236,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.6941,
+       "y0": 0.8576,
+       "x1": 0.8235,
+       "y1": 0.8714
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8714,
+       "x1": 0.4528,
+       "y1": 0.8851
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", zn) .",
+     "target": ", zn) 的序列。",
+     "from": 238,
+     "to": 245,
+     "line_from": 46,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.4663,
+       "y0": 0.8714,
+       "x1": 0.5135,
+       "y1": 0.8851
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Given z, the decoder then generates an output sequence ( y1, .",
+     "target": "给定 z，解码器随后一次一个元素地生成符号输出序列（y1, .",
+     "from": 246,
+     "to": 308,
+     "line_from": 46,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.5202,
+       "y0": 0.8714,
+       "x1": 0.8235,
+       "y1": 0.8851
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8852,
+       "x1": 0.2811,
+       "y1": 0.8989
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": ", ym) of symbols one element at a time.",
+     "target": ", ym）。",
+     "from": 310,
+     "to": 349,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.2941,
+       "y0": 0.8852,
+       "x1": 0.549,
+       "y1": 0.8989
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "At each step the model is auto-regressive [10], consuming the previously generated symbols as additional input when generating the next.",
+     "target": "在每一步，模型都是自回归的 [10]，在生成下一个符号时将先前生成的符号作为额外输入消耗。",
+     "from": 350,
+     "to": 486,
+     "line_from": 47,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.5556,
+       "y0": 0.8852,
+       "x1": 0.8235,
+       "y1": 0.8989
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8992,
+       "x1": 0.8016,
+       "y1": 0.9118
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 7,
+  "translated": 7,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 29,
+  "sentences_translated": 29,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,849 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 32,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.043,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.043,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 8,
+   "char_start": 0,
+   "char_end": 794,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.1045,
+    "x1": 0.8842,
+    "y1": 0.2464
+   },
+   "size": 10.9,
+   "source": "English Benchmarks. MMLU is a widely recognized benchmark designed to assess the performance of large language models, across diverse knowledge domains and tasks. DeepSeek-V3 demonstrates competitive performance, standing on par with top-tier models such as LLaMA- 3.1-405B, GPT-4o, and Claude-Sonnet 3.5, while significantly outperforming Qwen2.5 72B. Moreover, DeepSeek-V3 excels in MMLU-Pro, a more challenging educational knowledge benchmark, where it closely trails Claude-Sonnet 3.5. On MMLU-Redux, a refined version of MMLU with corrected labels, DeepSeek-V3 surpasses its peers. In addition, on GPQA-Diamond, a PhD-level evaluation testbed, DeepSeek-V3 achieves remarkable results, ranking just behind Claude 3.5 Sonnet and outperforming all other competitors by a substantial margin.",
+   "target": "英文基准测试。\nMMLU 是一个广泛认可的基准测试，旨在评估大语言模型在多样化知识领域和任务上的表现。\nDeepSeek-V3 展现出具有竞争力的性能，与 LLaMA-3.1-405B、GPT-4o 和 Claude-Sonnet 3.5 等顶级模型不相上下，同时显著优于 Qwen2.5 72B。\n此外，DeepSeek-V3 在 MMLU-Pro 这一更具挑战性的教育知识基准测试中表现出色，紧随 Claude-Sonnet 3.5 之后。\n在 MMLU-Redux（修正了标签的 MMLU 精炼版本）上，DeepSeek-V3 超越了同类模型。\n此外，在 GPQA-Diamond 这一博士水平的评估测试平台上，DeepSeek-V3 取得了显著成绩，仅次于 Claude 3.5 Sonnet，并以较大幅度优于所有其他竞争者。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "English Benchmarks.",
+     "target": "英文基准测试。",
+     "from": 0,
+     "to": 19,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1045,
+       "x1": 0.2842,
+       "y1": 0.1177
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "MMLU is a widely recognized benchmark designed to assess the performance of large language models, across diverse knowledge domains and tasks.",
+     "target": "MMLU 是一个广泛认可的基准测试，旨在评估大语言模型在多样化知识领域和任务上的表现。",
+     "from": 20,
+     "to": 162,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.2929,
+       "y0": 0.1045,
+       "x1": 0.884,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1208,
+       "x1": 0.7758,
+       "y1": 0.1338
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "DeepSeek-V3 demonstrates competitive performance, standing on par with top-tier models such as LLaMA- 3.1-405B, GPT-4o, and Claude-Sonnet 3.5, while significantly outperforming Qwen2.5 72B.",
+     "target": "DeepSeek-V3 展现出具有竞争力的性能，与 LLaMA-3.1-405B、GPT-4o 和 Claude-Sonnet 3.5 等顶级模型不相上下，同时显著优于 Qwen2.5 72B。",
+     "from": 163,
+     "to": 352,
+     "line_from": 1,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.7846,
+       "y0": 0.1208,
+       "x1": 0.8809,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1369,
+       "x1": 0.884,
+       "y1": 0.1499
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.153,
+       "x1": 0.8842,
+       "y1": 0.166
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Moreover, DeepSeek-V3 excels in MMLU-Pro, a more challenging educational knowledge benchmark, where it closely trails Claude-Sonnet 3.5.",
+     "target": "此外，DeepSeek-V3 在 MMLU-Pro 这一更具挑战性的教育知识基准测试中表现出色，紧随 Claude-Sonnet 3.5 之后。",
+     "from": 353,
+     "to": 489,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.1691,
+       "x1": 0.881,
+       "y1": 0.1821
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1852,
+       "x1": 0.5728,
+       "y1": 0.1981
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "On MMLU-Redux, a refined version of MMLU with corrected labels, DeepSeek-V3 surpasses its peers.",
+     "target": "在 MMLU-Redux（修正了标签的 MMLU 精炼版本）上，DeepSeek-V3 超越了同类模型。",
+     "from": 490,
+     "to": 586,
+     "line_from": 5,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.5813,
+       "y0": 0.1852,
+       "x1": 0.881,
+       "y1": 0.1981
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2013,
+       "x1": 0.6285,
+       "y1": 0.2142
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "In addition, on GPQA-Diamond, a PhD-level evaluation testbed, DeepSeek-V3 achieves remarkable results, ranking just behind Claude 3.5 Sonnet and outperforming all other competitors by a substantial margin.",
+     "target": "此外，在 GPQA-Diamond 这一博士水平的评估测试平台上，DeepSeek-V3 取得了显著成绩，仅次于 Claude 3.5 Sonnet，并以较大幅度优于所有其他竞争者。",
+     "from": 587,
+     "to": 792,
+     "line_from": 6,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.637,
+       "y0": 0.2013,
+       "x1": 0.8832,
+       "y1": 0.2142
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2174,
+       "x1": 0.8809,
+       "y1": 0.2303
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2335,
+       "x1": 0.7971,
+       "y1": 0.2464
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 9,
+   "line_to": 22,
+   "char_start": 795,
+   "char_end": 2020,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.2576,
+    "x1": 0.8842,
+    "y1": 0.4798
+   },
+   "size": 10.9,
+   "source": "In long-context understanding benchmarks such as DROP, LongBench v2, and FRAMES, DeepSeek-V3 continues to demonstrate its position as a top-tier model. It achieves an impressive 91.6 F1 score in the 3-shot setting on DROP, outperforming all other models in this category. On FRAMES, a benchmark requiring question-answering over 100k token contexts, DeepSeek- V3 closely trails GPT-4o while outperforming all other models by a significant margin. This demonstrates the strong capability of DeepSeek-V3 in handling extremely long-context tasks. The long-context capability of DeepSeek-V3 is further validated by its best-in-class performance on LongBench v2, a dataset that was released just a few weeks before the launch of DeepSeek V3. On the factual knowledge benchmark, SimpleQA, DeepSeek-V3 falls behind GPT-4o and Claude-Sonnet, primarily due to its design focus and resource allocation. DeepSeek-V3 assigns more training tokens to learn Chinese knowledge, leading to exceptional performance on the C-SimpleQA. On the instruction-following benchmark, DeepSeek-V3 significantly outperforms its predecessor, DeepSeek-V2-series, highlighting its improved ability to understand and adhere to user-defined format constraints.",
+   "target": "在 DROP、LongBench v2 和 FRAMES 等长上下文理解基准测试中，DeepSeek-V3 持续展现出其作为顶级模型的地位。\n它在 DROP 的 3-shot 设置下取得了令人印象深刻的 91.6 F1 分数，优于该类别中的所有其他模型。\n在 FRAMES 这一需要在超过 100k token 上下文上进行问答的基准测试中，DeepSeek-V3 紧随 GPT-4o 之后，同时以显著幅度优于所有其他模型。\n这表明 DeepSeek-V3 在处理极长上下文任务方面具有强大能力。\nDeepSeek-V3 的长上下文能力还通过其在 LongBench v2 上的同类最佳表现得到进一步验证，该数据集在 DeepSeek V3 发布前几周才刚刚推出。\n在事实知识基准测试 SimpleQA 上，DeepSeek-V3 落后于 GPT-4o 和 Claude-Sonnet，这主要归因于其设计重点和资源分配。\nDeepSeek-V3 分配了更多训练 token 来学习中文知识，从而在 C-SimpleQA 上取得了卓越表现。\n在指令遵循基准测试上，DeepSeek-V3 显著优于其前代 DeepSeek-V2 系列，凸显了其在理解和遵循用户定义格式约束方面能力的提升。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In long-context understanding benchmarks such as DROP, LongBench v2, and FRAMES, DeepSeek-V3 continues to demonstrate its position as a top-tier model.",
+     "target": "在 DROP、LongBench v2 和 FRAMES 等长上下文理解基准测试中，DeepSeek-V3 持续展现出其作为顶级模型的地位。",
+     "from": 0,
+     "to": 151,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.2576,
+       "x1": 0.8832,
+       "y1": 0.2706
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2737,
+       "x1": 0.6746,
+       "y1": 0.2867
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "It achieves an impressive 91.6 F1 score in the 3-shot setting on DROP, outperforming all other models in this category.",
+     "target": "它在 DROP 的 3-shot 设置下取得了令人印象深刻的 91.6 F1 分数，优于该类别中的所有其他模型。",
+     "from": 152,
+     "to": 271,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.6825,
+       "y0": 0.2737,
+       "x1": 0.8809,
+       "y1": 0.2867
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2898,
+       "x1": 0.8842,
+       "y1": 0.3028
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "On FRAMES, a benchmark requiring question-answering over 100k token contexts, DeepSeek- V3 closely trails GPT-4o while outperforming all other models by a significant margin.",
+     "target": "在 FRAMES 这一需要在超过 100k token 上下文上进行问答的基准测试中，DeepSeek-V3 紧随 GPT-4o 之后，同时以显著幅度优于所有其他模型。",
+     "from": 272,
+     "to": 446,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.3059,
+       "x1": 0.884,
+       "y1": 0.3189
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.322,
+       "x1": 0.8391,
+       "y1": 0.3349
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "This demonstrates the strong capability of DeepSeek-V3 in handling extremely long-context tasks.",
+     "target": "这表明 DeepSeek-V3 在处理极长上下文任务方面具有强大能力。",
+     "from": 447,
+     "to": 543,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.8475,
+       "y0": 0.322,
+       "x1": 0.881,
+       "y1": 0.3349
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3381,
+       "x1": 0.8842,
+       "y1": 0.351
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "The long-context capability of DeepSeek-V3 is further validated by its best-in-class performance on LongBench v2, a dataset that was released just a few weeks before the launch of DeepSeek V3.",
+     "target": "DeepSeek-V3 的长上下文能力还通过其在 LongBench v2 上的同类最佳表现得到进一步验证，该数据集在 DeepSeek V3 发布前几周才刚刚推出。",
+     "from": 544,
+     "to": 736,
+     "line_from": 15,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1185,
+       "y0": 0.3542,
+       "x1": 0.8809,
+       "y1": 0.3671
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3703,
+       "x1": 0.8815,
+       "y1": 0.3832
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.3864,
+       "x1": 0.1453,
+       "y1": 0.3993
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "On the factual knowledge benchmark, SimpleQA, DeepSeek-V3 falls behind GPT-4o and Claude-Sonnet, primarily due to its design focus and resource allocation.",
+     "target": "在事实知识基准测试 SimpleQA 上，DeepSeek-V3 落后于 GPT-4o 和 Claude-Sonnet，这主要归因于其设计重点和资源分配。",
+     "from": 737,
+     "to": 892,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1543,
+       "y0": 0.3864,
+       "x1": 0.881,
+       "y1": 0.3993
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4025,
+       "x1": 0.7171,
+       "y1": 0.4154
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "DeepSeek-V3 assigns more training tokens to learn Chinese knowledge, leading to exceptional performance on the C-SimpleQA.",
+     "target": "DeepSeek-V3 分配了更多训练 token 来学习中文知识，从而在 C-SimpleQA 上取得了卓越表现。",
+     "from": 893,
+     "to": 1015,
+     "line_from": 18,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.7253,
+       "y0": 0.4025,
+       "x1": 0.881,
+       "y1": 0.4154
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4186,
+       "x1": 0.881,
+       "y1": 0.4315
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4346,
+       "x1": 0.2132,
+       "y1": 0.4476
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "On the instruction-following benchmark, DeepSeek-V3 significantly outperforms its predecessor, DeepSeek-V2-series, highlighting its improved ability to understand and adhere to user-defined format constraints.",
+     "target": "在指令遵循基准测试上，DeepSeek-V3 显著优于其前代 DeepSeek-V2 系列，凸显了其在理解和遵循用户定义格式约束方面能力的提升。",
+     "from": 1016,
+     "to": 1225,
+     "line_from": 20,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.2217,
+       "y0": 0.4346,
+       "x1": 0.881,
+       "y1": 0.4476
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4507,
+       "x1": 0.8809,
+       "y1": 0.4637
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4668,
+       "x1": 0.399,
+       "y1": 0.4798
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "body",
+   "col": -1,
+   "order": 2,
+   "line_from": 23,
+   "line_to": 34,
+   "char_start": 2021,
+   "char_end": 3081,
+   "rect": {
+    "x0": 0.1185,
+    "y0": 0.5089,
+    "x1": 0.884,
+    "y1": 0.6991
+   },
+   "size": 10.9,
+   "source": "Code and Math Benchmarks. Coding is a challenging and practical task for LLMs, encompassing engineering-focused tasks like SWE-Bench-Verified and Aider, as well as algorithmic tasks such as HumanEval and LiveCodeBench. In engineering tasks, DeepSeek-V3 trails behind Claude-Sonnet-3.5-1022 but significantly outperforms open-source models. The open-source DeepSeek-V3 is expected to foster advancements in coding-related engineering tasks. By providing access to its robust capabilities, DeepSeek-V3 can drive innovation and improvement in areas such as software engineering and algorithm development, empowering developers and researchers to push the boundaries of what open-source models can achieve in coding tasks. In algorithmic tasks, DeepSeek-V3 demonstrates superior performance, outperforming all baselines on benchmarks like HumanEval-Mul and LiveCodeBench. This success can be attributed to its advanced knowledge distillation technique, which effectively enhances its code generation and problem-solving capabilities in algorithm-focused tasks.",
+   "target": "代码与数学基准测试。\n编程对大语言模型而言是一项具有挑战性且实用的任务，涵盖 SWE-Bench-Verified 和 Aider 等以工程为重点的任务，以及 HumanEval 和 LiveCodeBench 等算法任务。\n在工程任务中，DeepSeek-V3 落后于 Claude-Sonnet-3.5-1022，但显著优于开源模型。\n开源的 DeepSeek-V3 有望推动与编程相关的工程任务的进步。\n通过开放其强大的能力，DeepSeek-V3 可以推动软件工程和算法开发等领域的创新与改进，赋能开发者和研究人员突破开源模型在编程任务中所能达到的边界。\n在算法任务中，DeepSeek-V3 展现出更优的性能，在 HumanEval-Mul 和 LiveCodeBench 等基准测试上优于所有基线。\n这一成功可归因于其先进的知识蒸馏技术，该技术有效增强了其在以算法为中心的任务中的代码生成和问题求解能力。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Code and Math Benchmarks.",
+     "target": "代码与数学基准测试。",
+     "from": 0,
+     "to": 25,
+     "line_from": 23,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.5089,
+       "x1": 0.344,
+       "y1": 0.5221
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Coding is a challenging and practical task for LLMs, encompassing engineering-focused tasks like SWE-Bench-Verified and Aider, as well as algorithmic tasks such as HumanEval and LiveCodeBench.",
+     "target": "编程对大语言模型而言是一项具有挑战性且实用的任务，涵盖 SWE-Bench-Verified 和 Aider 等以工程为重点的任务，以及 HumanEval 和 LiveCodeBench 等算法任务。",
+     "from": 26,
+     "to": 218,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.353,
+       "y0": 0.5089,
+       "x1": 0.884,
+       "y1": 0.5221
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.5252,
+       "x1": 0.881,
+       "y1": 0.5382
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5413,
+       "x1": 0.4746,
+       "y1": 0.5542
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In engineering tasks, DeepSeek-V3 trails behind Claude-Sonnet-3.5-1022 but significantly outperforms open-source models.",
+     "target": "在工程任务中，DeepSeek-V3 落后于 Claude-Sonnet-3.5-1022，但显著优于开源模型。",
+     "from": 219,
+     "to": 339,
+     "line_from": 25,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.4831,
+       "y0": 0.5413,
+       "x1": 0.881,
+       "y1": 0.5542
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5574,
+       "x1": 0.7425,
+       "y1": 0.5703
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "The open-source DeepSeek-V3 is expected to foster advancements in coding-related engineering tasks.",
+     "target": "开源的 DeepSeek-V3 有望推动与编程相关的工程任务的进步。",
+     "from": 340,
+     "to": 439,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.7511,
+       "y0": 0.5574,
+       "x1": 0.881,
+       "y1": 0.5703
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.5735,
+       "x1": 0.8167,
+       "y1": 0.5864
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "By providing access to its robust capabilities, DeepSeek-V3 can drive innovation and improvement in areas such as software engineering and algorithm development, empowering developers and researchers to push the boundaries of what open-source models can achieve in coding tasks.",
+     "target": "通过开放其强大的能力，DeepSeek-V3 可以推动软件工程和算法开发等领域的创新与改进，赋能开发者和研究人员突破开源模型在编程任务中所能达到的边界。",
+     "from": 440,
+     "to": 718,
+     "line_from": 27,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.8252,
+       "y0": 0.5735,
+       "x1": 0.884,
+       "y1": 0.5864
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.5896,
+       "x1": 0.881,
+       "y1": 0.6025
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6057,
+       "x1": 0.881,
+       "y1": 0.6186
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6218,
+       "x1": 0.881,
+       "y1": 0.6347
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6379,
+       "x1": 0.1704,
+       "y1": 0.6508
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "In algorithmic tasks, DeepSeek-V3 demonstrates superior performance, outperforming all baselines on benchmarks like HumanEval-Mul and LiveCodeBench.",
+     "target": "在算法任务中，DeepSeek-V3 展现出更优的性能，在 HumanEval-Mul 和 LiveCodeBench 等基准测试上优于所有基线。",
+     "from": 719,
+     "to": 867,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1789,
+       "y0": 0.6379,
+       "x1": 0.881,
+       "y1": 0.6508
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6539,
+       "x1": 0.7017,
+       "y1": 0.6669
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "This success can be attributed to its advanced knowledge distillation technique, which effectively enhances its code generation and problem-solving capabilities in algorithm-focused tasks.",
+     "target": "这一成功可归因于其先进的知识蒸馏技术，该技术有效增强了其在以算法为中心的任务中的代码生成和问题求解能力。",
+     "from": 868,
+     "to": 1056,
+     "line_from": 32,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.7107,
+       "y0": 0.6539,
+       "x1": 0.881,
+       "y1": 0.6669
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.67,
+       "x1": 0.881,
+       "y1": 0.683
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.6861,
+       "x1": 0.7006,
+       "y1": 0.6991
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 35,
+   "line_to": 40,
+   "char_start": 3082,
+   "char_end": 3625,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.7103,
+    "x1": 0.8817,
+    "y1": 0.8037
+   },
+   "size": 10.9,
+   "source": "On math benchmarks, DeepSeek-V3 demonstrates exceptional performance, significantly surpassing baselines and setting a new state-of-the-art for non-o1-like models. Specifically, on AIME, MATH-500, and CNMO 2024, DeepSeek-V3 outperforms the second-best model, Qwen2.5 72B, by approximately 10% in absolute scores, which is a substantial margin for such challenging benchmarks. This remarkable capability highlights the effectiveness of the distillation technique from DeepSeek-R1, which has been proven highly beneficial for non-o1-like models.",
+   "target": "在数学基准测试上，DeepSeek-V3 展现出卓越的性能，显著超越基线，并为非 o1 类模型树立了新的最先进水平。\n具体而言，在 AIME、MATH-500 和 CNMO 2024 上，DeepSeek-V3 的绝对分数比第二好的模型 Qwen2.5 72B 高出约 10%，对于如此具有挑战性的基准测试而言，这是相当大的差距。\n这一卓越能力凸显了来自 DeepSeek-R1 的蒸馏技术的有效性，该技术已被证明对非 o1 类模型非常有益。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "On math benchmarks, DeepSeek-V3 demonstrates exceptional performance, significantly surpassing baselines and setting a new state-of-the-art for non-o1-like models.",
+     "target": "在数学基准测试上，DeepSeek-V3 展现出卓越的性能，显著超越基线，并为非 o1 类模型树立了新的最先进水平。",
+     "from": 0,
+     "to": 163,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.7103,
+       "x1": 0.8817,
+       "y1": 0.7232
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7264,
+       "x1": 0.7461,
+       "y1": 0.7393
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Specifically, on AIME, MATH-500, and CNMO 2024, DeepSeek-V3 outperforms the second-best model, Qwen2.5 72B, by approximately 10% in absolute scores, which is a substantial margin for such challenging benchmarks.",
+     "target": "具体而言，在 AIME、MATH-500 和 CNMO 2024 上，DeepSeek-V3 的绝对分数比第二好的模型 Qwen2.5 72B 高出约 10%，对于如此具有挑战性的基准测试而言，这是相当大的差距。",
+     "from": 164,
+     "to": 375,
+     "line_from": 36,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.754,
+       "y0": 0.7264,
+       "x1": 0.881,
+       "y1": 0.7393
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.7425,
+       "x1": 0.881,
+       "y1": 0.7554
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7586,
+       "x1": 0.8809,
+       "y1": 0.7715
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7746,
+       "x1": 0.2054,
+       "y1": 0.7876
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "This remarkable capability highlights the effectiveness of the distillation technique from DeepSeek-R1, which has been proven highly beneficial for non-o1-like models.",
+     "target": "这一卓越能力凸显了来自 DeepSeek-R1 的蒸馏技术的有效性，该技术已被证明对非 o1 类模型非常有益。",
+     "from": 376,
+     "to": 543,
+     "line_from": 39,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.2133,
+       "y0": 0.7746,
+       "x1": 0.8809,
+       "y1": 0.7876
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.7907,
+       "x1": 0.7994,
+       "y1": 0.8037
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 41,
+   "line_to": 44,
+   "char_start": 3626,
+   "char_end": 3978,
+   "rect": {
+    "x0": 0.1184,
+    "y0": 0.8328,
+    "x1": 0.884,
+    "y1": 0.8943
+   },
+   "size": 10.9,
+   "source": "Chinese Benchmarks. Qwen and DeepSeek are two representative model series with robust support for both Chinese and English. On the factual benchmark Chinese SimpleQA, DeepSeek- V3 surpasses Qwen2.5-72B by 16.4 points, despite Qwen2.5 being trained on a larger corpus compromising 18T tokens, which are 20% more than the 14.8T tokens that DeepSeek-V3 is",
+   "target": "中文基准测试。\nQwen 和 DeepSeek 是两个具有代表性的模型系列，对中英文均有强大支持。\n在事实性基准测试 Chinese SimpleQA 上，DeepSeek-V3 比 Qwen2.5-72B 高出 16.4 分，尽管 Qwen2.5 是在包含 18T token 的更大语料上训练的，比 DeepSeek-V3 的 14.8T token 多 20%。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Chinese Benchmarks.",
+     "target": "中文基准测试。",
+     "from": 0,
+     "to": 19,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.8328,
+       "x1": 0.2893,
+       "y1": 0.846
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Qwen and DeepSeek are two representative model series with robust support for both Chinese and English.",
+     "target": "Qwen 和 DeepSeek 是两个具有代表性的模型系列，对中英文均有强大支持。",
+     "from": 20,
+     "to": 123,
+     "line_from": 41,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.2983,
+       "y0": 0.8328,
+       "x1": 0.8809,
+       "y1": 0.846
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8491,
+       "x1": 0.4335,
+       "y1": 0.8621
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "On the factual benchmark Chinese SimpleQA, DeepSeek- V3 surpasses Qwen2.5-72B by 16.4 points, despite Qwen2.5 being trained on a larger corpus compromising 18T tokens, which are 20% more than the 14.8T tokens that DeepSeek-V3 is",
+     "target": "在事实性基准测试 Chinese SimpleQA 上，DeepSeek-V3 比 Qwen2.5-72B 高出 16.4 分，尽管 Qwen2.5 是在包含 18T token 的更大语料上训练的，比 DeepSeek-V3 的 14.8T token 多 20%。",
+     "from": 124,
+     "to": 352,
+     "line_from": 42,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.442,
+       "y0": 0.8491,
+       "x1": 0.884,
+       "y1": 0.8621
+      },
+      {
+       "x0": 0.1184,
+       "y0": 0.8652,
+       "x1": 0.881,
+       "y1": 0.8782
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.8813,
+       "x1": 0.881,
+       "y1": 0.8943
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 5,
+  "translated": 5,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 27,
+  "sentences_translated": 27,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

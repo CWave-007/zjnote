@@ -1,0 +1,1545 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 25,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.983,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 0.983,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "affiliation",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 13,
+   "char_start": 0,
+   "char_end": 175,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8258,
+    "y1": 0.3221
+   },
+   "size": 10.0,
+   "source": "Wei-Lin Chiang, Zhuohan Li, Zi Lin, Ying Sheng, Zhanghao Wu, Hao Zhang, Lianmin Zheng, Siyuan Zhuang, Yonghao Zhuang, Joseph E. Gonzalez, Ion Stoica, and Eric P. Xing. Vicuna:\nAn open-source chatbot impressing GPT-4 with 90%* ChatGPT quality, March 2023. URL https://lmsys.org/blog/2023-03-30-vicuna/.\n4299–4307, 2017. URL https://proceedings.neurips.cc/paper/2017/hash/ d5e2c0adad503c91f91df240d0cd4e49-Abstract.html.",
+   "target": "Wei-Lin Chiang、Zhuohan Li、Zi Lin、Ying Sheng、Zhanghao Wu、Hao Zhang、Lianmin Zheng、Siyuan Zhuang、Yonghao Zhuang、Joseph E. Gonzalez、Ion Stoica 和 Eric P. Xing。\nVicuna：一个以 90%* 的 ChatGPT 质量令 GPT-4 印象深刻的开源聊天机器人，2023 年 3 月。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Wei-Lin Chiang, Zhuohan Li, Zi Lin, Ying Sheng, Zhanghao Wu, Hao Zhang, Lianmin Zheng, Siyuan Zhuang, Yonghao Zhuang, Joseph E. Gonzalez, Ion Stoica, and Eric P. Xing.",
+     "target": "Wei-Lin Chiang、Zhuohan Li、Zi Lin、Ying Sheng、Zhanghao Wu、Hao Zhang、Lianmin Zheng、Siyuan Zhuang、Yonghao Zhuang、Joseph E. Gonzalez、Ion Stoica 和 Eric P. Xing。",
+     "from": 0,
+     "to": 167,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.8256,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1199,
+       "x1": 0.7682,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Vicuna:\nAn open-source chatbot impressing GPT-4 with 90%* ChatGPT quality, March 2023.",
+     "target": "Vicuna：一个以 90%* 的 ChatGPT 质量令 GPT-4 印象深刻的开源聊天机器人，2023 年 3 月。",
+     "from": 168,
+     "to": 254,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.7754,
+       "y0": 0.1199,
+       "x1": 0.8258,
+       "y1": 0.1325
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 4,
+   "line_to": 5,
+   "char_start": 302,
+   "char_end": 474,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1732,
+    "x1": 0.8258,
+    "y1": 0.1996
+   },
+   "size": 10.0,
+   "source": "Aakanksha Chowdhery, Sharan Narang, Jacob Devlin, Maarten Bosma, Gaurav Mishra, Adam Roberts, Paul Barham, Hyung Won Chung, Charles Sutton, Sebastian Gehrmann, et al. PaLM:",
+   "target": "Aakanksha Chowdhery, Sharan Narang, Jacob Devlin, Maarten Bosma, Gaurav Mishra, Adam Roberts, Paul Barham, Hyung Won Chung, Charles Sutton, Sebastian Gehrmann, et al. PaLM：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Aakanksha Chowdhery, Sharan Narang, Jacob Devlin, Maarten Bosma, Gaurav Mishra, Adam Roberts, Paul Barham, Hyung Won Chung, Charles Sutton, Sebastian Gehrmann, et al. PaLM:",
+     "target": "Aakanksha Chowdhery, Sharan Narang, Jacob Devlin, Maarten Bosma, Gaurav Mishra, Adam Roberts, Paul Barham, Hyung Won Chung, Charles Sutton, Sebastian Gehrmann, et al. PaLM：",
+     "from": 0,
+     "to": 172,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1732,
+       "x1": 0.8235,
+       "y1": 0.1858
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.187,
+       "x1": 0.8258,
+       "y1": 0.1996
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 6,
+   "line_to": 6,
+   "char_start": 475,
+   "char_end": 555,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.2006,
+    "x1": 0.7391,
+    "y1": 0.2135
+   },
+   "size": 10.0,
+   "source": "Scaling language modeling with pathways. arXiv preprint arXiv:2204.02311 , 2022.",
+   "target": "用 pathways 扩展语言建模。\narXiv 预印本 arXiv:2204.02311，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Scaling language modeling with pathways.",
+     "target": "用 pathways 扩展语言建模。",
+     "from": 0,
+     "to": 40,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.2006,
+       "x1": 0.4659,
+       "y1": 0.2135
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2204.02311 , 2022.",
+     "target": "arXiv 预印本 arXiv:2204.02311，2022。",
+     "from": 41,
+     "to": 80,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.4727,
+       "y0": 0.2006,
+       "x1": 0.7391,
+       "y1": 0.2135
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 7,
+   "line_to": 11,
+   "char_start": 556,
+   "char_end": 995,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2265,
+    "x1": 0.8264,
+    "y1": 0.2944
+   },
+   "size": 10.0,
+   "source": "Paul F. Christiano, Jan Leike, Tom B. Brown, Miljan Martic, Shane Legg, and Dario Amodei. Deep reinforcement learning from human preferences. In Isabelle Guyon, Ulrike von Luxburg, Samy Bengio, Hanna M. Wallach, Rob Fergus, S. V. N. Vishwanathan, and Roman Garnett (eds.), Advances in Neural Information Processing Systems 30: Annual Conference on Neural Information Processing Systems 2017, December 4-9, 2017, Long Beach, CA, USA , pp.",
+   "target": "Paul F. Christiano, Jan Leike, Tom B. Brown, Miljan Martic, Shane Legg, and Dario Amodei.\n从人类偏好中进行深度强化学习。\nIn Isabelle Guyon, Ulrike von Luxburg, Samy Bengio, Hanna M. Wallach, Rob Fergus, S. V. N. Vishwanathan, and Roman Garnett (eds.)\n，Advances in Neural Information Processing Systems 30: Annual Conference on Neural Information Processing Systems 2017, December 4-9, 2017, Long Beach, CA, USA，第",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Paul F. Christiano, Jan Leike, Tom B. Brown, Miljan Martic, Shane Legg, and Dario Amodei.",
+     "target": "Paul F. Christiano, Jan Leike, Tom B. Brown, Miljan Martic, Shane Legg, and Dario Amodei.",
+     "from": 0,
+     "to": 89,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2265,
+       "x1": 0.8264,
+       "y1": 0.2391
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Deep reinforcement learning from human preferences.",
+     "target": "从人类偏好中进行深度强化学习。",
+     "from": 90,
+     "to": 141,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.2403,
+       "x1": 0.5513,
+       "y1": 0.2529
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Isabelle Guyon, Ulrike von Luxburg, Samy Bengio, Hanna M. Wallach, Rob Fergus, S. V. N. Vishwanathan, and Roman Garnett (eds.)",
+     "target": "In Isabelle Guyon, Ulrike von Luxburg, Samy Bengio, Hanna M. Wallach, Rob Fergus, S. V. N. Vishwanathan, and Roman Garnett (eds.)",
+     "from": 142,
+     "to": 271,
+     "line_from": 8,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.5584,
+       "y0": 0.2403,
+       "x1": 0.8256,
+       "y1": 0.2529
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2542,
+       "x1": 0.8235,
+       "y1": 0.2668
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.2677,
+       "x1": 0.2359,
+       "y1": 0.2806
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", Advances in Neural Information Processing Systems 30: Annual Conference on Neural Information Processing Systems 2017, December 4-9, 2017, Long Beach, CA, USA , pp.",
+     "target": "，Advances in Neural Information Processing Systems 30: Annual Conference on Neural Information Processing Systems 2017, December 4-9, 2017, Long Beach, CA, USA，第",
+     "from": 271,
+     "to": 437,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.2359,
+       "y0": 0.2677,
+       "x1": 0.8262,
+       "y1": 0.2806
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2816,
+       "x1": 0.8264,
+       "y1": 0.2944
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 14,
+   "line_to": 15,
+   "char_start": 1113,
+   "char_end": 1302,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3352,
+    "x1": 0.8264,
+    "y1": 0.3616
+   },
+   "size": 10.0,
+   "source": "Hyung Won Chung, Le Hou, Shayne Longpre, Barret Zoph, Yi Tay, William Fedus, Eric Li, Xuezhi Wang, Mostafa Dehghani, Siddhartha Brahma, et al. Scaling instruction-finetuned language models.",
+   "target": "Hyung Won Chung, Le Hou, Shayne Longpre, Barret Zoph, Yi Tay, William Fedus, Eric Li, Xuezhi Wang, Mostafa Dehghani, Siddhartha Brahma, et al. 扩展指令微调语言模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Hyung Won Chung, Le Hou, Shayne Longpre, Barret Zoph, Yi Tay, William Fedus, Eric Li, Xuezhi Wang, Mostafa Dehghani, Siddhartha Brahma, et al. Scaling instruction-finetuned language models.",
+     "target": "Hyung Won Chung, Le Hou, Shayne Longpre, Barret Zoph, Yi Tay, William Fedus, Eric Li, Xuezhi Wang, Mostafa Dehghani, Siddhartha Brahma, et al. 扩展指令微调语言模型。",
+     "from": 0,
+     "to": 189,
+     "line_from": 14,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3352,
+       "x1": 0.8235,
+       "y1": 0.3477
+      },
+      {
+       "x0": 0.192,
+       "y0": 0.349,
+       "x1": 0.8264,
+       "y1": 0.3616
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 16,
+   "line_to": 16,
+   "char_start": 1303,
+   "char_end": 1342,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.3625,
+    "x1": 0.4535,
+    "y1": 0.3754
+   },
+   "size": 10.0,
+   "source": "arXiv preprint arXiv:2210.11416 , 2022.",
+   "target": "arXiv 预印本 arXiv:2210.11416，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "arXiv preprint arXiv:2210.11416 , 2022.",
+     "target": "arXiv 预印本 arXiv:2210.11416，2022。",
+     "from": 0,
+     "to": 39,
+     "line_from": 16,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.3625,
+       "x1": 0.4535,
+       "y1": 0.3754
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "reference",
+   "col": -1,
+   "order": 6,
+   "line_from": 17,
+   "line_to": 21,
+   "char_start": 1343,
+   "char_end": 1817,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3884,
+    "x1": 0.8264,
+    "y1": 0.4564
+   },
+   "size": 10.0,
+   "source": "Christopher Clark, Kenton Lee, Ming-Wei Chang, Tom Kwiatkowski, Michael Collins, and Kristina Toutanova. Boolq: Exploring the surprising difficulty of natural yes/no questions. In Jill Burstein, Christy Doran, and Thamar Solorio (eds.), Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA, June 2-7, 2019, Volume 1 (Long and Short Papers), pp.",
+   "target": "Christopher Clark, Kenton Lee, Ming-Wei Chang, Tom Kwiatkowski, Michael Collins, and Kristina Toutanova.\nBoolq：探索自然是非问句令人惊讶的难度。\nIn Jill Burstein, Christy Doran, and Thamar Solorio (eds.)\n，Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA, June 2-7, 2019, Volume 1 (Long and Short Papers)，第",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Christopher Clark, Kenton Lee, Ming-Wei Chang, Tom Kwiatkowski, Michael Collins, and Kristina Toutanova.",
+     "target": "Christopher Clark, Kenton Lee, Ming-Wei Chang, Tom Kwiatkowski, Michael Collins, and Kristina Toutanova.",
+     "from": 0,
+     "to": 104,
+     "line_from": 17,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3884,
+       "x1": 0.8235,
+       "y1": 0.401
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.4023,
+       "x1": 0.2555,
+       "y1": 0.4149
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Boolq: Exploring the surprising difficulty of natural yes/no questions.",
+     "target": "Boolq：探索自然是非问句令人惊讶的难度。",
+     "from": 105,
+     "to": 176,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.2619,
+       "y0": 0.4023,
+       "x1": 0.7116,
+       "y1": 0.4149
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Jill Burstein, Christy Doran, and Thamar Solorio (eds.)",
+     "target": "In Jill Burstein, Christy Doran, and Thamar Solorio (eds.)",
+     "from": 177,
+     "to": 235,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.7179,
+       "y0": 0.4023,
+       "x1": 0.8256,
+       "y1": 0.4149
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4158,
+       "x1": 0.4594,
+       "y1": 0.4287
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA, June 2-7, 2019, Volume 1 (Long and Short Papers), pp.",
+     "target": "，Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019, Minneapolis, MN, USA, June 2-7, 2019, Volume 1 (Long and Short Papers)，第",
+     "from": 235,
+     "to": 472,
+     "line_from": 19,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.4594,
+       "y0": 0.4158,
+       "x1": 0.8262,
+       "y1": 0.4287
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4297,
+       "x1": 0.8264,
+       "y1": 0.4422
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.4435,
+       "x1": 0.8264,
+       "y1": 0.4564
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "contact",
+   "col": -1,
+   "order": 7,
+   "line_from": 22,
+   "line_to": 23,
+   "char_start": 1818,
+   "char_end": 1946,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.4576,
+    "x1": 0.8243,
+    "y1": 0.4841
+   },
+   "size": 10.0,
+   "source": "2924–2936. Association for Computational Linguistics, 2019. doi: 10.18653/v1/n19-1300. URL https://doi.org/10.18653/v1/n19-1300.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2924–2936.",
+     "target": "2924–2936.",
+     "from": 0,
+     "to": 10,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.4576,
+       "x1": 0.2629,
+       "y1": 0.4702
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Association for Computational Linguistics, 2019.",
+     "target": "Association for Computational Linguistics, 2019.",
+     "from": 11,
+     "to": 59,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.2699,
+       "y0": 0.4576,
+       "x1": 0.6067,
+       "y1": 0.4702
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "doi: 10.18653/v1/n19-1300.",
+     "target": "doi: 10.18653/v1/n19-1300.",
+     "from": 60,
+     "to": 86,
+     "line_from": 22,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.6138,
+       "y0": 0.4576,
+       "x1": 0.7962,
+       "y1": 0.4702
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "URL https://doi.org/10.18653/v1/n19-1300.",
+     "target": "URL https://doi.org/10.18653/v1/n19-1300.",
+     "from": 87,
+     "to": 128,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.8032,
+       "y0": 0.4576,
+       "x1": 0.8243,
+       "y1": 0.4702
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4706,
+       "x1": 0.5493,
+       "y1": 0.4841
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 24,
+   "line_to": 25,
+   "char_start": 1947,
+   "char_end": 2137,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4971,
+    "x1": 0.8264,
+    "y1": 0.5235
+   },
+   "size": 10.0,
+   "source": "Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot, Ashish Sabharwal, Carissa Schoenick, and Oyvind Tafjord. Think you have solved question answering? try arc, the AI2 reasoning challenge.",
+   "target": "Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot, Ashish Sabharwal, Carissa Schoenick, and Oyvind Tafjord.\n以为你解决了问答问题吗？\n试试 arc，AI2 推理挑战。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot, Ashish Sabharwal, Carissa Schoenick, and Oyvind Tafjord.",
+     "target": "Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot, Ashish Sabharwal, Carissa Schoenick, and Oyvind Tafjord.",
+     "from": 0,
+     "to": 110,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4971,
+       "x1": 0.8235,
+       "y1": 0.5097
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5109,
+       "x1": 0.2928,
+       "y1": 0.5235
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Think you have solved question answering?",
+     "target": "以为你解决了问答问题吗？",
+     "from": 111,
+     "to": 152,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.2994,
+       "y0": 0.5109,
+       "x1": 0.5729,
+       "y1": 0.5235
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "try arc, the AI2 reasoning challenge.",
+     "target": "试试 arc，AI2 推理挑战。",
+     "from": 153,
+     "to": 190,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.5796,
+       "y0": 0.5109,
+       "x1": 0.8264,
+       "y1": 0.5235
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "contact",
+   "col": -1,
+   "order": 9,
+   "line_from": 26,
+   "line_to": 26,
+   "char_start": 2138,
+   "char_end": 2202,
+   "rect": {
+    "x0": 0.1922,
+    "y0": 0.5239,
+    "x1": 0.7369,
+    "y1": 0.5373
+   },
+   "size": 10.0,
+   "source": "CoRR, abs/1803.05457, 2018. URL http://arxiv.org/abs/1803.05457.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "CoRR, abs/1803.05457, 2018.",
+     "target": "CoRR, abs/1803.05457, 2018.",
+     "from": 0,
+     "to": 27,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.1922,
+       "y0": 0.5239,
+       "x1": 0.422,
+       "y1": 0.5373
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "URL http://arxiv.org/abs/1803.05457.",
+     "target": "URL http://arxiv.org/abs/1803.05457.",
+     "from": 28,
+     "to": 64,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.4305,
+       "y0": 0.5239,
+       "x1": 0.7369,
+       "y1": 0.5373
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b10",
+   "role": "reference",
+   "col": -1,
+   "order": 10,
+   "line_from": 27,
+   "line_to": 29,
+   "char_start": 2203,
+   "char_end": 2448,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5504,
+    "x1": 0.8256,
+    "y1": 0.5906
+   },
+   "size": 10.0,
+   "source": "Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian, Mark Chen, Heewoo Jun, Lukasz Kaiser, Matthias Plappert, Jerry Tworek, Jacob Hilton, Reiichiro Nakano, et al. Training verifiers to solve math word problems. arXiv preprint arXiv:2110.14168 , 2021.",
+   "target": "Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian, Mark Chen, Heewoo Jun, Lukasz Kaiser, Matthias Plappert, Jerry Tworek, Jacob Hilton, Reiichiro Nakano, et al. 训练验证器以求解数学应用题。\narXiv 预印本 arXiv:2110.14168，2021。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian, Mark Chen, Heewoo Jun, Lukasz Kaiser, Matthias Plappert, Jerry Tworek, Jacob Hilton, Reiichiro Nakano, et al. Training verifiers to solve math word problems.",
+     "target": "Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian, Mark Chen, Heewoo Jun, Lukasz Kaiser, Matthias Plappert, Jerry Tworek, Jacob Hilton, Reiichiro Nakano, et al. 训练验证器以求解数学应用题。",
+     "from": 0,
+     "to": 205,
+     "line_from": 27,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5504,
+       "x1": 0.8256,
+       "y1": 0.563
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5642,
+       "x1": 0.8235,
+       "y1": 0.5768
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5778,
+       "x1": 0.3232,
+       "y1": 0.5906
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2110.14168 , 2021.",
+     "target": "arXiv 预印本 arXiv:2110.14168，2021。",
+     "from": 206,
+     "to": 245,
+     "line_from": 29,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.3301,
+       "y0": 0.5778,
+       "x1": 0.598,
+       "y1": 0.5906
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "reference",
+   "col": -1,
+   "order": 11,
+   "line_from": 30,
+   "line_to": 32,
+   "char_start": 2449,
+   "char_end": 2723,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6037,
+    "x1": 0.8262,
+    "y1": 0.6439
+   },
+   "size": 10.0,
+   "source": "Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume Wenzek, Francisco Guzm an, ´ Edouard Grave, Myle Ott, Luke Zettlemoyer, and Veselin Stoyanov. Unsupervised cross-lingual representation learning at scale. arXiv preprint arXiv:1911.02116, 2019.",
+   "target": "Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume Wenzek, Francisco Guzmán, Édouard Grave, Myle Ott, Luke Zettlemoyer, and Veselin Stoyanov。\n大规模无监督跨语言表示学习。\narXiv 预印本 arXiv:1911.02116，2019。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume Wenzek, Francisco Guzm an, ´ Edouard Grave, Myle Ott, Luke Zettlemoyer, and Veselin Stoyanov.",
+     "target": "Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume Wenzek, Francisco Guzmán, Édouard Grave, Myle Ott, Luke Zettlemoyer, and Veselin Stoyanov。",
+     "from": 0,
+     "to": 172,
+     "line_from": 30,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6037,
+       "x1": 0.8262,
+       "y1": 0.6163
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6175,
+       "x1": 0.7363,
+       "y1": 0.6301
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Unsupervised cross-lingual representation learning at scale.",
+     "target": "大规模无监督跨语言表示学习。",
+     "from": 173,
+     "to": 233,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.743,
+       "y0": 0.6175,
+       "x1": 0.8235,
+       "y1": 0.6301
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6311,
+       "x1": 0.4993,
+       "y1": 0.6439
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:1911.02116, 2019.",
+     "target": "arXiv 预印本 arXiv:1911.02116，2019。",
+     "from": 234,
+     "to": 272,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.5058,
+       "y0": 0.6311,
+       "x1": 0.7537,
+       "y1": 0.6439
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "contact",
+   "col": -1,
+   "order": 12,
+   "line_from": 33,
+   "line_to": 36,
+   "char_start": 2724,
+   "char_end": 3046,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.657,
+    "x1": 0.8255,
+    "y1": 0.7111
+   },
+   "size": 10.0,
+   "source": "Mike Conover, Matt Hayes, Ankit Mathur, Jianwei Xie, Jun Wan, Sam Shah, Ali Ghodsi, Patrick Wendell, Matei Zaharia, and Reynold Xin. Free Dolly: Introducing the world’s first truly open instruction-tuned LLM, 2023. URL https://www.databricks.com/blog/2023/04/ 12/dolly-first-open-commercially-viable-instruction-tuned-llm.",
+   "target": "Mike Conover, Matt Hayes, Ankit Mathur, Jianwei Xie, Jun Wan, Sam Shah, Ali Ghodsi, Patrick Wendell, Matei Zaharia, and Reynold Xin。\nFree Dolly：推出全球首个真正开放的指令微调大语言模型（LLM），2023。\nURL https://www.databricks.com/blog/2023/04/ 12/dolly-first-open-commercially-viable-instruction-tuned-llm。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Mike Conover, Matt Hayes, Ankit Mathur, Jianwei Xie, Jun Wan, Sam Shah, Ali Ghodsi, Patrick Wendell, Matei Zaharia, and Reynold Xin.",
+     "target": "Mike Conover, Matt Hayes, Ankit Mathur, Jianwei Xie, Jun Wan, Sam Shah, Ali Ghodsi, Patrick Wendell, Matei Zaharia, and Reynold Xin。",
+     "from": 0,
+     "to": 132,
+     "line_from": 33,
+     "line_to": 34,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.657,
+       "x1": 0.8239,
+       "y1": 0.6696
+      },
+      {
+       "x0": 0.192,
+       "y0": 0.6708,
+       "x1": 0.4636,
+       "y1": 0.6834
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Free Dolly: Introducing the world’s first truly open instruction-tuned LLM, 2023.",
+     "target": "Free Dolly：推出全球首个真正开放的指令微调大语言模型（LLM），2023。",
+     "from": 133,
+     "to": 214,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.4704,
+       "y0": 0.6708,
+       "x1": 0.8235,
+       "y1": 0.6834
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6838,
+       "x1": 0.4354,
+       "y1": 0.6972
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://www.databricks.com/blog/2023/04/ 12/dolly-first-open-commercially-viable-instruction-tuned-llm.",
+     "target": "URL https://www.databricks.com/blog/2023/04/ 12/dolly-first-open-commercially-viable-instruction-tuned-llm。",
+     "from": 215,
+     "to": 322,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.4441,
+       "y0": 0.6838,
+       "x1": 0.8255,
+       "y1": 0.6972
+      },
+      {
+       "x0": 0.1923,
+       "y0": 0.6976,
+       "x1": 0.7978,
+       "y1": 0.7111
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "reference",
+   "col": -1,
+   "order": 13,
+   "line_from": 37,
+   "line_to": 39,
+   "char_start": 3047,
+   "char_end": 3302,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7241,
+    "x1": 0.8256,
+    "y1": 0.7644
+   },
+   "size": 10.0,
+   "source": "Wenliang Dai, Junnan Li, Dongxu Li, Anthony Meng, Huat Tiong, Junqi Zhao, Weisheng Wang, Boyang Li, Pascale Fung, and Steven Hoi. InstructBLIP: Towards general-purpose vision-language models with instruction tuning. arXiv preprint arXiv:2305.06500 , 2023.",
+   "target": "Wenliang Dai, Junnan Li, Dongxu Li, Anthony Meng, Huat Tiong, Junqi Zhao, Weisheng Wang, Boyang Li, Pascale Fung, and Steven Hoi。\nInstructBLIP：面向通用视觉语言模型的指令微调。\narXiv 预印本 arXiv:2305.06500，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Wenliang Dai, Junnan Li, Dongxu Li, Anthony Meng, Huat Tiong, Junqi Zhao, Weisheng Wang, Boyang Li, Pascale Fung, and Steven Hoi.",
+     "target": "Wenliang Dai, Junnan Li, Dongxu Li, Anthony Meng, Huat Tiong, Junqi Zhao, Weisheng Wang, Boyang Li, Pascale Fung, and Steven Hoi。",
+     "from": 0,
+     "to": 129,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7241,
+       "x1": 0.8256,
+       "y1": 0.7367
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.738,
+       "x1": 0.4611,
+       "y1": 0.7505
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "InstructBLIP: Towards general-purpose vision-language models with instruction tuning.",
+     "target": "InstructBLIP：面向通用视觉语言模型的指令微调。",
+     "from": 130,
+     "to": 215,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.4678,
+       "y0": 0.738,
+       "x1": 0.8235,
+       "y1": 0.7505
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7515,
+       "x1": 0.398,
+       "y1": 0.7644
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2305.06500 , 2023.",
+     "target": "arXiv 预印本 arXiv:2305.06500，2023。",
+     "from": 216,
+     "to": 255,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.4046,
+       "y0": 0.7515,
+       "x1": 0.6629,
+       "y1": 0.7644
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 40,
+   "line_to": 44,
+   "char_start": 3303,
+   "char_end": 3373,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7774,
+    "x1": 0.7384,
+    "y1": 0.79
+   },
+   "size": 10.0,
+   "source": "Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, and Christopher Re´.",
+   "target": "Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, and Christopher Ré。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, and Christopher Re´.",
+     "target": "Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, and Christopher Ré。",
+     "from": 0,
+     "to": 70,
+     "line_from": 40,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7774,
+       "x1": 0.2395,
+       "y1": 0.79
+      },
+      {
+       "x0": 0.2529,
+       "y0": 0.7774,
+       "x1": 0.3559,
+       "y1": 0.79
+      },
+      {
+       "x0": 0.3693,
+       "y0": 0.7774,
+       "x1": 0.4807,
+       "y1": 0.79
+      },
+      {
+       "x0": 0.4941,
+       "y0": 0.7774,
+       "x1": 0.5771,
+       "y1": 0.79
+      },
+      {
+       "x0": 0.5904,
+       "y0": 0.7774,
+       "x1": 0.7384,
+       "y1": 0.79
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 15,
+   "line_from": 45,
+   "line_to": 46,
+   "char_start": 3374,
+   "char_end": 3391,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.7774,
+    "x1": 0.8262,
+    "y1": 0.8038
+   },
+   "size": 10.0,
+   "source": "FlashAttention:",
+   "target": "FlashAttention：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "FlashAttention:",
+     "target": "FlashAttention：",
+     "from": 0,
+     "to": 15,
+     "line_from": 45,
+     "line_to": 46,
+     "rects": [
+      {
+       "x0": 0.7681,
+       "y0": 0.7774,
+       "x1": 0.8262,
+       "y1": 0.79
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7913,
+       "x1": 0.2435,
+       "y1": 0.8038
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "body",
+   "col": -1,
+   "order": 16,
+   "line_from": 47,
+   "line_to": 47,
+   "char_start": 3392,
+   "char_end": 3452,
+   "rect": {
+    "x0": 0.263,
+    "y0": 0.7913,
+    "x1": 0.71,
+    "y1": 0.8038
+   },
+   "size": 10.0,
+   "source": "Fast and memory-efficient exact attention with io-awareness.",
+   "target": "具备 IO 感知的快速且内存高效的精确注意力机制。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Fast and memory-efficient exact attention with io-awareness.",
+     "target": "具备 IO 感知的快速且内存高效的精确注意力机制。",
+     "from": 0,
+     "to": 60,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.263,
+       "y0": 0.7913,
+       "x1": 0.71,
+       "y1": 0.8038
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b17",
+   "role": "body",
+   "col": -1,
+   "order": 17,
+   "line_from": 48,
+   "line_to": 48,
+   "char_start": 3453,
+   "char_end": 3465,
+   "rect": {
+    "x0": 0.7391,
+    "y0": 0.791,
+    "x1": 0.8256,
+    "y1": 0.8038
+   },
+   "size": 10.0,
+   "source": "In NeurIPS ,",
+   "target": "载于 NeurIPS，",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "In NeurIPS ,",
+     "target": "载于 NeurIPS，",
+     "from": 0,
+     "to": 12,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.7391,
+       "y0": 0.791,
+       "x1": 0.8256,
+       "y1": 0.8038
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b18",
+   "line_from": 49,
+   "line_to": 49,
+   "char_start": 3466,
+   "char_end": 3471,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.8051,
+    "x1": 0.2301,
+    "y1": 0.8177
+   },
+   "role": "junk",
+   "source": "2022.",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b19",
+   "role": "contact",
+   "col": -1,
+   "order": 19,
+   "line_from": 50,
+   "line_to": 52,
+   "char_start": 3472,
+   "char_end": 3585,
+   "rect": {
+    "x0": 0.1928,
+    "y0": 0.8042,
+    "x1": 0.8255,
+    "y1": 0.8315
+   },
+   "size": 10.0,
+   "source": "URL http://papers.nips.cc/paper_files/paper/2022/hash/ 67d57c32e20fd0a7a302cb81d36e40d5-Abstract-Conference.html.",
+   "target": "URL http://papers.nips.cc/paper_files/paper/2022/hash/ 67d57c32e20fd0a7a302cb81d36e40d5-Abstract-Conference.html。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL http://papers.nips.cc/paper_files/paper/2022/hash/ 67d57c32e20fd0a7a302cb81d36e40d5-Abstract-Conference.html.",
+     "target": "URL http://papers.nips.cc/paper_files/paper/2022/hash/ 67d57c32e20fd0a7a302cb81d36e40d5-Abstract-Conference.html。",
+     "from": 0,
+     "to": 113,
+     "line_from": 50,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.2846,
+       "y0": 0.8051,
+       "x1": 0.3178,
+       "y1": 0.8177
+      },
+      {
+       "x0": 0.3371,
+       "y0": 0.8042,
+       "x1": 0.8255,
+       "y1": 0.8168
+      },
+      {
+       "x0": 0.1928,
+       "y0": 0.8181,
+       "x1": 0.7552,
+       "y1": 0.8315
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b20",
+   "role": "reference",
+   "col": -1,
+   "order": 20,
+   "line_from": 53,
+   "line_to": 55,
+   "char_start": 3586,
+   "char_end": 3774,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8445,
+    "x1": 0.8256,
+    "y1": 0.8848
+   },
+   "size": 10.0,
+   "source": "Yann N Dauphin, Angela Fan, Michael Auli, and David Grangier. Language modeling with gated convolutional networks. In International conference on machine learning, pp. 933–941. PMLR, 2017.",
+   "target": "Yann N Dauphin, Angela Fan, Michael Auli, and David Grangier。\n基于门控卷积网络的语言建模。\n载于国际机器学习大会，第 933–941 页。\nPMLR，2017。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yann N Dauphin, Angela Fan, Michael Auli, and David Grangier.",
+     "target": "Yann N Dauphin, Angela Fan, Michael Auli, and David Grangier。",
+     "from": 0,
+     "to": 61,
+     "line_from": 53,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8445,
+       "x1": 0.615,
+       "y1": 0.8571
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Language modeling with gated convolutional networks.",
+     "target": "基于门控卷积网络的语言建模。",
+     "from": 62,
+     "to": 114,
+     "line_from": 53,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.6222,
+       "y0": 0.8445,
+       "x1": 0.8235,
+       "y1": 0.8571
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8581,
+       "x1": 0.3527,
+       "y1": 0.871
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In International conference on machine learning, pp. 933–941.",
+     "target": "载于国际机器学习大会，第 933–941 页。",
+     "from": 115,
+     "to": 176,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.3596,
+       "y0": 0.8581,
+       "x1": 0.7839,
+       "y1": 0.871
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "PMLR, 2017.",
+     "target": "PMLR，2017。",
+     "from": 177,
+     "to": 188,
+     "line_from": 54,
+     "line_to": 55,
+     "rects": [
+      {
+       "x0": 0.7908,
+       "y0": 0.8581,
+       "x1": 0.8256,
+       "y1": 0.871
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8722,
+       "x1": 0.2294,
+       "y1": 0.8848
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b21",
+   "role": "reference",
+   "col": -1,
+   "order": 21,
+   "line_from": 56,
+   "line_to": 57,
+   "char_start": 3775,
+   "char_end": 3944,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8978,
+    "x1": 0.8239,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "Tim Dettmers, Mike Lewis, Younes Belkada, and Luke Zettlemoyer. LLM.int8(): 8-bit matrix multiplication for transformers at scale. arXiv preprint arXiv:2208.07339, 2022.",
+   "target": "Tim Dettmers、Mike Lewis、Younes Belkada 和 Luke Zettlemoyer。\nLLM.int8()：面向大规模Transformer的8位矩阵乘法。\narXiv预印本 arXiv:2208.07339，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Tim Dettmers, Mike Lewis, Younes Belkada, and Luke Zettlemoyer.",
+     "target": "Tim Dettmers、Mike Lewis、Younes Belkada 和 Luke Zettlemoyer。",
+     "from": 0,
+     "to": 63,
+     "line_from": 56,
+     "line_to": 56,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8978,
+       "x1": 0.64,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "LLM.int8(): 8-bit matrix multiplication for transformers at scale.",
+     "target": "LLM.int8()：面向大规模Transformer的8位矩阵乘法。",
+     "from": 64,
+     "to": 130,
+     "line_from": 56,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.6473,
+       "y0": 0.8978,
+       "x1": 0.8239,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.9114,
+       "x1": 0.4612,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2208.07339, 2022.",
+     "target": "arXiv预印本 arXiv:2208.07339，2022。",
+     "from": 131,
+     "to": 169,
+     "line_from": 57,
+     "line_to": 57,
+     "rects": [
+      {
+       "x0": 0.4677,
+       "y0": 0.9114,
+       "x1": 0.7166,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 22,
+  "translated": 19,
+  "cached": 3,
+  "failed": 0,
+  "override": 0,
+  "skipped": 3,
+  "skipped_zh": 0,
+  "sentences": 47,
+  "sentences_translated": 47,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

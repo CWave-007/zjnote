@@ -1,0 +1,204 @@
+{
+ "count": 25,
+ "digest": "4d7c3f8f7e5e0dedc4c4399d16ca322b",
+ "items": {
+  "classic_key:arxiv_id": "2507.12345",
+  "classic_key:doi": "doi:10.1145/1234567.7654321",
+  "classic_key:title": "t:0ea83918854b",
+  "min_cites:0": 50,
+  "min_cites:10": 50,
+  "min_cites:12": 50,
+  "min_cites:16": 50,
+  "min_cites:24": 50,
+  "min_cites:4": 50,
+  "min_cites:8": 50,
+  "profile": {
+   "disciplines": [
+    "computer_science",
+    "electronics",
+    "info_comm",
+    "interdisciplinary"
+   ],
+   "domains": [
+    "computer_science",
+    "electronics",
+    "info_comm",
+    "interdisciplinary"
+   ],
+   "entries": [
+    {
+     "confidence": 1.0,
+     "entry_id": "9a9b665403f665b8",
+     "key": "interest",
+     "kind": "stated",
+     "value": {
+      "disciplines": [
+       "electronics",
+       "computer_science",
+       "info_comm",
+       "interdisciplinary"
+      ],
+      "keywords": [
+       "AIDC；模型训练推理的软硬件协同优化；MoE模型建模"
+      ]
+     }
+    }
+   ],
+   "keywords": [
+    "AIDC",
+    "模型训练推理的软硬件协同优化",
+    "MoE模型建模"
+   ]
+  },
+  "quota:0": "ERR:AttributeError",
+  "quota:10": "ERR:AttributeError",
+  "quota:12": "ERR:AttributeError",
+  "quota:16": "ERR:AttributeError",
+  "quota:24": "ERR:AttributeError",
+  "quota:4": "ERR:AttributeError",
+  "quota:8": "ERR:AttributeError",
+  "score:2501.00001": 0.7107,
+  "score:2501.00002": 0.7107,
+  "score:2501.00004": 0.7107,
+  "topic_terms:ml.serving": {
+   "aliases": [
+    "LLM serving",
+    "inference serving"
+   ],
+   "cats": [
+    "cs.DC",
+    "cs.LG"
+   ],
+   "field_name": "机器学习",
+   "keywords": [
+    "serving",
+    "inference",
+    "llm serving",
+    "llm inference",
+    "request scheduling",
+    "batching",
+    "continuous batching",
+    "kv cache",
+    "prefix caching",
+    "paged attention",
+    "autoscaling",
+    "slo",
+    "tail latency",
+    "serving system",
+    "model serving",
+    "inference engine",
+    "speculative decoding",
+    "disaggregated serving",
+    "推理服务",
+    "请求调度"
+   ],
+   "name": "LLM 推理服务与调度"
+  },
+  "topic_terms:ml.training": {
+   "aliases": [
+    "distributed training",
+    "training system"
+   ],
+   "cats": [
+    "cs.DC",
+    "cs.LG"
+   ],
+   "field_name": "机器学习",
+   "keywords": [
+    "training",
+    "distributed training",
+    "pretraining",
+    "pre-training",
+    "parallelism",
+    "data parallel",
+    "tensor parallel",
+    "pipeline parallel",
+    "sequence parallel",
+    "expert parallel",
+    "megatron",
+    "zero",
+    "deepspeed",
+    "gradient",
+    "optimizer",
+    "checkpointing",
+    "large-scale training",
+    "gpu cluster",
+    "分布式训练",
+    "预训练",
+    "并行策略"
+   ],
+   "name": "大模型训练系统"
+  },
+  "topic_terms:net.collective": {
+   "aliases": [
+    "collective communication",
+    "NCCL",
+    "in-network computing"
+   ],
+   "cats": [
+    "cs.DC",
+    "cs.NI"
+   ],
+   "field_name": "计算机网络",
+   "keywords": [
+    "collective",
+    "collectives",
+    "allreduce",
+    "all-reduce",
+    "all-to-all",
+    "alltoall",
+    "reduce-scatter",
+    "nccl",
+    "mpi",
+    "multicast",
+    "in-network computing",
+    "switch aggregation",
+    "communication library",
+    "signaling",
+    "reordering",
+    "集合通信",
+    "网络内计算"
+   ],
+   "name": "集合通信与网络内计算"
+  },
+  "topic_terms:optics.cpo": {
+   "aliases": [
+    "optical interconnect",
+    "CPO",
+    "co-packaged optics",
+    "NPO",
+    "LPO"
+   ],
+   "cats": [
+    "physics.optics",
+    "eess.SP",
+    "cs.ET"
+   ],
+   "field_name": "光电子学",
+   "keywords": [
+    "optical interconnect",
+    "optical interconnects",
+    "co-packaged optics",
+    "co-packaged",
+    "cpo",
+    "npo",
+    "lpo",
+    "optical engine",
+    "optical i/o",
+    "mid-board",
+    "pluggable",
+    "optical link",
+    "optical links",
+    "parallel optics",
+    "800g",
+    "1.6t",
+    "bandwidth density",
+    "光互连",
+    "共封装光学"
+   ],
+   "name": "光互连与共封装光学"
+  }
+ },
+ "kind": "S6",
+ "sec": 0.2
+}

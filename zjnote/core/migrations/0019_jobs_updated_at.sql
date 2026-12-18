@@ -1,0 +1,33 @@
+-- 0019_jobs_updated_at.sql（第四十九轮 v1.48.0 / R50-B1-10）
+--
+-- 为什么加这一列（依据 `docs/mechanisms/MC-11.md` MC11-H6 + B1-04 收口残余①）：
+--   `mark_interrupted` 要在进程启动时把"上次没跑完"的任务标成 interrupted，判据是
+--   "这个任务已经很久没有任何状态更新"。但 `jobs` 表**没有 updated_at**，旧实现只能
+--   拿 `COALESCE(started_at, created_at)` 近似 —— 一个已经跑了 200 s 的综述编译任务，
+--   started_at 一直很旧，看起来就像"卡死的遗留任务"，于是被另一实例启动时误标
+--   interrupted（真实风险，不是理论问题）。
+--
+--   B1-04 曾用 `PRAGMA data_version` 的 0.35 s 写探测缓解：窗口内"别的连接在写"就
+--   先不动。但这只是**猜测**：探测窗口恰好没有写时会误标；而本进程自己的落库线程
+--   写入又会让探测误判"别的实例在写"→ 该清理的遗留行清不掉。
+--
+--   `updated_at` 把猜测变成**精确判据**：`_persist` 每次写任务状态都盖时间戳
+--   （`api/jobs.py:_write_row`），运行中的任务另有 60 s 心跳
+--   （`_heartbeat_tick`），于是 `updated_at < now - stale_s` 就是"真的没跑完"。
+--
+-- 设计约束（方案"正优化"四条件 + task-45 红线）：
+--   1) **只加列**：可空、默认 NULL；不改既有列、不写任何数据、不动索引/触发器。
+--   2) **不回填存量**：历史行保持 NULL 是**刻意的** —— 判据用
+--      `COALESCE(updated_at, started_at, created_at)`，老行退化到旧近似（迁移前的
+--      行为逐字不变），新行才有精确时间戳。回填反而会伪造"最近更新过"。
+--   3) 幂等：`store.migrate()` 按 `schema_migrations.version` 去重，重复跑零副作用
+--      （SQLite 没有 `ADD COLUMN IF NOT EXISTS`，与 0003/0004/0018 同一口径）。
+--      另外 `api/jobs.py:_jobs_columns()` 在运行期探测列是否存在：未迁移的老库
+--      （只读副本/测试临时库）自动退回旧判据，不会 `no such column: updated_at`。
+--   4) 只读安全：`create_app(readonly=True)` 跳过 `store.migrate`，只读路径不执行本文件。
+--
+-- 回滚（只加列 ⇒ 无需数据回滚；如需撤销 schema）：
+--   ALTER TABLE jobs DROP COLUMN updated_at;      -- SQLite ≥ 3.35
+--   回滚不丢任何既有字段：本迁移没有读写旧列，也没有改写任何行。
+
+ALTER TABLE jobs ADD COLUMN updated_at TEXT;

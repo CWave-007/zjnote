@@ -1,0 +1,442 @@
+{
+ "doc_id": "machine_learning/2412.19437",
+ "page": 8,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.169,
+  "gutter_score": 1.345,
+  "signals": {
+   "seg_ratio": 1.169,
+   "scan": 1.345,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": 0.44,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 595.276,
+ "height": 841.89,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 7,
+   "char_start": 0,
+   "char_end": 746,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.1007,
+    "x1": 0.8833,
+    "y1": 0.2321
+   },
+   "size": 10.9,
+   "source": "where c𝑡 𝐾𝑉 ∈ R𝑑𝑐 is the compressed latent vector for keys and values; 𝑑𝑐 (≪ 𝑑ℎ 𝑛ℎ) indicates the KV compression dimension; 𝑊𝐷𝐾𝑉 ∈ R𝑑𝑐 × 𝑑 denotes the down-projection matrix; 𝑊𝑈𝐾,𝑊𝑈𝑉 ∈ R𝑑ℎ 𝑛ℎ × 𝑑𝑐 are the up-projection matrices for keys and values, respectively; 𝑊𝐾𝑅 ∈ R𝑑ℎ 𝑅 × 𝑑 is the matrix used to produce the decoupled key that carries Rotary Positional Embedding (RoPE) (Su et al., 2024); RoPE (·) denotes the operation that applies RoPE matrices; and [·; ·] denotes concatenation. Note that for MLA, only the blue-boxed vectors (i.e., c𝑡 𝐾𝑉 and k 𝑡 𝑅) need to be cached during generation, which results in significantly reduced KV cache while maintaining performance comparable to standard Multi-Head Attention (MHA) (Vaswani et al., 2017).",
+   "target": "其中 c𝑡 𝐾𝑉 ∈ R𝑑𝑐 是键和值的压缩潜在向量；𝑑𝑐（≪ 𝑑ℎ 𝑛ℎ）表示 KV 压缩维度；𝑊𝐷𝐾𝑉 ∈ R𝑑𝑐 × 𝑑 表示下投影矩阵；𝑊𝑈𝐾、𝑊𝑈𝑉 ∈ R𝑑ℎ 𝑛ℎ × 𝑑𝑐 分别是键和值的上投影矩阵；𝑊𝐾𝑅 ∈ R𝑑ℎ 𝑅 × 𝑑 是用于生成携带旋转位置嵌入（RoPE）的解耦键的矩阵（Su et al., 2024）；RoPE (·) 表示施加 RoPE 矩阵的操作；[·; ·] 表示拼接。\n注意，对于 MLA，在生成过程中只需缓存蓝框向量（即\n，c𝑡 𝐾𝑉 和 k 𝑡 𝑅），从而在保持与标准多头注意力（MHA）相当性能的同时显著减少 KV 缓存（Vaswani et al., 2017）。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "where c𝑡 𝐾𝑉 ∈ R𝑑𝑐 is the compressed latent vector for keys and values; 𝑑𝑐 (≪ 𝑑ℎ 𝑛ℎ) indicates the KV compression dimension; 𝑊𝐷𝐾𝑉 ∈ R𝑑𝑐 × 𝑑 denotes the down-projection matrix; 𝑊𝑈𝐾,𝑊𝑈𝑉 ∈ R𝑑ℎ 𝑛ℎ × 𝑑𝑐 are the up-projection matrices for keys and values, respectively; 𝑊𝐾𝑅 ∈ R𝑑ℎ 𝑅 × 𝑑 is the matrix used to produce the decoupled key that carries Rotary Positional Embedding (RoPE) (Su et al., 2024); RoPE (·) denotes the operation that applies RoPE matrices; and [·; ·] denotes concatenation.",
+     "target": "其中 c𝑡 𝐾𝑉 ∈ R𝑑𝑐 是键和值的压缩潜在向量；𝑑𝑐（≪ 𝑑ℎ 𝑛ℎ）表示 KV 压缩维度；𝑊𝐷𝐾𝑉 ∈ R𝑑𝑐 × 𝑑 表示下投影矩阵；𝑊𝑈𝐾、𝑊𝑈𝑉 ∈ R𝑑ℎ 𝑛ℎ × 𝑑𝑐 分别是键和值的上投影矩阵；𝑊𝐾𝑅 ∈ R𝑑ℎ 𝑅 × 𝑑 是用于生成携带旋转位置嵌入（RoPE）的解耦键的矩阵（Su et al., 2024）；RoPE (·) 表示施加 RoPE 矩阵的操作；[·; ·] 表示拼接。",
+     "from": 0,
+     "to": 486,
+     "line_from": 0,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.1183,
+       "y0": 0.1007,
+       "x1": 0.8816,
+       "y1": 0.1177
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1168,
+       "x1": 0.8791,
+       "y1": 0.1338
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1329,
+       "x1": 0.881,
+       "y1": 0.1517
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1548,
+       "x1": 0.8833,
+       "y1": 0.1678
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1692,
+       "x1": 0.8417,
+       "y1": 0.1839
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Note that for MLA, only the blue-boxed vectors (i.e.",
+     "target": "注意，对于 MLA，在生成过程中只需缓存蓝框向量（即",
+     "from": 487,
+     "to": 539,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.8496,
+       "y0": 0.1692,
+       "x1": 0.881,
+       "y1": 0.1839
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.1829,
+       "x1": 0.4711,
+       "y1": 0.2
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": ", c𝑡 𝐾𝑉 and k 𝑡 𝑅) need to be cached during generation, which results in significantly reduced KV cache while maintaining performance comparable to standard Multi-Head Attention (MHA) (Vaswani et al., 2017).",
+     "target": "，c𝑡 𝐾𝑉 和 k 𝑡 𝑅），从而在保持与标准多头注意力（MHA）相当性能的同时显著减少 KV 缓存（Vaswani et al., 2017）。",
+     "from": 539,
+     "to": 746,
+     "line_from": 5,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.4711,
+       "y0": 0.1829,
+       "x1": 0.8832,
+       "y1": 0.2
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.2031,
+       "x1": 0.881,
+       "y1": 0.216
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2192,
+       "x1": 0.6161,
+       "y1": 0.2321
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 8,
+   "line_to": 33,
+   "char_start": 747,
+   "char_end": 1383,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.2433,
+    "x1": 0.8817,
+    "y1": 0.4484
+   },
+   "size": 10.9,
+   "source": "For the attention queries, we also perform a low-rank compression, which can reduce the activation memory during training: where c 𝑡 𝑄 ∈ R𝑑𝑐 ′ is the compressed latent vector for queries; 𝑑𝑐 ′ (≪ 𝑑ℎ 𝑛ℎ) denotes the query compression dimension; 𝑊𝐷𝑄 ∈ R𝑑𝑐 ′ × 𝑑,𝑊𝑈𝑄 ∈ R𝑑ℎ 𝑛ℎ × 𝑑𝑐 ′ are the down-projection and up-projection matrices for queries, respectively; and 𝑊𝑄𝑅 ∈ R𝑑ℎ 𝑅 𝑛ℎ × 𝑑𝑐 ′ is the matrix to produce the decoupled queries that carry RoPE.",
+   "target": "对于注意力查询，我们也进行低秩压缩，这可以减少训练期间的激活内存：其中 c 𝑡 𝑄 ∈ R𝑑𝑐 ′ 是查询的压缩潜在向量；𝑑𝑐 ′（≪ 𝑑ℎ 𝑛ℎ）表示查询压缩维度；𝑊𝐷𝑄 ∈ R𝑑𝑐 ′ × 𝑑、𝑊𝑈𝑄 ∈ R𝑑ℎ 𝑛ℎ × 𝑑𝑐 ′ 分别是查询的下投影和上投影矩阵；𝑊𝑄𝑅 ∈ R𝑑ℎ 𝑅 𝑛ℎ × 𝑑𝑐 ′ 是用于生成携带 RoPE 的解耦查询的矩阵。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "For the attention queries, we also perform a low-rank compression, which can reduce the activation memory during training: where c 𝑡 𝑄 ∈ R𝑑𝑐 ′ is the compressed latent vector for queries; 𝑑𝑐 ′ (≪ 𝑑ℎ 𝑛ℎ) denotes the query compression dimension; 𝑊𝐷𝑄 ∈ R𝑑𝑐 ′ × 𝑑,𝑊𝑈𝑄 ∈ R𝑑ℎ 𝑛ℎ × 𝑑𝑐 ′ are the down-projection and up-projection matrices for queries, respectively; and 𝑊𝑄𝑅 ∈ R𝑑ℎ 𝑅 𝑛ℎ × 𝑑𝑐 ′ is the matrix to produce the decoupled queries that carry RoPE.",
+     "target": "对于注意力查询，我们也进行低秩压缩，这可以减少训练期间的激活内存：其中 c 𝑡 𝑄 ∈ R𝑑𝑐 ′ 是查询的压缩潜在向量；𝑑𝑐 ′（≪ 𝑑ℎ 𝑛ℎ）表示查询压缩维度；𝑊𝐷𝑄 ∈ R𝑑𝑐 ′ × 𝑑、𝑊𝑈𝑄 ∈ R𝑑ℎ 𝑛ℎ × 𝑑𝑐 ′ 分别是查询的下投影和上投影矩阵；𝑊𝑄𝑅 ∈ R𝑑ℎ 𝑅 𝑛ℎ × 𝑑𝑐 ′ 是用于生成携带 RoPE 的解耦查询的矩阵。",
+     "from": 0,
+     "to": 447,
+     "line_from": 8,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.2433,
+       "x1": 0.881,
+       "y1": 0.2563
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.2594,
+       "x1": 0.4063,
+       "y1": 0.2724
+      },
+      {
+       "x0": 0.1183,
+       "y0": 0.3801,
+       "x1": 0.8817,
+       "y1": 0.3984
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.3965,
+       "x1": 0.881,
+       "y1": 0.4145
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4136,
+       "x1": 0.8809,
+       "y1": 0.4324
+      },
+      {
+       "x0": 0.1185,
+       "y0": 0.4355,
+       "x1": 0.3143,
+       "y1": 0.4484
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2-fg0",
+   "role": "figure",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.3429,
+    "y0": 0.2832,
+    "x1": 0.8828,
+    "y1": 0.3453
+   },
+   "size": 10.9,
+   "source": "",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "empty",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 34,
+   "line_to": 36,
+   "char_start": 1384,
+   "char_end": 1520,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.4556,
+    "x1": 0.881,
+    "y1": 0.4887
+   },
+   "size": 10.9,
+   "source": "Ultimately, the attention queries ( q 𝑡, 𝑖), keys ( k𝑗, 𝑖), and values ( v 𝐶 𝑗 𝑖) are combined to yield the final attention output u𝑡:",
+   "target": "最终，注意力查询（q 𝑡, 𝑖）、键（k𝑗, 𝑖）和值（v 𝐶 𝑗 𝑖）被组合以得到最终的注意力输出 u𝑡：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Ultimately, the attention queries ( q 𝑡, 𝑖), keys ( k𝑗, 𝑖), and values ( v 𝐶 𝑗 𝑖) are combined to yield the final attention output u𝑡:",
+     "target": "最终，注意力查询（q 𝑡, 𝑖）、键（k𝑗, 𝑖）和值（v 𝐶 𝑗 𝑖）被组合以得到最终的注意力输出 u𝑡：",
+     "from": 0,
+     "to": 134,
+     "line_from": 34,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.1475,
+       "y0": 0.4556,
+       "x1": 0.881,
+       "y1": 0.4735
+      },
+      {
+       "x0": 0.119,
+       "y0": 0.4755,
+       "x1": 0.3178,
+       "y1": 0.4887
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "figure_text",
+   "col": -1,
+   "order": 9,
+   "line_from": 37,
+   "line_to": 38,
+   "char_start": 1521,
+   "char_end": 1547,
+   "rect": {
+    "x0": 0.3706,
+    "y0": 0.5001,
+    "x1": 0.5813,
+    "y1": 0.5298
+   },
+   "size": 8.0,
+   "source": "∑︁ 𝑡 q 𝑇 𝑡 𝑖 k𝑗, 𝑖 o𝑡, 𝑖 =",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b11-fg1",
+   "role": "figure",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.1183,
+    "y0": 0.5112,
+    "x1": 0.8828,
+    "y1": 0.5973
+   },
+   "size": 7.3,
+   "source": "",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "empty",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b13",
+   "role": "heading",
+   "col": -1,
+   "order": 12,
+   "line_from": 49,
+   "line_to": 49,
+   "char_start": 1706,
+   "char_end": 1764,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.6203,
+    "x1": 0.6303,
+    "y1": 0.6333
+   },
+   "size": 10.9,
+   "source": "2.1.2. DeepSeekMoE with Auxiliary-Loss-Free Load Balancing",
+   "target": "2.1.2.\n无辅助损失负载均衡的 DeepSeekMoE",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2.1.2.",
+     "target": "2.1.2.",
+     "from": 0,
+     "to": 6,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.119,
+       "y0": 0.6203,
+       "x1": 0.1719,
+       "y1": 0.6333
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "DeepSeekMoE with Auxiliary-Loss-Free Load Balancing",
+     "target": "无辅助损失负载均衡的 DeepSeekMoE",
+     "from": 7,
+     "to": 58,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.1807,
+       "y0": 0.6203,
+       "x1": 0.6303,
+       "y1": 0.6333
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14-fg2",
+   "role": "figure",
+   "col": null,
+   "order": null,
+   "line_from": null,
+   "line_to": null,
+   "char_start": null,
+   "char_end": null,
+   "rect": {
+    "x0": 0.119,
+    "y0": 0.647,
+    "x1": 0.8828,
+    "y1": 0.8562
+   },
+   "size": 10.9,
+   "source": "",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "empty",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  }
+ ],
+ "stats": {
+  "blocks": 8,
+  "translated": 4,
+  "cached": 4,
+  "failed": 0,
+  "override": 0,
+  "skipped": 4,
+  "skipped_zh": 0,
+  "sentences": 7,
+  "sentences_translated": 7,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "689dda00ac84",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

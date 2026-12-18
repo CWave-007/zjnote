@@ -1,0 +1,1124 @@
+{
+ "doc_id": "ml.attention/1706.03762",
+ "page": 14,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 0.203,
+  "gutter_score": 2.077,
+  "signals": {
+   "seg_ratio": 0.203,
+   "scan": 2.077,
+   "gutter_word": 0.67,
+   "gutter_body": null,
+   "gutter_scan": 0.64,
+   "source": "page"
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "figure_text",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 18,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1304,
+    "x1": 0.4554,
+    "y1": 0.1551
+   },
+   "size": 19.6,
+   "source": "Input-Input Layer5",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Input-Input Layer5",
+     "target": "",
+     "from": 0,
+     "to": 18,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1304,
+       "x1": 0.4554,
+       "y1": 0.1551
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b1",
+   "role": "figure_text",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 1,
+   "char_start": 19,
+   "char_end": 21,
+   "rect": {
+    "x0": 0.4098,
+    "y0": 0.2155,
+    "x1": 0.425,
+    "y1": 0.2286
+   },
+   "size": 5.2,
+   "source": "no",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "no",
+     "target": "",
+     "from": 0,
+     "to": 2,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.4098,
+       "y0": 0.2155,
+       "x1": 0.425,
+       "y1": 0.2286
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b2",
+   "role": "figure_text",
+   "col": -1,
+   "order": 2,
+   "line_from": 2,
+   "line_to": 2,
+   "char_start": 22,
+   "char_end": 27,
+   "rect": {
+    "x0": 0.4098,
+    "y0": 0.2286,
+    "x1": 0.425,
+    "y1": 0.241
+   },
+   "size": 2.6,
+   "source": "i t a",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "i t a",
+     "target": "",
+     "from": 0,
+     "to": 5,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.4098,
+       "y0": 0.2286,
+       "x1": 0.425,
+       "y1": 0.241
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b3",
+   "role": "figure_text",
+   "col": -1,
+   "order": 3,
+   "line_from": 3,
+   "line_to": 4,
+   "char_start": 28,
+   "char_end": 33,
+   "rect": {
+    "x0": 0.6382,
+    "y0": 0.2319,
+    "x1": 0.7447,
+    "y1": 0.2469
+   },
+   "size": 5.2,
+   "source": "gn no",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "gn no",
+     "target": "",
+     "from": 0,
+     "to": 5,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.6382,
+       "y0": 0.2319,
+       "x1": 0.6534,
+       "y1": 0.2449
+      },
+      {
+       "x0": 0.7295,
+       "y0": 0.2338,
+       "x1": 0.7447,
+       "y1": 0.2469
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b4",
+   "role": "figure_text",
+   "col": -1,
+   "order": 4,
+   "line_from": 11,
+   "line_to": 13,
+   "char_start": 54,
+   "char_end": 69,
+   "rect": {
+    "x0": 0.4098,
+    "y0": 0.2436,
+    "x1": 0.6534,
+    "y1": 0.2659
+   },
+   "size": 2.1,
+   "source": "il l uoh i ss",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "il l uoh i ss O dap eh w lli v ppa ah y n i aL en eb ep ub s eb s u e r i m n m po s w w a",
+     "target": "",
+     "from": 0,
+     "to": 90,
+     "line_from": 11,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.4098,
+       "y0": 0.2436,
+       "x1": 0.4479,
+       "y1": 0.2659
+      },
+      {
+       "x0": 0.6382,
+       "y0": 0.2449,
+       "x1": 0.6534,
+       "y1": 0.2593
+      },
+      {
+       "x0": 0.7752,
+       "y0": 0.2452,
+       "x1": 0.8133,
+       "y1": 0.2649
+      },
+      {
+       "x0": 0.2043,
+       "y0": 0.2502,
+       "x1": 0.288,
+       "y1": 0.2645
+      },
+      {
+       "x0": 0.4098,
+       "y0": 0.2521,
+       "x1": 0.425,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.5697,
+       "y0": 0.2502,
+       "x1": 0.5849,
+       "y1": 0.2632
+      },
+      {
+       "x0": 0.7067,
+       "y0": 0.2495,
+       "x1": 0.7447,
+       "y1": 0.2619
+      },
+      {
+       "x0": 0.2271,
+       "y0": 0.2587,
+       "x1": 0.2423,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.2728,
+       "y0": 0.2587,
+       "x1": 0.3337,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.3641,
+       "y0": 0.2587,
+       "x1": 0.4022,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.4555,
+       "y0": 0.2567,
+       "x1": 0.4935,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.5925,
+       "y0": 0.2567,
+       "x1": 0.6534,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.6838,
+       "y0": 0.2587,
+       "x1": 0.7447,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.5468,
+       "y0": 0.2632,
+       "x1": 0.6306,
+       "y1": 0.2717
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b5",
+   "role": "figure_text",
+   "col": -1,
+   "order": 5,
+   "line_from": 15,
+   "line_to": 38,
+   "char_start": 72,
+   "char_end": 176,
+   "rect": {
+    "x0": 0.2043,
+    "y0": 0.2452,
+    "x1": 0.8133,
+    "y1": 0.2717
+   },
+   "size": 4.9,
+   "source": "O dap eh w lli v ppa ah y n i aL en eb ep ub s eb s u e r i m n m po s w w a",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "il l uoh i ss O dap eh w lli v ppa ah y n i aL en eb ep ub s eb s u e r i m n m po s w w a",
+     "target": "",
+     "from": 0,
+     "to": 90,
+     "line_from": 11,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.4098,
+       "y0": 0.2436,
+       "x1": 0.4479,
+       "y1": 0.2659
+      },
+      {
+       "x0": 0.6382,
+       "y0": 0.2449,
+       "x1": 0.6534,
+       "y1": 0.2593
+      },
+      {
+       "x0": 0.7752,
+       "y0": 0.2452,
+       "x1": 0.8133,
+       "y1": 0.2649
+      },
+      {
+       "x0": 0.2043,
+       "y0": 0.2502,
+       "x1": 0.288,
+       "y1": 0.2645
+      },
+      {
+       "x0": 0.4098,
+       "y0": 0.2521,
+       "x1": 0.425,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.5697,
+       "y0": 0.2502,
+       "x1": 0.5849,
+       "y1": 0.2632
+      },
+      {
+       "x0": 0.7067,
+       "y0": 0.2495,
+       "x1": 0.7447,
+       "y1": 0.2619
+      },
+      {
+       "x0": 0.2271,
+       "y0": 0.2587,
+       "x1": 0.2423,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.2728,
+       "y0": 0.2587,
+       "x1": 0.3337,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.3641,
+       "y0": 0.2587,
+       "x1": 0.4022,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.4555,
+       "y0": 0.2567,
+       "x1": 0.4935,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.5925,
+       "y0": 0.2567,
+       "x1": 0.6534,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.6838,
+       "y0": 0.2587,
+       "x1": 0.7447,
+       "y1": 0.2717
+      },
+      {
+       "x0": 0.5468,
+       "y0": 0.2632,
+       "x1": 0.6306,
+       "y1": 0.2717
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b6",
+   "role": "formula",
+   "col": -1,
+   "order": 6,
+   "line_from": 46,
+   "line_to": 88,
+   "char_start": 197,
+   "char_end": 437,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3941,
+    "x1": 0.8133,
+    "y1": 0.5401
+   },
+   "size": 5.2,
+   "source": "eh w lli r eb t c , t ub s no d eb t s - s s t ah e e gn , n y no . > > Input-Input aL w e v il l uoh",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "formula",
+   "skipped": true
+  },
+  {
+   "block_id": "b7",
+   "role": "figure_text",
+   "col": -1,
+   "order": 7,
+   "line_from": 49,
+   "line_to": 52,
+   "char_start": 292,
+   "char_end": 316,
+   "rect": {
+    "x0": 0.3543,
+    "y0": 0.4,
+    "x1": 0.562,
+    "y1": 0.4281
+   },
+   "size": 2.6,
+   "source": "Layer5 t i l uoh i h i",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Layer5 t i l uoh i h i",
+     "target": "",
+     "from": 0,
+     "to": 22,
+     "line_from": 49,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.3543,
+       "y0": 0.4,
+       "x1": 0.4585,
+       "y1": 0.4281
+      },
+      {
+       "x0": 0.4326,
+       "y0": 0.4006,
+       "x1": 0.4479,
+       "y1": 0.4229
+      },
+      {
+       "x0": 0.524,
+       "y0": 0.4,
+       "x1": 0.562,
+       "y1": 0.4091
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b8",
+   "role": "figure_text",
+   "col": -1,
+   "order": 8,
+   "line_from": 53,
+   "line_to": 53,
+   "char_start": 317,
+   "char_end": 322,
+   "rect": {
+    "x0": 0.5925,
+    "y0": 0.4006,
+    "x1": 0.6306,
+    "y1": 0.4111
+   },
+   "size": 5.2,
+   "source": "w r a",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "w r a",
+     "target": "",
+     "from": 0,
+     "to": 5,
+     "line_from": 53,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.5925,
+       "y0": 0.4006,
+       "x1": 0.6306,
+       "y1": 0.4111
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b9",
+   "role": "figure_text",
+   "col": -1,
+   "order": 9,
+   "line_from": 55,
+   "line_to": 72,
+   "char_start": 327,
+   "char_end": 380,
+   "rect": {
+    "x0": 0.2728,
+    "y0": 0.401,
+    "x1": 0.8133,
+    "y1": 0.432
+   },
+   "size": 5.2,
+   "source": "S dap en i ss r ep po",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "S dap en i ss r ep po",
+     "target": "",
+     "from": 0,
+     "to": 21,
+     "line_from": 55,
+     "line_to": 72,
+     "rects": [
+      {
+       "x0": 0.7752,
+       "y0": 0.401,
+       "x1": 0.8133,
+       "y1": 0.4206
+      },
+      {
+       "x0": 0.2728,
+       "y0": 0.4104,
+       "x1": 0.288,
+       "y1": 0.4235
+      },
+      {
+       "x0": 0.6382,
+       "y0": 0.4072,
+       "x1": 0.6534,
+       "y1": 0.4216
+      },
+      {
+       "x0": 0.3184,
+       "y0": 0.4131,
+       "x1": 0.3337,
+       "y1": 0.4301
+      },
+      {
+       "x0": 0.7295,
+       "y0": 0.4189,
+       "x1": 0.7447,
+       "y1": 0.432
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b10",
+   "role": "figure_text",
+   "col": -1,
+   "order": 10,
+   "line_from": 74,
+   "line_to": 74,
+   "char_start": 383,
+   "char_end": 385,
+   "rect": {
+    "x0": 0.4098,
+    "y0": 0.4255,
+    "x1": 0.425,
+    "y1": 0.4307
+   },
+   "size": 2.1,
+   "source": "il",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "il",
+     "target": "",
+     "from": 0,
+     "to": 2,
+     "line_from": 74,
+     "line_to": 74,
+     "rects": [
+      {
+       "x0": 0.4098,
+       "y0": 0.4255,
+       "x1": 0.425,
+       "y1": 0.4307
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b11",
+   "role": "figure_text",
+   "col": -1,
+   "order": 11,
+   "line_from": 77,
+   "line_to": 77,
+   "char_start": 390,
+   "char_end": 393,
+   "rect": {
+    "x0": 0.4098,
+    "y0": 0.4307,
+    "x1": 0.425,
+    "y1": 0.4503
+   },
+   "size": 5.2,
+   "source": "ppa",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "ppa",
+     "target": "",
+     "from": 0,
+     "to": 3,
+     "line_from": 77,
+     "line_to": 77,
+     "rects": [
+      {
+       "x0": 0.4098,
+       "y0": 0.4307,
+       "x1": 0.425,
+       "y1": 0.4503
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b12",
+   "line_from": 78,
+   "line_to": 114,
+   "char_start": 394,
+   "char_end": 550,
+   "rect": {
+    "x0": 0.2046,
+    "y0": 0.4892,
+    "x1": 0.8204,
+    "y1": 0.546
+   },
+   "role": "junk",
+   "source": "no i t a gn no O dap eh w lli v ppa ah y n i aL en eb ep ub s eb s u e r i m n m po s w w a",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b13",
+   "role": "figure_text",
+   "col": -1,
+   "order": 13,
+   "line_from": 118,
+   "line_to": 118,
+   "char_start": 559,
+   "char_end": 566,
+   "rect": {
+    "x0": 0.4817,
+    "y0": 0.5421,
+    "x1": 0.5664,
+    "y1": 0.546
+   },
+   "size": 2.1,
+   "source": "j - t i",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "j - t i",
+     "target": "",
+     "from": 0,
+     "to": 7,
+     "line_from": 118,
+     "line_to": 118,
+     "rects": [
+      {
+       "x0": 0.4817,
+       "y0": 0.5421,
+       "x1": 0.5664,
+       "y1": 0.546
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b14",
+   "role": "formula",
+   "col": -1,
+   "order": 14,
+   "line_from": 121,
+   "line_to": 128,
+   "char_start": 573,
+   "char_end": 698,
+   "rect": {
+    "x0": 0.2046,
+    "y0": 0.6698,
+    "x1": 0.8204,
+    "y1": 0.6995
+   },
+   "size": 5.2,
+   "source": "eh w lli r e t c , t u s n d e t s - s s t a e e gn , n y n . > > aL w e v b e b t i o l uoh b u i h i h w r a i m o en",
+   "target": "",
+   "sentences": [],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skip_reason": "formula",
+   "skipped": true
+  },
+  {
+   "block_id": "b15",
+   "role": "figure_text",
+   "col": -1,
+   "order": 15,
+   "line_from": 134,
+   "line_to": 134,
+   "char_start": 711,
+   "char_end": 715,
+   "rect": {
+    "x0": 0.6434,
+    "y0": 0.683,
+    "x1": 0.6588,
+    "y1": 0.6975
+   },
+   "size": 2.1,
+   "source": "i ss",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "i ss",
+     "target": "",
+     "from": 0,
+     "to": 4,
+     "line_from": 134,
+     "line_to": 134,
+     "rects": [
+      {
+       "x0": 0.6434,
+       "y0": 0.683,
+       "x1": 0.6588,
+       "y1": 0.6975
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b16",
+   "role": "figure_text",
+   "col": -1,
+   "order": 16,
+   "line_from": 136,
+   "line_to": 143,
+   "char_start": 720,
+   "char_end": 744,
+   "rect": {
+    "x0": 0.32,
+    "y0": 0.6833,
+    "x1": 0.8204,
+    "y1": 0.7081
+   },
+   "size": 5.2,
+   "source": "O ap r ep po",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "O ap r ep po",
+     "target": "",
+     "from": 0,
+     "to": 12,
+     "line_from": 136,
+     "line_to": 143,
+     "rects": [
+      {
+       "x0": 0.7819,
+       "y0": 0.6833,
+       "x1": 0.8204,
+       "y1": 0.6966
+      },
+      {
+       "x0": 0.32,
+       "y0": 0.689,
+       "x1": 0.3354,
+       "y1": 0.7061
+      },
+      {
+       "x0": 0.7357,
+       "y0": 0.6949,
+       "x1": 0.7511,
+       "y1": 0.7081
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b17",
+   "role": "figure_text",
+   "col": -1,
+   "order": 17,
+   "line_from": 145,
+   "line_to": 145,
+   "char_start": 747,
+   "char_end": 749,
+   "rect": {
+    "x0": 0.4124,
+    "y0": 0.7015,
+    "x1": 0.4278,
+    "y1": 0.7068
+   },
+   "size": 2.1,
+   "source": "il",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "il",
+     "target": "",
+     "from": 0,
+     "to": 2,
+     "line_from": 145,
+     "line_to": 145,
+     "rects": [
+      {
+       "x0": 0.4124,
+       "y0": 0.7015,
+       "x1": 0.4278,
+       "y1": 0.7068
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b18",
+   "role": "figure_text",
+   "col": -1,
+   "order": 18,
+   "line_from": 148,
+   "line_to": 148,
+   "char_start": 754,
+   "char_end": 757,
+   "rect": {
+    "x0": 0.4124,
+    "y0": 0.7068,
+    "x1": 0.4278,
+    "y1": 0.7267
+   },
+   "size": 5.2,
+   "source": "ppa",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "ppa",
+     "target": "",
+     "from": 0,
+     "to": 3,
+     "line_from": 148,
+     "line_to": 148,
+     "rects": [
+      {
+       "x0": 0.4124,
+       "y0": 0.7068,
+       "x1": 0.4278,
+       "y1": 0.7267
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "error": null,
+   "source_kind": "asis",
+   "skipped": true,
+   "skip_reason": "figure_text"
+  },
+  {
+   "block_id": "b19",
+   "role": "caption",
+   "col": -1,
+   "order": 19,
+   "line_from": 149,
+   "line_to": 151,
+   "char_start": 758,
+   "char_end": 1024,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7753,
+    "x1": 0.8258,
+    "y1": 0.8154
+   },
+   "size": 10.0,
+   "source": "Figure 4: Two attention heads, also in layer 5 of 6, apparently involved in anaphora resolution. Top: Full attentions for head 5. Bottom: Isolated attentions from just the word ‘its’ for attention heads 5 and 6. Note that the attentions are very sharp for this word.",
+   "target": "图 4：两个注意力头，同样位于 6 层中的第 5 层，显然参与了指代消解。\n上：头 5 的完整注意力。\n下：仅来自单词“its”的注意力头 5 和 6 的孤立注意力。\n注意，该词的注意力非常尖锐。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Figure 4: Two attention heads, also in layer 5 of 6, apparently involved in anaphora resolution.",
+     "target": "图 4：两个注意力头，同样位于 6 层中的第 5 层，显然参与了指代消解。",
+     "from": 0,
+     "to": 96,
+     "line_from": 149,
+     "line_to": 149,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7753,
+       "x1": 0.7937,
+       "y1": 0.7879
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Top: Full attentions for head 5.",
+     "target": "上：头 5 的完整注意力。",
+     "from": 97,
+     "to": 129,
+     "line_from": 149,
+     "line_to": 150,
+     "rects": [
+      {
+       "x0": 0.8001,
+       "y0": 0.7753,
+       "x1": 0.8258,
+       "y1": 0.7879
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.7891,
+       "x1": 0.3478,
+       "y1": 0.8016
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Bottom: Isolated attentions from just the word ‘its’ for attention heads 5 and 6.",
+     "target": "下：仅来自单词“its”的注意力头 5 和 6 的孤立注意力。",
+     "from": 130,
+     "to": 211,
+     "line_from": 150,
+     "line_to": 151,
+     "rects": [
+      {
+       "x0": 0.3541,
+       "y0": 0.7891,
+       "x1": 0.8235,
+       "y1": 0.8016
+      },
+      {
+       "x0": 0.1765,
+       "y0": 0.8028,
+       "x1": 0.2143,
+       "y1": 0.8154
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Note that the attentions are very sharp for this word.",
+     "target": "注意，该词的注意力非常尖锐。",
+     "from": 212,
+     "to": 266,
+     "line_from": 151,
+     "line_to": 151,
+     "rects": [
+      {
+       "x0": 0.2206,
+       "y0": 0.8028,
+       "x1": 0.5609,
+       "y1": 0.8154
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 20,
+  "translated": 1,
+  "cached": 19,
+  "failed": 0,
+  "override": 0,
+  "skipped": 19,
+  "skipped_zh": 0,
+  "sentences": 20,
+  "sentences_translated": 4,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "6b93ebf98b74",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

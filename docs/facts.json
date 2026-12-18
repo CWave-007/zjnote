@@ -1,0 +1,531 @@
+{
+ "version": "1.54.0",
+ "generated_at": "2026-12-18T10:45:00",
+ "release_status": "v1.54.0 accepted by user (2026-12-18 10:30; GitHub CWave-007) and approved for release; GitHub publishing in progress: private repo CWave-007/zjnote staging → homepage/Release/CI → public switch. Evidence: Linux final7 42/42, Windows win6 39/0/3, pytest EXIT=0, release audit 64/64, A/B clean3 (7+11 axes; 27-page visual 0 P0/P1), P2 8 classes + 2306 -105 drift deferred to v1.54.1; package 1,109 files / 204.7MB; NOT yet pushed/public at the time of writing",
+ "comparison_baseline": "v1.52.0 (tag ee3c128; package sha256 cdf337acc2862e0e5348ff6233b9d41d5aac48f6544258bb0f0db7d3f3223795)",
+ "papers": {
+  "attention": {
+   "doc_id": "ml.attention/1706.03762",
+   "pages": 15,
+   "translated_pages": 15,
+   "translation_targets": 125,
+   "figure_pages_expected": 5,
+   "figure_pages": [
+    3,
+    4,
+    13,
+    14,
+    15
+   ],
+   "figure_regions": 5,
+   "figure_texts": 264,
+   "figure_texts_zh": 192,
+   "figure_texts_preserved": 72,
+   "figure_texts_untranslated": 0,
+   "glossary_terms": 38,
+   "renders": 93
+  },
+  "qwen": {
+   "doc_id": "ml.agent/2309.16609",
+   "pages": 59,
+   "translated_pages": 59,
+   "translation_targets": 496,
+   "figure_pages_expected": 5,
+   "figure_pages": [
+    3,
+    5,
+    6,
+    13,
+    59
+   ],
+   "figure_regions": 5,
+   "figure_texts": 330,
+   "figure_texts_zh": 83,
+   "figure_texts_preserved": 247,
+   "figure_texts_untranslated": 0,
+   "glossary_terms": 37,
+   "renders": 95
+  },
+  "deepseek": {
+   "doc_id": "machine_learning/2412.19437",
+   "pages": 53,
+   "translated_pages": 53,
+   "translation_targets": 358,
+   "figure_pages_expected": 15,
+   "figure_pages": [
+    1,
+    7,
+    10,
+    12,
+    13,
+    15,
+    16,
+    23,
+    28,
+    47,
+    49,
+    50,
+    51,
+    52,
+    53
+   ],
+   "figure_regions": 15,
+   "figure_texts": 881,
+   "figure_texts_zh": 192,
+   "figure_texts_preserved": 689,
+   "figure_texts_untranslated": 0,
+   "glossary_terms": 39,
+   "renders": 166
+  }
+ },
+ "totals": {
+  "papers": 3,
+  "pages": 127,
+  "translated_pages": 127,
+  "figure_pages": 25,
+  "figure_regions": 25,
+  "figure_texts": 1475,
+  "figure_texts_zh": 467,
+  "figure_texts_preserved": 1008,
+  "figure_texts_untranslated": 0,
+  "renders": 354
+ },
+ "modules": [
+  "labs-bibverify",
+  "labs-core",
+  "labs-ingest",
+  "labs-llm",
+  "labs-rag",
+  "labs-reading",
+  "labs-recommend",
+  "labs-survey",
+  "labs-taxonomy"
+ ],
+ "tabs": 7,
+ "gates": [
+  "G-NOSILENT 静默失败棘轮",
+  "G-TAIL 尾巴绝对计数",
+  "G-PUBLISH 发布面审计",
+  "G-CONSIST 版本/证据一致",
+  "G-REPRO 可复现",
+  "G-ISOLATE 真库隔离",
+  "G-GOLDEN 快照等价",
+  "G-PERF 性能不退化",
+  "G-PKG 打包冒烟",
+  "G-LICENSE 许可/源码提供"
+ ],
+ "demo_manifest_pages": 0,
+ "offline_full_chain_v1539": {
+  "gate": "scripts/offline_full_chain.py",
+  "windows_entry": "scripts/win-verify.ps1 -WithLlm / scripts/win-full-chain.bat",
+  "layers": [
+   "L0",
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6"
+  ],
+  "seed_collections": {
+   "source": "opensource/offline/demo/seed-collections.json",
+   "packaged_as": "library/seed-collections.json",
+   "schema": "zjnote-seed-collections/1",
+   "collection_slug": "demo",
+   "slice_slug": "col--demo",
+   "name": "演示综述 · 3 篇",
+   "import": "zjnote/ingest/seed_collections.py（collections 为空 + 库根有 seed 文件时导入一次；幂等；真实库零影响）",
+   "triggers": [
+    "zjnote index build",
+    "server startup (create_app)",
+    "zjnote survey slices (slices.refresh)"
+   ]
+  },
+  "probe_full": {
+   "llm_items": [
+    "llm.translate",
+    "llm.figure-ocr",
+    "llm.ask",
+    "llm.notes",
+    "llm.survey-outline",
+    "llm.survey-chain"
+   ],
+   "survey_chain": "真实 col--demo 切片 → 大纲落盘 → PUT 编辑保存 → 按大纲成文 → 版本/正文/引用越界校验",
+   "import_template_pdf": "种子无模板 PDF 时现场合成等价模板（不再 SKIP）"
+  },
+  "record": "docs/2026-12-16-v1.53.9-离线包全链路验收-实施记录.md"
+ },
+ "full_chain_v15310": {
+  "gate": "scripts/offline_full_chain.py",
+  "result": "PASS 42/42 (0 FAIL, 0 SKIP)",
+  "report": ".work/v153/releases/v1.53.10/full-chain2/report.json",
+  "package_sha256": "aae6529ed7540f9ad351312dc28538055e05cb4bd549dceaa98047bfd1303141",
+  "fixes": [
+   "accepted proposals visible/apply enabled",
+   "no-version survey no 404 console",
+   "fault-injection probe cache wait 11s",
+   "compile wait default 600s",
+   "L0/L5 skip bootstrapped deps",
+   "--compile-timeout 900 run"
+  ]
+ },
+ "full_reclassify_v15310": {
+  "command": "zjnote ingest classify --force",
+  "total": 1524,
+  "updated": 1523,
+  "skipped_manual": 1,
+  "changed": 808,
+  "topic_changed": 162,
+  "lost_topic": 60,
+  "gained_topic": 0,
+  "field_changed": 94,
+  "discipline_changed": 80,
+  "status_changed": 138,
+  "confidence_only": 606,
+  "status_before": {
+   "classified": 975,
+   "multi": 436,
+   "pending_topic": 107,
+   "unclassified": 6
+  },
+  "status_after": {
+   "classified": 903,
+   "multi": 448,
+   "pending_topic": 167,
+   "unclassified": 6
+  },
+  "coverage": 0.8858,
+  "field_coverage": 0.9954,
+  "backup": ".work/v153/backup/pre-reclass/20261216-152537",
+  "diff": ".work/v153/regen-full/reclassify-diff.json",
+  "idempotent_second_run_changed": 0
+ },
+ "full_ab_v15310": {
+  "baseline": "v1.52.0",
+  "current": "v1.53.10",
+  "pages": 18295,
+  "page_errors": 6,
+  "improved_axes": 30,
+  "regressed_axes": 10,
+  "improved_pages": 7104,
+  "regressed_pages": 745,
+  "content_hint_pages": 3939,
+  "formula_cards": [
+   69600,
+   1244
+  ],
+  "mislabeled_formula": [
+   62546,
+   34
+  ],
+  "numeric_wall_pages": [
+   2610,
+   38
+  ],
+  "fig_leak_cards": [
+   20267,
+   1384
+  ],
+  "visible_text_chars": [
+   67710163,
+   62484361
+  ],
+  "aligned_prose": [
+   33863,
+   26458
+  ],
+  "unaligned_prose": [
+   138,
+   1953
+  ],
+  "aligned_ratio": [
+   0.965,
+   0.908
+  ],
+  "toc_mislabel_pages": [
+   0,
+   49
+  ],
+  "fig_card_no_sidecar_pages": [
+   5200,
+   5452
+  ],
+  "summary": ".work/v153/full-library/summary-v1.53.10-full.md",
+  "verdict": "not fully passed (10 regressed axes remain)"
+ },
+ "p01_v15310": {
+  "baseline_median_ms": 267,
+  "current_median_ms": 1329,
+  "reader": {
+   "att3": [
+    420,
+    515
+   ],
+   "att8": [
+    315,
+    2395
+   ],
+   "att13": [
+    228,
+    2423
+   ],
+   "q3": [
+    193,
+    1329
+   ],
+   "q37": [
+    337,
+    906
+   ],
+   "q59": [
+    258,
+    682
+   ],
+   "ds1": [
+    253,
+    1184
+   ],
+   "ds10": [
+    267,
+    1880
+   ],
+   "ds16": [
+    308,
+    2630
+   ]
+  },
+  "fig_click": {
+   "att3": [
+    32,
+    33
+   ],
+   "q59": [
+    32,
+    37
+   ]
+  },
+  "verdict": "closed — false regression (quiet A/A: new 192-283ms medians vs baseline 267ms; old code same-lib 611ms; 19:16 1,329ms was load artifact)",
+  "quiet_medians_ms": [
+   283,
+   207,
+   192
+  ],
+  "old_same_lib_median_ms": 611,
+  "note": "earlier 1,329ms / v1.53.6 1,266ms measured under background load; invalid; quiet probe required"
+ },
+ "win_fullchain_v15310": {
+  "build": "build7",
+  "result": "35 PASS / 4 FAIL / 3 SKIP (--no-browser)",
+  "pass": 35,
+  "fail": 4,
+  "skip": 3,
+  "fails": [
+   "L2.figure-ocr external timeout",
+   "L2.survey-outline-save duplicate paper across subtopics (fixed in v1.53.11 candidate)",
+   "L2.survey-compile-version (consequence)",
+   "L5 package root data/logs/translate_errors.log (fixed in v1.53.11 candidate)"
+  ],
+  "notes": "notes 23.6s pass; L3.recovery 36.4s pass",
+  "evidence": ".work/v153/releases/v1.53.10-win-fullchain7.log"
+ },
+ "v15311_candidate": {
+  "branch": "dev/v1.53.11",
+  "worktree": "/var/tmp/v15311-work",
+  "head": "164062e",
+  "status": "not merged / not tagged / not packaged; full rescan pending approval",
+  "fixes": [
+   "TOC group false positives: 49 pages/73 cards -> 0 (targeted 106-page A/B); TOC 57 pages/21 groups/text unchanged",
+   "outline duplicate-paper auto-repair",
+   "translate error log to settings.data_dir"
+  ],
+  "targeted": "49 mislabel pages visible text 168526->154524 (-14002), hidden_junk 380->466, visible cards 298->729",
+  "doc": "docs/2026-12-16-v1.53.11-TOC与综述修复-候选.md"
+ },
+ "v15311": {
+  "status": "in progress",
+  "fixes": [
+   "TOC 49->0 (targeted 106 pages)",
+   "outline duplicate repair",
+   "translate log to data dir"
+  ],
+  "full_ab": null
+ },
+ "acceptance_v15311": {
+  "verdict": "not passed",
+  "p0": 1,
+  "regressed_axes": 7,
+  "regression_pages": 779,
+  "content_hints": 3946,
+  "improved_axes": 33,
+  "toc_mislabel": [
+   49,
+   0
+  ],
+  "aligned": [
+   33863,
+   27339
+  ],
+  "unaligned": [
+   138,
+   12
+  ],
+  "figure_sidecar_pages": [
+   2108,
+   2077
+  ],
+  "translations": [
+   3594,
+   3594
+  ],
+  "figures": [
+   2108,
+   2108
+  ],
+  "full_chain_linux": 42,
+  "windows": [
+   39,
+   0,
+   3
+  ],
+  "pytest": 0,
+  "verify": 30,
+  "report": "docs/2026-12-17-v1.53.11-全量重跑与最终验收报告.md"
+ },
+ "package_sha256_file": "见发布附件 zjnote-v1.53.11-offline.zip.sha256（包内不写自身 sha）",
+ "license_unknown": 0,
+ "v1540_evidence": {
+  "offline_full_chain": {
+   "linux": "42/42 PASS on final4 package (2026-12-18 00:44; real LLM + browser; L4 outline 13.9s -> compile 134.5s -> candidate/diff -> propose/apply/rollback; L0 no-secrets clean; L5 package unmodified 910 files)",
+   "windows": "pending"
+  },
+  "pytest_non_real": {
+   "result": "EXIT=0",
+   "elapsed": "~12min",
+   "log": ".work/v154-plan/pytest-final1.log"
+  },
+  "survey": {
+   "default_col": "col--c-47f64d 16p: outline 35.8s / compile 138.1s / 7 groups / 0 violation / 80.82",
+   "tax_828_sample60": "outline 49.3s / 8 groups 55p / compile 133.5s / 10 LLM sections ok / 0 problems / 0 out-of-whitelist / 86.87",
+   "auto_skeleton": "tax__info_comm 46p: 164s, outline_used=false, 0 violation, 85.25",
+   "demo": "col--demo 3p: outline 16.8s / compile 134.3s / 3 groups / 0 out-of-whitelist / 90.23"
+  },
+  "content": {
+   "a2": "ml.training/2611.11238#p3: blocks 73->22, visible 33->11, unreadable visible 5->0, visual P0=0; 89/18295 pages trigger clean re-extract",
+   "a3": "ml.agent/2611.17320#p17: Table 8 raw 14 rows, unreadable 7->0, visual P1 cleared; 1 page hit",
+   "caption": "DS p10 full caption + caption_anchor:caption; 143 junk anchors normalized; visual P1 cleared",
+   "sidecar_reconcile": {
+    "targets": 2108,
+    "sidecar_present": 2077,
+    "valid": 2076,
+    "translated": 2069,
+    "partial": 7,
+    "no_regions": 32,
+    "empty_targets": 5,
+    "unexplained": 0
+   },
+   "normal_pages": "20/20 field-identical (seed 154)",
+   "existing_regression": "48 passed / 8 skipped (layout/table/figure/write-equiv)"
+  },
+  "launcher": {
+   "ready": "/api/v1/ready",
+   "cold_boot_s": 4,
+   "warm_reuse_s": 1
+  },
+  "ab": {
+   "status": "v1.52.0 -> v1.54.0 full-library scan in progress; 19.5% at 00:48 (6 workers; ETA ~03:30-04:00)",
+   "baseline": "v1.52.0"
+  },
+  "visual": {
+   "survey": "P0=0; P1 badge/error truncation fixed; error action verified",
+   "content": "A2 P0=0; A3/DS P1 cleared"
+  },
+  "license": {
+   "unknown": 0,
+   "third_party_licenses_added": [
+    "flatbuffers",
+    "onnxruntime",
+    "rapidocr-onnxruntime"
+   ],
+   "pdfjs": "6.4.299 Apache-2.0 (LICENSE + package.json in vendor)"
+  },
+  "docs": {
+   "ia": "user/ internal/ archive/ releases/ assets/ + docs/README.md",
+   "readme": "homepage rewrite with demo screenshots/GIF/OG; no personal data",
+   "github_meta": [
+    "CITATION.cff",
+    "CODE_OF_CONDUCT.md",
+    "SUPPORT.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md"
+   ]
+  },
+  "a2_stratified": {
+   "universe_formula_image_partial": 1209,
+   "sample": 13,
+   "old_garbled": 5,
+   "new_garbled": 0,
+   "old_oob": 24,
+   "new_oob": 0,
+   "errors": 0,
+   "visual": "3 pages: no A2 harm; 1 pre-existing P2 textization fragment (2306.14048#p36 card2)"
+  },
+  "windows": "clean copy X:\\v1540-win5; deps installed; full-chain in progress (L0/L1/L2 translate/figure/ask/notes passed)"
+ },
+ "package": {
+  "file": "zjnote-v1.54.0-offline.zip",
+  "sha256": "5481b6c4b13fee71d03fdb911a3ff5893706d9e3829b2c1d788cd06df552b6df",
+  "files": 1091,
+  "size_mb": 202.6,
+  "build": "build4 (R3 docs+license+config/win-verify fixes)",
+  "verify": "OK; unknown=0; WARN=0"
+ },
+ "v1540": {
+  "linux_full_chain": {
+   "package": "final7",
+   "result": "42/42 PASS",
+   "fail": 0,
+   "skip": 0,
+   "evidence": ".work/v154-plan/release/full-chain-final7/"
+  },
+  "windows_full_chain": {
+   "package": "win6",
+   "pass": 39,
+   "fail": 0,
+   "skip": 3,
+   "skip_reason": "L4 browser (no Playwright)",
+   "evidence": ".work/v154-plan/release/win6/run.log"
+  },
+  "pytest": {
+   "result": "EXIT=0",
+   "evidence": ".work/v154-plan/pytest-final5.log",
+   "note": "clean rerun; prior ENOSPC false failures from /tmp full"
+  },
+  "user_audit": {
+   "defects_found_fixed": 10,
+   "evidence": "docs/internal/v1.54.0/2026-12-18-v1.54.0-用户侧全功能验收-实测与修复.md"
+  },
+  "showcase_visual": {
+   "p0": 0,
+   "p1": 0,
+   "note": "5 P0/P1 cleared after fixes; P2 residuals registered"
+  },
+  "ab_full_library": {
+   "status": "clean3; axes adjudicated; 27-page visual 0 P0/P1; P2 8 classes; 2306 sidecars restored from source (649 vs baseline 754; -105 data drift); awaiting user signature",
+   "baseline_v152_axes": 7,
+   "baseline_v15311_axes": 11,
+   "visual_pages": 27,
+   "p0": 0,
+   "p1": 0,
+   "report": "docs/internal/v1.54.0/2026-12-18-v1.54.0-A-B逐轴裁决与视觉抽样.md",
+   "p2_attribution": "A-class 8 pages = A2 contaminated-page clean side effects (payload false positive on reference URLs fixable); B-class ~8 pages = clean-page R2 post-pass misclassification; v1.54.1 plan in A/B report §6; no content loss"
+  },
+  "signoff": "user accepted 2026-12-18 10:30 (GitHub CWave-007): v1.54.0 OK to publish; P2 & 2306 drift deferred to v1.54.1",
+  "github": {
+   "owner": "CWave-007",
+   "repo": "zjnote",
+   "visibility": "private (staging; switch to public after prep)",
+   "subrepos": "CWave-007/zjnote-labs-* (planned)",
+   "auth": "device flow in progress"
+  }
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 35,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "reference",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 4,
+   "char_start": 0,
+   "char_end": 412,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8256,
+    "y1": 0.1841
+   },
+   "size": 10.0,
+   "source": "Wanjun Zhong, Lianghong Guo, Qiqi Gao, and Yanlin Wang. MemoryBank: Enhancing large language models with long-term memory. arXiv preprint arXiv:2305.10250 , 2023b. Denny Zhou, Nathanael Scharli, Le Hou, Jason Wei, Nathan Scales, Xuezhi Wang, Dale Schuurmans, Olivier Bousquet, Quoc Le, and Ed Huai hsin Chi. Least-to-most prompting enables complex reasoning in large language models. ArXiv, abs/2205.10625, 2022.",
+   "target": "Wanjun Zhong、Lianghong Guo、Qiqi Gao 和 Yanlin Wang。\nMemoryBank：以大语言模型增强长期记忆。\narXiv 预印本 arXiv:2305.10250，2023b。\nDenny Zhou、Nathanael Scharli、Le Hou、Jason Wei、Nathan Scales、Xuezhi Wang、Dale Schuurmans、Olivier Bousquet、Quoc Le 和 Ed Huai hsin Chi。\n由少到多提示（Least-to-most prompting）使大语言模型具备复杂推理能力。\nArXiv，abs/2205.10625，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Wanjun Zhong, Lianghong Guo, Qiqi Gao, and Yanlin Wang.",
+     "target": "Wanjun Zhong、Lianghong Guo、Qiqi Gao 和 Yanlin Wang。",
+     "from": 0,
+     "to": 55,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.6052,
+       "y1": 0.1187
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "MemoryBank: Enhancing large language models with long-term memory.",
+     "target": "MemoryBank：以大语言模型增强长期记忆。",
+     "from": 56,
+     "to": 122,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.613,
+       "y0": 0.1061,
+       "x1": 0.8235,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1196,
+       "x1": 0.456,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2305.10250 , 2023b.",
+     "target": "arXiv 预印本 arXiv:2305.10250，2023b。",
+     "from": 123,
+     "to": 163,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.4629,
+       "y0": 0.1196,
+       "x1": 0.74,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Denny Zhou, Nathanael Scharli, Le Hou, Jason Wei, Nathan Scales, Xuezhi Wang, Dale Schuurmans, Olivier Bousquet, Quoc Le, and Ed Huai hsin Chi.",
+     "target": "Denny Zhou、Nathanael Scharli、Le Hou、Jason Wei、Nathan Scales、Xuezhi Wang、Dale Schuurmans、Olivier Bousquet、Quoc Le 和 Ed Huai hsin Chi。",
+     "from": 164,
+     "to": 307,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1438,
+       "x1": 0.8256,
+       "y1": 0.1564
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1577,
+       "x1": 0.537,
+       "y1": 0.1702
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Least-to-most prompting enables complex reasoning in large language models.",
+     "target": "由少到多提示（Least-to-most prompting）使大语言模型具备复杂推理能力。",
+     "from": 308,
+     "to": 383,
+     "line_from": 3,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.5442,
+       "y0": 0.1577,
+       "x1": 0.8239,
+       "y1": 0.1702
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1712,
+       "x1": 0.4304,
+       "y1": 0.1841
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "ArXiv, abs/2205.10625, 2022.",
+     "target": "ArXiv，abs/2205.10625，2022。",
+     "from": 384,
+     "to": 412,
+     "line_from": 4,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.4372,
+       "y0": 0.1712,
+       "x1": 0.6274,
+       "y1": 0.1841
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  }
+ ],
+ "stats": {
+  "blocks": 1,
+  "translated": 1,
+  "cached": 0,
+  "failed": 0,
+  "override": 0,
+  "skipped": 0,
+  "skipped_zh": 0,
+  "sentences": 6,
+  "sentences_translated": 6,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

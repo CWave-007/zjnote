@@ -1,0 +1,1546 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 33,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.054,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.054,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "body",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 5,
+   "char_start": 0,
+   "char_end": 477,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1061,
+    "x1": 0.8264,
+    "y1": 0.1878
+   },
+   "size": 10.0,
+   "source": "Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, and Hannaneh Hajishirzi. Self-Instruct: Aligning language models with self-generated instructions. In Anna Rogers, Jordan L. Boyd-Graber, and Naoaki Okazaki (eds.), Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), ACL 2023, Toronto, Canada, July 9-14, 2023 , pp. 13484–13508. Association for Computational Linguistics, 2023c.",
+   "target": "Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, and Hannaneh Hajishirzi。\nSelf-Instruct：使语言模型与自生成指令对齐。\n载于 Anna Rogers、Jordan L. Boyd-Graber 和 Naoaki Okazaki（编）\n，《第61届计算语言学协会年会论文集（第1卷：长论文）》，ACL 2023，加拿大多伦多，2023年7月9-14日，第13484–13508页。\n计算语言学协会，2023c。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, and Hannaneh Hajishirzi.",
+     "target": "Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, and Hannaneh Hajishirzi。",
+     "from": 0,
+     "to": 112,
+     "line_from": 0,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1061,
+       "x1": 0.8235,
+       "y1": 0.1187
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1199,
+       "x1": 0.3228,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Self-Instruct: Aligning language models with self-generated instructions.",
+     "target": "Self-Instruct：使语言模型与自生成指令对齐。",
+     "from": 113,
+     "to": 186,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.3293,
+       "y0": 0.1199,
+       "x1": 0.804,
+       "y1": 0.1325
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Anna Rogers, Jordan L. Boyd-Graber, and Naoaki Okazaki (eds.)",
+     "target": "载于 Anna Rogers、Jordan L. Boyd-Graber 和 Naoaki Okazaki（编）",
+     "from": 187,
+     "to": 251,
+     "line_from": 1,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.8105,
+       "y0": 0.1199,
+       "x1": 0.8235,
+       "y1": 0.1325
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.1335,
+       "x1": 0.6063,
+       "y1": 0.1463
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), ACL 2023, Toronto, Canada, July 9-14, 2023 , pp. 13484–13508.",
+     "target": "，《第61届计算语言学协会年会论文集（第1卷：长论文）》，ACL 2023，加拿大多伦多，2023年7月9-14日，第13484–13508页。",
+     "from": 251,
+     "to": 427,
+     "line_from": 2,
+     "line_to": 4,
+     "rects": [
+      {
+       "x0": 0.6063,
+       "y0": 0.1335,
+       "x1": 0.8235,
+       "y1": 0.1463
+      },
+      {
+       "x0": 0.1921,
+       "y0": 0.1473,
+       "x1": 0.8264,
+       "y1": 0.1599
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.1611,
+       "x1": 0.5357,
+       "y1": 0.174
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Association for Computational Linguistics, 2023c.",
+     "target": "计算语言学协会，2023c。",
+     "from": 428,
+     "to": 477,
+     "line_from": 4,
+     "line_to": 5,
+     "rects": [
+      {
+       "x0": 0.5424,
+       "y0": 0.1611,
+       "x1": 0.8256,
+       "y1": 0.174
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1753,
+       "x1": 0.2375,
+       "y1": 0.1878
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b1",
+   "role": "body",
+   "col": -1,
+   "order": 1,
+   "line_from": 6,
+   "line_to": 6,
+   "char_start": 478,
+   "char_end": 513,
+   "rect": {
+    "x0": 0.2504,
+    "y0": 0.1753,
+    "x1": 0.4996,
+    "y1": 0.1878
+   },
+   "size": 10.0,
+   "source": "doi: 10.18653/v1/2023.acl-long.754.",
+   "target": "doi: 10.18653/v1/2023.acl-long。\n754。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "doi: 10.18653/v1/2023.acl-long.",
+     "target": "doi: 10.18653/v1/2023.acl-long。",
+     "from": 0,
+     "to": 31,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.2504,
+       "y0": 0.1753,
+       "x1": 0.4711,
+       "y1": 0.1878
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "754.",
+     "target": "754。",
+     "from": 31,
+     "to": 35,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.4711,
+       "y0": 0.1753,
+       "x1": 0.4996,
+       "y1": 0.1878
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "contact",
+   "col": -1,
+   "order": 2,
+   "line_from": 7,
+   "line_to": 16,
+   "char_start": 514,
+   "char_end": 546,
+   "rect": {
+    "x0": 0.5125,
+    "y0": 0.1744,
+    "x1": 0.8304,
+    "y1": 0.3054
+   },
+   "size": 10.0,
+   "source": "URL https://doi.org/10.18653/v1/\nURL https://doi.org/10.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://doi.org/10.18653/v1/\nURL https://doi.org/10.",
+     "target": "URL https://doi.org/10.18653/v1/\nURL https://doi.org/10.",
+     "from": 0,
+     "to": 56,
+     "line_from": 7,
+     "line_to": 7,
+     "rects": [
+      {
+       "x0": 0.5125,
+       "y0": 0.1744,
+       "x1": 0.8255,
+       "y1": 0.1878
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b3",
+   "role": "reference",
+   "col": -1,
+   "order": 3,
+   "line_from": 8,
+   "line_to": 11,
+   "char_start": 547,
+   "char_end": 767,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1882,
+    "x1": 0.8235,
+    "y1": 0.2535
+   },
+   "size": 10.0,
+   "source": "2023.acl-long.754. Yue Wang, Weishi Wang, Shafiq Joty, and Steven CH Hoi. CodeT5: Identifier-aware unified pre-trained encoder-decoder models for code understanding and generation. arXiv preprint arXiv:2109.00859 , 2021.",
+   "target": "2023.acl-long。\n754。\nYue Wang, Weishi Wang, Shafiq Joty, and Steven CH Hoi。\nCodeT5：面向代码理解与生成的标识符感知统一预训练编码器-解码器模型。\narXiv 预印本 arXiv:2109.00859，2021。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "2023.acl-long.",
+     "target": "2023.acl-long。",
+     "from": 0,
+     "to": 14,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.1882,
+       "x1": 0.3257,
+       "y1": 0.2017
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "754.",
+     "target": "754。",
+     "from": 14,
+     "to": 18,
+     "line_from": 8,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.3257,
+       "y0": 0.1882,
+       "x1": 0.3637,
+       "y1": 0.2017
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Yue Wang, Weishi Wang, Shafiq Joty, and Steven CH Hoi.",
+     "target": "Yue Wang, Weishi Wang, Shafiq Joty, and Steven CH Hoi。",
+     "from": 19,
+     "to": 73,
+     "line_from": 9,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2133,
+       "x1": 0.5781,
+       "y1": 0.2259
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "CodeT5: Identifier-aware unified pre-trained encoder-decoder models for code understanding and generation.",
+     "target": "CodeT5：面向代码理解与生成的标识符感知统一预训练编码器-解码器模型。",
+     "from": 74,
+     "to": 180,
+     "line_from": 9,
+     "line_to": 10,
+     "rects": [
+      {
+       "x0": 0.5855,
+       "y0": 0.2133,
+       "x1": 0.8235,
+       "y1": 0.2259
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2268,
+       "x1": 0.716,
+       "y1": 0.2397
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "arXiv preprint arXiv:2109.00859 , 2021.",
+     "target": "arXiv 预印本 arXiv:2109.00859，2021。",
+     "from": 181,
+     "to": 220,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.7231,
+       "y0": 0.2268,
+       "x1": 0.8235,
+       "y1": 0.2397
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2407,
+       "x1": 0.3564,
+       "y1": 0.2535
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 12,
+   "line_to": 14,
+   "char_start": 768,
+   "char_end": 969,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2651,
+    "x1": 0.8264,
+    "y1": 0.3054
+   },
+   "size": 10.0,
+   "source": "Yue Wang, Hung Le, Akhilesh Deepak Gotmare, Nghi D. Q. Bui, Junnan Li, and Steven C. H. Hoi. CodeT5+: Open code large language models for code understanding and generation. CoRR, abs/2305.07922, 2023d.",
+   "target": "Yue Wang, Hung Le, Akhilesh Deepak Gotmare, Nghi D. Q. Bui, Junnan Li, and Steven C. H. Hoi。\nCodeT5+：面向代码理解与生成的开放代码大语言模型。\nCoRR, abs/2305.07922, 2023d。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Yue Wang, Hung Le, Akhilesh Deepak Gotmare, Nghi D. Q. Bui, Junnan Li, and Steven C. H. Hoi.",
+     "target": "Yue Wang, Hung Le, Akhilesh Deepak Gotmare, Nghi D. Q. Bui, Junnan Li, and Steven C. H. Hoi。",
+     "from": 0,
+     "to": 92,
+     "line_from": 12,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2651,
+       "x1": 0.8264,
+       "y1": 0.2777
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2787,
+       "x1": 0.2208,
+       "y1": 0.2915
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "CodeT5+: Open code large language models for code understanding and generation.",
+     "target": "CodeT5+：面向代码理解与生成的开放代码大语言模型。",
+     "from": 93,
+     "to": 172,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.2279,
+       "y0": 0.2787,
+       "x1": 0.7834,
+       "y1": 0.2915
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2305.07922, 2023d.",
+     "target": "CoRR, abs/2305.07922, 2023d。",
+     "from": 173,
+     "to": 201,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.7904,
+       "y0": 0.2787,
+       "x1": 0.8256,
+       "y1": 0.2915
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2928,
+       "x1": 0.3549,
+       "y1": 0.3054
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 15,
+   "line_to": 15,
+   "char_start": 970,
+   "char_end": 1001,
+   "rect": {
+    "x0": 0.3674,
+    "y0": 0.2928,
+    "x1": 0.5929,
+    "y1": 0.3054
+   },
+   "size": 10.0,
+   "source": "doi: 10.48550/arXiv.2305.07922.",
+   "target": "doi: 10.48550/arXiv。\n2305.07922。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "doi: 10.48550/arXiv.",
+     "target": "doi: 10.48550/arXiv。",
+     "from": 0,
+     "to": 20,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.3674,
+       "y0": 0.2928,
+       "x1": 0.5129,
+       "y1": 0.3054
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "2305.07922.",
+     "target": "2305.07922。",
+     "from": 20,
+     "to": 31,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.5129,
+       "y0": 0.2928,
+       "x1": 0.5929,
+       "y1": 0.3054
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "reference",
+   "col": -1,
+   "order": 6,
+   "line_from": 17,
+   "line_to": 25,
+   "char_start": 1026,
+   "char_end": 1690,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3058,
+    "x1": 0.8264,
+    "y1": 0.4506
+   },
+   "size": 10.0,
+   "source": "48550/arXiv.2305.07922. Jason Wei, Maarten Bosma, Vincent Y. Zhao, Kelvin Guu, Adams Wei Yu, Brian Lester, Nan Du, Andrew M. Dai, and Quoc V. Le. Finetuned language models are zero-shot learners. In The Tenth International Conference on Learning Representations, ICLR 2022, Virtual Event, April 25-29, 2022. OpenReview.net, 2022a. URL https://openreview.net/forum?id= gEZrGCozdqR . Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed Huai hsin Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, and William Fedus. Emergent abilities of large language models.",
+   "target": "48550/arXiv。\n2305.07922。\nJason Wei, Maarten Bosma, Vincent Y. Zhao, Kelvin Guu, Adams Wei Yu, Brian Lester, Nan Du, Andrew M. Dai, and Quoc V. Le。\n微调后的语言模型是零样本学习器。\n载于第十届国际学习表征会议，ICLR 2022，虚拟会议，2022年4月25-29日。\nOpenReview.net，2022a。\nURL https://openreview.net/forum?id= gEZrGCozdqR 。\nJason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed Huai hsin Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, and William Fedus。\n大语言模型的涌现能力。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "48550/arXiv.",
+     "target": "48550/arXiv。",
+     "from": 0,
+     "to": 12,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1923,
+       "y0": 0.3058,
+       "x1": 0.3065,
+       "y1": 0.3192
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "2305.07922.",
+     "target": "2305.07922。",
+     "from": 12,
+     "to": 23,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.3065,
+       "y0": 0.3058,
+       "x1": 0.4112,
+       "y1": 0.3192
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Jason Wei, Maarten Bosma, Vincent Y. Zhao, Kelvin Guu, Adams Wei Yu, Brian Lester, Nan Du, Andrew M. Dai, and Quoc V. Le.",
+     "target": "Jason Wei, Maarten Bosma, Vincent Y. Zhao, Kelvin Guu, Adams Wei Yu, Brian Lester, Nan Du, Andrew M. Dai, and Quoc V. Le。",
+     "from": 24,
+     "to": 145,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3308,
+       "x1": 0.8235,
+       "y1": 0.3434
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3447,
+       "x1": 0.4392,
+       "y1": 0.3572
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Finetuned language models are zero-shot learners.",
+     "target": "微调后的语言模型是零样本学习器。",
+     "from": 146,
+     "to": 195,
+     "line_from": 19,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.4465,
+       "y0": 0.3447,
+       "x1": 0.8017,
+       "y1": 0.3572
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "In The Tenth International Conference on Learning Representations, ICLR 2022, Virtual Event, April 25-29, 2022.",
+     "target": "载于第十届国际学习表征会议，ICLR 2022，虚拟会议，2022年4月25-29日。",
+     "from": 196,
+     "to": 307,
+     "line_from": 19,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.809,
+       "y0": 0.3447,
+       "x1": 0.8235,
+       "y1": 0.3572
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.3582,
+       "x1": 0.8264,
+       "y1": 0.3708
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.3715,
+       "x1": 0.3376,
+       "y1": 0.3849
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "OpenReview.net, 2022a.",
+     "target": "OpenReview.net，2022a。",
+     "from": 308,
+     "to": 330,
+     "line_from": 21,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.3457,
+       "y0": 0.3715,
+       "x1": 0.5238,
+       "y1": 0.3849
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "URL https://openreview.net/forum?id= gEZrGCozdqR .",
+     "target": "URL https://openreview.net/forum?id= gEZrGCozdqR 。",
+     "from": 331,
+     "to": 381,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.5319,
+       "y0": 0.3715,
+       "x1": 0.8235,
+       "y1": 0.3849
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3853,
+       "x1": 0.3043,
+       "y1": 0.3987
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed Huai hsin Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, and William Fedus.",
+     "target": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed Huai hsin Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, and William Fedus。",
+     "from": 382,
+     "to": 619,
+     "line_from": 23,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4103,
+       "x1": 0.8256,
+       "y1": 0.4229
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4242,
+       "x1": 0.8235,
+       "y1": 0.4368
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.438,
+       "x1": 0.5291,
+       "y1": 0.4506
+      }
+     ]
+    },
+    {
+     "i": 8,
+     "source": "Emergent abilities of large language models.",
+     "target": "大语言模型的涌现能力。",
+     "from": 620,
+     "to": 664,
+     "line_from": 25,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.5357,
+       "y0": 0.438,
+       "x1": 0.8264,
+       "y1": 0.4506
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "reference",
+   "col": -1,
+   "order": 7,
+   "line_from": 26,
+   "line_to": 30,
+   "char_start": 1691,
+   "char_end": 2036,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.451,
+    "x1": 0.8255,
+    "y1": 0.5301
+   },
+   "size": 10.0,
+   "source": "Trans. Mach. Learn. Res., 2022, 2022b. URL https://api.semanticscholar.org/ CorpusID:249674500 . Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Fei Xia, Ed Chi, Quoc V Le, Denny Zhou, et al. Chain-of-thought prompting elicits reasoning in large language models. Advances in Neural Information Processing Systems , 35:24824–24837, 2022c.",
+   "target": "Trans。\nMach。\nLearn。\nRes。\n，2022，2022b。\nURL https://api.semanticscholar.org/ CorpusID:249674500 。\nJason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Fei Xia, Ed Chi, Quoc V Le, Denny Zhou, et al. 思维链提示（Chain-of-thought prompting）激发大语言模型的推理能力。\n《神经信息处理系统进展》，35:24824–24837，2022c。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Trans.",
+     "target": "Trans。",
+     "from": 0,
+     "to": 6,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.1918,
+       "y0": 0.451,
+       "x1": 0.2425,
+       "y1": 0.4644
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Mach.",
+     "target": "Mach。",
+     "from": 7,
+     "to": 12,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.2509,
+       "y0": 0.451,
+       "x1": 0.2932,
+       "y1": 0.4644
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Learn.",
+     "target": "Learn。",
+     "from": 13,
+     "to": 19,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.3016,
+       "y0": 0.451,
+       "x1": 0.3523,
+       "y1": 0.4644
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "Res.",
+     "target": "Res。",
+     "from": 20,
+     "to": 24,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.3608,
+       "y0": 0.451,
+       "x1": 0.3946,
+       "y1": 0.4644
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": ", 2022, 2022b.",
+     "target": "，2022，2022b。",
+     "from": 24,
+     "to": 38,
+     "line_from": 26,
+     "line_to": 26,
+     "rects": [
+      {
+       "x0": 0.3946,
+       "y0": 0.451,
+       "x1": 0.5129,
+       "y1": 0.4644
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "URL https://api.semanticscholar.org/ CorpusID:249674500 .",
+     "target": "URL https://api.semanticscholar.org/ CorpusID:249674500 。",
+     "from": 39,
+     "to": 96,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.5213,
+       "y0": 0.451,
+       "x1": 0.8255,
+       "y1": 0.4644
+      },
+      {
+       "x0": 0.1928,
+       "y0": 0.4648,
+       "x1": 0.3726,
+       "y1": 0.4783
+      }
+     ]
+    },
+    {
+     "i": 6,
+     "source": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Fei Xia, Ed Chi, Quoc V Le, Denny Zhou, et al. Chain-of-thought prompting elicits reasoning in large language models.",
+     "target": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Fei Xia, Ed Chi, Quoc V Le, Denny Zhou, et al. 思维链提示（Chain-of-thought prompting）激发大语言模型的推理能力。",
+     "from": 97,
+     "to": 270,
+     "line_from": 28,
+     "line_to": 29,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4899,
+       "x1": 0.8241,
+       "y1": 0.5025
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5034,
+       "x1": 0.7438,
+       "y1": 0.5163
+      }
+     ]
+    },
+    {
+     "i": 7,
+     "source": "Advances in Neural Information Processing Systems , 35:24824–24837, 2022c.",
+     "target": "《神经信息处理系统进展》，35:24824–24837，2022c。",
+     "from": 271,
+     "to": 345,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.7505,
+       "y0": 0.5034,
+       "x1": 0.8235,
+       "y1": 0.5163
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.5173,
+       "x1": 0.6208,
+       "y1": 0.5301
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 31,
+   "line_to": 32,
+   "char_start": 2037,
+   "char_end": 2220,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5417,
+    "x1": 0.8258,
+    "y1": 0.5681
+   },
+   "size": 10.0,
+   "source": "Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony Moi, Pierric Cistac, Tim Rault, R emi ´ Louf, Morgan Funtowicz, et al. HuggingFace’s transformers:",
+   "target": "Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony Moi, Pierric Cistac, Tim Rault, R emi ´ Louf, Morgan Funtowicz, et al. HuggingFace 的 transformers：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony Moi, Pierric Cistac, Tim Rault, R emi ´ Louf, Morgan Funtowicz, et al. HuggingFace’s transformers:",
+     "target": "Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony Moi, Pierric Cistac, Tim Rault, R emi ´ Louf, Morgan Funtowicz, et al. HuggingFace 的 transformers：",
+     "from": 0,
+     "to": 183,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5417,
+       "x1": 0.8256,
+       "y1": 0.5543
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.5555,
+       "x1": 0.8258,
+       "y1": 0.5681
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "reference",
+   "col": -1,
+   "order": 9,
+   "line_from": 33,
+   "line_to": 36,
+   "char_start": 2221,
+   "char_end": 2518,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5691,
+    "x1": 0.8235,
+    "y1": 0.6338
+   },
+   "size": 10.0,
+   "source": "State-of-the-art natural language processing. arXiv preprint arXiv:1910.03771 , 2019. Benfeng Xu, An Yang, Junyang Lin, Quan Wang, Chang Zhou, Yongdong Zhang, and Zhendong Mao. ExpertPrompting: Instructing large language models to be distinguished experts. arXiv preprint arXiv:2305.14688 , 2023a.",
+   "target": "最先进的自然语言处理。\narXiv 预印本 arXiv:1910.03771，2019。\nBenfeng Xu, An Yang, Junyang Lin, Quan Wang, Chang Zhou, Yongdong Zhang, and Zhendong Mao.\nExpertPrompting：指示大语言模型成为杰出的专家。\narXiv 预印本 arXiv:2305.14688，2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "State-of-the-art natural language processing.",
+     "target": "最先进的自然语言处理。",
+     "from": 0,
+     "to": 45,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.5691,
+       "x1": 0.4871,
+       "y1": 0.582
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:1910.03771 , 2019.",
+     "target": "arXiv 预印本 arXiv:1910.03771，2019。",
+     "from": 46,
+     "to": 85,
+     "line_from": 33,
+     "line_to": 33,
+     "rects": [
+      {
+       "x0": 0.4936,
+       "y0": 0.5691,
+       "x1": 0.7487,
+       "y1": 0.582
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Benfeng Xu, An Yang, Junyang Lin, Quan Wang, Chang Zhou, Yongdong Zhang, and Zhendong Mao.",
+     "target": "Benfeng Xu, An Yang, Junyang Lin, Quan Wang, Chang Zhou, Yongdong Zhang, and Zhendong Mao.",
+     "from": 86,
+     "to": 176,
+     "line_from": 34,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5936,
+       "x1": 0.8235,
+       "y1": 0.6062
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6071,
+       "x1": 0.2207,
+       "y1": 0.62
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "ExpertPrompting: Instructing large language models to be distinguished experts.",
+     "target": "ExpertPrompting：指示大语言模型成为杰出的专家。",
+     "from": 177,
+     "to": 256,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.2277,
+       "y0": 0.6071,
+       "x1": 0.7814,
+       "y1": 0.62
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "arXiv preprint arXiv:2305.14688 , 2023a.",
+     "target": "arXiv 预印本 arXiv:2305.14688，2023a。",
+     "from": 257,
+     "to": 297,
+     "line_from": 35,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.7885,
+       "y0": 0.6071,
+       "x1": 0.8235,
+       "y1": 0.62
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.621,
+       "x1": 0.4205,
+       "y1": 0.6338
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "body",
+   "col": -1,
+   "order": 10,
+   "line_from": 37,
+   "line_to": 39,
+   "char_start": 2519,
+   "char_end": 2734,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6454,
+    "x1": 0.8235,
+    "y1": 0.6857
+   },
+   "size": 10.0,
+   "source": "Can Xu, Qingfeng Sun, Kai Zheng, Xiubo Geng, Pu Zhao, Jiazhan Feng, Chongyang Tao, and Daxin Jiang. WizardLM: Empowering large language models to follow complex instructions. arXiv preprint arXiv:2304.12244 , 2023b.",
+   "target": "Can Xu, Qingfeng Sun, Kai Zheng, Xiubo Geng, Pu Zhao, Jiazhan Feng, Chongyang Tao, and Daxin Jiang.\nWizardLM：赋能大语言模型遵循复杂指令。\narXiv 预印本 arXiv:2304.12244，2023b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Can Xu, Qingfeng Sun, Kai Zheng, Xiubo Geng, Pu Zhao, Jiazhan Feng, Chongyang Tao, and Daxin Jiang.",
+     "target": "Can Xu, Qingfeng Sun, Kai Zheng, Xiubo Geng, Pu Zhao, Jiazhan Feng, Chongyang Tao, and Daxin Jiang.",
+     "from": 0,
+     "to": 99,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6454,
+       "x1": 0.8235,
+       "y1": 0.658
+      },
+      {
+       "x0": 0.1924,
+       "y0": 0.659,
+       "x1": 0.2359,
+       "y1": 0.6718
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "WizardLM: Empowering large language models to follow complex instructions.",
+     "target": "WizardLM：赋能大语言模型遵循复杂指令。",
+     "from": 100,
+     "to": 174,
+     "line_from": 38,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.2432,
+       "y0": 0.659,
+       "x1": 0.78,
+       "y1": 0.6718
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2304.12244 , 2023b.",
+     "target": "arXiv 预印本 arXiv:2304.12244，2023b。",
+     "from": 175,
+     "to": 215,
+     "line_from": 38,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.7872,
+       "y0": 0.659,
+       "x1": 0.8235,
+       "y1": 0.6718
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6728,
+       "x1": 0.4214,
+       "y1": 0.6857
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 40,
+   "line_to": 41,
+   "char_start": 2735,
+   "char_end": 2910,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6973,
+    "x1": 0.8235,
+    "y1": 0.7237
+   },
+   "size": 10.0,
+   "source": "Canwen Xu, Daya Guo, Nan Duan, and Julian McAuley. Baize: An open-source chat model with parameter-efficient tuning on self-chat data. arXiv preprint arXiv:2304.01196 , 2023c.",
+   "target": "Canwen Xu, Daya Guo, Nan Duan, and Julian McAuley.\nBaize：一个在自聊数据上进行参数高效调优的开源对话模型。\narXiv 预印本 arXiv:2304.01196，2023c。",
+   "sentences": [
+    {
+     "i": 3,
+     "source": "Canwen Xu, Daya Guo, Nan Duan, and Julian McAuley.",
+     "target": "Canwen Xu, Daya Guo, Nan Duan, and Julian McAuley.",
+     "from": 216,
+     "to": 266,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6973,
+       "x1": 0.5441,
+       "y1": 0.7099
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "Baize: An open-source chat model with parameter-efficient tuning on self-chat data.",
+     "target": "Baize：一个在自聊数据上进行参数高效调优的开源对话模型。",
+     "from": 267,
+     "to": 350,
+     "line_from": 40,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.5515,
+       "y0": 0.6973,
+       "x1": 0.8235,
+       "y1": 0.7099
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7108,
+       "x1": 0.4849,
+       "y1": 0.7237
+      }
+     ]
+    },
+    {
+     "i": 5,
+     "source": "arXiv preprint arXiv:2304.01196 , 2023c.",
+     "target": "arXiv 预印本 arXiv:2304.01196，2023c。",
+     "from": 351,
+     "to": 391,
+     "line_from": 41,
+     "line_to": 41,
+     "rects": [
+      {
+       "x0": 0.4914,
+       "y0": 0.7108,
+       "x1": 0.7511,
+       "y1": 0.7237
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "body",
+   "col": -1,
+   "order": 12,
+   "line_from": 42,
+   "line_to": 42,
+   "char_start": 2911,
+   "char_end": 2996,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7353,
+    "x1": 0.8264,
+    "y1": 0.7479
+   },
+   "size": 10.0,
+   "source": "Yuzhuang Xu, Shuo Wang, Peng Li, Fuwen Luo, Xiaolong Wang, Weidong Liu, and Yang Liu.",
+   "target": "Yuzhuang Xu, Shuo Wang, Peng Li, Fuwen Luo, Xiaolong Wang, Weidong Liu, and Yang Liu.",
+   "sentences": [
+    {
+     "i": 6,
+     "source": "Yuzhuang Xu, Shuo Wang, Peng Li, Fuwen Luo, Xiaolong Wang, Weidong Liu, and Yang Liu.",
+     "target": "Yuzhuang Xu, Shuo Wang, Peng Li, Fuwen Luo, Xiaolong Wang, Weidong Liu, and Yang Liu.",
+     "from": 392,
+     "to": 477,
+     "line_from": 42,
+     "line_to": 42,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7353,
+       "x1": 0.8264,
+       "y1": 0.7479
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b13",
+   "role": "body",
+   "col": -1,
+   "order": 13,
+   "line_from": 43,
+   "line_to": 44,
+   "char_start": 2997,
+   "char_end": 3126,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.7491,
+    "x1": 0.8264,
+    "y1": 0.7755
+   },
+   "size": 10.0,
+   "source": "Exploring large language models for communication games: An empirical study on werewolf. arXiv preprint arXiv:2309.04658 , 2023d.",
+   "target": "探索大语言模型用于交流游戏：一项关于狼人杀的实证研究。\narXiv 预印本 arXiv:2309.04658，2023d。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Exploring large language models for communication games: An empirical study on werewolf.",
+     "target": "探索大语言模型用于交流游戏：一项关于狼人杀的实证研究。",
+     "from": 0,
+     "to": 88,
+     "line_from": 43,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.7491,
+       "x1": 0.8264,
+       "y1": 0.7617
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2309.04658 , 2023d.",
+     "target": "arXiv 预印本 arXiv:2309.04658，2023d。",
+     "from": 89,
+     "to": 129,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.7627,
+       "x1": 0.4616,
+       "y1": 0.7755
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 45,
+   "line_to": 52,
+   "char_start": 3127,
+   "char_end": 3845,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7871,
+    "x1": 0.8264,
+    "y1": 0.8966
+   },
+   "size": 10.0,
+   "source": "Aiyuan Yang, Bin Xiao, Bingning Wang, Borong Zhang, Chao Yin, Chenxu Lv, Da Pan, Dian Wang, Dong Yan, Fan Yang, Fei Deng, Feng Wang, Feng Liu, Guangwei Ai, Guosheng Dong, Haizhou Zhao, Hang Xu, Haoze Sun, Hongda Zhang, Hui Liu, Jiaming Ji, Jian Xie, Juntao Dai, Kun Fang, Lei Su, Liang Song, Lifeng Liu, Liyun Ru, Luyao Ma, Mang Wang, Mickel Liu, MingAn Lin, Nuolan Nie, Peidong Guo, Ruiyang Sun, Tao Zhang, Tianpeng Li, Tianyu Li, Wei Cheng, Weipeng Chen, Xiangrong Zeng, Xiaochuan Wang, Xiaoxi Chen, Xin Men, Xin Yu, Xuehai Pan, Yanjun Shen, Yiding Wang, Yiyu Li, Youxin Jiang, Yuchen Gao, Yupeng Zhang, Zenan Zhou, and Zhiying Wu. Baichuan 2: Open large-scale language models. Technical report, Baichuan Inc., 2023.",
+   "target": "Aiyuan Yang、Bin Xiao、Bingning Wang、Borong Zhang、Chao Yin、Chenxu Lv、Da Pan、Dian Wang、Dong Yan、Fan Yang、Fei Deng、Feng Wang、Feng Liu、Guangwei Ai、Guosheng Dong、Haizhou Zhao、Hang Xu、Haoze Sun、Hongda Zhang、Hui Liu、Jiaming Ji、Jian Xie、Juntao Dai、Kun Fang、Lei Su、Liang Song、Lifeng Liu、Liyun Ru、Luyao Ma、Mang Wang、Mickel Liu、MingAn Lin、Nuolan Nie、Peidong Guo、Ruiyang Sun、Tao Zhang、Tianpeng Li、Tianyu Li、Wei Cheng、Weipeng Chen、Xiangrong Zeng、Xiaochuan Wang、Xiaoxi Chen、Xin Men、Xin Yu、Xuehai Pan、Yanjun Shen、Yiding Wang、Yiyu Li、Youxin Jiang、Yuchen Gao、Yupeng Zhang、Zenan Zhou 和 Zhiying Wu。\n百川2：开放的大规模语言模型。\n技术报告，百川公司（Baichuan Inc.），2023年。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Aiyuan Yang, Bin Xiao, Bingning Wang, Borong Zhang, Chao Yin, Chenxu Lv, Da Pan, Dian Wang, Dong Yan, Fan Yang, Fei Deng, Feng Wang, Feng Liu, Guangwei Ai, Guosheng Dong, Haizhou Zhao, Hang Xu, Haoze Sun, Hongda Zhang, Hui Liu, Jiaming Ji, Jian Xie, Juntao Dai, Kun Fang, Lei Su, Liang Song, Lifeng Liu, Liyun Ru, Luyao Ma, Mang Wang, Mickel Liu, MingAn Lin, Nuolan Nie, Peidong Guo, Ruiyang Sun, Tao Zhang, Tianpeng Li, Tianyu Li, Wei Cheng, Weipeng Chen, Xiangrong Zeng, Xiaochuan Wang, Xiaoxi Chen, Xin Men, Xin Yu, Xuehai Pan, Yanjun Shen, Yiding Wang, Yiyu Li, Youxin Jiang, Yuchen Gao, Yupeng Zhang, Zenan Zhou, and Zhiying Wu.",
+     "target": "Aiyuan Yang、Bin Xiao、Bingning Wang、Borong Zhang、Chao Yin、Chenxu Lv、Da Pan、Dian Wang、Dong Yan、Fan Yang、Fei Deng、Feng Wang、Feng Liu、Guangwei Ai、Guosheng Dong、Haizhou Zhao、Hang Xu、Haoze Sun、Hongda Zhang、Hui Liu、Jiaming Ji、Jian Xie、Juntao Dai、Kun Fang、Lei Su、Liang Song、Lifeng Liu、Liyun Ru、Luyao Ma、Mang Wang、Mickel Liu、MingAn Lin、Nuolan Nie、Peidong Guo、Ruiyang Sun、Tao Zhang、Tianpeng Li、Tianyu Li、Wei Cheng、Weipeng Chen、Xiangrong Zeng、Xiaochuan Wang、Xiaoxi Chen、Xin Men、Xin Yu、Xuehai Pan、Yanjun Shen、Yiding Wang、Yiyu Li、Youxin Jiang、Yuchen Gao、Yupeng Zhang、Zenan Zhou 和 Zhiying Wu。",
+     "from": 0,
+     "to": 633,
+     "line_from": 45,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7871,
+       "x1": 0.8256,
+       "y1": 0.7997
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.801,
+       "x1": 0.8235,
+       "y1": 0.8136
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8148,
+       "x1": 0.8256,
+       "y1": 0.8274
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8287,
+       "x1": 0.8256,
+       "y1": 0.8412
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8425,
+       "x1": 0.8235,
+       "y1": 0.8551
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8563,
+       "x1": 0.8235,
+       "y1": 0.8689
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8702,
+       "x1": 0.8235,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.192,
+       "y0": 0.884,
+       "x1": 0.2136,
+       "y1": 0.8966
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Baichuan 2: Open large-scale language models.",
+     "target": "百川2：开放的大规模语言模型。",
+     "from": 634,
+     "to": 679,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.2208,
+       "y0": 0.884,
+       "x1": 0.5452,
+       "y1": 0.8966
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "Technical report, Baichuan Inc., 2023.",
+     "target": "技术报告，百川公司（Baichuan Inc.），2023年。",
+     "from": 680,
+     "to": 718,
+     "line_from": 52,
+     "line_to": 52,
+     "rects": [
+      {
+       "x0": 0.5525,
+       "y0": 0.884,
+       "x1": 0.8264,
+       "y1": 0.8966
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "contact",
+   "col": -1,
+   "order": 15,
+   "line_from": 53,
+   "line_to": 54,
+   "char_start": 3846,
+   "char_end": 3917,
+   "rect": {
+    "x0": 0.1927,
+    "y0": 0.897,
+    "x1": 0.8304,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "URL https://cdn.baichuan-ai.com/paper/Baichuan2-technical-report. pdf .",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://cdn.baichuan-ai.com/paper/Baichuan2-technical-report.",
+     "target": "URL https://cdn.baichuan-ai.com/paper/Baichuan2-technical-report.",
+     "from": 0,
+     "to": 65,
+     "line_from": 53,
+     "line_to": 53,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.897,
+       "x1": 0.8304,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "pdf .",
+     "target": "pdf .",
+     "from": 66,
+     "to": 71,
+     "line_from": 54,
+     "line_to": 54,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.9108,
+       "x1": 0.2261,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  }
+ ],
+ "stats": {
+  "blocks": 16,
+  "translated": 14,
+  "cached": 2,
+  "failed": 0,
+  "override": 0,
+  "skipped": 2,
+  "skipped_zh": 0,
+  "sentences": 55,
+  "sentences_translated": 55,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

@@ -1,0 +1,111 @@
+{
+ "count": 24,
+ "digest": "ade538fc1b705ac67433095bf1ca9dc8",
+ "items": {
+  "caches": [
+   {
+    "desc": "版面真值行缓存（整页行+词数组）",
+    "name": "figtruth._ROWS_CACHE"
+   },
+   {
+    "desc": "墨迹缓存",
+    "name": "figtruth._INK_CACHE"
+   },
+   {
+    "desc": "矢量图元缓存",
+    "name": "figtruth._DRAWS_CACHE"
+   },
+   {
+    "desc": "裁图像素簇缓存",
+    "name": "cropfit._CLUSTER_CACHE"
+   },
+   {
+    "desc": "整页墨迹掩码（有界 8）",
+    "name": "cropfit._PAGE_INK_CACHE"
+   },
+   {
+    "desc": "图区识别缓存",
+    "name": "figures._REGION_CACHE"
+   },
+   {
+    "desc": "图内文字 LLM 并发闸门",
+    "name": "figures._LLM_GATE"
+   },
+   {
+    "desc": "版面自愈节流表",
+    "name": "layout._HEALED"
+   },
+   {
+    "desc": "术语建模已尝试集合",
+    "name": "translate._TERMS_TRIED"
+   },
+   {
+    "desc": "译文重对齐缓存",
+    "name": "translate._REALIGN_CACHE"
+   },
+   {
+    "desc": "表格页数据（含 pdfplumber 对象）",
+    "name": "tables._PAGE_DATA"
+   },
+   {
+    "desc": "首现扫描缓存",
+    "name": "docterms._FIRST_CACHE"
+   },
+   {
+    "desc": "术语表后台建模任务（有界：按篇，最多 256）",
+    "name": "docterms._ASYNC_JOBS"
+   },
+   {
+    "desc": "领域术语表缓存",
+    "name": "domainterms._CACHE"
+   },
+   {
+    "desc": "doc_id→标题映射（键曾是 id(conn)）",
+    "name": "retrieve._TITLES_CACHE"
+   },
+   {
+    "desc": "单条标题缓存（有界 256）",
+    "name": "retrieve._TITLE_CACHE"
+   },
+   {
+    "desc": "arXiv→doc_id 磁盘兜底索引",
+    "name": "import_._META_ARXIV_CACHE"
+   },
+   {
+    "desc": "切片用论文全量缓存",
+    "name": "slices._PAPERS_CACHE"
+   },
+   {
+    "desc": "进程内 TTL 记忆",
+    "name": "memo._STORE"
+   },
+   {
+    "desc": "并发去重占位",
+    "name": "memo._COMPUTING"
+   },
+   {
+    "desc": "后台任务内存表",
+    "name": "jobs._JOBS"
+   },
+   {
+    "desc": "熔断表",
+    "name": "client._BREAKER"
+   },
+   {
+    "desc": "引用 meta 缓存（有界 256）",
+    "name": "cite._CACHE"
+   },
+   {
+    "desc": "图卡标题缓存（有界 256）",
+    "name": "figbind._TITLE_CACHE"
+   }
+  ],
+  "keys": [
+   "pid",
+   "rss_mb",
+   "threads"
+  ]
+ },
+ "kind": "S7c",
+ "sec": 0.1
+}

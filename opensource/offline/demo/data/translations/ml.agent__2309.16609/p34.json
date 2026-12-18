@@ -1,0 +1,1725 @@
+{
+ "doc_id": "ml.agent/2309.16609",
+ "page": 34,
+ "target": "zh",
+ "source": "en",
+ "columns": {
+  "kind": "one",
+  "gutter": 0.0,
+  "bands": [
+   {
+    "i": 0,
+    "x0": 0.0,
+    "x1": 1.0
+   }
+  ],
+  "ratio": 1.078,
+  "gutter_score": 0.0,
+  "signals": {
+   "seg_ratio": 1.078,
+   "scan": 0.0,
+   "gutter_word": null,
+   "gutter_body": null,
+   "gutter_scan": null,
+   "source": null
+  },
+  "body_gutter": null,
+  "body_gutter_band": null,
+  "split_gutter": null
+ },
+ "width": 612.0,
+ "height": 792.0,
+ "lv": 27,
+ "blocks": [
+  {
+   "block_id": "b0",
+   "role": "contact",
+   "col": -1,
+   "order": 0,
+   "line_from": 0,
+   "line_to": 0,
+   "char_start": 0,
+   "char_end": 69,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1052,
+    "x1": 0.7491,
+    "y1": 0.1187
+   },
+   "size": 10.0,
+   "source": "Jianxin Yang. Firefly. https://github.com/yangjianxin1/Firefly, 2023.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Jianxin Yang.",
+     "target": "Jianxin Yang.",
+     "from": 0,
+     "to": 13,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1052,
+       "x1": 0.2844,
+       "y1": 0.1187
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Firefly.",
+     "target": "Firefly.",
+     "from": 14,
+     "to": 22,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.2927,
+       "y0": 0.1052,
+       "x1": 0.3591,
+       "y1": 0.1187
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "https://github.com/yangjianxin1/Firefly, 2023.",
+     "target": "https://github.com/yangjianxin1/Firefly, 2023.",
+     "from": 23,
+     "to": 69,
+     "line_from": 0,
+     "line_to": 0,
+     "rects": [
+      {
+       "x0": 0.3674,
+       "y0": 0.1052,
+       "x1": 0.7491,
+       "y1": 0.1187
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b1",
+   "role": "reference",
+   "col": -1,
+   "order": 1,
+   "line_from": 1,
+   "line_to": 3,
+   "char_start": 70,
+   "char_end": 261,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.131,
+    "x1": 0.8264,
+    "y1": 0.1713
+   },
+   "size": 10.0,
+   "source": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. ReAct: Synergizing reasoning and acting in language models. arXiv preprint arXiv:2210.03629 , 2022.",
+   "target": "Shunyu Yao、Jeffrey Zhao、Dian Yu、Nan Du、Izhak Shafran、Karthik Narasimhan 和 Yuan Cao。\nReAct：在语言模型中协同推理与行动。\narXiv 预印本 arXiv:2210.03629，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao.",
+     "target": "Shunyu Yao、Jeffrey Zhao、Dian Yu、Nan Du、Izhak Shafran、Karthik Narasimhan 和 Yuan Cao。",
+     "from": 0,
+     "to": 91,
+     "line_from": 1,
+     "line_to": 1,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.131,
+       "x1": 0.8264,
+       "y1": 0.1436
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "ReAct: Synergizing reasoning and acting in language models.",
+     "target": "ReAct：在语言模型中协同推理与行动。",
+     "from": 92,
+     "to": 151,
+     "line_from": 2,
+     "line_to": 2,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.1446,
+       "x1": 0.5942,
+       "y1": 0.1574
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2210.03629 , 2022.",
+     "target": "arXiv 预印本 arXiv:2210.03629，2022。",
+     "from": 152,
+     "to": 191,
+     "line_from": 2,
+     "line_to": 3,
+     "rects": [
+      {
+       "x0": 0.601,
+       "y0": 0.1446,
+       "x1": 0.8256,
+       "y1": 0.1574
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1587,
+       "x1": 0.2294,
+       "y1": 0.1713
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b2",
+   "role": "reference",
+   "col": -1,
+   "order": 2,
+   "line_from": 4,
+   "line_to": 6,
+   "char_start": 262,
+   "char_end": 502,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.1836,
+    "x1": 0.8256,
+    "y1": 0.2239
+   },
+   "size": 10.0,
+   "source": "Qinghao Ye, Haiyang Xu, Guohai Xu, Jiabo Ye, Ming Yan, Yiyang Zhou, Junyang Wang, Anwen Hu, Pengcheng Shi, Yaya Shi, et al. mPLUG-Owl: Modularization empowers large language models with multimodality. arXiv preprint arXiv:2304.14178 , 2023.",
+   "target": "Qinghao Ye、Haiyang Xu、Guohai Xu、Jiabo Ye、Ming Yan、Yiyang Zhou、Junyang Wang、Anwen Hu、Pengcheng Shi、Yaya Shi 等。mPLUG-Owl：模块化赋能大语言模型的多模态能力。\narXiv 预印本 arXiv:2304.14178，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qinghao Ye, Haiyang Xu, Guohai Xu, Jiabo Ye, Ming Yan, Yiyang Zhou, Junyang Wang, Anwen Hu, Pengcheng Shi, Yaya Shi, et al. mPLUG-Owl: Modularization empowers large language models with multimodality.",
+     "target": "Qinghao Ye、Haiyang Xu、Guohai Xu、Jiabo Ye、Ming Yan、Yiyang Zhou、Junyang Wang、Anwen Hu、Pengcheng Shi、Yaya Shi 等。mPLUG-Owl：模块化赋能大语言模型的多模态能力。",
+     "from": 0,
+     "to": 200,
+     "line_from": 4,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.1836,
+       "x1": 0.8256,
+       "y1": 0.1962
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.1974,
+       "x1": 0.8235,
+       "y1": 0.21
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.211,
+       "x1": 0.3194,
+       "y1": 0.2239
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2304.14178 , 2023.",
+     "target": "arXiv 预印本 arXiv:2304.14178，2023。",
+     "from": 201,
+     "to": 240,
+     "line_from": 6,
+     "line_to": 6,
+     "rects": [
+      {
+       "x0": 0.3261,
+       "y0": 0.211,
+       "x1": 0.5871,
+       "y1": 0.2239
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b3",
+   "role": "body",
+   "col": -1,
+   "order": 3,
+   "line_from": 7,
+   "line_to": 9,
+   "char_start": 503,
+   "char_end": 719,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2362,
+    "x1": 0.8256,
+    "y1": 0.2765
+   },
+   "size": 10.0,
+   "source": "Longhui Yu, Weisen Jiang, Han Shi, Jincheng Yu, Zhengying Liu, Yu Zhang, James T. Kwok, Zhenguo Li, Adrian Weller, and Weiyang Liu. Metamath: Bootstrap your own mathematical questions for large language models, 2023.",
+   "target": "Longhui Yu、Weisen Jiang、Han Shi、Jincheng Yu、Zhengying Liu、Yu Zhang、James T. Kwok、Zhenguo Li、Adrian Weller 和 Weiyang Liu。\nMetamath：为大语言模型自举生成数学问题，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Longhui Yu, Weisen Jiang, Han Shi, Jincheng Yu, Zhengying Liu, Yu Zhang, James T. Kwok, Zhenguo Li, Adrian Weller, and Weiyang Liu.",
+     "target": "Longhui Yu、Weisen Jiang、Han Shi、Jincheng Yu、Zhengying Liu、Yu Zhang、James T. Kwok、Zhenguo Li、Adrian Weller 和 Weiyang Liu。",
+     "from": 0,
+     "to": 131,
+     "line_from": 7,
+     "line_to": 8,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2362,
+       "x1": 0.8256,
+       "y1": 0.2488
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.25,
+       "x1": 0.5118,
+       "y1": 0.2626
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Metamath: Bootstrap your own mathematical questions for large language models, 2023.",
+     "target": "Metamath：为大语言模型自举生成数学问题，2023。",
+     "from": 132,
+     "to": 216,
+     "line_from": 8,
+     "line_to": 9,
+     "rects": [
+      {
+       "x0": 0.5192,
+       "y0": 0.25,
+       "x1": 0.8235,
+       "y1": 0.2626
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.2639,
+       "x1": 0.4723,
+       "y1": 0.2765
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b4",
+   "role": "body",
+   "col": -1,
+   "order": 4,
+   "line_from": 10,
+   "line_to": 12,
+   "char_start": 720,
+   "char_end": 918,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.2888,
+    "x1": 0.8256,
+    "y1": 0.3291
+   },
+   "size": 10.0,
+   "source": "Zheng Yuan, Hongyi Yuan, Chengpeng Li, Guanting Dong, Keming Lu, Chuanqi Tan, Chang Zhou, and Jingren Zhou. Scaling relationship on learning mathematical reasoning with large language models, 2023a.",
+   "target": "Zheng Yuan、Hongyi Yuan、Chengpeng Li、Guanting Dong、Keming Lu、Chuanqi Tan、Chang Zhou 和 Jingren Zhou。\n大语言模型学习数学推理的规模关系，2023a。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Zheng Yuan, Hongyi Yuan, Chengpeng Li, Guanting Dong, Keming Lu, Chuanqi Tan, Chang Zhou, and Jingren Zhou.",
+     "target": "Zheng Yuan、Hongyi Yuan、Chengpeng Li、Guanting Dong、Keming Lu、Chuanqi Tan、Chang Zhou 和 Jingren Zhou。",
+     "from": 0,
+     "to": 107,
+     "line_from": 10,
+     "line_to": 11,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.2888,
+       "x1": 0.8256,
+       "y1": 0.3014
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3026,
+       "x1": 0.308,
+       "y1": 0.3152
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Scaling relationship on learning mathematical reasoning with large language models, 2023a.",
+     "target": "大语言模型学习数学推理的规模关系，2023a。",
+     "from": 108,
+     "to": 198,
+     "line_from": 11,
+     "line_to": 12,
+     "rects": [
+      {
+       "x0": 0.3148,
+       "y0": 0.3026,
+       "x1": 0.8235,
+       "y1": 0.3152
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.3165,
+       "x1": 0.2918,
+       "y1": 0.3291
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b5",
+   "role": "body",
+   "col": -1,
+   "order": 5,
+   "line_from": 13,
+   "line_to": 14,
+   "char_start": 919,
+   "char_end": 1090,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3414,
+    "x1": 0.8235,
+    "y1": 0.3678
+   },
+   "size": 10.0,
+   "source": "Zheng Yuan, Hongyi Yuan, Chuanqi Tan, Wei Wang, and Songfang Huang. How well do large language models perform in arithmetic tasks? arXiv preprint arXiv:2304.02015 , 2023b.",
+   "target": "Zheng Yuan、Hongyi Yuan、Chuanqi Tan、Wei Wang 和 Songfang Huang。\n大语言模型在算术任务中表现如何？\narXiv 预印本 arXiv:2304.02015，2023b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Zheng Yuan, Hongyi Yuan, Chuanqi Tan, Wei Wang, and Songfang Huang.",
+     "target": "Zheng Yuan、Hongyi Yuan、Chuanqi Tan、Wei Wang 和 Songfang Huang。",
+     "from": 0,
+     "to": 67,
+     "line_from": 13,
+     "line_to": 13,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3414,
+       "x1": 0.6865,
+       "y1": 0.354
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "How well do large language models perform in arithmetic tasks?",
+     "target": "大语言模型在算术任务中表现如何？",
+     "from": 68,
+     "to": 130,
+     "line_from": 13,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.6941,
+       "y0": 0.3414,
+       "x1": 0.8235,
+       "y1": 0.354
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.355,
+       "x1": 0.4892,
+       "y1": 0.3678
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2304.02015 , 2023b.",
+     "target": "arXiv 预印本 arXiv:2304.02015，2023b。",
+     "from": 131,
+     "to": 171,
+     "line_from": 14,
+     "line_to": 14,
+     "rects": [
+      {
+       "x0": 0.4959,
+       "y0": 0.355,
+       "x1": 0.7655,
+       "y1": 0.3678
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b6",
+   "role": "body",
+   "col": -1,
+   "order": 6,
+   "line_from": 15,
+   "line_to": 16,
+   "char_start": 1091,
+   "char_end": 1257,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.3802,
+    "x1": 0.8239,
+    "y1": 0.4066
+   },
+   "size": 10.0,
+   "source": "Zheng Yuan, Hongyi Yuan, Chuanqi Tan, Wei Wang, Songfang Huang, and Fei Huang. RRHF: Rank responses to align language models with human feedback without tears, 2023c.",
+   "target": "Zheng Yuan、Hongyi Yuan、Chuanqi Tan、Wei Wang、Songfang Huang 和 Fei Huang。\nRRHF：无需烦恼地通过人类反馈对响应排序以对齐语言模型，2023c。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Zheng Yuan, Hongyi Yuan, Chuanqi Tan, Wei Wang, Songfang Huang, and Fei Huang.",
+     "target": "Zheng Yuan、Hongyi Yuan、Chuanqi Tan、Wei Wang、Songfang Huang 和 Fei Huang。",
+     "from": 0,
+     "to": 78,
+     "line_from": 15,
+     "line_to": 15,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.3802,
+       "x1": 0.7439,
+       "y1": 0.3928
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "RRHF: Rank responses to align language models with human feedback without tears, 2023c.",
+     "target": "RRHF：无需烦恼地通过人类反馈对响应排序以对齐语言模型，2023c。",
+     "from": 79,
+     "to": 166,
+     "line_from": 15,
+     "line_to": 16,
+     "rects": [
+      {
+       "x0": 0.7512,
+       "y0": 0.3802,
+       "x1": 0.8239,
+       "y1": 0.3928
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.394,
+       "x1": 0.7082,
+       "y1": 0.4066
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b7",
+   "role": "reference",
+   "col": -1,
+   "order": 7,
+   "line_from": 17,
+   "line_to": 19,
+   "char_start": 1258,
+   "char_end": 1461,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4189,
+    "x1": 0.8264,
+    "y1": 0.4592
+   },
+   "size": 10.0,
+   "source": "Xiang Yue, Xingwei Qu, Ge Zhang, Yao Fu, Wenhao Huang, Huan Sun, Yu Su, and Wenhu Chen. MAmmoTH: Building math generalist models through hybrid instruction tuning. arXiv preprint arXiv:2309.05653 , 2023.",
+   "target": "Xiang Yue、Xingwei Qu、Ge Zhang、Yao Fu、Wenhao Huang、Huan Sun、Yu Su 和 Wenhu Chen。\nMAmmoTH：通过混合指令微调构建数学通用模型。\narXiv 预印本 arXiv:2309.05653，2023。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Xiang Yue, Xingwei Qu, Ge Zhang, Yao Fu, Wenhao Huang, Huan Sun, Yu Su, and Wenhu Chen.",
+     "target": "Xiang Yue、Xingwei Qu、Ge Zhang、Yao Fu、Wenhao Huang、Huan Sun、Yu Su 和 Wenhu Chen。",
+     "from": 0,
+     "to": 87,
+     "line_from": 17,
+     "line_to": 17,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4189,
+       "x1": 0.8264,
+       "y1": 0.4315
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "MAmmoTH: Building math generalist models through hybrid instruction tuning.",
+     "target": "MAmmoTH：通过混合指令微调构建数学通用模型。",
+     "from": 88,
+     "to": 163,
+     "line_from": 18,
+     "line_to": 18,
+     "rects": [
+      {
+       "x0": 0.1927,
+       "y0": 0.4325,
+       "x1": 0.7184,
+       "y1": 0.4454
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "arXiv preprint arXiv:2309.05653 , 2023.",
+     "target": "arXiv 预印本 arXiv:2309.05653，2023。",
+     "from": 164,
+     "to": 203,
+     "line_from": 18,
+     "line_to": 19,
+     "rects": [
+      {
+       "x0": 0.7254,
+       "y0": 0.4325,
+       "x1": 0.8235,
+       "y1": 0.4454
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4463,
+       "x1": 0.3564,
+       "y1": 0.4592
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b8",
+   "role": "body",
+   "col": -1,
+   "order": 8,
+   "line_from": 20,
+   "line_to": 23,
+   "char_start": 1462,
+   "char_end": 1828,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.4715,
+    "x1": 0.8264,
+    "y1": 0.5256
+   },
+   "size": 10.0,
+   "source": "Rowan Zellers, Ari Holtzman, Yonatan Bisk, Ali Farhadi, and Yejin Choi. HellaSwag: Can a machine really finish your sentence? In Anna Korhonen, David R. Traum, and Llu ´ ıs M arquez ` (eds.), Proceedings of the 57th Conference of the Association for Computational Linguistics, ACL 2019, Florence, Italy, July 28- August 2, 2019, Volume 1: Long Papers, pp. 4791–4800.",
+   "target": "Rowan Zellers、Ari Holtzman、Yonatan Bisk、Ali Farhadi 和 Yejin Choi。\nHellaSwag：机器真的能补全你的句子吗？\n载于 Anna Korhonen、David R. Traum 和 Lluís Marquez（编）\n，《第57届计算语言学协会年会论文集，ACL 2019，意大利佛罗伦萨，2019年7月28日至8月2日，第1卷：长论文》，第4791–4800页。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Rowan Zellers, Ari Holtzman, Yonatan Bisk, Ali Farhadi, and Yejin Choi.",
+     "target": "Rowan Zellers、Ari Holtzman、Yonatan Bisk、Ali Farhadi 和 Yejin Choi。",
+     "from": 0,
+     "to": 71,
+     "line_from": 20,
+     "line_to": 20,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.4715,
+       "x1": 0.6985,
+       "y1": 0.4841
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "HellaSwag: Can a machine really finish your sentence?",
+     "target": "HellaSwag：机器真的能补全你的句子吗？",
+     "from": 72,
+     "to": 125,
+     "line_from": 20,
+     "line_to": 21,
+     "rects": [
+      {
+       "x0": 0.7059,
+       "y0": 0.4715,
+       "x1": 0.8235,
+       "y1": 0.4841
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.4853,
+       "x1": 0.4343,
+       "y1": 0.498
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "In Anna Korhonen, David R. Traum, and Llu ´ ıs M arquez ` (eds.)",
+     "target": "载于 Anna Korhonen、David R. Traum 和 Lluís Marquez（编）",
+     "from": 126,
+     "to": 190,
+     "line_from": 21,
+     "line_to": 22,
+     "rects": [
+      {
+       "x0": 0.441,
+       "y0": 0.4853,
+       "x1": 0.8235,
+       "y1": 0.498
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.4989,
+       "x1": 0.2336,
+       "y1": 0.5118
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": ", Proceedings of the 57th Conference of the Association for Computational Linguistics, ACL 2019, Florence, Italy, July 28- August 2, 2019, Volume 1: Long Papers, pp. 4791–4800.",
+     "target": "，《第57届计算语言学协会年会论文集，ACL 2019，意大利佛罗伦萨，2019年7月28日至8月2日，第1卷：长论文》，第4791–4800页。",
+     "from": 190,
+     "to": 366,
+     "line_from": 22,
+     "line_to": 23,
+     "rects": [
+      {
+       "x0": 0.2336,
+       "y0": 0.4989,
+       "x1": 0.8264,
+       "y1": 0.5118
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.5128,
+       "x1": 0.8264,
+       "y1": 0.5256
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b9",
+   "role": "body",
+   "col": -1,
+   "order": 9,
+   "line_from": 24,
+   "line_to": 25,
+   "char_start": 1829,
+   "char_end": 1947,
+   "rect": {
+    "x0": 0.1918,
+    "y0": 0.526,
+    "x1": 0.8284,
+    "y1": 0.5533
+   },
+   "size": 10.0,
+   "source": "Association for Computational Linguistics, 2019. doi: 10.18653/v1/p19-1472. URL https: //doi.org/10.18653/v1/p19-1472.",
+   "target": "计算语言学协会，2019。\ndoi: 10.18653/v1/p19-1472。\nURL https: //doi.org/10.18653/v1/p19-1472。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Association for Computational Linguistics, 2019.",
+     "target": "计算语言学协会，2019。",
+     "from": 0,
+     "to": 48,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.1922,
+       "y0": 0.526,
+       "x1": 0.5473,
+       "y1": 0.5395
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "doi: 10.18653/v1/p19-1472.",
+     "target": "doi: 10.18653/v1/p19-1472。",
+     "from": 49,
+     "to": 75,
+     "line_from": 24,
+     "line_to": 24,
+     "rects": [
+      {
+       "x0": 0.5547,
+       "y0": 0.526,
+       "x1": 0.747,
+       "y1": 0.5395
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https: //doi.org/10.18653/v1/p19-1472.",
+     "target": "URL https: //doi.org/10.18653/v1/p19-1472。",
+     "from": 76,
+     "to": 118,
+     "line_from": 24,
+     "line_to": 25,
+     "rects": [
+      {
+       "x0": 0.7544,
+       "y0": 0.526,
+       "x1": 0.8284,
+       "y1": 0.5395
+      },
+      {
+       "x0": 0.1918,
+       "y0": 0.5399,
+       "x1": 0.4897,
+       "y1": 0.5533
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b10",
+   "role": "reference",
+   "col": -1,
+   "order": 10,
+   "line_from": 26,
+   "line_to": 28,
+   "char_start": 1948,
+   "char_end": 2157,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.5657,
+    "x1": 0.8256,
+    "y1": 0.6059
+   },
+   "size": 10.0,
+   "source": "Aohan Zeng, Xiao Liu, Zhengxiao Du, Zihan Wang, Hanyu Lai, Ming Ding, Zhuoyi Yang, Yifan Xu, Wendi Zheng, Xiao Xia, et al. GLM-130B: An open bilingual pre-trained model. arXiv preprint arXiv:2210.02414 , 2022.",
+   "target": "Aohan Zeng、Xiao Liu、Zhengxiao Du、Zihan Wang、Hanyu Lai、Ming Ding、Zhuoyi Yang、Yifan Xu、Wendi Zheng、Xiao Xia 等。GLM-130B：一个开放的双语预训练模型。\narXiv 预印本 arXiv:2210.02414，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Aohan Zeng, Xiao Liu, Zhengxiao Du, Zihan Wang, Hanyu Lai, Ming Ding, Zhuoyi Yang, Yifan Xu, Wendi Zheng, Xiao Xia, et al. GLM-130B: An open bilingual pre-trained model.",
+     "target": "Aohan Zeng、Xiao Liu、Zhengxiao Du、Zihan Wang、Hanyu Lai、Ming Ding、Zhuoyi Yang、Yifan Xu、Wendi Zheng、Xiao Xia 等。GLM-130B：一个开放的双语预训练模型。",
+     "from": 0,
+     "to": 169,
+     "line_from": 26,
+     "line_to": 27,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.5657,
+       "x1": 0.8256,
+       "y1": 0.5782
+      },
+      {
+       "x0": 0.192,
+       "y0": 0.5792,
+       "x1": 0.7194,
+       "y1": 0.5921
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2210.02414 , 2022.",
+     "target": "arXiv 预印本 arXiv:2210.02414，2022。",
+     "from": 170,
+     "to": 209,
+     "line_from": 27,
+     "line_to": 28,
+     "rects": [
+      {
+       "x0": 0.7263,
+       "y0": 0.5792,
+       "x1": 0.8235,
+       "y1": 0.5921
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.593,
+       "x1": 0.3564,
+       "y1": 0.6059
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b11",
+   "role": "body",
+   "col": -1,
+   "order": 11,
+   "line_from": 29,
+   "line_to": 30,
+   "char_start": 2158,
+   "char_end": 2344,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6183,
+    "x1": 0.8264,
+    "y1": 0.6447
+   },
+   "size": 10.0,
+   "source": "Fengji Zhang, Bei Chen, Yue Zhang, Jin Liu, Daoguang Zan, Yi Mao, Jian-Guang Lou, and Weizhu Chen. RepoCoder: Repository-level code completion through iterative retrieval and generation.",
+   "target": "Fengji Zhang、Bei Chen、Yue Zhang、Jin Liu、Daoguang Zan、Yi Mao、Jian-Guang Lou 和 Weizhu Chen。\nRepoCoder：通过迭代检索与生成的仓库级代码补全。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Fengji Zhang, Bei Chen, Yue Zhang, Jin Liu, Daoguang Zan, Yi Mao, Jian-Guang Lou, and Weizhu Chen.",
+     "target": "Fengji Zhang、Bei Chen、Yue Zhang、Jin Liu、Daoguang Zan、Yi Mao、Jian-Guang Lou 和 Weizhu Chen。",
+     "from": 0,
+     "to": 98,
+     "line_from": 29,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6183,
+       "x1": 0.8235,
+       "y1": 0.6308
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6321,
+       "x1": 0.2268,
+       "y1": 0.6447
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "RepoCoder: Repository-level code completion through iterative retrieval and generation.",
+     "target": "RepoCoder：通过迭代检索与生成的仓库级代码补全。",
+     "from": 99,
+     "to": 186,
+     "line_from": 30,
+     "line_to": 30,
+     "rects": [
+      {
+       "x0": 0.2336,
+       "y0": 0.6321,
+       "x1": 0.8264,
+       "y1": 0.6447
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b12",
+   "role": "contact",
+   "col": -1,
+   "order": 12,
+   "line_from": 31,
+   "line_to": 32,
+   "char_start": 2345,
+   "char_end": 2453,
+   "rect": {
+    "x0": 0.1922,
+    "y0": 0.6451,
+    "x1": 0.8255,
+    "y1": 0.6723
+   },
+   "size": 10.0,
+   "source": "CoRR, abs/2303.12570, 2023a. doi: 10.48550/arXiv.2303.12570. URL https://doi.org/ 10.48550/arXiv.2303.12570.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "CoRR, abs/2303.12570, 2023a.",
+     "target": "CoRR, abs/2303.12570, 2023a.",
+     "from": 0,
+     "to": 28,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.1922,
+       "y0": 0.6451,
+       "x1": 0.4111,
+       "y1": 0.6585
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "doi: 10.48550/arXiv.",
+     "target": "doi: 10.48550/arXiv.",
+     "from": 29,
+     "to": 49,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.4189,
+       "y0": 0.6451,
+       "x1": 0.5753,
+       "y1": 0.6585
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "2303.12570.",
+     "target": "2303.12570.",
+     "from": 49,
+     "to": 60,
+     "line_from": 31,
+     "line_to": 31,
+     "rects": [
+      {
+       "x0": 0.5753,
+       "y0": 0.6451,
+       "x1": 0.6613,
+       "y1": 0.6585
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "URL https://doi.org/ 10.48550/arXiv.",
+     "target": "URL https://doi.org/ 10.48550/arXiv.",
+     "from": 61,
+     "to": 97,
+     "line_from": 31,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.6691,
+       "y0": 0.6451,
+       "x1": 0.8255,
+       "y1": 0.6585
+      },
+      {
+       "x0": 0.1923,
+       "y0": 0.6589,
+       "x1": 0.3355,
+       "y1": 0.6723
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "2303.12570.",
+     "target": "2303.12570.",
+     "from": 97,
+     "to": 108,
+     "line_from": 32,
+     "line_to": 32,
+     "rects": [
+      {
+       "x0": 0.3355,
+       "y0": 0.6589,
+       "x1": 0.4405,
+       "y1": 0.6723
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b13",
+   "role": "reference",
+   "col": -1,
+   "order": 13,
+   "line_from": 33,
+   "line_to": 35,
+   "char_start": 2454,
+   "char_end": 2689,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.6847,
+    "x1": 0.8238,
+    "y1": 0.7249
+   },
+   "size": 10.0,
+   "source": "Susan Zhang, Stephen Roller, Naman Goyal, Mikel Artetxe, Moya Chen, Shuohui Chen, Christopher Dewan, Mona Diab, Xian Li, Xi Victoria Lin, et al. OPT: Open pre-trained transformer language models. arXiv preprint arXiv:2205.01068 , 2022.",
+   "target": "Susan Zhang、Stephen Roller、Naman Goyal、Mikel Artetxe、Moya Chen、Shuohui Chen、Christopher Dewan、Mona Diab、Xian Li、Xi Victoria Lin 等。OPT：开放的预训练变换器语言模型。\narXiv 预印本 arXiv:2205.01068，2022。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Susan Zhang, Stephen Roller, Naman Goyal, Mikel Artetxe, Moya Chen, Shuohui Chen, Christopher Dewan, Mona Diab, Xian Li, Xi Victoria Lin, et al. OPT: Open pre-trained transformer language models.",
+     "target": "Susan Zhang、Stephen Roller、Naman Goyal、Mikel Artetxe、Moya Chen、Shuohui Chen、Christopher Dewan、Mona Diab、Xian Li、Xi Victoria Lin 等。OPT：开放的预训练变换器语言模型。",
+     "from": 0,
+     "to": 195,
+     "line_from": 33,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.6847,
+       "x1": 0.8238,
+       "y1": 0.6973
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.6985,
+       "x1": 0.8235,
+       "y1": 0.7111
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7121,
+       "x1": 0.24,
+       "y1": 0.7249
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "arXiv preprint arXiv:2205.01068 , 2022.",
+     "target": "arXiv 预印本 arXiv:2205.01068，2022。",
+     "from": 196,
+     "to": 235,
+     "line_from": 35,
+     "line_to": 35,
+     "rects": [
+      {
+       "x0": 0.2468,
+       "y0": 0.7121,
+       "x1": 0.5105,
+       "y1": 0.7249
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b14",
+   "role": "body",
+   "col": -1,
+   "order": 14,
+   "line_from": 36,
+   "line_to": 38,
+   "char_start": 2690,
+   "char_end": 2869,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.7373,
+    "x1": 0.8256,
+    "y1": 0.7775
+   },
+   "size": 10.0,
+   "source": "Xiaotian Zhang, Chunyang Li, Yi Zong, Zhengyu Ying, Liang He, and Xipeng Qiu. Evaluating the performance of large language models on GAOKAO benchmark. CoRR, abs/2305.12474, 2023b.",
+   "target": "Xiaotian Zhang、Chunyang Li、Yi Zong、Zhengyu Ying、Liang He 和 Xipeng Qiu。\n评估大语言模型在高考基准上的表现。\nCoRR, abs/2305.12474, 2023b。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Xiaotian Zhang, Chunyang Li, Yi Zong, Zhengyu Ying, Liang He, and Xipeng Qiu.",
+     "target": "Xiaotian Zhang、Chunyang Li、Yi Zong、Zhengyu Ying、Liang He 和 Xipeng Qiu。",
+     "from": 0,
+     "to": 77,
+     "line_from": 36,
+     "line_to": 36,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.7373,
+       "x1": 0.7426,
+       "y1": 0.7499
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "Evaluating the performance of large language models on GAOKAO benchmark.",
+     "target": "评估大语言模型在高考基准上的表现。",
+     "from": 78,
+     "to": 150,
+     "line_from": 36,
+     "line_to": 37,
+     "rects": [
+      {
+       "x0": 0.75,
+       "y0": 0.7373,
+       "x1": 0.8235,
+       "y1": 0.7499
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.7508,
+       "x1": 0.6578,
+       "y1": 0.7637
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2305.12474, 2023b.",
+     "target": "CoRR, abs/2305.12474, 2023b。",
+     "from": 151,
+     "to": 179,
+     "line_from": 37,
+     "line_to": 38,
+     "rects": [
+      {
+       "x0": 0.6655,
+       "y0": 0.7508,
+       "x1": 0.8256,
+       "y1": 0.7637
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.765,
+       "x1": 0.2384,
+       "y1": 0.7775
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b15",
+   "role": "body",
+   "col": -1,
+   "order": 15,
+   "line_from": 39,
+   "line_to": 39,
+   "char_start": 2870,
+   "char_end": 2901,
+   "rect": {
+    "x0": 0.2507,
+    "y0": 0.765,
+    "x1": 0.476,
+    "y1": 0.7775
+   },
+   "size": 10.0,
+   "source": "doi: 10.48550/arXiv.2305.12474.",
+   "target": "doi: 10.48550/arXiv。\n2305.12474。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "doi: 10.48550/arXiv.",
+     "target": "doi: 10.48550/arXiv。",
+     "from": 0,
+     "to": 20,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.2507,
+       "y0": 0.765,
+       "x1": 0.3961,
+       "y1": 0.7775
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "2305.12474.",
+     "target": "2305.12474。",
+     "from": 20,
+     "to": 31,
+     "line_from": 39,
+     "line_to": 39,
+     "rects": [
+      {
+       "x0": 0.3961,
+       "y0": 0.765,
+       "x1": 0.476,
+       "y1": 0.7775
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b16",
+   "role": "contact",
+   "col": -1,
+   "order": 16,
+   "line_from": 40,
+   "line_to": 40,
+   "char_start": 2902,
+   "char_end": 2937,
+   "rect": {
+    "x0": 0.4883,
+    "y0": 0.7641,
+    "x1": 0.8304,
+    "y1": 0.7775
+   },
+   "size": 10.0,
+   "source": "URL https://doi.org/10.48550/arXiv.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv.",
+     "from": 0,
+     "to": 35,
+     "line_from": 40,
+     "line_to": 40,
+     "rects": [
+      {
+       "x0": 0.4883,
+       "y0": 0.7641,
+       "x1": 0.8304,
+       "y1": 0.7775
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b17",
+   "line_from": 41,
+   "line_to": 41,
+   "char_start": 2938,
+   "char_end": 2950,
+   "rect": {
+    "x0": 0.1928,
+    "y0": 0.7779,
+    "x1": 0.2945,
+    "y1": 0.7914
+   },
+   "role": "junk",
+   "source": "2305.12474 .",
+   "target": "",
+   "cached": true,
+   "skipped": true,
+   "skip_reason": "junk",
+   "error": null
+  },
+  {
+   "block_id": "b18",
+   "role": "body",
+   "col": -1,
+   "order": 18,
+   "line_from": 42,
+   "line_to": 44,
+   "char_start": 2951,
+   "char_end": 3224,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8037,
+    "x1": 0.8258,
+    "y1": 0.844
+   },
+   "size": 10.0,
+   "source": "Qinkai Zheng, Xiao Xia, Xu Zou, Yuxiao Dong, Shan Wang, Yufei Xue, Zihan Wang, Lei Shen, Andi Wang, Yang Li, Teng Su, Zhilin Yang, and Jie Tang. CodeGeeX: A pre-trained model for code generation with multilingual evaluations on humaneval-x. CoRR, abs/2303.17568, 2023. doi:",
+   "target": "Qinkai Zheng、Xiao Xia、Xu Zou、Yuxiao Dong、Shan Wang、Yufei Xue、Zihan Wang、Lei Shen、Andi Wang、Yang Li、Teng Su、Zhilin Yang 和 Jie Tang。\nCodeGeeX：一个用于代码生成的预训练模型，并在 humaneval-x 上进行多语言评估。\nCoRR, abs/2303.17568, 2023。\ndoi：",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Qinkai Zheng, Xiao Xia, Xu Zou, Yuxiao Dong, Shan Wang, Yufei Xue, Zihan Wang, Lei Shen, Andi Wang, Yang Li, Teng Su, Zhilin Yang, and Jie Tang.",
+     "target": "Qinkai Zheng、Xiao Xia、Xu Zou、Yuxiao Dong、Shan Wang、Yufei Xue、Zihan Wang、Lei Shen、Andi Wang、Yang Li、Teng Su、Zhilin Yang 和 Jie Tang。",
+     "from": 0,
+     "to": 144,
+     "line_from": 42,
+     "line_to": 43,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8037,
+       "x1": 0.8256,
+       "y1": 0.8163
+      },
+      {
+       "x0": 0.1922,
+       "y0": 0.8176,
+       "x1": 0.5825,
+       "y1": 0.8301
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "CodeGeeX: A pre-trained model for code generation with multilingual evaluations on humaneval-x.",
+     "target": "CodeGeeX：一个用于代码生成的预训练模型，并在 humaneval-x 上进行多语言评估。",
+     "from": 145,
+     "to": 240,
+     "line_from": 43,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.5896,
+       "y0": 0.8176,
+       "x1": 0.8238,
+       "y1": 0.8301
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.8311,
+       "x1": 0.6035,
+       "y1": 0.844
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "CoRR, abs/2303.17568, 2023.",
+     "target": "CoRR, abs/2303.17568, 2023。",
+     "from": 241,
+     "to": 268,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.6103,
+       "y0": 0.8311,
+       "x1": 0.7921,
+       "y1": 0.844
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "doi:",
+     "target": "doi：",
+     "from": 269,
+     "to": 273,
+     "line_from": 44,
+     "line_to": 44,
+     "rects": [
+      {
+       "x0": 0.7989,
+       "y0": 0.8311,
+       "x1": 0.8258,
+       "y1": 0.844
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b19",
+   "role": "contact",
+   "col": -1,
+   "order": 19,
+   "line_from": 45,
+   "line_to": 45,
+   "char_start": 3225,
+   "char_end": 3298,
+   "rect": {
+    "x0": 0.1915,
+    "y0": 0.8444,
+    "x1": 0.8252,
+    "y1": 0.8578
+   },
+   "size": 10.0,
+   "source": "10.48550/arXiv.2303.17568. URL https://doi.org/10.48550/arXiv.2303.17568.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "10.48550/arXiv.",
+     "target": "10.48550/arXiv.",
+     "from": 0,
+     "to": 15,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.1915,
+       "y0": 0.8444,
+       "x1": 0.3217,
+       "y1": 0.8578
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "2303.17568.",
+     "target": "2303.17568.",
+     "from": 15,
+     "to": 26,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.3217,
+       "y0": 0.8444,
+       "x1": 0.4172,
+       "y1": 0.8578
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "URL https://doi.org/10.48550/arXiv.",
+     "target": "URL https://doi.org/10.48550/arXiv.",
+     "from": 27,
+     "to": 62,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.4259,
+       "y0": 0.8444,
+       "x1": 0.7297,
+       "y1": 0.8578
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "2303.17568.",
+     "target": "2303.17568.",
+     "from": 62,
+     "to": 73,
+     "line_from": 45,
+     "line_to": 45,
+     "rects": [
+      {
+       "x0": 0.7297,
+       "y0": 0.8444,
+       "x1": 0.8252,
+       "y1": 0.8578
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  },
+  {
+   "block_id": "b20",
+   "role": "body",
+   "col": -1,
+   "order": 20,
+   "line_from": 46,
+   "line_to": 47,
+   "char_start": 3299,
+   "char_end": 3481,
+   "rect": {
+    "x0": 0.1765,
+    "y0": 0.8702,
+    "x1": 0.8264,
+    "y1": 0.8966
+   },
+   "size": 10.0,
+   "source": "Wanjun Zhong, Ruixiang Cui, Yiduo Guo, Yaobo Liang, Shuai Lu, Yanlin Wang, Amin Saied, Weizhu Chen, and Nan Duan. AGIEval: A human-centric benchmark for evaluating foundation models.",
+   "target": "Wanjun Zhong、Ruixiang Cui、Yiduo Guo、Yaobo Liang、Shuai Lu、Yanlin Wang、Amin Saied、Weizhu Chen 和 Nan Duan。\nAGIEval：一个以人为中心的基准，用于评估基础模型。",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "Wanjun Zhong, Ruixiang Cui, Yiduo Guo, Yaobo Liang, Shuai Lu, Yanlin Wang, Amin Saied, Weizhu Chen, and Nan Duan.",
+     "target": "Wanjun Zhong、Ruixiang Cui、Yiduo Guo、Yaobo Liang、Shuai Lu、Yanlin Wang、Amin Saied、Weizhu Chen 和 Nan Duan。",
+     "from": 0,
+     "to": 113,
+     "line_from": 46,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.1765,
+       "y0": 0.8702,
+       "x1": 0.8235,
+       "y1": 0.8827
+      },
+      {
+       "x0": 0.1927,
+       "y0": 0.884,
+       "x1": 0.3295,
+       "y1": 0.8966
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "AGIEval: A human-centric benchmark for evaluating foundation models.",
+     "target": "AGIEval：一个以人为中心的基准，用于评估基础模型。",
+     "from": 114,
+     "to": 182,
+     "line_from": 47,
+     "line_to": 47,
+     "rects": [
+      {
+       "x0": 0.3367,
+       "y0": 0.884,
+       "x1": 0.8264,
+       "y1": 0.8966
+      }
+     ]
+    }
+   ],
+   "cached": false,
+   "source_kind": "sentence"
+  },
+  {
+   "block_id": "b21",
+   "role": "contact",
+   "col": -1,
+   "order": 21,
+   "line_from": 48,
+   "line_to": 49,
+   "char_start": 3482,
+   "char_end": 3590,
+   "rect": {
+    "x0": 0.1922,
+    "y0": 0.897,
+    "x1": 0.8255,
+    "y1": 0.9243
+   },
+   "size": 10.0,
+   "source": "CoRR, abs/2304.06364, 2023a. doi: 10.48550/arXiv.2304.06364. URL https://doi.org/ 10.48550/arXiv.2304.06364.",
+   "target": "",
+   "sentences": [
+    {
+     "i": 0,
+     "source": "CoRR, abs/2304.06364, 2023a.",
+     "target": "CoRR, abs/2304.06364, 2023a.",
+     "from": 0,
+     "to": 28,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.1922,
+       "y0": 0.897,
+       "x1": 0.4111,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "source": "doi: 10.48550/arXiv.",
+     "target": "doi: 10.48550/arXiv.",
+     "from": 29,
+     "to": 49,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.4189,
+       "y0": 0.897,
+       "x1": 0.5753,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 2,
+     "source": "2304.06364.",
+     "target": "2304.06364.",
+     "from": 49,
+     "to": 60,
+     "line_from": 48,
+     "line_to": 48,
+     "rects": [
+      {
+       "x0": 0.5753,
+       "y0": 0.897,
+       "x1": 0.6613,
+       "y1": 0.9104
+      }
+     ]
+    },
+    {
+     "i": 3,
+     "source": "URL https://doi.org/ 10.48550/arXiv.",
+     "target": "URL https://doi.org/ 10.48550/arXiv.",
+     "from": 61,
+     "to": 97,
+     "line_from": 48,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.6691,
+       "y0": 0.897,
+       "x1": 0.8255,
+       "y1": 0.9104
+      },
+      {
+       "x0": 0.1923,
+       "y0": 0.9108,
+       "x1": 0.3355,
+       "y1": 0.9243
+      }
+     ]
+    },
+    {
+     "i": 4,
+     "source": "2304.06364.",
+     "target": "2304.06364.",
+     "from": 97,
+     "to": 108,
+     "line_from": 49,
+     "line_to": 49,
+     "rects": [
+      {
+       "x0": 0.3355,
+       "y0": 0.9108,
+       "x1": 0.4405,
+       "y1": 0.9243
+      }
+     ]
+    }
+   ],
+   "cached": true,
+   "source_kind": "meta",
+   "skip_reason": "meta",
+   "skipped": true
+  }
+ ],
+ "stats": {
+  "blocks": 22,
+  "translated": 16,
+  "cached": 6,
+  "failed": 0,
+  "override": 0,
+  "skipped": 6,
+  "skipped_zh": 0,
+  "sentences": 59,
+  "sentences_translated": 59,
+  "pending": 0
+ },
+ "explain_ver": 1,
+ "terms_sig": "36738bb738a0",
+ "terms_pending": false,
+ "complete": true,
+ "pending_ids": [],
+ "partial": false
+}

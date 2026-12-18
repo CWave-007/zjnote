@@ -1,6 +1,8 @@
-# zjnote · 本地优先的科研阅读与写作工作台
+# zjnote
 
-> 把你硬盘里的一堆 PDF，变成一条可检索、可核验、可版本化的科研阅读与写作流水线——全程只在本机运行，**文件是唯一真源**。
+**本地优先的科研 PDF 阅读与文献综述工作台**
+
+> 把硬盘里的 PDF 变成可检索、可核验、可版本化的文献综述——离线可用、模型随你换，**文件是唯一真源**。
 
 **版本**：v1.54.0　｜　**平台**：Linux / WSL / Windows（macOS 未验证）　｜　**许可**：原创代码 MIT；含 PyMuPDF 的阅读器/组合分发 AGPL-3.0-or-later　｜　**分发**：单文件离线包（内置运行时，安装/启动不联网）
 
@@ -11,6 +13,32 @@
 [![offline](https://img.shields.io/badge/offline-single%20zip-1f6feb.svg)](docs/user/offline-install.md)
 [![license](https://img.shields.io/badge/license-MIT%20%2B%20AGPL--3.0--or--later-orange.svg)](#许可与第三方)
 [![ci](https://github.com/CWave-007/zjnote/actions/workflows/ci.yml/badge.svg)](https://github.com/CWave-007/zjnote/actions/workflows/ci.yml)
+
+## 为什么是 zjnote：一分钟对比（NotebookLM / Elicit）
+
+> 同一份 PDF，可以交给云端笔记本、交给综述服务，也可以留在你自己的硬盘里。下面按“你更在意什么”对比 zjnote、NotebookLM（现 Gemini Notebook）与 Elicit；三者都是优秀产品，差别在适用边界。
+
+| 你在意什么 | **zjnote** | **NotebookLM**（现 Gemini Notebook） | **Elicit** |
+|---|---|---|---|
+| **数据在哪** | PDF、笔记、索引、版本都在你的硬盘；只有你调用模型时才发送相关段落/图区 | 资料上传到 Google 云端 notebook | 资料上传到 Elicit 云端项目 / Library |
+| **离线与网络** | 阅读、检索、笔记与内置 demo 可离线；LLM 需模型服务（可接任意 OpenAI 兼容/自建网关） | 云端服务，需联网 | 云端服务，需联网 |
+| **模型与费用** | 软件开源（MIT/AGPL），无订阅；自备模型 Key，可按任务路由、预算与缓存 | Google/Gemini 模型，随账号或 Workspace 套餐 | 内置模型与额度；系统综述（Pro/Scale/Enterprise）与图表抽取（Scale/Enterprise）为付费能力 |
+| **怎么读 PDF** | 逐页对照翻译、公式原图卡、整表原样卡、图内文字 hover、引用框选回原文 | 来源对话、笔记、报告、音频概览、思维导图；不是逐页对照阅读器 | 以检索、筛选、表格/图表抽取为主；不是逐页对照阅读器 |
+| **文献综述** | 大纲→校验→并行成文→版本/候选/对比→增量提案→应用与回滚；引用只来自本切片白名单 | 可基于来源生成笔记、报告与音频；公开功能中没有面向长文综述的版本/候选/提案/回滚工作流 | 系统综述的筛选、数据抽取与报告能力更强；云端工作流，不是本地逐页阅读/版本化写作工作台 |
+| **引用可核验** | 回答/综述引用回到页/段/图区；引用核验与元数据核验 | 回答带 inline citations 到来源（成熟） | 抽取/筛选可溯源到论文、表格或图（取决于套餐与解析设置） |
+| **协作与移动** | 单机本地优先、桌面浏览器；非实时多人协作 | 云端分享、协作与移动端更成熟 | 云端团队协作与工作流更成熟 |
+| **最适合** | 想拥有自己的 PDF 库、离线可控、模型自由、逐页回源、综述可回滚的人 | 想快速把资料变成对话、音频、思维导图与共享笔记的人 | 要做大规模系统综述筛选、抽取与报告的人 |
+
+**30 秒结论**
+
+- **选 zjnote**：你的论文 PDF 是长期资产；你要逐页精读 + 可回源问答 + 能回滚的综述写作，并且不想被订阅或云端绑定。
+- **选 NotebookLM（Gemini Notebook）**：你想把资料快速变成可听、可看的概览与思维导图，或在 Google 生态里共享。
+- **选 Elicit**：你要做系统综述的检索、筛选、数据抽取与报告；这部分 zjnote 不替代它。
+- **可以组合**：Zotero 继续管文献库 → zjnote 精读、问答与综述 → 需要时用 NotebookLM / Elicit 做云端探索；zjnote 支持导入 Zotero / BibTeX。
+
+> **为什么还需要一个本地工具？** 云端产品很强，但你的 PDF、阅读痕迹、失败重试、综述版本与引用核对，最终都应该落在你能备份、能审计、能换模型复跑的地方。zjnote 就是为这件事做的。
+
+> **说明**：对比基于 2026-12-18 的公开资料；NotebookLM 已于 2026 年 7 月更名为 Gemini Notebook；功能与套餐持续更新，以官方页面为准。NotebookLM / Gemini Notebook、Elicit 为其各自权利人的商标，本文仅作产品比较，无隶属或背书关系。来源：Google Workspace [NotebookLM/Gemini Notebook 功能说明](https://knowledge.workspace.google.com/admin/generative-ai/notebooklm/turn-notebooklm-on-or-off-for-users?hl=en)｜Google 官方博客 [更名公告](https://blog.google/intl/de-de/produkte/suchen-entdecken/notebooklm-wird-gemini-notebook/)｜Elicit Help [Systematic Reviews](https://support.elicit.com/en/articles/14759154-systematic-reviews-in-elicit)、[从表格/图中抽取](https://support.elicit.com/en/articles/14758168-extracting-data-from-a-table-or-figure-within-a-paper-in-column-answers)、[Pricing](https://elicit.com/pricing)
 
 ![阅读器：左栏原文、右栏译文，图内文字悬停显示中文](docs/assets/reader-hover.gif)
 
@@ -143,6 +171,22 @@ PDF 原件（只读） ──入库──►  library/papers + notes + 侧车/�
 
 - 架构与数据流图解：[docs/user/architecture.html](docs/user/architecture.html)；操作手册：[docs/user/manual.html](docs/user/manual.html)；子包与源码结构：[docs/user/features.md](docs/user/features.md)。
 - 设计原则：**文件是真源，索引可丢弃；引用要能核验，就必须有坐标；综述=版本化切片；成本与失败可见；换模型会"变差"，而且能量出来**。
+
+## 可独立使用的子仓（9 个）
+
+主仓之外，以下 9 个包与 v1.54.0 同号发布，可独立安装、阅读与引用；每个仓的 README 给出其开源参考与依据、机制与正确性保障、边界与示例。
+
+| 子仓 | 职责 | 适合谁 |
+|---|---|---|
+| [zjnote-labs-reading](https://github.com/CWave-007/zjnote-labs-reading) | PDF 版面、表格、图卡、公式、图内文字与翻译 | 做 PDF 解析与阅读管线的人 |
+| [zjnote-labs-rag](https://github.com/CWave-007/zjnote-labs-rag) | 本地 RAG、带引用问答与引用核验 | 想自建可回源 RAG 的人 |
+| [zjnote-labs-survey](https://github.com/CWave-007/zjnote-labs-survey) | 综述切片、大纲、并行成文、版本与提案回滚 | 做综述写作流水线的人 |
+| [zjnote-labs-bibverify](https://github.com/CWave-007/zjnote-labs-bibverify) | DOI/arXiv/Crossref 引用核验与元数据清洗 | 做文献元数据校验的人 |
+| [zjnote-labs-ingest](https://github.com/CWave-007/zjnote-labs-ingest) | PDF/arXiv/Zotero/BibTeX 入库与分类 | 做文献导入、清洗与迁移的人 |
+| [zjnote-labs-taxonomy](https://github.com/CWave-007/zjnote-labs-taxonomy) | 学科门类树、规则分类与标准映射 | 做学科分类与知识组织的人 |
+| [zjnote-labs-recommend](https://github.com/CWave-007/zjnote-labs-recommend) | arXiv 候选、OpenAlex 经典与可解释推荐 | 做论文推荐与发现的人 |
+| [zjnote-labs-llm](https://github.com/CWave-007/zjnote-labs-llm) | OpenAI 兼容 LLM 客户端、路由、预算与缓存 | 做轻量 LLM 接入层的人 |
+| [zjnote-labs-core](https://github.com/CWave-007/zjnote-labs-core) | SQLite 真源、迁移、FTS5 与引用格式化 | 做本地优先存储底座的人 |
 
 ## 数据隐私与本地优先
 

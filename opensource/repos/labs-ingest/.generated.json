@@ -5,8 +5,8 @@
  "repo": "labs-ingest",
  "package": "labs_ingest",
  "version": "1.54.0",
- "source_commit": "aa723fc59d3f6300bac43a71b9929611cf7714bd",
- "source_dirty": true,
+ "source_commit": "375a593f6d86c7bd6f74734e6b20159748149dc4",
+ "source_dirty": false,
  "deps": [
   "core",
   "llm",

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T10:44:15",
+ "at": "2026-12-18T10:53:40",
  "order": [
   "core",
   "bibverify",
@@ -16,154 +16,154 @@
    "repo": "core",
    "steps": {
     "install": "ok",
-    "import": "1.54.0 /tmp/zjnote-verify-pqup407r/venv-core/lib/python3.14/site-packages/labs_core/__init__.py",
+    "import": "1.54.0 /tmp/zjnote-verify-pi8h4ox_/venv-core/lib/python3.14/site-packages/labs_core/__init__.py",
     "selftest": "ok",
     "pytest": {
      "code": 0,
      "out": [
       ".................                                                        [100%]"
      ],
-     "sec": 2.0
+     "sec": 2.3
     }
    },
    "ok": true,
-   "sec": 6.2
+   "sec": 6.6
   },
   {
    "repo": "bibverify",
    "steps": {
     "install": "ok",
-    "import": "1.54.0 /tmp/zjnote-verify-pqup407r/venv-bibverify/lib/python3.14/site-packages/labs_bibverify/__init__.py",
+    "import": "1.54.0 /tmp/zjnote-verify-pi8h4ox_/venv-bibverify/lib/python3.14/site-packages/labs_bibverify/__init__.py",
     "selftest": "ok",
     "pytest": {
      "code": 0,
      "out": [
       ".........                                                                [100%]"
      ],
-     "sec": 1.8
+     "sec": 2.2
     }
    },
    "ok": true,
-   "sec": 9.1
+   "sec": 10.6
   },
   {
    "repo": "llm",
    "steps": {
     "install": "ok",
-    "import": "1.54.0 /tmp/zjnote-verify-pqup407r/venv-llm/lib/python3.14/site-packages/labs_llm/__init__.py",
+    "import": "1.54.0 /tmp/zjnote-verify-pi8h4ox_/venv-llm/lib/python3.14/site-packages/labs_llm/__init__.py",
     "selftest": "ok",
     "pytest": {
      "code": 0,
      "out": [
       ".................                                                        [100%]"
      ],
-     "sec": 9.9
+     "sec": 10.3
     }
    },
    "ok": true,
-   "sec": 17.0
+   "sec": 18.5
   },
   {
    "repo": "reading",
    "steps": {
     "install": "ok",
-    "import": "1.54.0 /tmp/zjnote-verify-pqup407r/venv-reading/lib/python3.14/site-packages/labs_reading/__init__.py",
+    "import": "1.54.0 /tmp/zjnote-verify-pi8h4ox_/venv-reading/lib/python3.14/site-packages/labs_reading/__init__.py",
     "selftest": "ok",
     "pytest": {
      "code": 0,
      "out": [
       "............                                                             [100%]"
      ],
-     "sec": 5.4
+     "sec": 4.1
     }
    },
    "ok": true,
-   "sec": 17.0
+   "sec": 16.5
   },
   {
    "repo": "rag",
    "steps": {
     "install": "ok",
-    "import": "1.54.0 /tmp/zjnote-verify-pqup407r/venv-rag/lib/python3.14/site-packages/labs_rag/__init__.py",
+    "import": "1.54.0 /tmp/zjnote-verify-pi8h4ox_/venv-rag/lib/python3.14/site-packages/labs_rag/__init__.py",
     "selftest": "ok",
     "pytest": {
      "code": 0,
      "out": [
       ".........                                                                [100%]"
      ],
-     "sec": 2.4
+     "sec": 3.2
     }
    },
    "ok": true,
-   "sec": 16.6
+   "sec": 20.3
   },
   {
    "repo": "taxonomy",
    "steps": {
     "install": "ok",
-    "import": "1.54.0 /tmp/zjnote-verify-pqup407r/venv-taxonomy/lib/python3.14/site-packages/labs_taxonomy/__init__.py",
+    "import": "1.54.0 /tmp/zjnote-verify-pi8h4ox_/venv-taxonomy/lib/python3.14/site-packages/labs_taxonomy/__init__.py",
     "selftest": "ok",
     "pytest": {
      "code": 0,
      "out": [
       "............                                                             [100%]"
      ],
-     "sec": 2.8
+     "sec": 3.6
     }
    },
    "ok": true,
-   "sec": 10.0
+   "sec": 12.7
   },
   {
    "repo": "survey",
    "steps": {
     "install": "ok",
-    "import": "1.54.0 /tmp/zjnote-verify-pqup407r/venv-survey/lib/python3.14/site-packages/labs_survey/__init__.py",
+    "import": "1.54.0 /tmp/zjnote-verify-pi8h4ox_/venv-survey/lib/python3.14/site-packages/labs_survey/__init__.py",
     "selftest": "ok",
     "pytest": {
      "code": 0,
      "out": [
       "..........                                                               [100%]"
      ],
-     "sec": 2.4
+     "sec": 2.8
     }
    },
    "ok": true,
-   "sec": 15.5
+   "sec": 20.2
   },
   {
    "repo": "ingest",
    "steps": {
     "install": "ok",
-    "import": "1.54.0 /tmp/zjnote-verify-pqup407r/venv-ingest/lib/python3.14/site-packages/labs_ingest/__init__.py",
+    "import": "1.54.0 /tmp/zjnote-verify-pi8h4ox_/venv-ingest/lib/python3.14/site-packages/labs_ingest/__init__.py",
     "selftest": "ok",
     "pytest": {
      "code": 0,
      "out": [
       ".........                                                                [100%]"
      ],
-     "sec": 1.7
+     "sec": 2.1
     }
    },
    "ok": true,
-   "sec": 28.8
+   "sec": 34.4
   },
   {
    "repo": "recommend",
    "steps": {
     "install": "ok",
-    "import": "1.54.0 /tmp/zjnote-verify-pqup407r/venv-recommend/lib/python3.14/site-packages/labs_recommend/__init__.py",
+    "import": "1.54.0 /tmp/zjnote-verify-pi8h4ox_/venv-recommend/lib/python3.14/site-packages/labs_recommend/__init__.py",
     "selftest": "ok",
     "pytest": {
      "code": 0,
      "out": [
       "...................                                                      [100%]"
      ],
-     "sec": 2.2
+     "sec": 2.7
     }
    },
    "ok": true,
-   "sec": 18.4
+   "sec": 22.4
   }
  ]
 }

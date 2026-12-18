@@ -5,7 +5,7 @@
  "repo": "labs-core",
  "package": "labs_core",
  "version": "1.54.0",
- "source_commit": "2b3920da0fd44634bb9dce5f1daf0609834e90c1",
+ "source_commit": "03f77fc6593b6a8ad968775511af6664e13b08c7",
  "source_dirty": false,
  "deps": [],
  "actual_deps": [],

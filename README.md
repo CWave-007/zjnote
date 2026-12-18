@@ -4,7 +4,7 @@
 
 **版本**：v1.54.0　｜　**平台**：Linux / WSL / Windows（macOS 未验证）　｜　**许可**：原创代码 MIT；含 PyMuPDF 的阅读器/组合分发 AGPL-3.0-or-later　｜　**分发**：单文件离线包（内置运行时，安装/启动不联网）
 
-**当前状态（2026-12-18）**：v1.54.0 **已通过用户验收并可发布**（用户 2026-12-18 确认；发布进行中）。已验证：Linux 最终包全链路 **42/42 PASS**（含浏览器）、Windows 真机 **39 PASS / 0 FAIL / 3 SKIP（仅无 Playwright 的浏览器项）**、全量 pytest **EXIT=0**、用户侧真浏览器全按键走查并修复 **10 项真实交互缺陷**、demo 展示力视觉 P0/P1 清零、A2/A3/DS 内容修复视觉复验 **P0=0**、启动器冷启 **4s**/复用 **1s**；全库 A/B（v1.52→v1.54）与 Windows 真机复验进行中。**未通过严格验收与用户批准前不正式发布**；证据与残余见 [v1.54.0 发布说明](docs/releases/v1.54.0.md)。
+**当前状态（2026-12-18）**：v1.54.0 **已发布**（用户 2026-12-18 验收；[Release v1.54.0](https://github.com/CWave-007/zjnote/releases/tag/v1.54.0)）。已验证：Linux 最终包全链路 **42/42 PASS**（含浏览器）、Windows 真机 **39 PASS / 0 FAIL / 3 SKIP（仅无 Playwright 的浏览器项）**、全量 pytest **EXIT=0**、用户侧真浏览器全按键走查并修复 **10 项真实交互缺陷**、demo 展示力视觉 P0/P1 清零、A2/A3/DS 内容修复视觉复验 **P0=0**、启动器冷启 **4s**/复用 **1s**；全库 A/B（v1.52→v1.54）与 Windows 真机复验进行中。**未通过严格验收与用户批准前不正式发布**；证据与残余见 [v1.54.0 发布说明](docs/releases/v1.54.0.md)。
 
 [![version](https://img.shields.io/badge/version-v1.54.0-blue.svg)](CHANGELOG.md)
 [![platform](https://img.shields.io/badge/platform-Linux%20%7C%20WSL%20%7C%20Windows-2ea44f.svg)](#支持范围)
@@ -61,7 +61,7 @@
 
 ### 方式 A：离线包（推荐）
 
-1. 下载/解压 `zjnote-v1.54.0-offline.zip` 到可写目录；
+1. 从 [Release v1.54.0](https://github.com/CWave-007/zjnote/releases/tag/v1.54.0) 下载/解压 `zjnote-v1.54.0-offline.zip` 到可写目录；
 2. Windows 双击 `run.bat`；Linux/WSL 运行 `./start.sh`；
 3. 首次启动离线安装依赖（1–3 分钟，只做一次）并打开 `http://127.0.0.1:8790/`；
 4. 无 Key 先读 demo；要新翻译/问答/综述，到「设置 → 模型来源」配置 Key。
@@ -127,7 +127,7 @@
 - A2 页冷读约 9–12s（既有图区检测热点；热缓存毫秒级）；A3 兜底只覆盖强证据表带；更隐蔽残表仍靠旧逻辑。
 - 综述：intro/outlook 高思考 110s 超时后走 off 回退（`problems` 记录，内容可完整）；全量 828 篇未端到端实测；候选/提案/回滚已验证但未做"每次 2 候选"的全量性能评估。
 - 视觉复验只做抽样（P0=0）；未做全库视觉。
-- 历史文档：`docs/2026-*` 保留原位作审计；旧 `RELEASE-*` 已归档 `docs/archive/releases/`；用户文档统一 `docs/user/`。
+- 公开边界：内部规划/过程文档与旧版归档不随公开树发布；公开仓库保留用户文档、发布说明与 v1.54.0 验收证据（`docs/internal/v1.54.0/`）；历史版本见 [CHANGELOG](CHANGELOG.md) 与 Releases。
 
 ## 设计与架构
 

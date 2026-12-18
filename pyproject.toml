@@ -55,7 +55,7 @@ network = [
   "PyYAML>=6.0",
 ]
 desktop = ["pywebview>=5.0"]        # BSD-3 —— 桌面窗口壳（M6）
-dev = ["pytest>=8.0", "ruff>=0.6"]
+dev = ["pytest>=8.0", "ruff>=0.6", "httpx>=0.27", "build>=1.2", "wheel", "pyyaml>=6.0"]
 
 [project.urls]
 Homepage = "https://github.com/CWave-007/zjnote"

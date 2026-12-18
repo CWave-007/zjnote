@@ -178,7 +178,8 @@ def resolve_offline_zip(explicit: str | None) -> Path:
     cands = sorted(OFFLINE_GLOB_DIR.glob("zjnote-v*-offline.zip")) if OFFLINE_GLOB_DIR.is_dir() else []
     if cands:
         return max(cands, key=lambda p: p.stat().st_mtime)
-    return OFFLINE_GLOB_DIR / "zjnote-v1.45.1-offline.zip"
+    ver = parse_init_version() or "0.0.0"
+    return OFFLINE_GLOB_DIR / f"zjnote-v{ver}-offline.zip"
 
 
 def read_zip_version(zip_path: Path) -> dict:
@@ -477,8 +478,8 @@ def _v09():
         expected=f"zip 内 `VERSION` = `v{want}` / `zjnote {want}`",
         actual=(f"VERSION = `v{db_none(z.get('version'))}`；包版本 = `{db_none(z.get('package_version'))}`；"
                 f"条目 {z.get('entries')}；文件 {z.get('path')}" if z.get("exists")
-                else f"离线包不存在：{z.get('path')}"),
-        status=STATUS_PASS if ok else STATUS_FAIL,
+                else f"离线包不存在：{z.get('path')}（CI 无本地离线包属正常；发布机用 --offline-zip 指定后重跑）"),
+        status=STATUS_PASS if ok else (STATUS_WARN if not z.get("exists") else STATUS_FAIL),
         suggestion="用 `opensource/offline/build_offline.py --version-tag v<版本>` 重建",
         evidence={"zip": z.get("path"), "version": z.get("version"),
                   "package_version": z.get("package_version"), "entries": z.get("entries")},

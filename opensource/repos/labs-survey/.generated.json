@@ -5,8 +5,8 @@
  "repo": "labs-survey",
  "package": "labs_survey",
  "version": "1.54.0",
- "source_commit": "6e2f5ced11c574c5272112b720784ce375b834c6",
- "source_dirty": false,
+ "source_commit": "aa723fc59d3f6300bac43a71b9929611cf7714bd",
+ "source_dirty": true,
  "deps": [
   "core",
   "llm",

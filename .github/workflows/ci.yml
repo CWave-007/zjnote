@@ -31,6 +31,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -64,6 +66,9 @@ jobs:
       - name: README/文档链接检查（相对链接/图片存在）
         run: python scripts/docs_link_check.py
 
+      - name: 安装生成器依赖（PyYAML）
+        run: python -m pip install pyyaml
+
       - name: 生成物一致性门（子仓与主仓同源）
         run: |
           if [ -d opensource/repos ]; then
@@ -77,6 +82,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -194,6 +201,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:

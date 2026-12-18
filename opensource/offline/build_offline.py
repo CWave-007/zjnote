@@ -1948,9 +1948,6 @@ DOCS_FOR_PACKAGE = [
     "docs/user/manual.html",
     "docs/facts.json",
     "docs/releases/v1.54.0.md",
-    "docs/internal/v1.54.0/2026-12-18-v1.54.0-严格验收报告.md",
-    "docs/internal/v1.54.0/2026-12-18-v1.54.0-A-B逐轴裁决与视觉抽样.md",
-    "docs/internal/v1.54.0/2026-12-18-v1.54.0-用户手动验收清单.md",
 ]
 
 

@@ -554,6 +554,10 @@ addopts = "-q"
 
 
 def _readme(repo: dict[str, Any], meta: dict[str, Any], version: str, files: list[FilePlan]) -> str:
+    # 自定义/详版 README（opensource/repos-readme/<name>.md）：有则优先使用，避免生成器把 README 写回简版
+    custom = Path(__file__).resolve().parent / "repos-readme" / f"labs-{repo['name']}.md"
+    if custom.is_file():
+        return custom.read_text(encoding="utf-8").rstrip() + "\n"
     pkg = repo["pkg"]
     deps = repo["deps"]
     install_dep = ""

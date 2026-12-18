@@ -1489,7 +1489,7 @@ def _x01():
 def _x02():
     hits = _comment_free_hits("pyproject.toml", [r"(?i)pymupdf", r"(?i)\bfitz\b"])
     ptxt = read_text(Path("pyproject.toml")) or ""
-    lic_ok = bool(re.search(r'license\s*=\s*\{\s*text\s*=\s*"AGPL-3\.0-or-later"', ptxt))
+    lic_ok = bool(re.search(r'license\s*=\s*(?:\{\s*text\s*=\s*)?"AGPL-3\.0-or-later"', ptxt))
     ok = bool(hits) and lic_ok
     return dict(
         expected="L1-B：核心依赖含 PyMuPDF；license=AGPL-3.0-or-later；LICENSE-AGPL 随仓",

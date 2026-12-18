@@ -8,13 +8,12 @@ version = "1.54.0"
 description = "本地优先的科研阅读与问答工作台：带页码锚定的 RAG 问答 + 章节级增量提案式综述维护"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "AGPL-3.0-or-later" }   # v1.53.0 L1-B：组合分发（含 PyMuPDF 阅读器）按 AGPL；原始代码另见 LICENSE (MIT)
+license = "AGPL-3.0-or-later"   # v1.53.0 L1-B：组合分发（含 PyMuPDF 阅读器）按 AGPL；原始代码另见 LICENSE (MIT)
 authors = [{ name = "Bowen Chen" }]
 license-files = ["LICENSE", "LICENSE-AGPL-3.0-or-later.txt", "NOTICE"]   # wheel/sdist 里必须带上的法务件
 keywords = ["research", "literature-review", "rag", "citation", "local-first", "pdf"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: GNU Affero General Public License v3",
   "Operating System :: OS Independent",
   "Topic :: Scientific/Engineering",
 ]

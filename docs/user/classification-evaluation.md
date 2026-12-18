@@ -104,7 +104,7 @@
 | 26 | `unclassified/2612.13644` | The $G$--Equivariant Gromov--Wasserstein distance | None/None/None/unclassified | None/unclassified/0.0 | — | — |
 | 27 | `unclassified/1` | 1.阿里云磐久超节点互连与应用 | None/None/None/unclassified | None/unclassified/0.0 | — | — |
 
-## 6. 人工 gold set 计划（本版不做，待用户/领域专家标注）
+## 6. 人工 gold set 计划（本版不做，待人工/领域专家标注）
 
 | 项 | 计划 |
 |---|---|

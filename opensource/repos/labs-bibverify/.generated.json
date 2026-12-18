@@ -5,7 +5,7 @@
  "repo": "labs-bibverify",
  "package": "labs_bibverify",
  "version": "1.54.0",
- "source_commit": "03f77fc6593b6a8ad968775511af6664e13b08c7",
+ "source_commit": "6e2f5ced11c574c5272112b720784ce375b834c6",
  "source_dirty": false,
  "deps": [
   "core"

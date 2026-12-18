@@ -2,7 +2,7 @@
 
 - 主仓版本：`1.54.0`
 - 生成：`python3 opensource/build_repos.py`；校验：`--check`
-- 源 commit：`96463e935251`
+- 源 commit：`26403b5f3e57`
 
 | 子仓 | 包名 | 实际依赖（由 import 实测） | 声明 deps | 允许的上行引用（可选增强） |
 |---|---|---|---|---|

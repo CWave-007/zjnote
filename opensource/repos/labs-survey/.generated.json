@@ -5,7 +5,7 @@
  "repo": "labs-survey",
  "package": "labs_survey",
  "version": "1.54.0",
- "source_commit": "96463e9352512968cc1b3890be6430cb92087898",
+ "source_commit": "26403b5f3e57172ad99125b43109e73fab1b7ef5",
  "source_dirty": false,
  "deps": [
   "core",

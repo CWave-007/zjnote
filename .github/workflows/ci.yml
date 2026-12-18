@@ -131,7 +131,7 @@ jobs:
                "被跳的是 tests/test_round47_equivalence.py 的 real_library 用例（S4 检索 / S6 推荐 / S7c 登记表现场重算）。" \
                "注意：tests/test_v150_ci_public.py 全绿只证明**基线没被动过**，不等于重算门通过。" \
                "补跑（有真库的机器）：python3 -m pytest tests/test_round47_equivalence.py -q -o addopts=\"\" -m real_library" \
-               "（等价：python3 scripts/round47_snapshot.py --check --only s4,s6,s7）
+               "（等价：python3 scripts/round47_snapshot.py --check --only s4,s6,s7）"
 
       - name: 生成物一致性预检（v1.50.0 公开形态）
         # 公开仓形态下 `opensource/repos` 不存在由上面的 G-CONSIST 步骤显式 skip；

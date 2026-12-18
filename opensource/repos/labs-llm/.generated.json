@@ -5,7 +5,7 @@
  "repo": "labs-llm",
  "package": "labs_llm",
  "version": "1.54.0",
- "source_commit": "375a593f6d86c7bd6f74734e6b20159748149dc4",
+ "source_commit": "849c42fa096e949efd19b5f0a8f34bfe1a7cf294",
  "source_dirty": false,
  "deps": [
   "core"
